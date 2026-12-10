@@ -6,7 +6,7 @@ from pathlib import Path
 
 import guard
 
-NOW = 1797000000
+NOW = 1797200000  # 4.3 days after the patch
 
 
 class FakeMW:
@@ -28,6 +28,9 @@ class Guard(unittest.TestCase):
     def setUp(self):
         self.d = Path(tempfile.mkdtemp())
         self.edits = self.d / "edits.jsonl"
+
+    def paths(self):
+        return {"mode_path": self.d / "mode", "caps_ok_path": self.d / "ok.json", "ceil_path": self.d / "c.json"}
 
     def test_mode_defaults_to_watch(self):
         p = self.d / "mode"
@@ -72,14 +75,14 @@ class Guard(unittest.TestCase):
     def test_rollback_restores_old(self):
         mw = FakeMW()
         guard.apply_edits([{"id": 1, "old": 100000, "new": 90000}], NOW, mw, self.edits)
-        n = guard.rollback(NOW - 10, [{"id": 1, "max_price": 90000}], mw, self.edits, now=NOW + 5)
+        n = guard.rollback(NOW - 10, [{"id": 1, "max_price": 90000}], mw, self.edits, now=NOW + 5, **self.paths())
         self.assertEqual(n, 1)
         self.assertEqual(mw.calls[-1], ("PATCH", "/v1/alerts/1", {"max_price": 100000}))
 
     def test_rollback_skips_alerts_changed_since(self):
         mw = FakeMW()
         guard.apply_edits([{"id": 1, "old": 100000, "new": 90000}], NOW, mw, self.edits)
-        n = guard.rollback(NOW - 10, [{"id": 1, "max_price": 120000}], mw, self.edits, now=NOW + 5)
+        n = guard.rollback(NOW - 10, [{"id": 1, "max_price": 120000}], mw, self.edits, now=NOW + 5, **self.paths())
         self.assertEqual(n, 0)
         self.assertEqual(len(mw.calls), 1)
 
@@ -107,6 +110,38 @@ class Guard(unittest.TestCase):
                        {}, [], {}, {}, {"1": {"ceiling": 1}, "2": {"ceiling": 1}}, NOW)
         self.assertEqual(p["1"]["hold"], "UNKNOWN: no item id")
         self.assertEqual(p["2"]["hold"], "UNKNOWN: alert has no item name")
+
+
+    def test_hand_change_beats_label_ceiling(self):  # review C3
+        c = guard.update_ceilings([{"id": 1, "max_price": 250000}], {}, {1: {"cap_ceiling": 250000}}, {})
+        c = guard.update_ceilings([{"id": 1, "max_price": 150000}], c, {1: {"cap_ceiling": 250000}}, {})
+        self.assertEqual(c["1"]["ceiling"], 150000)
+
+    def test_label_ceiling_never_above_live_limit(self):
+        c = guard.update_ceilings([{"id": 1, "max_price": 200000}], {}, {1: {"cap_ceiling": 250000}}, {})
+        self.assertEqual(c["1"]["ceiling"], 200000)
+
+    def test_live_run_on_stale_alert_list_makes_no_edits(self):  # review I4
+        mw = FakeMW()
+        alerts = [{"id": 1, "item_id": 5, "rules": None, "max_price": 400000}]
+        guard.run(alerts, {"1": "Thing"}, {5: [sale(300000)] * 5}, [], {}, NOW, "live", mw, alerts_at=NOW - 600,
+                  ceil_path=self.d / "c.json", edits_path=self.edits, guard_path=self.d / "g.json", caps_ok_path=self.d / "ok.json", lucky=set())
+        self.assertEqual(mw.calls, [])
+
+    def test_mw_exception_stops_edits_without_logging(self):
+        def boom(*a, **k):
+            raise RuntimeError("API pool low")
+        self.assertEqual(guard.apply_edits([{"id": 1, "old": 100000, "new": 90000}], NOW, boom, self.edits), [])
+        self.assertFalse(self.edits.exists())
+
+    def test_rollback_sets_watch_and_clears_caps_ok(self):  # review I5, I6
+        mw, mode, ok, ceil = FakeMW(), self.d / "mode", self.d / "ok.json", self.d / "c.json"
+        mode.write_text("live"); ok.write_text(json.dumps({"ids": [1, 2]})); ceil.write_text(json.dumps({"1": {"ceiling": 400000, "seen": 400000}}))
+        guard.apply_edits([{"id": 1, "old": 100000, "new": 90000}], NOW, mw, self.edits)
+        guard.rollback(NOW - 10, [{"id": 1, "max_price": 90000}], mw, self.edits, now=NOW + 5, mode_path=mode, caps_ok_path=ok, ceil_path=ceil)
+        self.assertEqual(mode.read_text().strip(), "watch")
+        self.assertEqual(json.loads(ok.read_text())["ids"], [2])
+        self.assertEqual(json.loads(ceil.read_text())["1"], {"ceiling": 100000, "seen": 100000})
 
 
 class Replay(unittest.TestCase):

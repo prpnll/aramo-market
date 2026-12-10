@@ -14,6 +14,7 @@ MARGIN_PCT = 0.10
 MARGIN_MIN = 20000
 FALL = 0.5
 FALL_HOLD = 0.03
+TREND_DAYS = 3.0
 DAY = 86400
 STEP = 1000
 OUTLIER = 5
@@ -80,6 +81,10 @@ def decide(sales: list, held: int, ceiling: int, now: int, start: int) -> dict:
     d["median"] = med
     drop = trend(sales, now)
     d["drop"] = None if drop is None else round(drop, 4)
+    span = (now - start) / DAY
+    if drop is None and span < TREND_DAYS:  # the falling-market rule can't see a fall yet: don't price blind
+        d["hold"] = f"UNKNOWN: price trend needs {TREND_DAYS:.0f} days of post-patch sales (have {span:.1f})"
+        return d
     if drop is not None and drop > FALL_HOLD:
         d["hold"] = f"market falling ~{drop * 100:.0f}%/day"
         return d

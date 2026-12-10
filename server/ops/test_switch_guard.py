@@ -7,7 +7,7 @@ from unittest import mock
 import switch
 
 NOW = 1797000000
-ALERTS = [{"id": 1, "item_id": 10}, {"id": 2, "item_id": 20}]
+ALERTS = [{"id": 1, "item_id": 10, "max_price": 5000}, {"id": 2, "item_id": 20, "max_price": 5000}]
 OFF_HOLD = {"active": False}
 
 
@@ -69,6 +69,15 @@ class SwitchGuard(unittest.TestCase):
         self.guard(alerts={"1": {"cap": 5000, "hold": None}, "2": {"cap": 5000, "hold": None}})
         want, _ = switch.policy(ALERTS, {"active": True, "auto": ["no post-patch data"]}, self.view())
         self.assertEqual(want, set())
+
+
+    def test_live_holds_until_guard_limit_applied(self):  # review C2
+        self.m.write_text("live")
+        alerts = [{"id": 1, "item_id": 10, "max_price": 400000}]
+        self.guard(alerts={"1": {"cap": 261000, "hold": None}})
+        want, held = switch.policy(alerts, OFF_HOLD, self.view())
+        self.assertEqual(want, set())
+        self.assertEqual(held, [{"id": "1", "reason": "guard limit 261,000 not applied yet"}])
 
 
 if __name__ == "__main__":

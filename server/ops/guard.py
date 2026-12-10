@@ -26,6 +26,7 @@ WINDOW = 7 * 86400
 MIN_MOVE = 0.03
 EDIT_GAP = 1800
 MAX_EDITS = 20
+FRESH = 120
 
 
 def mode(path: Path = None) -> str:
@@ -43,13 +44,12 @@ def update_ceilings(alerts: list, ceilings: dict, labels: dict, last_edit: dict)
     out = dict(ceilings)
     for a in alerts:
         k, live = str(a["id"]), int(a.get("max_price") or 0)
-        lab = _label(labels, a["id"]).get("cap_ceiling")
-        if lab:
-            out[k] = {"ceiling": int(lab), "seen": out.get(k, {}).get("seen", live)}
-        elif k not in out:
-            out[k] = {"ceiling": live, "seen": live}
+        lab = int(_label(labels, a["id"]).get("cap_ceiling") or 0)
+        top = min(lab, live) if lab and live else (lab or live)  # never above the limit that is set now
+        if k not in out:
+            out[k] = {"ceiling": top, "seen": live}
         elif live != last_edit.get(k, {}).get("new", out[k]["seen"]):  # changed by someone else (Ryan / plays): new ceiling
-            out[k] = {"ceiling": live, "seen": live}
+            out[k] = {"ceiling": top, "seen": live}
     return out
 
 
@@ -111,7 +111,11 @@ def _append(path: Path, rec: dict) -> None:
 def apply_edits(due: list, now: int, mw_call=None, path: Path = None) -> list:
     mw_call, path, done = mw_call or mw, path or EDITS, []
     for e in due:
-        s, j = mw_call("PATCH", f"/v1/alerts/{e['id']}", {"max_price": e["new"]})
+        try:
+            s, j = mw_call("PATCH", f"/v1/alerts/{e['id']}", {"max_price": e["new"]})
+        except Exception as x:  # e.g. API pool low: stop editing this run, log nothing as done
+            log(f"guard edits stopped: {type(x).__name__} {str(x)[:80]}")
+            break
         if s == 200 and j.get("ok"):
             _append(path, {"t": now, "id": e["id"], "old": e["old"], "new": e["new"], "echo": j.get("alert")})
             done.append(e)
@@ -120,8 +124,13 @@ def apply_edits(due: list, now: int, mw_call=None, path: Path = None) -> list:
     return done
 
 
-def rollback(since: int, live_alerts: list, mw_call=None, path: Path = None, now: int = None) -> int:
+def rollback(since: int, live_alerts: list, mw_call=None, path: Path = None, now: int = None,
+             mode_path: Path = None, caps_ok_path: Path = None, ceil_path: Path = None) -> int:
+    """Undo the guard's edits since `since`. Sets the guard to watch first, so the next run doesn't redo them."""
     mw_call, path, now = mw_call or mw, path or EDITS, now or int(time.time())
+    Path(mode_path or MODE).write_text("watch\n")
+    ok_p, ceil_p = caps_ok_path or CAPS_OK, ceil_path or CEIL
+    ok, ceilings = jload(ok_p, {}) or {}, jload(ceil_p, {}) or {}
     log_ = _read_log(path)
     live = {str(a["id"]): int(a.get("max_price") or 0) for a in live_alerts}
     n = 0
@@ -133,18 +142,26 @@ def rollback(since: int, live_alerts: list, mw_call=None, path: Path = None, now
             continue
         if apply_edits([{"id": int(k), "old": live[k], "new": first["old"]}], now, mw_call, path):
             n += 1
+            ok["ids"] = [i for i in ok.get("ids", []) if str(i) != k]
+            ceilings[k] = {"ceiling": first["old"], "seen": first["old"]}
+    jsave(ok_p, ok); jsave(ceil_p, ceilings)
     return n
 
 
 def run(alerts, names, sales_by_item, rows, shop_by_item, now, mode_, mw_call=None, labels=None,
-        ceil_path=CEIL, edits_path=EDITS, guard_path=GUARD, caps_ok_path=CAPS_OK, lucky=None) -> dict:
+        ceil_path=CEIL, edits_path=EDITS, guard_path=GUARD, caps_ok_path=CAPS_OK, lucky=None, alerts_at=None) -> dict:
     le = last_edits(edits_path)
-    ceilings = update_ceilings(alerts, jload(ceil_path, {}) or {}, labels or {}, le)
-    jsave(ceil_path, ceilings)
+    fresh = alerts_at is None or now - alerts_at <= FRESH
+    ceilings = jload(ceil_path, {}) or {}
+    if fresh:  # an old alert list would read the guard's own edits as hand changes
+        ceilings = update_ceilings(alerts, ceilings, labels or {}, le)
+        jsave(ceil_path, ceilings)
     dec = plan(alerts, sales_by_item, rows, shop_by_item, names, ceilings, now)
     jsave(guard_path, {"at": now, "mode": mode_, "alerts": dec})
     done = []
-    if mode_ == "live":
+    if mode_ == "live" and not fresh:
+        log(f"guard: alert list is {now - alerts_at}s old; no edits this run")
+    elif mode_ == "live":
         done = apply_edits(edits_due(dec, alerts, le, now), now, mw_call, edits_path)
         hit = sorted({e["id"] for e in done} & set(lucky or ()))
         if hit:
@@ -200,7 +217,12 @@ def main(argv=None) -> None:
     rows = L.payload()["rows"]
     lucky = {x["alert_id"] for x in (jload(LUCKY, []) or []) if x.get("alert_id")}
     m = mode()
-    r = run(alerts, names, sales, rows, shop, now, m, labels=labels, lucky=lucky)
+    alerts_at = (jload(LIVE, {}) or {}).get("fetched_at")
+    if m == "live":
+        s_, j = mw("GET", "/v1/alerts")
+        if s_ == 200:
+            alerts, alerts_at = j.get("alerts", alerts), now
+    r = run(alerts, names, sales, rows, shop, now, m, labels=labels, lucky=lucky, alerts_at=alerts_at)
     log(f"guard {m}: {r['n']} alerts, {r['ok']} ok, {r['held']} held, {r['edits']} edits")
 
 

@@ -85,6 +85,8 @@ def policy(alerts: list, hold: dict, gv: dict | None = None) -> tuple[set, list]
             if g.get("hold"):
                 held.append({"id": str(a["id"]), "reason": str(g["hold"])[:120]}); continue
             if g.get("cap") is not None:
+                if int(a.get("max_price") or 0) > g["cap"] * 1.03 or not a.get("max_price"):
+                    held.append({"id": str(a["id"]), "reason": f"guard limit {g['cap']:,} not applied yet"}); continue
                 want.add(a["id"]); continue
         n = counts.get(a.get("item_id"), 0)
         if n < 3:
