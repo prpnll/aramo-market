@@ -31,8 +31,11 @@ The same scroll costs **40,000** at the Henesys or Kerning citizenship shop at g
 
 This is a different scale from everything else on the list, which tops out around 50–130k per item. It explains why the market scroll costs 650k: supply is gated by Lv 52 and grade 9.
 
-**UNKNOWN, needed before this is a plan:**
-- Your current citizenship town and grade. Aramo is Lv 38, so grade 9 needs a character at Lv 52.
+**Ryan's account, checked in game Dec 10:** Aramo is **Lv 40**, a Kerning City citizen at **Helpful Stranger (grade 3), 58.75%** of the way to grade 4. No Henesys progress. Mesos on hand: 10,491,442.
+- **To reach grade 9:** about 29,150 more contribution: 1,650 to finish grade 4, then 4,500 + 5,000 + 5,500 + 6,000 + 6,500. You also need Lv 52.
+- **Estimated time:** one daily plus the weekly earns about 2,100/week now and about 3,900/week by grade 8, so roughly **9–11 weeks**. ESTIMATE: it assumes one daily a day and the reward rates from the notes, and how many dailies are allowed per day is UNKNOWN.
+
+**Still UNKNOWN:**
 - Whether the shop has a daily or weekly purchase limit (open since Nov 26; I found none in the notes).
 - Whether the patch changed the shop.
 
