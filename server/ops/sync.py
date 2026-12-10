@@ -14,6 +14,8 @@ from common import MAPLE, PATCH_TS, STATE, jload, jsave, log, site
 LIVE = STATE / "alerts_live.json"
 LABELS = MAPLE / "alerts" / "labels.json"
 ST = STATE / "sync.json"
+GUARD = STATE / "guard.json"
+GUARD_STALE = 900
 KEEPALIVE = 300
 
 
@@ -30,8 +32,28 @@ def shop_sig() -> str:
         con.close()
 
 
+def guard_rows() -> tuple:
+    """(guard alerts by id, guard_at, mode) from a fresh guard.json, else ({}, at, None)."""
+    g = jload(GUARD, {}) or {}
+    at = g.get("at")
+    if not at or time.time() - at > GUARD_STALE:
+        return {}, at, None
+    return g.get("alerts") or {}, at, g.get("mode")
+
+
+def guard_text(e: dict):
+    if not e:
+        return None
+    if e.get("hold"):
+        return e["hold"]
+    if e.get("cap") is not None:
+        return f"limit {e['cap']:,} from {e.get('n7', 0)} sales, ~{float(e.get('rate') or 0):.1f}/day, holding {e.get('held', 0)}"
+    return None
+
+
 def alerts_payload() -> dict:
     live = jload(LIVE, {}) or {}
+    ga, g_at, g_mode = guard_rows()
     labels = {a["id"]: a for a in (jload(LABELS, {}) or {}).get("alerts", []) if "id" in a}
     since = max(PATCH_TS, int(time.time()) - 7 * 86400)
     con = sqlite3.connect(f"file:{L.MARKET_DB}?mode=ro", uri=True)
@@ -50,11 +72,12 @@ def alerts_payload() -> dict:
             rows.append({"id": a["id"], "name": a.get("name") or lb.get("name"), "item_id": a.get("item_id"), "rules": a.get("rules"), "cap": cap,
                          "resale": R, "resale_src": "post-patch median" if R is not None else None, "profit": profit, "pct": pct,
                          "active": bool(a.get("active")) and not a.get("paused"), "program": lb.get("program"), "plan_cap": None,
-                         "label": lb.get("label"), "cap_ceiling": lb.get("cap_ceiling"), "guard_cap_now": None})
+                         "label": lb.get("label"), "cap_ceiling": lb.get("cap_ceiling"), "guard_cap_now": (ga.get(str(a["id"])) or {}).get("cap") if g_mode else None,
+                         "guard_reason": guard_text(ga.get(str(a["id"]))) if g_mode else None, "guard_mode": g_mode})
     finally:
         con.close()
     sw = jload(STATE / "switch.json", {}) or {}
-    return {"alerts": rows, "plan": {"plan_alerts": 0, "present": 0, "same_cap": 0, "retuned": 0, "not_live": [], "loaded": False}, "fee_pct": 3,
+    return {"guard_at": g_at, "alerts": rows, "plan": {"plan_alerts": 0, "present": 0, "same_cap": 0, "retuned": 0, "not_live": [], "loaded": False}, "fee_pct": 3,
             "labels_updated_at": (jload(LABELS, {}) or {}).get("updated_at"), "check_at": live.get("fetched_at"), "check_source": "server switch job (mesos.watch list)",
             "operator": {"global_hold": "on" if sw.get("hold") else "off", "site_switch": None, "active": sum(1 for r in rows if r["active"]), "total": len(rows)}}
 
