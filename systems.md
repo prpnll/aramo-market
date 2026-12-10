@@ -32,3 +32,12 @@ Built Dec 10, 2026 from file names, docs and the process list on the old host (t
 
 - Notion: the "Maplestory Market Audit" page tree holds the scroll-path table, the strategy and evidence pages and the study reports.
 - Drive: no project files are known to live there. UNKNOWN.
+
+## New home (Dec 10, 2026, Claude)
+
+- Server: DigitalOcean droplet `aramo-collector`, Amsterdam, 146.190.27.134, Ubuntu 24.04, 2 GB RAM, 50 GB disk, $12/month. SSH key only (`~/.ssh/aramo_server` on the Mac, alias `aramo`), firewall allows SSH only, unattended security updates on.
+- Collector: `/workspace/maple/collector/daemon.py` runs as user `aramo` under systemd unit `aramo-collector` (restarts on crash; exit 3/4 do not loop). Timer `aramo-heartbeat` restarts it if the heartbeat is older than 20 minutes. Unit files and the token helper are in `server/` in this repo.
+- Data: `/workspace/maple/data/market.db` on the server, built from the Dec 10 handoff copy (checksum and integrity verified). A read-only reference copy is on the Mac at `data/market.db`.
+- Token: Mac keychain (`mesos.watch-api`), copied once to the server file `/workspace/maple/private/mesos_watch_token.txt` (0600, user aramo). `alerts/token_loader.py` on the server is a new minimal replacement; the original was not in the handoff.
+- Started Dec 10 08:47 UTC with only the collector. Alert switching, the site feeders and the ledger bridge are NOT running yet.
+- The API blocks Python's default User-Agent with 403; the collector sends `windia-market-collector/1`, which works.

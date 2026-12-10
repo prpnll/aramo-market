@@ -1,0 +1,26 @@
+[Unit]
+Description=Aramo market collector (mesos.watch, Windia)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=aramo
+Group=aramo
+WorkingDirectory=/workspace/maple/collector
+ExecStart=/usr/bin/python3 -u daemon.py
+# exit 3 = no token, 4 = another instance running: do not restart-loop on those
+RestartPreventExitStatus=3 4
+Restart=always
+RestartSec=20
+StandardOutput=append:/workspace/maple/collector/logs/daemon.stdout.log
+StandardError=append:/workspace/maple/collector/logs/daemon.stdout.log
+# hardening
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/workspace/maple
+ProtectHome=true
+PrivateTmp=true
+MemoryHigh=1400M
+
+[Install]
+WantedBy=multi-user.target
