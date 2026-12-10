@@ -204,8 +204,53 @@ def main(argv=None) -> None:
     log(f"guard {m}: {r['n']} alerts, {r['ok']} ok, {r['held']} held, {r['edits']} edits")
 
 
-def replay_cli(argv):  # Task 4
-    raise SystemExit("replay not built yet")
+def replay(item: str, rules, start: int, end: int, sales: list, rows: list) -> list:
+    """Re-run the rules at each of Ryan's past buys of `item` (pre-patch data allowed here only). The ceiling stands in for
+    the alert's limit then: the highest price Ryan paid in the window."""
+    from guard_hold import _belongs, buy_time, held_at
+    buys = sorted(((buy_time(r["date"], r.get("note")), r) for r in rows if _belongs({**r, "alert_id": None}, None, item, rules)),
+                  key=lambda x: (x[0], x[1].get("line", 0)))
+    buys = [(t, r) for t, r in buys if start <= t < end]
+    ceiling = max((int(r.get("buy") or 0) for _, r in buys), default=0)
+    out = []
+    for t, r in buys:
+        comp = comparable([x for x in sales if t - WINDOW <= x["t"] < t], rules)
+        d = decide(comp, held_at(rows, t, item, rules), ceiling, t, t - WINDOW)
+        paid = int(r.get("buy") or 0)
+        out.append({"t": t, "paid": paid, "n7": d["n7"], "rate": d["rate"], "median": d["median"], "held": d["held"],
+                    "cap": d["cap"], "hold": d["hold"], "stopped": bool(d["hold"]) or (d["cap"] is not None and d["cap"] < paid),
+                    "ceiling": ceiling})
+    return out
+
+
+def _f(n):
+    return "-" if n is None else f"{n:,}"
+
+
+def replay_cli(argv):
+    import ledger as L
+    item = argv[argv.index("--item") + 1]
+    rules = json.loads(argv[argv.index("--rules") + 1])
+    start, end = _iso(argv[argv.index("--from") + 1]), _iso(argv[argv.index("--to") + 1])
+    con = sqlite3.connect(f"file:{DB}?mode=ro", uri=True)
+    try:
+        ids = [r[0] for r in con.execute("SELECT item_id FROM items WHERE lower(name)=lower(?)", (item,))]
+        sales = [s for i in ids for s in _sales(con, i, start - WINDOW) if s["t"] < end]
+    finally:
+        con.close()
+    out = replay(item, rules, start, end, sales, L.payload()["rows"])
+    cet = lambda t: time.strftime("%b %d %H:%M", time.gmtime(t + 3600))
+    print(f"# Guard replay: {item} {json.dumps(rules)}\n")
+    print(f"Window {argv[argv.index('--from') + 1]} to {argv[argv.index('--to') + 1]}. Sales are the 7 days before each buy "
+          f"(pre-patch allowed in replay only). Ceiling stand-in: {out[0]['ceiling'] if out else 0:,} (highest price paid).\n")
+    print("| # | Buy (CET) | Paid | Sales 7d | ~/day | Median | Held | Guard limit | Hold | Stopped |")
+    print("|---|---|---|---|---|---|---|---|---|---|")
+    for i, r in enumerate(out, 1):
+        print(f"| {i} | {cet(r['t'])} | {r['paid']:,} | {r['n7']} | {r['rate']:.1f} | {_f(r['median'])} | {r['held']} | {_f(r['cap'])} | {r['hold'] or ''} | {'yes' if r['stopped'] else 'no'} |"
+              )
+    k = next((i for i, r in enumerate(out, 1) if r["stopped"]), None)
+    print()
+    print(f"PASS: stopped by buy #{k}" if k and k <= 5 else "FAIL: not stopped by buy #5")
 
 
 if __name__ == "__main__":

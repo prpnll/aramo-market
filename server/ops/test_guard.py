@@ -109,5 +109,29 @@ class Guard(unittest.TestCase):
         self.assertEqual(p["2"]["hold"], "UNKNOWN: alert has no item name")
 
 
+class Replay(unittest.TestCase):
+    def rows(self, n, price=220000):
+        return [{"line": i, "date": "2026-11-30", "item": "Sai", "note": f"67 att, 7 slots; bought ~22:{10 * i:02d}", "qty": 1,
+                 "buy": price, "status": "sold", "tag": "flip", "alert_id": None, "sale_date": "2026-12-04 08:43"} for i in range(n)]
+
+    def test_replay_stops_when_stock_builds(self):
+        from guard_hold import buy_time
+        t1 = buy_time("2026-11-30", "bought ~22:00")
+        sales = [{"t": t1 - 86400 * k - 60, "price": 250000, "qty": 1, "stats": {"watk": 67, "slots": 7}, "slots": 7, "owner": "x"} for k in range(7)]
+        out = guard.replay("Sai", {"watk": {"min": 67}, "slots": {"min": 7}}, t1 - 3600, t1 + 86400, sales, self.rows(6))
+        self.assertEqual(len(out), 6)
+        self.assertTrue(any(r["stopped"] for r in out[:5]))
+        self.assertEqual(out[0]["paid"], 220000)
+
+    def test_replay_uses_only_sales_before_each_buy(self):
+        from guard_hold import buy_time
+        t1 = buy_time("2026-11-30", "bought ~22:00")
+        sales = [{"t": t1 - 3600, "price": 250000, "qty": 1, "stats": {"watk": 67, "slots": 7}, "slots": 7, "owner": "x"},
+                 {"t": t1 + 1, "price": 250000, "qty": 1, "stats": {"watk": 67, "slots": 7}, "slots": 7, "owner": "x"}]
+        out = guard.replay("Sai", {"watk": {"min": 67}, "slots": {"min": 7}}, t1 - 3600, t1 + 86400, sales, self.rows(2))
+        self.assertEqual(out[0]["n7"], 1)
+        self.assertEqual(out[1]["n7"], 2)
+
+
 if __name__ == "__main__":
     unittest.main()
