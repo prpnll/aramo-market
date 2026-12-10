@@ -1,0 +1,11 @@
+{
+ "snapshot_time": "Dec 10, 2026, 20:48–20:56 UTC",
+ "headline": "The system is built and running, but nothing that makes mesos has run yet",
+ "gaps": [
+  "No post-patch market data. mesos.watch has served nothing since the Dec 9 patch, so every play is pre-patch history, the global hold is on, and no shopping session has run on the new system (S022, S029, S042).",
+  "The plays don't yet match what you asked for. The biggest playable average is +218k; Cromi is marked RECOMMEND at 6% on 3.33M, the small-return-on-big-money pattern you named; there is no batch plan of several copies plus scrolls (S067, S068, S079).",
+  "Alerts aren't kept current or exposure-guarded. All 54 caps are frozen at pre-patch values, no job edits them, and no rule pauses an alert as you buy more of the same item, which was the Sai lesson (S043, S056, S058).",
+  "Real results aren't being measured. There's no recommendation-vs-outcome review, no per-session or per-strategy view, and scroll attempts aren't in the ledger (S091, S093, S094).",
+  "Promises not kept: no nightly server backup, no fair Grok-vs-Claude comparison, no per-service cost review (S052, S012, S041)."
+ ]
+}

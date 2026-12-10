@@ -1,0 +1,533 @@
+# Intent audit
+
+Live checks: Dec 10, 2026, 20:48–20:56 UTC. Read-only. 112 statements of Ryan's intent.
+
+**met 41 · partly 42 · not yet 16 · UNKNOWN 13**
+
+The system is built and running, but nothing that makes mesos has run yet
+
+## Biggest gaps
+
+- No post-patch market data. mesos.watch has served nothing since the Dec 9 patch, so every play is pre-patch history, the global hold is on, and no shopping session has run on the new system (S022, S029, S042).
+- The plays don't yet match what you asked for. The biggest playable average is +218k; Cromi is marked RECOMMEND at 6% on 3.33M, the small-return-on-big-money pattern you named; there is no batch plan of several copies plus scrolls (S067, S068, S079).
+- Alerts aren't kept current or exposure-guarded. All 54 caps are frozen at pre-patch values, no job edits them, and no rule pauses an alert as you buy more of the same item, which was the Sai lesson (S043, S056, S058).
+- Real results aren't being measured. There's no recommendation-vs-outcome review, no per-session or per-strategy view, and scroll attempts aren't in the ledger (S091, S093, S094).
+- Promises not kept: no nightly server backup, no fair Grok-vs-Claude comparison, no per-service cost review (S052, S012, S041).
+
+## how-we-work
+_met 12 · partly 11 · not yet 7 · UNKNOWN 4_
+
+- **S001 · met** — "Ryan's role: Make all in-game purchases, scrolling decisions, listings and sales."
+  - Sources: SOP L13; transcript L286; CLAUDE.md L29; notion-strategy bullet 2; notion-strategy bullet 29
+  - Today: Nothing in the system buys, scrolls or lists in game; every buy/sell path is Ryan's tap or entry (hit-card buttons, + Log, Scroll job form).
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z); snapshot/site.txt (2026-12-10T20:51:17Z)
+- **S002 · met** — "Ryan will not purchase NX or participate in real-money trading."
+  - Sources: notion-audit-mem bullet 7; notion-strategy bullet 2
+  - Today: No NX or RMT play or alert exists: plays.json and the 54 alerts are all meso-market items.
+  - Evidence: snapshot/plays.txt (2026-12-10T20:52:23Z); snapshot/alerts.txt (2026-12-10T20:51:05Z)
+  - drift: CLAUDE.md, goals.md — The no-NX / no-RMT rule appears in neither summary.
+- **S003 · partly** — "make the change and tell me afterward. not after the shopping session, but right after the change was made"
+  - Sources: transcript L278; SOP §2.5 L25; CLAUDE.md L28; goals.md L39; notion-strategy bullet 29
+  - Today: Changes are told in the chat session and listed on the Status tab's RECENT CHANGES (date only, no time). When Ryan is not in the chat there is no push for a change, so "right after" depends on him opening the site.
+  - Evidence: snapshot/repo.txt (2026-12-10T20:54:34Z); snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S004 · met** — "If there is research backed reasoning behind the change then by all means, the whole point is to get to a point where I can trust them."
+  - Sources: transcript L128-129; goals.md L38; CLAUDE.md L28; notion-strategy bullet 13
+  - Today: Claude changed code, schedules and alert drafts on Dec 10 without asking (site v34-v45, server jobs, 9 lucky-roll alerts), each tied to analysis or Ryan's requests.
+  - Evidence: snapshot/site.txt (2026-12-10T20:51:17Z); snapshot/repo.txt (2026-12-10T20:54:34Z)
+- **S005 · partly** — "What builds trust: testing on historical data, a trial without affecting live alerts, the ability to roll back, an independent review — "All of the above"."
+  - Sources: transcript L141-152; SOP §11 L259-266; goals.md L40; notion-strategy bullet 15
+  - Today: Rollback: every site version has a recorded rollback (20 entries). Historical tests: plays re-checked on a 7-day window. Trial without live alerts: alerts have stayed off. Independent review: none run on the new system yet (this audit's final review will be the first).
+  - Evidence: snapshot/repo.txt (2026-12-10T20:54:34Z); snapshot/plays.txt (2026-12-10T20:52:23Z); snapshot/alerts.txt (2026-12-10T20:51:05Z)
+- **S006 · partly** — "Do not claim a fix is working solely because code was written. Report what was tested and what remains unverified."
+  - Sources: SOP L274
+  - Today: The Status tab and scroll doc label what is unverified ("PRE-PATCH REFERENCE", UNKNOWN items), but the alert switch path with the switch ON has never run, so 'working' claims about it are untested in practice.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z); snapshot/ops.txt (2026-12-10T20:52:51Z)
+- **S007 · met** — "Escalate to Ryan only when his decision, in-game action or spending approval is actually needed."
+  - Sources: SOP L40; CLAUDE.md L36
+  - Today: Open problems that need Ryan are listed with him as owner (trade-window fee, Ben's shop limit); everything else is owned by Claude or mesos.watch.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S008 · partly** — "Agents should coordinate through shared project records rather than relying on Ryan to relay messages; each task records objective, status, evidence and next action."
+  - Sources: SOP L26; SOP L36-39
+  - Today: Shared records exist (repo, Status tab problems with owners, ledger). There is only one agent now, so agent-to-agent coordination doesn't apply; task objective/status/next action is not kept in one shared task record.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z); snapshot/repo.txt (2026-12-10T20:54:34Z)
+  - Where I looked: Looked for a task/status record in the repo, Notion audit tree and site Status tab.
+- **S009 · met** — "The project's data, ledger, documentation, instructions and history should remain accessible to Ryan and transferable between providers."
+  - Sources: SOP L42
+  - Today: Code, docs, ledger copy and data notes are in the private GitHub repo (origin/main = local main); ledger.csv and market.db are on the server Ryan pays for.
+  - Evidence: snapshot/repo.txt (2026-12-10T20:54:34Z); snapshot/server.txt (2026-12-10T20:48:33Z)
+- **S010 · partly** — "Ideally one provider, but always going to go the way that progresses the mission better, faster, and further."
+  - Sources: transcript L227-228; SOP §2.8 L28; SOP L307; goals.md L63; notion-strategy bullet 23
+  - Today: Everything now runs on Claude. No provider comparison was recorded, so whether Claude 'progresses the mission better' is a judgment, not a measured result.
+  - Evidence: snapshot/repo.txt (2026-12-10T20:54:34Z)
+  - Where I looked: Looked in repo docs and Notion audit tree for a comparison write-up.
+- **S011 · UNKNOWN** — "Provider priorities: "finding the money is the greatest", "making fewer mistakes is greater", maintenance independence "is great"."
+  - Sources: transcript L251-252; SOP L301-305; goals.md L56; notion-strategy bullet 27
+  - Today: No scoring of opportunities found, mistakes made or maintenance load exists yet; no post-patch trades have happened to score.
+  - Evidence: snapshot/data.txt (2026-12-10T20:50:15Z); snapshot/ledger.txt (2026-12-10T20:52:02Z)
+  - Where I looked: Repo, site Status/Bank/Ledger tabs, Notion audit tree.
+- **S012 · not yet** — "I want to know who would perform this best. If its grok, then lets keep pushing with grok. If Claude could do it better, then lets direct the funding there."
+  - Sources: transcript L205-207; transcript L290-291; notion-strategy bullet 21; notion-audit-mem bullet 6
+  - Today: No fair Grok-vs-Claude comparison on the same task was run or recorded; the project moved to Claude.
+  - Evidence: snapshot/repo.txt (2026-12-10T20:54:34Z)
+  - Where I looked: Repo docs, Notion Maplestory Market Audit (23 pages, all Dec 9 bot reports and reviews).
+  - drift: CLAUDE.md — Recast as "Claude owns everything"; the fair Grok-vs-Claude comparison Ryan asked for is not mentioned.
+- **S013 · partly** — "After the interview: a master brief for Lead, a practical improvement plan, and an independent review — "All 3"."
+  - Sources: transcript L195-196; transcript L205; notion-strategy bullet 21
+  - Today: CLAUDE.md plus goals/context/systems/migration act as the brief and plan; no single 'master brief for Lead' or independent review of the bots was delivered as such.
+  - Evidence: snapshot/repo.txt (2026-12-10T20:54:34Z)
+  - Where I looked: Repo root docs and Notion audit tree.
+  - drift: CLAUDE.md, goals.md — The three requested deliverables are not listed in either summary.
+- **S014 · partly** — "Learning to use AI well is a goal in itself, and the AI should ask the right questions to help him get his thoughts out."
+  - Sources: transcript L29-30; transcript L101-103; goals.md L55; notion-strategy bullet 4; notion-strategy bullet 10
+  - Today: This brainstorming session is the first time the system asked Ryan structured questions since the interview; there is no standing practice for it.
+  - Evidence: snapshot/repo.txt (2026-12-10T20:54:34Z)
+  - Where I looked: Repo history and this session.
+- **S015 · partly** — "All of my bots work in a cohesive unit, every bot knows their specific job extremely well ... through the main lead bot, changes become something I no longer need to approve."
+  - Sources: transcript L23-25; goals.md L7; notion-strategy bullet 3; CLAUDE.md L5
+  - Today: One Claude runs everything and makes routine changes without approval; there is no team of specialist bots. SOP §3 allows that.
+  - Evidence: snapshot/repo.txt (2026-12-10T20:54:34Z); snapshot/site_ui.txt (2026-12-10T20:55Z)
+  - drift: CLAUDE.md — A lead-plus-specialists team became a single Claude owner; SOP §3 allows that (delegation optional), so the change is in form, not intent.
+- **S016 · not yet** — "Judge the system by what actually happens when Ryan uses it, not by what the bots predict in reports."
+  - Sources: transcript L256-260; SOP §13 L290; CLAUDE.md L17
+  - Today: No real use yet: no post-patch purchases, scroll jobs or sales went through the system (0 taps, 0 scroll jobs, no ledger journal).
+  - Evidence: snapshot/site.txt (2026-12-10T20:51:17Z); snapshot/ledger.txt (2026-12-10T20:52:02Z)
+- **S017 · UNKNOWN** — "A losing first week does not end the trial, as long as Ryan is made aware of the decisions and why."
+  - Sources: transcript L267-273; CLAUDE.md L25; goals.md L41; notion-strategy bullet 28
+  - Today: The trial has not started: alerts have been off since Dec 8, and no shopping session has run on the new system.
+  - Evidence: snapshot/site.txt (2026-12-10T20:51:17Z); snapshot/alerts.txt (2026-12-10T20:51:05Z)
+  - Where I looked: D1 switch state, mesos.watch alert sends, ledger.
+- **S018 · met** — "Be accurate about evidence. Separate observed facts, estimates, assumptions and unknowns."
+  - Sources: SOP §2.2 L22; context.md L3
+  - Today: Plays carry PRE-PATCH tags, sample sizes and low cases; Status separates listing and sale health; Shop shows UNKNOWN where no post-patch sales exist.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z); snapshot/plays.txt (2026-12-10T20:52:23Z)
+- **S019 · met** — "Missing or unconfirmed data is written as UNKNOWN with where Claude looked; never substitute zero."
+  - Sources: CLAUDE.md L34; SOP L232; SOP L147
+  - Today: UNKNOWN is used across the site (Shop confidence, Alerts profit, open problems), and cost.txt lists each UNKNOWN with where it was looked for.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z); snapshot/cost.txt (2026-12-10T20:53Z)
+- **S020 · UNKNOWN** — "Copy-and-paste prompts should include all necessary instructions for the recipient."
+  - Sources: notion-prompts bullet 1
+  - Today: No copy-and-paste prompts have been produced for Ryan since the move to Claude, so there is nothing to check.
+  - Where I looked: Repo, Notion, this session.
+  - drift: CLAUDE.md, goals.md — Not carried into any summary.
+- **S021 · not yet** — "Bot side of things perfected in the next week or two, and in-game success should snowball from there."
+  - Sources: transcript L57-59; CLAUDE.md L13; goals.md L9; notion-strategy bullet 5
+  - Today: Day 1 of the 1-2 week window (interview Dec 9, setup Dec 10). The bot side runs, but it cannot be judged as perfected until mesos.watch has post-patch data.
+  - Evidence: snapshot/data.txt (2026-12-10T20:50:15Z); snapshot/server.txt (2026-12-10T20:48:33Z)
+- **S022 · not yet** — "I would like to just sit down at my computer and hop into the game and make money."
+  - Sources: transcript L60; CLAUDE.md L9
+  - Today: Ryan can't shop from the system yet: the feed has no post-patch data, so a global hold is on and alerts are off.
+  - Evidence: snapshot/data.txt (2026-12-10T20:50:15Z); snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S023 · partly** — "Corrections should be visible and attributable, not silently rewritten; log changes."
+  - Sources: SOP L255; SOP L219; SOP L260
+  - Today: Changes are logged in git (31 commits) and on the Status tab. Ledger corrections keep a hand-set status file, but ledger_journal.jsonl doesn't exist yet, so the correction trail has never been exercised.
+  - Evidence: snapshot/repo.txt (2026-12-10T20:54:34Z); snapshot/ledger.txt (2026-12-10T20:52:02Z)
+- **S024 · UNKNOWN** — "If a change causes a problem: pause the affected function, correct or roll back, notify Ryan immediately, record cause and prevention."
+  - Sources: SOP L268-272
+  - Today: No incident has happened on the new system yet, so the process is untested.
+  - Evidence: snapshot/ops.txt (2026-12-10T20:52:51Z)
+  - Where I looked: ops logs, Status tab problems.
+- **S025 · not yet** — "Explore competitors' likely strategies."
+  - Sources: notion-audit-mem bullet 7
+  - Today: No competitor-strategy work found.
+  - Where I looked: Repo analysis/, Notion audit tree, site Plays tab.
+  - drift: CLAUDE.md, goals.md — Not carried into any summary.
+- **S026 · partly** — "An all in one tool that analyzes the data coming from every source I can provide it or it can find on its own."
+  - Sources: transcript L26-28; goals.md L8; CLAUDE.md L5; notion-strategy bullet 3
+  - Today: Sources used: mesos.watch sales and listings, equip roll stats (meowdb + wiki), and notes. Game news and other sources are not fed in live.
+  - Evidence: snapshot/site.txt (2026-12-10T20:51:17Z); snapshot/plays.txt (2026-12-10T20:52:23Z)
+  - Where I looked: D1 kv equip/itemlist sources, analysis scripts.
+- **S027 · met** — "Keep credentials out of chats, shared documents and source repositories; give each component the access it needs and no more."
+  - Sources: SOP L278-279; migration.md L3
+  - Today: No secrets in tracked files; tokens are kept in the keychain and 0600 server files; the snapshot scan found no secret-like strings.
+  - Evidence: snapshot/repo.txt (2026-12-10T20:54:34Z); snapshot/server.txt (2026-12-10T20:48:33Z)
+- **S028 · partly** — "Enforce read-only access and call budgets in the system, protect the collector's share of the API pool, and report when quota protection is best-effort."
+  - Sources: SOP L280-282
+  - Today: The collector paces itself under the shared 18,000 pool (11,021 left today, 8 refused calls). No documented report says whether quota protection is guaranteed or best-effort.
+  - Evidence: snapshot/data.txt (2026-12-10T20:50:15Z)
+  - Where I looked: collector README and Status tab.
+- **S029 · not yet** — "Progress means all of it together: opportunity list, trustworthy alerts, recovery plan, real profit. "Otherwise we are in the same loop.""
+  - Sources: transcript L220-230; goals.md L62; notion-strategy bullet 25; CLAUDE.md L15
+  - Today: Of the four together, none is working yet: plays are pre-patch, alerts are off, the recovery plan is untested, and there is no post-patch profit.
+  - Evidence: snapshot/plays.txt (2026-12-10T20:52:23Z); snapshot/alerts.txt (2026-12-10T20:51:05Z); snapshot/recovery.txt (2026-12-10T20:52:45Z); snapshot/ledger.txt (2026-12-10T20:52:02Z)
+- **S030 · not yet** — "Ryan sits down, shops, sets up his shop and logs off; he does not manage the system or approve routine changes."
+  - Sources: CLAUDE.md L23; transcript L60-65
+  - Today: Ryan has not run a session on the system yet; the market feed is still down.
+  - Evidence: snapshot/site.txt (2026-12-10T20:51:17Z); snapshot/data.txt (2026-12-10T20:50:15Z)
+- **S031 · met** — "Claude owns everything MapleStory: data collection, the mesos.watch API and alerts, the ledger, aramoflips.com and the reports."
+  - Sources: CLAUDE.md L5
+  - Today: Claude runs the collector, relay, switch, bridge, sync and watcher jobs, deploys the site, and keeps the docs.
+  - Evidence: snapshot/server.txt (2026-12-10T20:48:33Z); snapshot/site.txt (2026-12-10T20:51:17Z)
+- **S032 · met** — "mesos.watch is the data provider ("mess.watch" was a typo)."
+  - Sources: CLAUDE.md L38; context.md L31
+  - Today: All market data and alerts come from api.mesos.watch.
+  - Evidence: snapshot/alerts.txt (2026-12-10T20:51:05Z); snapshot/data.txt (2026-12-10T20:50:15Z)
+- **S033 · met** — "All setup connectors are connected: Cloudflare API, GitHub (private repo), Notion, Google Drive."
+  - Sources: connectors.md L3; memory:setup-state bullet 6
+  - Today: Cloudflare API and D1 reads, GitHub fetch and Notion reads all worked during this audit.
+  - Evidence: snapshot/site.txt (2026-12-10T20:51:17Z); snapshot/repo.txt (2026-12-10T20:54:34Z)
+- **S034 · met** — "Improving aramoflips.com is part of the job in its own right, alongside finding profitable plays."
+  - Sources: memory:site-is-a-goal body; SOP L118-122
+  - Today: Twelve site versions (v34-v45) shipped on Dec 10, several from the Dec 9 review list.
+  - Evidence: snapshot/site.txt (2026-12-10T20:51:17Z); snapshot/site_ui.txt (2026-12-10T20:55Z)
+
+## data
+_met 7 · partly 2 · not yet 2 · UNKNOWN 1_
+
+- **S042 · met** — "Pause affected alerts. I'd rather buy nothing than buy something that no one within the workforce has any idea how its currently performing in the market."
+  - Sources: transcript L173-174; SOP L151; SOP L213; CLAUDE.md L27; goals.md L30; notion-strategy bullet 16
+  - Today: With no post-patch data, an automatic global hold is ON and all 54 alerts are paused; Status says why.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z); snapshot/ops.txt (2026-12-10T20:52:51Z); snapshot/alerts.txt (2026-12-10T20:51:05Z)
+- **S043 · not yet** — "Alerts always up to date so that I don't even have to second guess what I am being told."
+  - Sources: transcript L61-62; CLAUDE.md L20
+  - Today: No alert has been tuned on post-patch prices: all 54 caps are pre-patch, and profit at cap is UNKNOWN.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z); snapshot/alerts.txt (2026-12-10T20:51:05Z)
+- **S044 · met** — "Preserve the source's own observation or sale timestamp separately from fetch time; judge freshness by seen_at."
+  - Sources: SOP L137; context.md L20; memory:setup-state bullet 1
+  - Today: The DB keeps seen_at/sold_at (source) apart from first_seen/last_seen/fetched_at (ours), and freshness is judged by seen_at.
+  - Evidence: snapshot/data.txt (2026-12-10T20:50:15Z)
+- **S045 · met** — "Treat asking prices as asking prices — not proof of completed sales."
+  - Sources: SOP L139; SOP L166
+  - Today: Plays price results from sales only; the Shop gives no price without 3 post-patch sales.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z); snapshot/plays.txt (2026-12-10T20:52:23Z)
+- **S046 · met** — "Compare equipment using the relevant exact stats, slots and critical rolls."
+  - Sources: SOP L140
+  - Today: Plays buy at a named roll (e.g. W.DEF 45) and slot count; alerts carry roll rules where set.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S047 · met** — "Clearly label stale, missing or incomplete information."
+  - Sources: SOP L141; SOP L175
+  - Today: Every play is tagged PRE-PATCH, Status shows 'Not usable for alerts right now', and the Shop shows UNKNOWN.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S048 · met** — "Track listing and sales health separately; a collector running does not prove upstream data is fresh."
+  - Sources: SOP L144-148
+  - Today: Status lists the listings feed, sales feed and collector separately, with the SOP caveats written out.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S049 · met** — "Pre-patch data may be used as clearly labelled history, not as a current post-patch price."
+  - Sources: SOP L153
+  - Today: The plays banner reads 'History, not current prices', with the window dates.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z); snapshot/plays.txt (2026-12-10T20:52:23Z)
+- **S050 · partly** — "Monitoring trends and market data and news, and editing alerts based off of that as well as educated projections."
+  - Sources: transcript L67-69; SOP L161
+  - Today: The watcher checks hourly and rebuilds plays when sales return. Game news is not monitored, and no alert has been edited from trends yet.
+  - Evidence: snapshot/ops.txt (2026-12-10T20:52:51Z)
+  - Where I looked: server/ops, site Status.
+- **S051 · partly** — "A collector that runs all day, with a gap on the record for any hours the feed was down."
+  - Sources: migration.md L14-16; migration.md L59
+  - Today: The collector has run since Dec 10 08:50 UTC. The outage since the Dec 9 patch shows on Status ('never (before the patch)'), but no gap log covers the old box's downtime.
+  - Evidence: snapshot/server.txt (2026-12-10T20:48:33Z); snapshot/site_ui.txt (2026-12-10T20:55Z)
+  - Where I looked: Status tab, collector tables.
+- **S052 · not yet** — "Claude will also keep its own nightly copy (of the server data)."
+  - Sources: SETUP-STEPS.md L17
+  - Today: No backup job, backups folder or cron exists on the server.
+  - Evidence: snapshot/server.txt (2026-12-10T20:48:33Z)
+  - Where I looked: systemd timers, crontab, /workspace/maple.
+- **S053 · UNKNOWN** — "Quote the realistic-fill backtest number first, with its window, fill, slice and sample size."
+  - Sources: context.md L27
+  - Today: No backtest was quoted after the move; plays use sales medians, not fill backtests.
+  - Evidence: snapshot/plays.txt (2026-12-10T20:52:23Z)
+  - Where I looked: analysis/, Plays tab.
+
+## alerts
+_met 4 · partly 4 · not yet 1 · UNKNOWN 4_
+
+- **S054 · partly** — "Ideally, it would know from me pressing on the turn on alerts button on my aramoflips website, and the same for me turning the alerts off."
+  - Sources: transcript L126-127; SOP §8 L208; CLAUDE.md L26; goals.md L27; notion-strategy bullet 13
+  - Today: The switch exists and the server reads it every 10 s (last ack applied). It was last pressed Dec 8, before the new switch job existed, so the button-to-alerts-on path has never been used.
+  - Evidence: snapshot/site.txt (2026-12-10T20:51:17Z); snapshot/ops.txt (2026-12-10T20:52:51Z)
+- **S055 · met** — "If I am not shopping then I obviously wouldn't want alerts to be turned on."
+  - Sources: transcript L99-100; SOP L210; CLAUDE.md L26; goals.md L59; notion-strategy bullet 9
+  - Today: The switch is OFF and 0 of 54 alerts are active on mesos.watch.
+  - Evidence: snapshot/alerts.txt (2026-12-10T20:51:05Z); snapshot/site.txt (2026-12-10T20:51:17Z)
+- **S056 · not yet** — "Alerts adjusted somewhat frequently throughout the day while I'm not playing, and then very often while I am playing."
+  - Sources: transcript L96-98; CLAUDE.md L20; goals.md L26; notion-strategy bullet 9
+  - Today: No alert has been edited on a schedule; caps are frozen at pre-patch values while data is down.
+  - Evidence: snapshot/alerts.txt (2026-12-10T20:51:05Z)
+  - Where I looked: ops logs, Status changes.
+- **S057 · UNKNOWN** — "Turning alerts back on would be fine if they edited one while I was actively shopping with other alerts on."
+  - Sources: transcript L98-99; goals.md L59; notion-strategy bullet 9
+  - Today: Untested: there has been no shopping session with edits.
+  - Evidence: snapshot/ops.txt (2026-12-10T20:52:51Z)
+  - Where I looked: switch.log.
+- **S058 · partly** — "If an alert fires repeatedly for the same item, adjust or pause it as exposure grows — "Yes absolutely.""
+  - Sources: transcript L244-253; SOP L188; SOP L214; goals.md L28; notion-strategy bullet 28
+  - Today: Hit cards show 'You already hold N · cost'. No automatic adjust or pause of an alert on exposure was found in the switch job's logged policy.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z); snapshot/ops.txt (2026-12-10T20:52:51Z)
+  - Where I looked: server/ops switch policy per systems.md; switch.log.
+- **S059 · met** — "Global hold overrides the switch. Nothing sends while the hold is active."
+  - Sources: SOP L212
+  - Today: Global hold is ON and shown on Hits, Alerts and Status; switch.log: 'switch off, hold on'.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z); snapshot/ops.txt (2026-12-10T20:52:51Z)
+- **S060 · UNKNOWN** — "Queued alerts are rechecked or discarded, never released blindly; controls are checked at the point of sending, including retries."
+  - Sources: SOP L215-217
+  - Today: No queue has been released yet; untested.
+  - Evidence: snapshot/ops.txt (2026-12-10T20:52:51Z)
+  - Where I looked: ops logs.
+- **S061 · partly** — "Alerts reach Ryan's phone."
+  - Sources: migration.md L59; systems.md Alert relay
+  - Today: 2 phones are subscribed and the relay is connected, but no alert has been forwarded since the move ('last alert forwarded never').
+  - Evidence: snapshot/site.txt (2026-12-10T20:51:17Z); snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S062 · met** — "Good deals go quick ... I don't want to have to read an entire report because by the time I am done, the deal is gone."
+  - Sources: transcript L149-151; SOP §2.3 L23; goals.md L20; notion-strategy bullet 14
+  - Today: Hit cards lead with CH/room, price, cap and margin; each play is a short card with profit, low case and cash needed.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S063 · partly** — "Not sending me to buy nonsense that's spiraling down."
+  - Sources: transcript L152; goals.md L22; notion-strategy bullet 15
+  - Today: Plays require profit at the low case in both the 14-day and 7-day windows, but there is no live trend guard yet because there is no post-patch data.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z); snapshot/plays.txt (2026-12-10T20:52:23Z)
+- **S064 · UNKNOWN** — "Whether a gamble can generate an alert is a separate policy setting."
+  - Sources: SOP L179
+  - Today: Not visible as a setting on the site; lucky-roll alerts exist but are switched off.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z); snapshot/site.txt (2026-12-10T20:51:17Z)
+  - Where I looked: Alerts and Status tabs.
+- **S065 · met** — "Alert controls show which alerts are active, paused or suppressed, with a concise reason for each hold."
+  - Sources: SOP L67-71
+  - Today: The Alerts tab lists all 54 with on/off, runner count and hold reason; profit is UNKNOWN with the reason given.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S066 · UNKNOWN** — "The switch policy holds pre-patch-cap lucky-roll alerts and alerts with < 3 post-patch item sales in 24 h, each with a reason."
+  - Sources: systems.md Server jobs, aramo-switch
+  - Today: The policy can't fire while the global hold covers everything.
+  - Evidence: snapshot/ops.txt (2026-12-10T20:52:51Z)
+  - Where I looked: switch.log.
+
+## scrolling plays
+_met 5 · partly 6 · not yet 1 · UNKNOWN 1_
+
+- **S067 · partly** — "Clean equipment and scrolling first — "Key being higher profit, not higher chance.""
+  - Sources: transcript L86-93; SOP L11; goals.md L13; notion-strategy bullet 8; notion-audit-mem bullet 8; CLAUDE.md L5
+  - Today: The Plays tab is scroll-first: 20 plays + 9 lucky rolls. But the largest playable average is +218k, and the big shop-scroll play (~2.76M each) is locked behind Lv 52 / grade 9.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z); snapshot/plays.txt (2026-12-10T20:52:23Z)
+- **S068 · partly** — "Spend a few hundred thousand on a handful of the same equip and 1-2m on scrolls for multiple attempts — not one all-or-nothing item."
+  - Sources: transcript L198-201; SOP L190; goals.md L14; notion-strategy bullet 20
+  - Today: Plays show per-copy cash; no batch plan (N copies + scrolls) is built.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+  - Where I looked: Plays tab cards.
+- **S069 · met** — "Amount of profit and % profit are the main ones; patience is fine if the price is right."
+  - Sources: transcript L202-204; SOP L168; goals.md L15; notion-strategy bullet 20
+  - Today: Each card shows profit avg, return % and low case; sorts by profit, return and cash.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S070 · met** — "Show it as a clearly labeled gamble, and also show why. If its 0 sales, tell me; if very few sales, show what it sold for."
+  - Sources: transcript L124-125; SOP L174; SOP L177; goals.md L21; notion-strategy bullet 12
+  - Today: GAMBLE plays carry the reason and the sample sizes; filtered separately.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z); snapshot/plays.txt (2026-12-10T20:52:23Z)
+- **S071 · met** — "Show calculated plays and labeled gambles side by side, each with its evidence."
+  - Sources: CLAUDE.md L19; SOP L234; transcript L149
+  - Today: Recommend, Gambles and Lucky rolls sit on one tab with filters, each with evidence lines.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S072 · partly** — "A working scrolling-opportunity list within one to two weeks."
+  - Sources: transcript L220-229; CLAUDE.md L19
+  - Today: The list exists and works, but every number is pre-patch and the tab itself says it's not current.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z); snapshot/plays.txt (2026-12-10T20:52:23Z)
+- **S073 · partly** — "Each opportunity: exact variant, total cost, fees, competition, time to sell, whether a modest price move erases profit, exposure."
+  - Sources: SOP L163-170
+  - Today: Variant, cost, fee, sell rate and low case are shown. Competition (live listings) and current exposure are not on the play card.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S074 · partly** — "Scroll paths show per-attempt and per-batch cost, labeled probabilities, outcomes including destroyed and unsold, and real downside and upside."
+  - Sources: SOP L223-231
+  - Today: Per-attempt cost, odds and low case are shown; destroy/unsold outcomes are covered in the doc; the per-batch view is missing.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z); snapshot/plays.txt (2026-12-10T20:52:23Z)
+- **S075 · UNKNOWN** — "Straightforward flips when their expected return justifies the capital and time."
+  - Sources: SOP L160
+  - Today: No flip plays are listed; the old flip alerts are off.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+  - Where I looked: Plays tab filters.
+- **S076 · met** — "Never claim a win is "due" because previous attempts failed."
+  - Sources: SOP L204; goals.md L34
+  - Today: The recovery rules step down to cheaper plays and say stop chasing; no 'due' language found.
+  - Evidence: snapshot/recovery.txt (2026-12-10T20:52:45Z)
+- **S077 · not yet** — "Find large, fast meso opportunities — "finding the money is the greatest.""
+  - Sources: transcript L252; SOP §2.1 L21; CLAUDE.md L5
+  - Today: No post-patch opportunity has been found because there is no post-patch data; the pre-patch best is +218k.
+  - Evidence: snapshot/data.txt (2026-12-10T20:50:15Z); snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S078 · met** — "Before recommending: use latest confirmed cash, subtract reserve and commitments, show cost and remaining cash."
+  - Sources: SOP L183-186
+  - Today: Plays and Bank show 'How much can I spend? 7.99M = cash 10.49M − reserve 2.5M', with cash age shown.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S079 · partly** — "Not buying secure profits that are so incredibly small from a large investment."
+  - Sources: transcript L153; transcript L179; goals.md L22; notion-strategy bullet 19
+  - Today: Cromi is labeled RECOMMEND: 3.33M cash for +213k avg (6% return). That's the large-investment, small-return pattern Ryan named.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+
+## recovery
+_met 4 · partly 4 · not yet 0 · UNKNOWN 1_
+
+- **S080 · partly** — "I'd like for the bots to be actively creating a fixed plan for any deviations that need to be made after repeated fails."
+  - Sources: transcript L147-148; CLAUDE.md L21; goals.md L34; notion-strategy bullet 15
+  - Today: A written plan exists (scroll-opportunities.md L67-81) with a Scroll-tab hint. It is pre-patch and has never been triggered.
+  - Evidence: snapshot/recovery.txt (2026-12-10T20:52:45Z)
+- **S081 · met** — "Like a hey, if this next one fails we can try this other cheaper item with cheaper scrolls to at least try to get back even."
+  - Sources: transcript L171-172; CLAUDE.md L21; notion-strategy bullet 16
+  - Today: 'After 2 losing plays in a row of the same type: switch to the cheapest calculated play' is written down.
+  - Evidence: snapshot/recovery.txt (2026-12-10T20:52:45Z)
+- **S082 · partly** — "The recovery plan covers when to change strategy, how much capital to reserve, and how to rebuild — "Pretty much specifically those things.""
+  - Sources: transcript L161-171; notion-strategy bullet 16
+  - Today: Covers when to switch and how to cut losses; capital reserve is referenced (2.5M), but there's no rebuild schedule.
+  - Evidence: snapshot/recovery.txt (2026-12-10T20:52:45Z)
+- **S083 · partly** — "After losses: show remaining confirmed cash and commitments, reassess the strategy, offer a cheaper play with evidence, explain upside, downside and unknowns."
+  - Sources: SOP L198-202
+  - Today: Bank shows cash and commitments; the recovery plan is not tied to live cash at the time of a loss and is not on the site as a view.
+  - Evidence: snapshot/recovery.txt (2026-12-10T20:52:45Z); snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S084 · met** — "Still okay: enough to restock stars and potions a few times, and a little money to play with on the market."
+  - Sources: transcript L94-95; goals.md L16; notion-strategy bullet 8
+  - Today: The 2.5M reserve covers 3 restocks (1.5M) + cushion + recovery play, per context.md; Bank deducts it.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S085 · partly** — "The reserve amount is Ryan's call; Claude brings a recommendation and the evidence."
+  - Sources: CLAUDE.md L31; context.md L14
+  - Today: Bank says 'Your call; my recommendation comes with post-patch prices' — no recommendation yet.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S086 · met** — "The 2.5M reserve is provisional; never treat an old cash snapshot as the current balance."
+  - Sources: SOP L192; context.md L14
+  - Today: Reserve is labeled provisional; cash shows its age and asks for a fresh in-game check.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S087 · met** — "Do not adopt an arbitrary position cap without testing it."
+  - Sources: SOP L194
+  - Today: Bank: 'No position limit is set; one would need testing first.'
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+  - Conflicts with: [S088](#S088)
+- **S088 · UNKNOWN** — "policy.json carries a Nov 28 bankroll cap of 50%."
+  - Sources: systems.md Alerts
+  - Today: The Nov 28 policy.json is from the old box and not used by the new switch job.
+  - Evidence: snapshot/server.txt (2026-12-10T20:48:33Z)
+  - Where I looked: server ops/ (switch.py reads site switch + hold, not policy.json).
+  - Conflicts with: [S087](#S087)
+
+## ledger
+_met 1 · partly 5 · not yet 1 · UNKNOWN 0_
+
+- **S089 · partly** — "A way for me to annotate what I've purchased, at what price."
+  - Sources: transcript L63-64; SOP L86-90; goals.md L29; notion-strategy bullet 6
+  - Today: + Log and hit-card 'bought' paths exist and the bridge runs, but 0 taps and no buy entries yet; only 7 hand-set status changes went through.
+  - Evidence: snapshot/site.txt (2026-12-10T20:51:17Z); snapshot/ops.txt (2026-12-10T20:52:51Z)
+- **S090 · partly** — "I'll be fed what to list it at."
+  - Sources: transcript L64; SOP L104; goals.md L29
+  - Today: Held rows show a list price (e.g. 'list 280k'), but the Shop tab has no post-patch model price for any held item.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S091 · partly** — "Track what Ryan paid, scroll successes and failures, what sold after fees, and what remains unsold."
+  - Sources: transcript L258-259; CLAUDE.md L22; SOP L240-246
+  - Today: Paid and sold-after-fee are tracked (180 sold, +601k realized). Scroll successes/failures are not in ledger.csv (no scroll columns); scroll_steps is empty.
+  - Evidence: snapshot/ledger.txt (2026-12-10T20:52:02Z); snapshot/site_ui.txt (2026-12-10T20:55Z); snapshot/site.txt (2026-12-10T20:51:17Z)
+- **S092 · met** — "An estimated value for an unsold item is not realized profit."
+  - Sources: SOP L248
+  - Today: Ledger hero = realized profit; Shop's model total is badged ESTIMATE; open stock shown 'at cost, not cash'.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S093 · not yet** — "Compare recommendations with outcomes: bad luck vs. plausible market move vs. avoidable system error."
+  - Sources: SOP L250-253; transcript L263-265
+  - Today: No outcome review comparing recommendations with results exists.
+  - Where I looked: Repo, Ledger tab, Notion.
+- **S094 · partly** — "Performance by item, strategy and shopping session."
+  - Sources: SOP L107
+  - Today: By item yes; by strategy and by session no.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S095 · partly** — "The ledger takes his taps from the site."
+  - Sources: migration.md L29; migration.md L59; systems.md aramo-bridge
+  - Today: The bridge reads site taps, but there are 0 taps in D1 so far.
+  - Evidence: snapshot/site.txt (2026-12-10T20:51:17Z); snapshot/ops.txt (2026-12-10T20:52:51Z)
+
+## site
+_met 5 · partly 9 · not yet 2 · UNKNOWN 1_
+
+- **S096 · partly** — "Aramoflips is the intended all-in-one control center for Ryan's market activity."
+  - Sources: SOP L46; memory:site-is-a-goal body
+  - Today: Eight tabs cover hits, plays, scroll, bank, ledger, shop, alerts and status — most of the hub. Recovery and performance views are missing.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S097 · partly** — "The first view answers: What can I buy? How much can I spend? What could I make? What is the risk? What do I do next?"
+  - Sources: SOP L60-61
+  - Today: The Plays tab opens with What can I buy / How much can I spend / best profit; risk and next step are per card, not in the first view. The site opens on Hits, not Plays.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S098 · partly** — "Dashboard shows exact variant, max buy price and quantity, profit after costs, risk, evidence strength, data freshness and a GAMBLE label."
+  - Sources: SOP L52-58
+  - Today: Plays show variant, max buy price, profit, risk, evidence and the GAMBLE label; quantity is missing.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S099 · partly** — "Bankroll panel: latest confirmed cash and when, reserve, committed funds, deployable cash, exposure."
+  - Sources: SOP L73-82
+  - Today: Cash with time, reserve, scroll-job set-aside, deployable and per-item exposure are shown; committed funds for planned attempts are only scroll jobs.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S100 · met** — "Do not present an old balance as current."
+  - Sources: SOP L84
+  - Today: Cash shows '1d ago' and a prompt to re-confirm.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S101 · partly** — "Scrolling workspace: suggested path, costs, outcomes, assumptions, and a simple way to record actual attempts."
+  - Sources: SOP L92-99
+  - Today: The Scroll tab can record a job (needs PIN); 0 jobs recorded. Path, costs and assumptions live on Plays.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z); snapshot/site.txt (2026-12-10T20:51:17Z)
+- **S102 · partly** — "Recovery and system status: practical alternatives, feed health, data age, recent changes and unresolved problems."
+  - Sources: SOP L109-114
+  - Today: Status covers feed health, data age, changes and problems; no recovery alternatives view.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S103 · met** — "Regularly improve aramoflips: identify the benefit, test, keep an undo, notify Ryan."
+  - Sources: SOP L118-129; memory:site-is-a-goal body
+  - Today: Twelve versions shipped Dec 10, each with a rollback and a Status note.
+  - Evidence: snapshot/site.txt (2026-12-10T20:51:17Z); snapshot/repo.txt (2026-12-10T20:54:34Z)
+- **S104 · UNKNOWN** — "Support phone use where practical, especially for checking status."
+  - Sources: SOP L131
+  - Today: Phone layout not checked in this audit.
+  - Where I looked: Not tested at phone width.
+- **S105 · partly** — "When Ryan opens aramoflips he can see whether data and alerts are usable, start a session, find plays, record buys and scrolls, see what to list, and later see results."
+  - Sources: SOP L313-320
+  - Today: Usability, start, plays and status are there; recording buys and scrolls is untested in real use; results after the session are pre-patch only.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z); snapshot/site.txt (2026-12-10T20:51:17Z)
+- **S106 · met** — "Make the read-only state obvious on every tab."
+  - Sources: notion-site-review Combined top 5 #1
+  - Today: Every tab shows '🔒 Read-only · Unlock' in the header.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S107 · met** — "Label estimates apart from realized profit; keep "after 3% fee" beside profit figures."
+  - Sources: notion-site-review Combined top 5 #2
+  - Today: Ledger shows 'after 3% fee'; Shop total is badged ESTIMATE.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S108 · not yet** — "Show exact values without hovering; no truncated money figures."
+  - Sources: notion-site-review Combined top 5 #3
+  - Today: .lc .v still uses nowrap + ellipsis on ledger headline numbers.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S109 · met** — "One consistent "synced … ago" / stale indicator next to each tab's headline numbers."
+  - Sources: notion-site-review Combined top 5 #4
+  - Today: Ledger, Alerts and Shop show synced/as-of ages; the header shows the newest hit age.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S110 · partly** — "Touch targets ≥ 44px, ledger sort headers as real buttons, +/− signs beside green/red."
+  - Sources: notion-site-review Combined top 5 #5
+  - Today: Many 44px targets were added, but .chips buttons are still 38px; aria-sort is present.
+  - Evidence: snapshot/site_ui.txt (2026-12-10T20:55Z)
+- **S111 · not yet** — "At the end of shopping, set up a shop and go to sleep and wake up with a bunch of profitted meso."
+  - Sources: transcript L64-65; goals.md L58; CLAUDE.md L23
+  - Today: No post-patch session has run.
+  - Evidence: snapshot/ledger.txt (2026-12-10T20:52:02Z)
+- **S112 · partly** — "The site loads on aramoflips.com with Ryan's on and off buttons working."
+  - Sources: migration.md L59; systems.md New home
+  - Today: The site loads (GET 200) and the switch is wired, but it has not been pressed since the new server job started.
+  - Evidence: snapshot/site.txt (2026-12-10T20:51:17Z); snapshot/ops.txt (2026-12-10T20:52:51Z)
+
+## cost
+_met 3 · partly 1 · not yet 2 · UNKNOWN 1_
+
+- **S035 · met** — "Certainly not spending money on subscriptions."
+  - Sources: transcript L66; SOP §2.7 L27; SOP L283; CLAUDE.md L30; notion-strategy bullet 7
+  - Today: No new subscription was taken. The DigitalOcean droplet ($12/mo) was set up by Ryan himself (SETUP-STEPS.md).
+  - Evidence: snapshot/cost.txt (2026-12-10T20:53Z)
+- **S036 · partly** — "Preferably under $150 a month, willing to stretch that if it is worth it — a longer-term target, not an immediate cut."
+  - Sources: transcript L182; transcript L249; SOP L286; goals.md L45; goals.md L57; CLAUDE.md L30; notion-strategy bullet 17; notion-strategy bullet 26; migration.md L7-8
+  - Today: The project's own costs come to about $121/mo (Claude 20 + Notion 24 + mesos.watch 65 + DO 12), under $150. If Grok's $200 is still paid, the total is about $321. Grok status: UNKNOWN.
+  - Evidence: snapshot/cost.txt (2026-12-10T20:53Z)
+  - Where I looked: Interview, migration.md; Grok billing not visible to Claude.
+- **S037 · met** — "Definitely not using fewer resources. More resources can only help refine."
+  - Sources: transcript L251; goals.md L56
+  - Today: Nothing was cut to save resources: the collector uses about 5-10k calls a day of the pool.
+  - Evidence: snapshot/data.txt (2026-12-10T20:50:15Z)
+  - Conflicts with: [S038](#S038)
+- **S038 · UNKNOWN** — "Learn AI to get things working with minimal usage, to decrease overall AI spending without sacrificing performance."
+  - Sources: transcript L66-67; notion-audit-mem bullet 3; notion-audit-mem bullet 4; notion-strategy bullet 6
+  - Today: Claude's own usage per month and whether this setup costs less AI spend than before is not measured.
+  - Evidence: snapshot/cost.txt (2026-12-10T20:53Z)
+  - Where I looked: connectors.md L7 (plan headroom UNKNOWN); no usage log.
+  - drift: goals.md — goals.md says "Saving resources is not a goal", dropping this earlier aim to cut AI spend without losing performance.
+  - Conflicts with: [S037](#S037)
+- **S039 · not yet** — "Evaluate potential subscription cutbacks (Grok $200, Claude $20, Notion $24, market API $65)."
+  - Sources: notion-audit-mem bullet 7; transcript L231; migration.md L9; notion-strategy bullet 24
+  - Today: No cutback review was done: Grok's $200/month is left as Ryan's decision with no recommendation.
+  - Evidence: snapshot/cost.txt (2026-12-10T20:53Z)
+  - Where I looked: migration.md L9, repo docs.
+- **S040 · met** — "More mesos.watch API keys can share the 18,000-call pool, and the pool can be raised — extra spending needs Ryan's approval."
+  - Sources: transcript L205; goals.md L46; notion-strategy bullet 22; migration.md L20-21
+  - Today: One token is in use on the 18,000 pool; no key or pool change was made without Ryan.
+  - Evidence: snapshot/data.txt (2026-12-10T20:50:15Z); snapshot/alerts.txt (2026-12-10T20:51:05Z)
+- **S041 · not yet** — "Track the cost and contribution of each service."
+  - Sources: SOP L284; SOP L299
+  - Today: No per-service cost and contribution tracking exists.
+  - Evidence: snapshot/cost.txt (2026-12-10T20:53Z)
+  - Where I looked: repo, Status/Bank tabs.
