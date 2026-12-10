@@ -1,0 +1,3371 @@
+[
+ {
+  "id": "S001",
+  "theme": "how-we-work",
+  "quote": "Ryan's role: Make all in-game purchases, scrolling decisions, listings and sales.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L13"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L286"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L29"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 2"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 29"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Nothing in the system buys, scrolls or lists in game; every buy/sell path is Ryan's tap or entry (hit-card buttons, + Log, Scroll job form).",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   },
+   {
+    "ref": "snapshot/site.txt",
+    "checked_at": "2026-12-10T20:51:17Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S002",
+  "theme": "how-we-work",
+  "quote": "Ryan will not purchase NX or participate in real-money trading.",
+  "sources": [
+   {
+    "doc": "notion-audit-mem",
+    "locator": "bullet 7"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 2"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": {
+   "summary_doc": "CLAUDE.md, goals.md",
+   "what_changed": "The no-NX / no-RMT rule appears in neither summary."
+  },
+  "verdict": "met",
+  "today": "No NX or RMT play or alert exists: plays.json and the 54 alerts are all meso-market items.",
+  "evidence": [
+   {
+    "ref": "snapshot/plays.txt",
+    "checked_at": "2026-12-10T20:52:23Z"
+   },
+   {
+    "ref": "snapshot/alerts.txt",
+    "checked_at": "2026-12-10T20:51:05Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S003",
+  "theme": "how-we-work",
+  "quote": "make the change and tell me afterward. not after the shopping session, but right after the change was made",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L278"
+   },
+   {
+    "doc": "SOP",
+    "locator": "§2.5 L25"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L28"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L39"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 29"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Changes are told in the chat session and listed on the Status tab's RECENT CHANGES (date only, no time). When Ryan is not in the chat there is no push for a change, so \"right after\" depends on him opening the site.",
+  "evidence": [
+   {
+    "ref": "snapshot/repo.txt",
+    "checked_at": "2026-12-10T20:54:34Z"
+   },
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S004",
+  "theme": "how-we-work",
+  "quote": "If there is research backed reasoning behind the change then by all means, the whole point is to get to a point where I can trust them.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L128-129"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L38"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L28"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 13"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Claude changed code, schedules and alert drafts on Dec 10 without asking (site v34-v45, server jobs, 9 lucky-roll alerts), each tied to analysis or Ryan's requests.",
+  "evidence": [
+   {
+    "ref": "snapshot/site.txt",
+    "checked_at": "2026-12-10T20:51:17Z"
+   },
+   {
+    "ref": "snapshot/repo.txt",
+    "checked_at": "2026-12-10T20:54:34Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S005",
+  "theme": "how-we-work",
+  "quote": "What builds trust: testing on historical data, a trial without affecting live alerts, the ability to roll back, an independent review — \"All of the above\".",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L141-152"
+   },
+   {
+    "doc": "SOP",
+    "locator": "§11 L259-266"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L40"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 15"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Rollback: every site version has a recorded rollback (20 entries). Historical tests: plays re-checked on a 7-day window. Trial without live alerts: alerts have stayed off. Independent review: none run on the new system yet (this audit's final review will be the first).",
+  "evidence": [
+   {
+    "ref": "snapshot/repo.txt",
+    "checked_at": "2026-12-10T20:54:34Z"
+   },
+   {
+    "ref": "snapshot/plays.txt",
+    "checked_at": "2026-12-10T20:52:23Z"
+   },
+   {
+    "ref": "snapshot/alerts.txt",
+    "checked_at": "2026-12-10T20:51:05Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S006",
+  "theme": "how-we-work",
+  "quote": "Do not claim a fix is working solely because code was written. Report what was tested and what remains unverified.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L274"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "The Status tab and scroll doc label what is unverified (\"PRE-PATCH REFERENCE\", UNKNOWN items), but the alert switch path with the switch ON has never run, so 'working' claims about it are untested in practice.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   },
+   {
+    "ref": "snapshot/ops.txt",
+    "checked_at": "2026-12-10T20:52:51Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S007",
+  "theme": "how-we-work",
+  "quote": "Escalate to Ryan only when his decision, in-game action or spending approval is actually needed.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L40"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L36"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Open problems that need Ryan are listed with him as owner (trade-window fee, Ben's shop limit); everything else is owned by Claude or mesos.watch.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S008",
+  "theme": "how-we-work",
+  "quote": "Agents should coordinate through shared project records rather than relying on Ryan to relay messages; each task records objective, status, evidence and next action.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L26"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L36-39"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Shared records exist (repo, Status tab problems with owners, ledger). There is only one agent now, so agent-to-agent coordination doesn't apply; task objective/status/next action is not kept in one shared task record.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   },
+   {
+    "ref": "snapshot/repo.txt",
+    "checked_at": "2026-12-10T20:54:34Z"
+   }
+  ],
+  "where_looked": "Looked for a task/status record in the repo, Notion audit tree and site Status tab."
+ },
+ {
+  "id": "S009",
+  "theme": "how-we-work",
+  "quote": "The project's data, ledger, documentation, instructions and history should remain accessible to Ryan and transferable between providers.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L42"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Code, docs, ledger copy and data notes are in the private GitHub repo (origin/main = local main); ledger.csv and market.db are on the server Ryan pays for.",
+  "evidence": [
+   {
+    "ref": "snapshot/repo.txt",
+    "checked_at": "2026-12-10T20:54:34Z"
+   },
+   {
+    "ref": "snapshot/server.txt",
+    "checked_at": "2026-12-10T20:48:33Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S010",
+  "theme": "how-we-work",
+  "quote": "Ideally one provider, but always going to go the way that progresses the mission better, faster, and further.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L227-228"
+   },
+   {
+    "doc": "SOP",
+    "locator": "§2.8 L28"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L307"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L63"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 23"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Everything now runs on Claude. No provider comparison was recorded, so whether Claude 'progresses the mission better' is a judgment, not a measured result.",
+  "evidence": [
+   {
+    "ref": "snapshot/repo.txt",
+    "checked_at": "2026-12-10T20:54:34Z"
+   }
+  ],
+  "where_looked": "Looked in repo docs and Notion audit tree for a comparison write-up."
+ },
+ {
+  "id": "S011",
+  "theme": "how-we-work",
+  "quote": "Provider priorities: \"finding the money is the greatest\", \"making fewer mistakes is greater\", maintenance independence \"is great\".",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L251-252"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L301-305"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L56"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 27"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "UNKNOWN",
+  "today": "No scoring of opportunities found, mistakes made or maintenance load exists yet; no post-patch trades have happened to score.",
+  "evidence": [
+   {
+    "ref": "snapshot/data.txt",
+    "checked_at": "2026-12-10T20:50:15Z"
+   },
+   {
+    "ref": "snapshot/ledger.txt",
+    "checked_at": "2026-12-10T20:52:02Z"
+   }
+  ],
+  "where_looked": "Repo, site Status/Bank/Ledger tabs, Notion audit tree."
+ },
+ {
+  "id": "S012",
+  "theme": "how-we-work",
+  "quote": "I want to know who would perform this best. If its grok, then lets keep pushing with grok. If Claude could do it better, then lets direct the funding there.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L205-207"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L290-291"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 21"
+   },
+   {
+    "doc": "notion-audit-mem",
+    "locator": "bullet 6"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": {
+   "summary_doc": "CLAUDE.md",
+   "what_changed": "Recast as \"Claude owns everything\"; the fair Grok-vs-Claude comparison Ryan asked for is not mentioned."
+  },
+  "verdict": "not yet",
+  "today": "No fair Grok-vs-Claude comparison on the same task was run or recorded; the project moved to Claude.",
+  "evidence": [
+   {
+    "ref": "snapshot/repo.txt",
+    "checked_at": "2026-12-10T20:54:34Z"
+   }
+  ],
+  "where_looked": "Repo docs, Notion Maplestory Market Audit (23 pages, all Dec 9 bot reports and reviews)."
+ },
+ {
+  "id": "S013",
+  "theme": "how-we-work",
+  "quote": "After the interview: a master brief for Lead, a practical improvement plan, and an independent review — \"All 3\".",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L195-196"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L205"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 21"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": {
+   "summary_doc": "CLAUDE.md, goals.md",
+   "what_changed": "The three requested deliverables are not listed in either summary."
+  },
+  "verdict": "partly",
+  "today": "CLAUDE.md plus goals/context/systems/migration act as the brief and plan; no single 'master brief for Lead' or independent review of the bots was delivered as such.",
+  "evidence": [
+   {
+    "ref": "snapshot/repo.txt",
+    "checked_at": "2026-12-10T20:54:34Z"
+   }
+  ],
+  "where_looked": "Repo root docs and Notion audit tree."
+ },
+ {
+  "id": "S014",
+  "theme": "how-we-work",
+  "quote": "Learning to use AI well is a goal in itself, and the AI should ask the right questions to help him get his thoughts out.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L29-30"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L101-103"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L55"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 4"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 10"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "This brainstorming session is the first time the system asked Ryan structured questions since the interview; there is no standing practice for it.",
+  "evidence": [
+   {
+    "ref": "snapshot/repo.txt",
+    "checked_at": "2026-12-10T20:54:34Z"
+   }
+  ],
+  "where_looked": "Repo history and this session."
+ },
+ {
+  "id": "S015",
+  "theme": "how-we-work",
+  "quote": "All of my bots work in a cohesive unit, every bot knows their specific job extremely well ... through the main lead bot, changes become something I no longer need to approve.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L23-25"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L7"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 3"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L5"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": {
+   "summary_doc": "CLAUDE.md",
+   "what_changed": "A lead-plus-specialists team became a single Claude owner; SOP §3 allows that (delegation optional), so the change is in form, not intent."
+  },
+  "verdict": "partly",
+  "today": "One Claude runs everything and makes routine changes without approval; there is no team of specialist bots. SOP §3 allows that.",
+  "evidence": [
+   {
+    "ref": "snapshot/repo.txt",
+    "checked_at": "2026-12-10T20:54:34Z"
+   },
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S016",
+  "theme": "how-we-work",
+  "quote": "Judge the system by what actually happens when Ryan uses it, not by what the bots predict in reports.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L256-260"
+   },
+   {
+    "doc": "SOP",
+    "locator": "§13 L290"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L17"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "not yet",
+  "today": "No real use yet: no post-patch purchases, scroll jobs or sales went through the system (0 taps, 0 scroll jobs, no ledger journal).",
+  "evidence": [
+   {
+    "ref": "snapshot/site.txt",
+    "checked_at": "2026-12-10T20:51:17Z"
+   },
+   {
+    "ref": "snapshot/ledger.txt",
+    "checked_at": "2026-12-10T20:52:02Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S017",
+  "theme": "how-we-work",
+  "quote": "A losing first week does not end the trial, as long as Ryan is made aware of the decisions and why.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L267-273"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L25"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L41"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 28"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "UNKNOWN",
+  "today": "The trial has not started: alerts have been off since Dec 8, and no shopping session has run on the new system.",
+  "evidence": [
+   {
+    "ref": "snapshot/site.txt",
+    "checked_at": "2026-12-10T20:51:17Z"
+   },
+   {
+    "ref": "snapshot/alerts.txt",
+    "checked_at": "2026-12-10T20:51:05Z"
+   }
+  ],
+  "where_looked": "D1 switch state, mesos.watch alert sends, ledger."
+ },
+ {
+  "id": "S018",
+  "theme": "how-we-work",
+  "quote": "Be accurate about evidence. Separate observed facts, estimates, assumptions and unknowns.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "§2.2 L22"
+   },
+   {
+    "doc": "context.md",
+    "locator": "L3"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Plays carry PRE-PATCH tags, sample sizes and low cases; Status separates listing and sale health; Shop shows UNKNOWN where no post-patch sales exist.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   },
+   {
+    "ref": "snapshot/plays.txt",
+    "checked_at": "2026-12-10T20:52:23Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S019",
+  "theme": "how-we-work",
+  "quote": "Missing or unconfirmed data is written as UNKNOWN with where Claude looked; never substitute zero.",
+  "sources": [
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L34"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L232"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L147"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "UNKNOWN is used across the site (Shop confidence, Alerts profit, open problems), and cost.txt lists each UNKNOWN with where it was looked for.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   },
+   {
+    "ref": "snapshot/cost.txt",
+    "checked_at": "2026-12-10T20:53Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S020",
+  "theme": "how-we-work",
+  "quote": "Copy-and-paste prompts should include all necessary instructions for the recipient.",
+  "sources": [
+   {
+    "doc": "notion-prompts",
+    "locator": "bullet 1"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": {
+   "summary_doc": "CLAUDE.md, goals.md",
+   "what_changed": "Not carried into any summary."
+  },
+  "verdict": "UNKNOWN",
+  "today": "No copy-and-paste prompts have been produced for Ryan since the move to Claude, so there is nothing to check.",
+  "evidence": [],
+  "where_looked": "Repo, Notion, this session."
+ },
+ {
+  "id": "S021",
+  "theme": "how-we-work",
+  "quote": "Bot side of things perfected in the next week or two, and in-game success should snowball from there.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L57-59"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L13"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L9"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 5"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "not yet",
+  "today": "Day 1 of the 1-2 week window (interview Dec 9, setup Dec 10). The bot side runs, but it cannot be judged as perfected until mesos.watch has post-patch data.",
+  "evidence": [
+   {
+    "ref": "snapshot/data.txt",
+    "checked_at": "2026-12-10T20:50:15Z"
+   },
+   {
+    "ref": "snapshot/server.txt",
+    "checked_at": "2026-12-10T20:48:33Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S022",
+  "theme": "how-we-work",
+  "quote": "I would like to just sit down at my computer and hop into the game and make money.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L60"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L9"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "not yet",
+  "today": "Ryan can't shop from the system yet: the feed has no post-patch data, so a global hold is on and alerts are off.",
+  "evidence": [
+   {
+    "ref": "snapshot/data.txt",
+    "checked_at": "2026-12-10T20:50:15Z"
+   },
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S023",
+  "theme": "how-we-work",
+  "quote": "Corrections should be visible and attributable, not silently rewritten; log changes.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L255"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L219"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L260"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Changes are logged in git (31 commits) and on the Status tab. Ledger corrections keep a hand-set status file, but ledger_journal.jsonl doesn't exist yet, so the correction trail has never been exercised.",
+  "evidence": [
+   {
+    "ref": "snapshot/repo.txt",
+    "checked_at": "2026-12-10T20:54:34Z"
+   },
+   {
+    "ref": "snapshot/ledger.txt",
+    "checked_at": "2026-12-10T20:52:02Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S024",
+  "theme": "how-we-work",
+  "quote": "If a change causes a problem: pause the affected function, correct or roll back, notify Ryan immediately, record cause and prevention.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L268-272"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "UNKNOWN",
+  "today": "No incident has happened on the new system yet, so the process is untested.",
+  "evidence": [
+   {
+    "ref": "snapshot/ops.txt",
+    "checked_at": "2026-12-10T20:52:51Z"
+   }
+  ],
+  "where_looked": "ops logs, Status tab problems."
+ },
+ {
+  "id": "S025",
+  "theme": "how-we-work",
+  "quote": "Explore competitors' likely strategies.",
+  "sources": [
+   {
+    "doc": "notion-audit-mem",
+    "locator": "bullet 7"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": {
+   "summary_doc": "CLAUDE.md, goals.md",
+   "what_changed": "Not carried into any summary."
+  },
+  "verdict": "not yet",
+  "today": "No competitor-strategy work found.",
+  "evidence": [],
+  "where_looked": "Repo analysis/, Notion audit tree, site Plays tab."
+ },
+ {
+  "id": "S026",
+  "theme": "how-we-work",
+  "quote": "An all in one tool that analyzes the data coming from every source I can provide it or it can find on its own.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L26-28"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L8"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L5"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 3"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Sources used: mesos.watch sales and listings, equip roll stats (meowdb + wiki), and notes. Game news and other sources are not fed in live.",
+  "evidence": [
+   {
+    "ref": "snapshot/site.txt",
+    "checked_at": "2026-12-10T20:51:17Z"
+   },
+   {
+    "ref": "snapshot/plays.txt",
+    "checked_at": "2026-12-10T20:52:23Z"
+   }
+  ],
+  "where_looked": "D1 kv equip/itemlist sources, analysis scripts."
+ },
+ {
+  "id": "S027",
+  "theme": "how-we-work",
+  "quote": "Keep credentials out of chats, shared documents and source repositories; give each component the access it needs and no more.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L278-279"
+   },
+   {
+    "doc": "migration.md",
+    "locator": "L3"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "No secrets in tracked files; tokens are kept in the keychain and 0600 server files; the snapshot scan found no secret-like strings.",
+  "evidence": [
+   {
+    "ref": "snapshot/repo.txt",
+    "checked_at": "2026-12-10T20:54:34Z"
+   },
+   {
+    "ref": "snapshot/server.txt",
+    "checked_at": "2026-12-10T20:48:33Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S028",
+  "theme": "how-we-work",
+  "quote": "Enforce read-only access and call budgets in the system, protect the collector's share of the API pool, and report when quota protection is best-effort.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L280-282"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "The collector paces itself under the shared 18,000 pool (11,021 left today, 8 refused calls). No documented report says whether quota protection is guaranteed or best-effort.",
+  "evidence": [
+   {
+    "ref": "snapshot/data.txt",
+    "checked_at": "2026-12-10T20:50:15Z"
+   }
+  ],
+  "where_looked": "collector README and Status tab."
+ },
+ {
+  "id": "S029",
+  "theme": "how-we-work",
+  "quote": "Progress means all of it together: opportunity list, trustworthy alerts, recovery plan, real profit. \"Otherwise we are in the same loop.\"",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L220-230"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L62"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 25"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L15"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "not yet",
+  "today": "Of the four together, none is working yet: plays are pre-patch, alerts are off, the recovery plan is untested, and there is no post-patch profit.",
+  "evidence": [
+   {
+    "ref": "snapshot/plays.txt",
+    "checked_at": "2026-12-10T20:52:23Z"
+   },
+   {
+    "ref": "snapshot/alerts.txt",
+    "checked_at": "2026-12-10T20:51:05Z"
+   },
+   {
+    "ref": "snapshot/recovery.txt",
+    "checked_at": "2026-12-10T20:52:45Z"
+   },
+   {
+    "ref": "snapshot/ledger.txt",
+    "checked_at": "2026-12-10T20:52:02Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S030",
+  "theme": "how-we-work",
+  "quote": "Ryan sits down, shops, sets up his shop and logs off; he does not manage the system or approve routine changes.",
+  "sources": [
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L23"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L60-65"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "not yet",
+  "today": "Ryan has not run a session on the system yet; the market feed is still down.",
+  "evidence": [
+   {
+    "ref": "snapshot/site.txt",
+    "checked_at": "2026-12-10T20:51:17Z"
+   },
+   {
+    "ref": "snapshot/data.txt",
+    "checked_at": "2026-12-10T20:50:15Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S031",
+  "theme": "how-we-work",
+  "quote": "Claude owns everything MapleStory: data collection, the mesos.watch API and alerts, the ledger, aramoflips.com and the reports.",
+  "sources": [
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L5"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Claude runs the collector, relay, switch, bridge, sync and watcher jobs, deploys the site, and keeps the docs.",
+  "evidence": [
+   {
+    "ref": "snapshot/server.txt",
+    "checked_at": "2026-12-10T20:48:33Z"
+   },
+   {
+    "ref": "snapshot/site.txt",
+    "checked_at": "2026-12-10T20:51:17Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S032",
+  "theme": "how-we-work",
+  "quote": "mesos.watch is the data provider (\"mess.watch\" was a typo).",
+  "sources": [
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L38"
+   },
+   {
+    "doc": "context.md",
+    "locator": "L31"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "All market data and alerts come from api.mesos.watch.",
+  "evidence": [
+   {
+    "ref": "snapshot/alerts.txt",
+    "checked_at": "2026-12-10T20:51:05Z"
+   },
+   {
+    "ref": "snapshot/data.txt",
+    "checked_at": "2026-12-10T20:50:15Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S033",
+  "theme": "how-we-work",
+  "quote": "All setup connectors are connected: Cloudflare API, GitHub (private repo), Notion, Google Drive.",
+  "sources": [
+   {
+    "doc": "connectors.md",
+    "locator": "L3"
+   },
+   {
+    "doc": "memory:setup-state",
+    "locator": "bullet 6"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Cloudflare API and D1 reads, GitHub fetch and Notion reads all worked during this audit.",
+  "evidence": [
+   {
+    "ref": "snapshot/site.txt",
+    "checked_at": "2026-12-10T20:51:17Z"
+   },
+   {
+    "ref": "snapshot/repo.txt",
+    "checked_at": "2026-12-10T20:54:34Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S034",
+  "theme": "how-we-work",
+  "quote": "Improving aramoflips.com is part of the job in its own right, alongside finding profitable plays.",
+  "sources": [
+   {
+    "doc": "memory:site-is-a-goal",
+    "locator": "body"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L118-122"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Twelve site versions (v34-v45) shipped on Dec 10, several from the Dec 9 review list.",
+  "evidence": [
+   {
+    "ref": "snapshot/site.txt",
+    "checked_at": "2026-12-10T20:51:17Z"
+   },
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S035",
+  "theme": "cost",
+  "quote": "Certainly not spending money on subscriptions.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L66"
+   },
+   {
+    "doc": "SOP",
+    "locator": "§2.7 L27"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L283"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L30"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 7"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "No new subscription was taken. The DigitalOcean droplet ($12/mo) was set up by Ryan himself (SETUP-STEPS.md).",
+  "evidence": [
+   {
+    "ref": "snapshot/cost.txt",
+    "checked_at": "2026-12-10T20:53Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S036",
+  "theme": "cost",
+  "quote": "Preferably under $150 a month, willing to stretch that if it is worth it — a longer-term target, not an immediate cut.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L182"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L249"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L286"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L45"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L57"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L30"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 17"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 26"
+   },
+   {
+    "doc": "migration.md",
+    "locator": "L7-8"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "The project's own costs come to about $121/mo (Claude 20 + Notion 24 + mesos.watch 65 + DO 12), under $150. If Grok's $200 is still paid, the total is about $321. Grok status: UNKNOWN.",
+  "evidence": [
+   {
+    "ref": "snapshot/cost.txt",
+    "checked_at": "2026-12-10T20:53Z"
+   }
+  ],
+  "where_looked": "Interview, migration.md; Grok billing not visible to Claude."
+ },
+ {
+  "id": "S037",
+  "theme": "cost",
+  "quote": "Definitely not using fewer resources. More resources can only help refine.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L251"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L56"
+   }
+  ],
+  "conflicts_with": [
+   "S038"
+  ],
+  "drift": null,
+  "verdict": "met",
+  "today": "Nothing was cut to save resources: the collector uses about 5-10k calls a day of the pool.",
+  "evidence": [
+   {
+    "ref": "snapshot/data.txt",
+    "checked_at": "2026-12-10T20:50:15Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S038",
+  "theme": "cost",
+  "quote": "Learn AI to get things working with minimal usage, to decrease overall AI spending without sacrificing performance.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L66-67"
+   },
+   {
+    "doc": "notion-audit-mem",
+    "locator": "bullet 3"
+   },
+   {
+    "doc": "notion-audit-mem",
+    "locator": "bullet 4"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 6"
+   }
+  ],
+  "conflicts_with": [
+   "S037"
+  ],
+  "drift": {
+   "summary_doc": "goals.md",
+   "what_changed": "goals.md says \"Saving resources is not a goal\", dropping this earlier aim to cut AI spend without losing performance."
+  },
+  "verdict": "UNKNOWN",
+  "today": "Claude's own usage per month and whether this setup costs less AI spend than before is not measured.",
+  "evidence": [
+   {
+    "ref": "snapshot/cost.txt",
+    "checked_at": "2026-12-10T20:53Z"
+   }
+  ],
+  "where_looked": "connectors.md L7 (plan headroom UNKNOWN); no usage log."
+ },
+ {
+  "id": "S039",
+  "theme": "cost",
+  "quote": "Evaluate potential subscription cutbacks (Grok $200, Claude $20, Notion $24, market API $65).",
+  "sources": [
+   {
+    "doc": "notion-audit-mem",
+    "locator": "bullet 7"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L231"
+   },
+   {
+    "doc": "migration.md",
+    "locator": "L9"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 24"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "not yet",
+  "today": "No cutback review was done: Grok's $200/month is left as Ryan's decision with no recommendation.",
+  "evidence": [
+   {
+    "ref": "snapshot/cost.txt",
+    "checked_at": "2026-12-10T20:53Z"
+   }
+  ],
+  "where_looked": "migration.md L9, repo docs."
+ },
+ {
+  "id": "S040",
+  "theme": "cost",
+  "quote": "More mesos.watch API keys can share the 18,000-call pool, and the pool can be raised — extra spending needs Ryan's approval.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L205"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L46"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 22"
+   },
+   {
+    "doc": "migration.md",
+    "locator": "L20-21"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "One token is in use on the 18,000 pool; no key or pool change was made without Ryan.",
+  "evidence": [
+   {
+    "ref": "snapshot/data.txt",
+    "checked_at": "2026-12-10T20:50:15Z"
+   },
+   {
+    "ref": "snapshot/alerts.txt",
+    "checked_at": "2026-12-10T20:51:05Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S041",
+  "theme": "cost",
+  "quote": "Track the cost and contribution of each service.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L284"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L299"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "not yet",
+  "today": "No per-service cost and contribution tracking exists.",
+  "evidence": [
+   {
+    "ref": "snapshot/cost.txt",
+    "checked_at": "2026-12-10T20:53Z"
+   }
+  ],
+  "where_looked": "repo, Status/Bank tabs."
+ },
+ {
+  "id": "S042",
+  "theme": "data",
+  "quote": "Pause affected alerts. I'd rather buy nothing than buy something that no one within the workforce has any idea how its currently performing in the market.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L173-174"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L151"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L213"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L27"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L30"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 16"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "With no post-patch data, an automatic global hold is ON and all 54 alerts are paused; Status says why.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   },
+   {
+    "ref": "snapshot/ops.txt",
+    "checked_at": "2026-12-10T20:52:51Z"
+   },
+   {
+    "ref": "snapshot/alerts.txt",
+    "checked_at": "2026-12-10T20:51:05Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S043",
+  "theme": "data",
+  "quote": "Alerts always up to date so that I don't even have to second guess what I am being told.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L61-62"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L20"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "not yet",
+  "today": "No alert has been tuned on post-patch prices: all 54 caps are pre-patch, and profit at cap is UNKNOWN.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   },
+   {
+    "ref": "snapshot/alerts.txt",
+    "checked_at": "2026-12-10T20:51:05Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S044",
+  "theme": "data",
+  "quote": "Preserve the source's own observation or sale timestamp separately from fetch time; judge freshness by seen_at.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L137"
+   },
+   {
+    "doc": "context.md",
+    "locator": "L20"
+   },
+   {
+    "doc": "memory:setup-state",
+    "locator": "bullet 1"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "The DB keeps seen_at/sold_at (source) apart from first_seen/last_seen/fetched_at (ours), and freshness is judged by seen_at.",
+  "evidence": [
+   {
+    "ref": "snapshot/data.txt",
+    "checked_at": "2026-12-10T20:50:15Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S045",
+  "theme": "data",
+  "quote": "Treat asking prices as asking prices — not proof of completed sales.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L139"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L166"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Plays price results from sales only; the Shop gives no price without 3 post-patch sales.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   },
+   {
+    "ref": "snapshot/plays.txt",
+    "checked_at": "2026-12-10T20:52:23Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S046",
+  "theme": "data",
+  "quote": "Compare equipment using the relevant exact stats, slots and critical rolls.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L140"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Plays buy at a named roll (e.g. W.DEF 45) and slot count; alerts carry roll rules where set.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S047",
+  "theme": "data",
+  "quote": "Clearly label stale, missing or incomplete information.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L141"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L175"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Every play is tagged PRE-PATCH, Status shows 'Not usable for alerts right now', and the Shop shows UNKNOWN.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S048",
+  "theme": "data",
+  "quote": "Track listing and sales health separately; a collector running does not prove upstream data is fresh.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L144-148"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Status lists the listings feed, sales feed and collector separately, with the SOP caveats written out.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S049",
+  "theme": "data",
+  "quote": "Pre-patch data may be used as clearly labelled history, not as a current post-patch price.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L153"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "The plays banner reads 'History, not current prices', with the window dates.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   },
+   {
+    "ref": "snapshot/plays.txt",
+    "checked_at": "2026-12-10T20:52:23Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S050",
+  "theme": "data",
+  "quote": "Monitoring trends and market data and news, and editing alerts based off of that as well as educated projections.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L67-69"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L161"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "The watcher checks hourly and rebuilds plays when sales return. Game news is not monitored, and no alert has been edited from trends yet.",
+  "evidence": [
+   {
+    "ref": "snapshot/ops.txt",
+    "checked_at": "2026-12-10T20:52:51Z"
+   }
+  ],
+  "where_looked": "server/ops, site Status."
+ },
+ {
+  "id": "S051",
+  "theme": "data",
+  "quote": "A collector that runs all day, with a gap on the record for any hours the feed was down.",
+  "sources": [
+   {
+    "doc": "migration.md",
+    "locator": "L14-16"
+   },
+   {
+    "doc": "migration.md",
+    "locator": "L59"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "The collector has run since Dec 10 08:50 UTC. The outage since the Dec 9 patch shows on Status ('never (before the patch)'), but no gap log covers the old box's downtime.",
+  "evidence": [
+   {
+    "ref": "snapshot/server.txt",
+    "checked_at": "2026-12-10T20:48:33Z"
+   },
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": "Status tab, collector tables."
+ },
+ {
+  "id": "S052",
+  "theme": "data",
+  "quote": "Claude will also keep its own nightly copy (of the server data).",
+  "sources": [
+   {
+    "doc": "SETUP-STEPS.md",
+    "locator": "L17"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "not yet",
+  "today": "No backup job, backups folder or cron exists on the server.",
+  "evidence": [
+   {
+    "ref": "snapshot/server.txt",
+    "checked_at": "2026-12-10T20:48:33Z"
+   }
+  ],
+  "where_looked": "systemd timers, crontab, /workspace/maple."
+ },
+ {
+  "id": "S053",
+  "theme": "data",
+  "quote": "Quote the realistic-fill backtest number first, with its window, fill, slice and sample size.",
+  "sources": [
+   {
+    "doc": "context.md",
+    "locator": "L27"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "UNKNOWN",
+  "today": "No backtest was quoted after the move; plays use sales medians, not fill backtests.",
+  "evidence": [
+   {
+    "ref": "snapshot/plays.txt",
+    "checked_at": "2026-12-10T20:52:23Z"
+   }
+  ],
+  "where_looked": "analysis/, Plays tab."
+ },
+ {
+  "id": "S054",
+  "theme": "alerts",
+  "quote": "Ideally, it would know from me pressing on the turn on alerts button on my aramoflips website, and the same for me turning the alerts off.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L126-127"
+   },
+   {
+    "doc": "SOP",
+    "locator": "§8 L208"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L26"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L27"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 13"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "The switch exists and the server reads it every 10 s (last ack applied). It was last pressed Dec 8, before the new switch job existed, so the button-to-alerts-on path has never been used.",
+  "evidence": [
+   {
+    "ref": "snapshot/site.txt",
+    "checked_at": "2026-12-10T20:51:17Z"
+   },
+   {
+    "ref": "snapshot/ops.txt",
+    "checked_at": "2026-12-10T20:52:51Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S055",
+  "theme": "alerts",
+  "quote": "If I am not shopping then I obviously wouldn't want alerts to be turned on.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L99-100"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L210"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L26"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L59"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 9"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "The switch is OFF and 0 of 54 alerts are active on mesos.watch.",
+  "evidence": [
+   {
+    "ref": "snapshot/alerts.txt",
+    "checked_at": "2026-12-10T20:51:05Z"
+   },
+   {
+    "ref": "snapshot/site.txt",
+    "checked_at": "2026-12-10T20:51:17Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S056",
+  "theme": "alerts",
+  "quote": "Alerts adjusted somewhat frequently throughout the day while I'm not playing, and then very often while I am playing.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L96-98"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L20"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L26"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 9"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "not yet",
+  "today": "No alert has been edited on a schedule; caps are frozen at pre-patch values while data is down.",
+  "evidence": [
+   {
+    "ref": "snapshot/alerts.txt",
+    "checked_at": "2026-12-10T20:51:05Z"
+   }
+  ],
+  "where_looked": "ops logs, Status changes."
+ },
+ {
+  "id": "S057",
+  "theme": "alerts",
+  "quote": "Turning alerts back on would be fine if they edited one while I was actively shopping with other alerts on.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L98-99"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L59"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 9"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "UNKNOWN",
+  "today": "Untested: there has been no shopping session with edits.",
+  "evidence": [
+   {
+    "ref": "snapshot/ops.txt",
+    "checked_at": "2026-12-10T20:52:51Z"
+   }
+  ],
+  "where_looked": "switch.log."
+ },
+ {
+  "id": "S058",
+  "theme": "alerts",
+  "quote": "If an alert fires repeatedly for the same item, adjust or pause it as exposure grows — \"Yes absolutely.\"",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L244-253"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L188"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L214"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L28"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 28"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Hit cards show 'You already hold N · cost'. No automatic adjust or pause of an alert on exposure was found in the switch job's logged policy.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   },
+   {
+    "ref": "snapshot/ops.txt",
+    "checked_at": "2026-12-10T20:52:51Z"
+   }
+  ],
+  "where_looked": "server/ops switch policy per systems.md; switch.log."
+ },
+ {
+  "id": "S059",
+  "theme": "alerts",
+  "quote": "Global hold overrides the switch. Nothing sends while the hold is active.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L212"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Global hold is ON and shown on Hits, Alerts and Status; switch.log: 'switch off, hold on'.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   },
+   {
+    "ref": "snapshot/ops.txt",
+    "checked_at": "2026-12-10T20:52:51Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S060",
+  "theme": "alerts",
+  "quote": "Queued alerts are rechecked or discarded, never released blindly; controls are checked at the point of sending, including retries.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L215-217"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "UNKNOWN",
+  "today": "No queue has been released yet; untested.",
+  "evidence": [
+   {
+    "ref": "snapshot/ops.txt",
+    "checked_at": "2026-12-10T20:52:51Z"
+   }
+  ],
+  "where_looked": "ops logs."
+ },
+ {
+  "id": "S061",
+  "theme": "alerts",
+  "quote": "Alerts reach Ryan's phone.",
+  "sources": [
+   {
+    "doc": "migration.md",
+    "locator": "L59"
+   },
+   {
+    "doc": "systems.md",
+    "locator": "Alert relay"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "2 phones are subscribed and the relay is connected, but no alert has been forwarded since the move ('last alert forwarded never').",
+  "evidence": [
+   {
+    "ref": "snapshot/site.txt",
+    "checked_at": "2026-12-10T20:51:17Z"
+   },
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S062",
+  "theme": "alerts",
+  "quote": "Good deals go quick ... I don't want to have to read an entire report because by the time I am done, the deal is gone.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L149-151"
+   },
+   {
+    "doc": "SOP",
+    "locator": "§2.3 L23"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L20"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 14"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Hit cards lead with CH/room, price, cap and margin; each play is a short card with profit, low case and cash needed.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S063",
+  "theme": "alerts",
+  "quote": "Not sending me to buy nonsense that's spiraling down.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L152"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L22"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 15"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Plays require profit at the low case in both the 14-day and 7-day windows, but there is no live trend guard yet because there is no post-patch data.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   },
+   {
+    "ref": "snapshot/plays.txt",
+    "checked_at": "2026-12-10T20:52:23Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S064",
+  "theme": "alerts",
+  "quote": "Whether a gamble can generate an alert is a separate policy setting.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L179"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "UNKNOWN",
+  "today": "Not visible as a setting on the site; lucky-roll alerts exist but are switched off.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   },
+   {
+    "ref": "snapshot/site.txt",
+    "checked_at": "2026-12-10T20:51:17Z"
+   }
+  ],
+  "where_looked": "Alerts and Status tabs."
+ },
+ {
+  "id": "S065",
+  "theme": "alerts",
+  "quote": "Alert controls show which alerts are active, paused or suppressed, with a concise reason for each hold.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L67-71"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "The Alerts tab lists all 54 with on/off, runner count and hold reason; profit is UNKNOWN with the reason given.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S066",
+  "theme": "alerts",
+  "quote": "The switch policy holds pre-patch-cap lucky-roll alerts and alerts with < 3 post-patch item sales in 24 h, each with a reason.",
+  "sources": [
+   {
+    "doc": "systems.md",
+    "locator": "Server jobs, aramo-switch"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "UNKNOWN",
+  "today": "The policy can't fire while the global hold covers everything.",
+  "evidence": [
+   {
+    "ref": "snapshot/ops.txt",
+    "checked_at": "2026-12-10T20:52:51Z"
+   }
+  ],
+  "where_looked": "switch.log."
+ },
+ {
+  "id": "S067",
+  "theme": "scrolling plays",
+  "quote": "Clean equipment and scrolling first — \"Key being higher profit, not higher chance.\"",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L86-93"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L11"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L13"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 8"
+   },
+   {
+    "doc": "notion-audit-mem",
+    "locator": "bullet 8"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L5"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "The Plays tab is scroll-first: 20 plays + 9 lucky rolls. But the largest playable average is +218k, and the big shop-scroll play (~2.76M each) is locked behind Lv 52 / grade 9.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   },
+   {
+    "ref": "snapshot/plays.txt",
+    "checked_at": "2026-12-10T20:52:23Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S068",
+  "theme": "scrolling plays",
+  "quote": "Spend a few hundred thousand on a handful of the same equip and 1-2m on scrolls for multiple attempts — not one all-or-nothing item.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L198-201"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L190"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L14"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 20"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Plays show per-copy cash; no batch plan (N copies + scrolls) is built.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": "Plays tab cards."
+ },
+ {
+  "id": "S069",
+  "theme": "scrolling plays",
+  "quote": "Amount of profit and % profit are the main ones; patience is fine if the price is right.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L202-204"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L168"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L15"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 20"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Each card shows profit avg, return % and low case; sorts by profit, return and cash.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S070",
+  "theme": "scrolling plays",
+  "quote": "Show it as a clearly labeled gamble, and also show why. If its 0 sales, tell me; if very few sales, show what it sold for.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L124-125"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L174"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L177"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L21"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 12"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "GAMBLE plays carry the reason and the sample sizes; filtered separately.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   },
+   {
+    "ref": "snapshot/plays.txt",
+    "checked_at": "2026-12-10T20:52:23Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S071",
+  "theme": "scrolling plays",
+  "quote": "Show calculated plays and labeled gambles side by side, each with its evidence.",
+  "sources": [
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L19"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L234"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L149"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Recommend, Gambles and Lucky rolls sit on one tab with filters, each with evidence lines.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S072",
+  "theme": "scrolling plays",
+  "quote": "A working scrolling-opportunity list within one to two weeks.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L220-229"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L19"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "The list exists and works, but every number is pre-patch and the tab itself says it's not current.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   },
+   {
+    "ref": "snapshot/plays.txt",
+    "checked_at": "2026-12-10T20:52:23Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S073",
+  "theme": "scrolling plays",
+  "quote": "Each opportunity: exact variant, total cost, fees, competition, time to sell, whether a modest price move erases profit, exposure.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L163-170"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Variant, cost, fee, sell rate and low case are shown. Competition (live listings) and current exposure are not on the play card.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S074",
+  "theme": "scrolling plays",
+  "quote": "Scroll paths show per-attempt and per-batch cost, labeled probabilities, outcomes including destroyed and unsold, and real downside and upside.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L223-231"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Per-attempt cost, odds and low case are shown; destroy/unsold outcomes are covered in the doc; the per-batch view is missing.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   },
+   {
+    "ref": "snapshot/plays.txt",
+    "checked_at": "2026-12-10T20:52:23Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S075",
+  "theme": "scrolling plays",
+  "quote": "Straightforward flips when their expected return justifies the capital and time.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L160"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "UNKNOWN",
+  "today": "No flip plays are listed; the old flip alerts are off.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": "Plays tab filters."
+ },
+ {
+  "id": "S076",
+  "theme": "scrolling plays",
+  "quote": "Never claim a win is \"due\" because previous attempts failed.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L204"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L34"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "The recovery rules step down to cheaper plays and say stop chasing; no 'due' language found.",
+  "evidence": [
+   {
+    "ref": "snapshot/recovery.txt",
+    "checked_at": "2026-12-10T20:52:45Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S077",
+  "theme": "scrolling plays",
+  "quote": "Find large, fast meso opportunities — \"finding the money is the greatest.\"",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L252"
+   },
+   {
+    "doc": "SOP",
+    "locator": "§2.1 L21"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L5"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "not yet",
+  "today": "No post-patch opportunity has been found because there is no post-patch data; the pre-patch best is +218k.",
+  "evidence": [
+   {
+    "ref": "snapshot/data.txt",
+    "checked_at": "2026-12-10T20:50:15Z"
+   },
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S078",
+  "theme": "scrolling plays",
+  "quote": "Before recommending: use latest confirmed cash, subtract reserve and commitments, show cost and remaining cash.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L183-186"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Plays and Bank show 'How much can I spend? 7.99M = cash 10.49M − reserve 2.5M', with cash age shown.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S079",
+  "theme": "scrolling plays",
+  "quote": "Not buying secure profits that are so incredibly small from a large investment.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L153"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L179"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L22"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 19"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Cromi is labeled RECOMMEND: 3.33M cash for +213k avg (6% return). That's the large-investment, small-return pattern Ryan named.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S080",
+  "theme": "recovery",
+  "quote": "I'd like for the bots to be actively creating a fixed plan for any deviations that need to be made after repeated fails.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L147-148"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L21"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L34"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 15"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "A written plan exists (scroll-opportunities.md L67-81) with a Scroll-tab hint. It is pre-patch and has never been triggered.",
+  "evidence": [
+   {
+    "ref": "snapshot/recovery.txt",
+    "checked_at": "2026-12-10T20:52:45Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S081",
+  "theme": "recovery",
+  "quote": "Like a hey, if this next one fails we can try this other cheaper item with cheaper scrolls to at least try to get back even.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L171-172"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L21"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 16"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "'After 2 losing plays in a row of the same type: switch to the cheapest calculated play' is written down.",
+  "evidence": [
+   {
+    "ref": "snapshot/recovery.txt",
+    "checked_at": "2026-12-10T20:52:45Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S082",
+  "theme": "recovery",
+  "quote": "The recovery plan covers when to change strategy, how much capital to reserve, and how to rebuild — \"Pretty much specifically those things.\"",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L161-171"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 16"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Covers when to switch and how to cut losses; capital reserve is referenced (2.5M), but there's no rebuild schedule.",
+  "evidence": [
+   {
+    "ref": "snapshot/recovery.txt",
+    "checked_at": "2026-12-10T20:52:45Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S083",
+  "theme": "recovery",
+  "quote": "After losses: show remaining confirmed cash and commitments, reassess the strategy, offer a cheaper play with evidence, explain upside, downside and unknowns.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L198-202"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Bank shows cash and commitments; the recovery plan is not tied to live cash at the time of a loss and is not on the site as a view.",
+  "evidence": [
+   {
+    "ref": "snapshot/recovery.txt",
+    "checked_at": "2026-12-10T20:52:45Z"
+   },
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S084",
+  "theme": "recovery",
+  "quote": "Still okay: enough to restock stars and potions a few times, and a little money to play with on the market.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L94-95"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L16"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 8"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "The 2.5M reserve covers 3 restocks (1.5M) + cushion + recovery play, per context.md; Bank deducts it.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S085",
+  "theme": "recovery",
+  "quote": "The reserve amount is Ryan's call; Claude brings a recommendation and the evidence.",
+  "sources": [
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L31"
+   },
+   {
+    "doc": "context.md",
+    "locator": "L14"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Bank says 'Your call; my recommendation comes with post-patch prices' — no recommendation yet.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S086",
+  "theme": "recovery",
+  "quote": "The 2.5M reserve is provisional; never treat an old cash snapshot as the current balance.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L192"
+   },
+   {
+    "doc": "context.md",
+    "locator": "L14"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Reserve is labeled provisional; cash shows its age and asks for a fresh in-game check.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S087",
+  "theme": "recovery",
+  "quote": "Do not adopt an arbitrary position cap without testing it.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L194"
+   }
+  ],
+  "conflicts_with": [
+   "S088"
+  ],
+  "drift": null,
+  "verdict": "met",
+  "today": "Bank: 'No position limit is set; one would need testing first.'",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S088",
+  "theme": "recovery",
+  "quote": "policy.json carries a Nov 28 bankroll cap of 50%.",
+  "sources": [
+   {
+    "doc": "systems.md",
+    "locator": "Alerts"
+   }
+  ],
+  "conflicts_with": [
+   "S087"
+  ],
+  "drift": null,
+  "verdict": "UNKNOWN",
+  "today": "The Nov 28 policy.json is from the old box and not used by the new switch job.",
+  "evidence": [
+   {
+    "ref": "snapshot/server.txt",
+    "checked_at": "2026-12-10T20:48:33Z"
+   }
+  ],
+  "where_looked": "server ops/ (switch.py reads site switch + hold, not policy.json)."
+ },
+ {
+  "id": "S089",
+  "theme": "ledger",
+  "quote": "A way for me to annotate what I've purchased, at what price.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L63-64"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L86-90"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L29"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 6"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "+ Log and hit-card 'bought' paths exist and the bridge runs, but 0 taps and no buy entries yet; only 7 hand-set status changes went through.",
+  "evidence": [
+   {
+    "ref": "snapshot/site.txt",
+    "checked_at": "2026-12-10T20:51:17Z"
+   },
+   {
+    "ref": "snapshot/ops.txt",
+    "checked_at": "2026-12-10T20:52:51Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S090",
+  "theme": "ledger",
+  "quote": "I'll be fed what to list it at.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L64"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L104"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L29"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Held rows show a list price (e.g. 'list 280k'), but the Shop tab has no post-patch model price for any held item.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S091",
+  "theme": "ledger",
+  "quote": "Track what Ryan paid, scroll successes and failures, what sold after fees, and what remains unsold.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L258-259"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L22"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L240-246"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Paid and sold-after-fee are tracked (180 sold, +601k realized). Scroll successes/failures are not in ledger.csv (no scroll columns); scroll_steps is empty.",
+  "evidence": [
+   {
+    "ref": "snapshot/ledger.txt",
+    "checked_at": "2026-12-10T20:52:02Z"
+   },
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   },
+   {
+    "ref": "snapshot/site.txt",
+    "checked_at": "2026-12-10T20:51:17Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S092",
+  "theme": "ledger",
+  "quote": "An estimated value for an unsold item is not realized profit.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L248"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Ledger hero = realized profit; Shop's model total is badged ESTIMATE; open stock shown 'at cost, not cash'.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S093",
+  "theme": "ledger",
+  "quote": "Compare recommendations with outcomes: bad luck vs. plausible market move vs. avoidable system error.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L250-253"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L263-265"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "not yet",
+  "today": "No outcome review comparing recommendations with results exists.",
+  "evidence": [],
+  "where_looked": "Repo, Ledger tab, Notion."
+ },
+ {
+  "id": "S094",
+  "theme": "ledger",
+  "quote": "Performance by item, strategy and shopping session.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L107"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "By item yes; by strategy and by session no.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S095",
+  "theme": "ledger",
+  "quote": "The ledger takes his taps from the site.",
+  "sources": [
+   {
+    "doc": "migration.md",
+    "locator": "L29"
+   },
+   {
+    "doc": "migration.md",
+    "locator": "L59"
+   },
+   {
+    "doc": "systems.md",
+    "locator": "aramo-bridge"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "The bridge reads site taps, but there are 0 taps in D1 so far.",
+  "evidence": [
+   {
+    "ref": "snapshot/site.txt",
+    "checked_at": "2026-12-10T20:51:17Z"
+   },
+   {
+    "ref": "snapshot/ops.txt",
+    "checked_at": "2026-12-10T20:52:51Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S096",
+  "theme": "site",
+  "quote": "Aramoflips is the intended all-in-one control center for Ryan's market activity.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L46"
+   },
+   {
+    "doc": "memory:site-is-a-goal",
+    "locator": "body"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Eight tabs cover hits, plays, scroll, bank, ledger, shop, alerts and status — most of the hub. Recovery and performance views are missing.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S097",
+  "theme": "site",
+  "quote": "The first view answers: What can I buy? How much can I spend? What could I make? What is the risk? What do I do next?",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L60-61"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "The Plays tab opens with What can I buy / How much can I spend / best profit; risk and next step are per card, not in the first view. The site opens on Hits, not Plays.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S098",
+  "theme": "site",
+  "quote": "Dashboard shows exact variant, max buy price and quantity, profit after costs, risk, evidence strength, data freshness and a GAMBLE label.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L52-58"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Plays show variant, max buy price, profit, risk, evidence and the GAMBLE label; quantity is missing.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S099",
+  "theme": "site",
+  "quote": "Bankroll panel: latest confirmed cash and when, reserve, committed funds, deployable cash, exposure.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L73-82"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Cash with time, reserve, scroll-job set-aside, deployable and per-item exposure are shown; committed funds for planned attempts are only scroll jobs.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S100",
+  "theme": "site",
+  "quote": "Do not present an old balance as current.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L84"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Cash shows '1d ago' and a prompt to re-confirm.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S101",
+  "theme": "site",
+  "quote": "Scrolling workspace: suggested path, costs, outcomes, assumptions, and a simple way to record actual attempts.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L92-99"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "The Scroll tab can record a job (needs PIN); 0 jobs recorded. Path, costs and assumptions live on Plays.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   },
+   {
+    "ref": "snapshot/site.txt",
+    "checked_at": "2026-12-10T20:51:17Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S102",
+  "theme": "site",
+  "quote": "Recovery and system status: practical alternatives, feed health, data age, recent changes and unresolved problems.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L109-114"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Status covers feed health, data age, changes and problems; no recovery alternatives view.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S103",
+  "theme": "site",
+  "quote": "Regularly improve aramoflips: identify the benefit, test, keep an undo, notify Ryan.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L118-129"
+   },
+   {
+    "doc": "memory:site-is-a-goal",
+    "locator": "body"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Twelve versions shipped Dec 10, each with a rollback and a Status note.",
+  "evidence": [
+   {
+    "ref": "snapshot/site.txt",
+    "checked_at": "2026-12-10T20:51:17Z"
+   },
+   {
+    "ref": "snapshot/repo.txt",
+    "checked_at": "2026-12-10T20:54:34Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S104",
+  "theme": "site",
+  "quote": "Support phone use where practical, especially for checking status.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L131"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "UNKNOWN",
+  "today": "Phone layout not checked in this audit.",
+  "evidence": [],
+  "where_looked": "Not tested at phone width."
+ },
+ {
+  "id": "S105",
+  "theme": "site",
+  "quote": "When Ryan opens aramoflips he can see whether data and alerts are usable, start a session, find plays, record buys and scrolls, see what to list, and later see results.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L313-320"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Usability, start, plays and status are there; recording buys and scrolls is untested in real use; results after the session are pre-patch only.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   },
+   {
+    "ref": "snapshot/site.txt",
+    "checked_at": "2026-12-10T20:51:17Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S106",
+  "theme": "site",
+  "quote": "Make the read-only state obvious on every tab.",
+  "sources": [
+   {
+    "doc": "notion-site-review",
+    "locator": "Combined top 5 #1"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Every tab shows '🔒 Read-only · Unlock' in the header.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S107",
+  "theme": "site",
+  "quote": "Label estimates apart from realized profit; keep \"after 3% fee\" beside profit figures.",
+  "sources": [
+   {
+    "doc": "notion-site-review",
+    "locator": "Combined top 5 #2"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Ledger shows 'after 3% fee'; Shop total is badged ESTIMATE.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S108",
+  "theme": "site",
+  "quote": "Show exact values without hovering; no truncated money figures.",
+  "sources": [
+   {
+    "doc": "notion-site-review",
+    "locator": "Combined top 5 #3"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "not yet",
+  "today": ".lc .v still uses nowrap + ellipsis on ledger headline numbers.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S109",
+  "theme": "site",
+  "quote": "One consistent \"synced … ago\" / stale indicator next to each tab's headline numbers.",
+  "sources": [
+   {
+    "doc": "notion-site-review",
+    "locator": "Combined top 5 #4"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Ledger, Alerts and Shop show synced/as-of ages; the header shows the newest hit age.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S110",
+  "theme": "site",
+  "quote": "Touch targets ≥ 44px, ledger sort headers as real buttons, +/− signs beside green/red.",
+  "sources": [
+   {
+    "doc": "notion-site-review",
+    "locator": "Combined top 5 #5"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Many 44px targets were added, but .chips buttons are still 38px; aria-sort is present.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S111",
+  "theme": "site",
+  "quote": "At the end of shopping, set up a shop and go to sleep and wake up with a bunch of profitted meso.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L64-65"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L58"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L23"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "not yet",
+  "today": "No post-patch session has run.",
+  "evidence": [
+   {
+    "ref": "snapshot/ledger.txt",
+    "checked_at": "2026-12-10T20:52:02Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S112",
+  "theme": "site",
+  "quote": "The site loads on aramoflips.com with Ryan's on and off buttons working.",
+  "sources": [
+   {
+    "doc": "migration.md",
+    "locator": "L59"
+   },
+   {
+    "doc": "systems.md",
+    "locator": "New home"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "The site loads (GET 200) and the switch is wired, but it has not been pressed since the new server job started.",
+  "evidence": [
+   {
+    "ref": "snapshot/site.txt",
+    "checked_at": "2026-12-10T20:51:17Z"
+   },
+   {
+    "ref": "snapshot/ops.txt",
+    "checked_at": "2026-12-10T20:52:51Z"
+   }
+  ],
+  "where_looked": ""
+ }
+]

@@ -1,0 +1,13 @@
+checked_at: 2026-12-10T20:54:34Z
+$ git (local repo): remote, last pushed main, commit counts; secret scan of tracked files; changes log
+origin	git@github-aramo:prpnll/aramo-market.git (fetch)
+origin	git@github-aramo:prpnll/aramo-market.git (push)
+origin/main: 91952e9 2026-12-10 21:37:52 +0100 Notes: site v45, hand-set ledger status file, Superpowers plugin
+local main: 91952e9 2026-12-10 21:37:52 +0100 Notes: site v45, hand-set ledger status file, Superpowers plugin
+commits on main (total): 31, first 2026-12-10 09:05 +0100
+site versions with recorded rollback in site/README.md: 20
+tracked files matching secret-like patterns (api key/token/BEGIN PRIVATE):
+(none listed above = none found)
+handoff/ tracked: 447 files
+per-change notification channel: chat messages in Claude Code + site Status 'RECENT CHANGES' (date only, no time); no phone push for changes found (grep 'change' in server/ops/watcher.py push calls):
+6:   rebuild site-feeds/plays.json (push_feeds.py then sends it to the Plays tab). Again every 6 h, or sooner when the number of

@@ -43,3 +43,8 @@ $ ssh aramo: line counts + last 40 lines of each ops log; watcher/switch state j
 === grep pause/resume/hold decisions in switch.log
 1
 2026-12-10 14:52:22 switch off, hold on: 0/54 alerts on, 0 held, 0 failed
+
+=== code check 2026-12-10T20:56:05Z: server/ops/switch.py (deployed copy in repo)
+Policy (docstring L9-11): holds lucky-roll alerts with pre-patch caps, and alerts whose item had < 3 post-patch sales in 24 h. Global hold or OFF pauses all.
+No rule on exposure / repeated buys of the same item; no reference to policy.json; the switch job pauses/resumes only and never edits caps.
+No server job edits alert caps: the only 'max_price' use is sync.py L41, which reads it for the Alerts tab.
