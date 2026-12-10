@@ -1,0 +1,3834 @@
+{
+ "title": "Alert re-audit against the settled plan, 2026-12-08",
+ "author": "dr eggbot (analysis only)",
+ "ryan": "Dec 8 10:30: \"Let's make sure alerts are once again audited against this plan. I will be ready to shop soon. Leave them off but I will turn them on shortly when I am ready.\"",
+ "alerts_state": "OFF. Nothing was changed: no alert, alert file, switch, routine or webhook. meso.watch not used; secrets.env and store.db not opened.",
+ "applied_list": {
+  "source": "alerts/am34/page_rows.json + alerts/am34/result.json + alerts/backups_20261208/alerts-live-pre-am34.json (read-only); applied 09:38 by Market Operator, 42 live (13 keep + 29 change), 58 dropped, 0 active",
+  "keep": 13,
+  "change": 29,
+  "drop": 58,
+  "live_after": 42
+ },
+ "method": {
+  "settled_plan": "plain flips at real fill = main earner; dips ON and small; hold buys OFF; trend buys OFF; thin cutoff 20/day; 24 slots",
+  "harness": "Same audited real-fill method as trend-work/backtest_audited.py: listings era (from Nov 25 23:51) decision ask = 2nd-lowest live ask of the exact roll at the moment a new listing appears (events at least 1h apart); buy pays min(alert cap, 2nd ask); sell = 2-day hold listed at the cheap-flip ceiling, sold at target only if a sale >= target at least 1h later, else marked to market (p25 of last day's sales) or dumped at 90% of 24h median; 3% floored fee; one open position per alert.",
+  "plan_gate": "At decision time the buy is taken only if the sell target net of the 3% fee beats the buy price and the roll has >= 20 sales/day (uses only data before the decision).",
+  "cap_choice": "Candidate caps = observed 2nd-ask levels at or below today's plain-flip max buy (list price net of fee - 1). Chosen cap = the one with the best real-fill net that has n>=3 trades and is positive in both halves of the listings window (split Dec 2 00:00).",
+  "verdicts": "KEEP = applied cap stays. CHANGE = applied cap re-priced to the chosen cap (only if the chosen cap is >2% different and gains >= 10k). ADD = alert dropped on Dec 8 that passes the test (n>=3, both halves positive, >= 20/day, not falling, net >= 15k), recreated at the chosen cap. STAYS DROPPED = dropped and fails. Ryan's 6 personal alerts are KEEP, not judged.",
+  "caveats": [
+   "Listings era only, about 12 days; per-alert n is 3 to 6.",
+   "The chosen cap is picked on the same window it is scored on (in-sample); the two-half check and the max-buy ceiling limit but do not remove that.",
+   "Slot cap of 24 is not applied across alerts (one open position per alert only).",
+   "UNFINISHED: items that were never in the 100-alert roster but earned in the audited plain-flip test (24 candidates, e.g. Gloves Attack Scroll: Intermediate, Claw Attack Scroll: Greater, Staff Magic Attack Scroll: Intermediate). Their simulation was started but had not finished when this was written, so no ADD from outside the roster is proposed."
+  ]
+ },
+ "diff": {
+  "counts": {
+   "keep": 17,
+   "change": 25,
+   "drop_from_live": 0,
+   "add": 11,
+   "stays_dropped": 47
+  },
+  "resulting_live_if_applied": 53,
+  "applied_live": 42
+ },
+ "alerts": [
+  {
+   "id": 7231,
+   "item_id": 1082056,
+   "name": "Blue Arten, crit_rate 2, int 4, matk 12, mdef 10, wdef 8, 0 slots",
+   "group": "one-rule",
+   "rules": {
+    "matk": {
+     "min": 12,
+     "max": 12
+    },
+    "int": {
+     "min": 4,
+     "max": 4
+    },
+    "wdef": {
+     "min": 8,
+     "max": 8
+    },
+    "mdef": {
+     "min": 10,
+     "max": 10
+    },
+    "slots": {
+     "min": 0,
+     "max": 0
+    },
+    "crit_rate": {
+     "min": 2,
+     "max": 2
+    }
+   },
+   "applied_dec8": "KEEP",
+   "applied_cap": 1181499,
+   "pre_drop_cap": null,
+   "spd": 25.1,
+   "today_flip_max_buy": 1309499,
+   "realfill_at_applied_cap": {
+    "n": 3,
+    "wins": 3,
+    "net": 113342,
+    "net_k2": 113342
+   },
+   "realfill_at_chosen": {
+    "thr": 1300000,
+    "n": 4,
+    "wins": 4,
+    "net": 182361,
+    "net_k2": 182361,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 75861,
+     "net_k2": 75861
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 117501,
+     "net_k2": 117501
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 1300000,
+   "reason": "Raise cap 1,181,499 -> 1,300,000: real-fill plain-flip profit +113,342 (n=3) at the old cap vs +182,361 (n=4, +75,861/117,501 by half) at the new one; new cap is under today's flip max buy 1,309,499"
+  },
+  {
+   "id": 6436,
+   "item_id": 2044701,
+   "name": "Claw Attack Scroll: Intermediate",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "KEEP",
+   "applied_cap": 643685,
+   "pre_drop_cap": null,
+   "spd": 258.6,
+   "today_flip_max_buy": 766299,
+   "realfill_at_applied_cap": {
+    "n": 2,
+    "wins": 2,
+    "net": 16601,
+    "net_k2": 16601
+   },
+   "realfill_at_chosen": {
+    "thr": 745000,
+    "n": 4,
+    "wins": 4,
+    "net": 61291,
+    "net_k2": 61291,
+    "h1": {
+     "n": 2,
+     "wins": 2,
+     "net": 16601,
+     "net_k2": 16601
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 44690,
+     "net_k2": 44690
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 745000,
+   "reason": "Raise cap 643,685 -> 745,000: real-fill plain-flip profit +16,601 (n=2) at the old cap vs +61,291 (n=4, +16,601/44,690 by half) at the new one; new cap is under today's flip max buy 766,299"
+  },
+  {
+   "id": 7639,
+   "item_id": 1082063,
+   "name": "Dark Cleave, crit_rate 7, luk 4, slots 0, wdef 18",
+   "group": "one-rule",
+   "rules": {
+    "luk": {
+     "min": 4,
+     "max": 4
+    },
+    "wdef": {
+     "min": 18,
+     "max": 18
+    },
+    "slots": {
+     "min": 0,
+     "max": 0
+    },
+    "crit_rate": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "applied_dec8": "KEEP",
+   "applied_cap": 250750,
+   "pre_drop_cap": null,
+   "spd": 22.0,
+   "today_flip_max_buy": 363749,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "KEEP",
+   "new_cap": 250750,
+   "reason": "No real-fill trigger in the listings era (cap 250,750 is far under today's flip max buy 363,749); costs nothing, earns nothing; no better cap passes the test"
+  },
+  {
+   "id": 9509,
+   "item_id": 1002156,
+   "name": "Dark Pilfer",
+   "group": "personal",
+   "rules": {
+    "luk": {
+     "min": 5,
+     "max": 5
+    },
+    "wdef": {
+     "min": 33
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "applied_dec8": "KEEP",
+   "applied_cap": 180000,
+   "pre_drop_cap": null,
+   "spd": 25.9,
+   "today_flip_max_buy": 236679,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "KEEP",
+   "new_cap": 180000,
+   "reason": "Ryan's personal buy; not judged by profit"
+  },
+  {
+   "id": 7577,
+   "item_id": 4003005,
+   "name": "Fairy Wing",
+   "group": "personal",
+   "rules": {},
+   "applied_dec8": "KEEP",
+   "applied_cap": 45000,
+   "pre_drop_cap": null,
+   "spd": 129.0,
+   "today_flip_max_buy": 43649,
+   "realfill_at_applied_cap": {
+    "n": 1,
+    "wins": 1,
+    "net": 6470,
+    "net_k2": 6470
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "KEEP",
+   "new_cap": 45000,
+   "reason": "Ryan's personal buy; not judged by profit"
+  },
+  {
+   "id": 5967,
+   "item_id": 2040802,
+   "name": "Gloves Attack Scroll: Greater",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "KEEP",
+   "applied_cap": 722499,
+   "pre_drop_cap": null,
+   "spd": 392.7,
+   "today_flip_max_buy": 820619,
+   "realfill_at_applied_cap": {
+    "n": 3,
+    "wins": 3,
+    "net": 36001,
+    "net_k2": 36001
+   },
+   "realfill_at_chosen": {
+    "thr": 811111,
+    "n": 5,
+    "wins": 5,
+    "net": 117541,
+    "net_k2": 117541,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 36001,
+     "net_k2": 36001
+    },
+    "h2": {
+     "n": 3,
+     "wins": 3,
+     "net": 91791,
+     "net_k2": 91791
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 811111,
+   "reason": "Raise cap 722,499 -> 811,111: real-fill plain-flip profit +36,001 (n=3) at the old cap vs +117,541 (n=5, +36,001/91,791 by half) at the new one; new cap is under today's flip max buy 820,619"
+  },
+  {
+   "id": 7637,
+   "item_id": 2040001,
+   "name": "Hat Accuracy Scroll: Intermediate",
+   "group": "personal",
+   "rules": {},
+   "applied_dec8": "KEEP",
+   "applied_cap": 44999,
+   "pre_drop_cap": null,
+   "spd": 844.0,
+   "today_flip_max_buy": 52379,
+   "realfill_at_applied_cap": {
+    "n": 5,
+    "wins": 5,
+    "net": 25923,
+    "net_k2": 25923
+   },
+   "realfill_at_chosen": {
+    "thr": 44000,
+    "n": 5,
+    "wins": 5,
+    "net": 29553,
+    "net_k2": 29553,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 7793,
+     "net_k2": 7793
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 21760,
+     "net_k2": 21760
+    }
+   },
+   "reaudit": "KEEP",
+   "new_cap": 44999,
+   "reason": "Ryan's personal buy; not judged by profit"
+  },
+  {
+   "id": 7672,
+   "item_id": 2070003,
+   "name": "Kumbi Throwing Stars",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "KEEP",
+   "applied_cap": 764999,
+   "pre_drop_cap": null,
+   "spd": 285.7,
+   "today_flip_max_buy": 824499,
+   "realfill_at_applied_cap": {
+    "n": 1,
+    "wins": 1,
+    "net": 14360,
+    "net_k2": 14360
+   },
+   "realfill_at_chosen": {
+    "thr": 811111,
+    "n": 3,
+    "wins": 3,
+    "net": 56349,
+    "net_k2": 56349,
+    "h1": {
+     "n": 2,
+     "wins": 2,
+     "net": 6100,
+     "net_k2": 6100
+    },
+    "h2": {
+     "n": 1,
+     "wins": 1,
+     "net": 50249,
+     "net_k2": 50249
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 811111,
+   "reason": "Raise cap 764,999 -> 811,111: real-fill plain-flip profit +14,360 (n=1) at the old cap vs +56,349 (n=3, +6,100/50,249 by half) at the new one; new cap is under today's flip max buy 824,499"
+  },
+  {
+   "id": 9511,
+   "item_id": 1092002,
+   "name": "Pan Lid",
+   "group": "personal",
+   "rules": {
+    "wdef": {
+     "min": 42
+    },
+    "acc": {
+     "max": 0
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "applied_dec8": "KEEP",
+   "applied_cap": 140000,
+   "pre_drop_cap": null,
+   "spd": 276.0,
+   "today_flip_max_buy": 179449,
+   "realfill_at_applied_cap": {
+    "n": 6,
+    "wins": 6,
+    "net": 561947,
+    "net_k2": 561947
+   },
+   "realfill_at_chosen": {
+    "thr": 125000,
+    "n": 6,
+    "wins": 6,
+    "net": 562267,
+    "net_k2": 562267,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 252213,
+     "net_k2": 252213
+    },
+    "h2": {
+     "n": 3,
+     "wins": 3,
+     "net": 280292,
+     "net_k2": 280292
+    }
+   },
+   "reaudit": "KEEP",
+   "new_cap": 140000,
+   "reason": "Ryan's personal buy; not judged by profit"
+  },
+  {
+   "id": 9512,
+   "item_id": 2040904,
+   "name": "Shield Accuracy Scroll: Lesser",
+   "group": "personal",
+   "rules": {},
+   "applied_dec8": "KEEP",
+   "applied_cap": 13500,
+   "pre_drop_cap": null,
+   "spd": 61.9,
+   "today_flip_max_buy": 14549,
+   "realfill_at_applied_cap": {
+    "n": 1,
+    "wins": 1,
+    "net": 1453,
+    "net_k2": 1453
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "KEEP",
+   "new_cap": 13500,
+   "reason": "Ryan's personal buy; not judged by profit"
+  },
+  {
+   "id": 9515,
+   "item_id": 2040704,
+   "name": "Shoes Speed Scroll: Lesser",
+   "group": "personal",
+   "rules": {},
+   "applied_dec8": "KEEP",
+   "applied_cap": 15000,
+   "pre_drop_cap": null,
+   "spd": 447.7,
+   "today_flip_max_buy": 17459,
+   "realfill_at_applied_cap": {
+    "n": 1,
+    "wins": 1,
+    "net": 2460,
+    "net_k2": 2460
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "KEEP",
+   "new_cap": 15000,
+   "reason": "Ryan's personal buy; not judged by profit"
+  },
+  {
+   "id": 7669,
+   "item_id": 2043701,
+   "name": "Wand Magic Attack Scroll: Intermediate",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "KEEP",
+   "applied_cap": 603499,
+   "pre_drop_cap": null,
+   "spd": 122.1,
+   "today_flip_max_buy": 727499,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": {
+    "thr": 719000,
+    "n": 4,
+    "wins": 4,
+    "net": 64961,
+    "net_k2": 64961,
+    "h1": {
+     "n": 2,
+     "wins": 2,
+     "net": 31151,
+     "net_k2": 31151
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 33810,
+     "net_k2": 33810
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 719000,
+   "reason": "Raise cap 603,499 -> 719,000: real-fill plain-flip profit +0 (n=0) at the old cap vs +64,961 (n=4, +31,151/33,810 by half) at the new one; new cap is under today's flip max buy 727,499"
+  },
+  {
+   "id": 7238,
+   "item_id": 1082000,
+   "name": "Work Gloves, crit_rate 2, wdef 6, 5 slots",
+   "group": "one-rule",
+   "rules": {
+    "wdef": {
+     "min": 6,
+     "max": 6
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "crit_rate": {
+     "min": 2,
+     "max": 2
+    }
+   },
+   "applied_dec8": "KEEP",
+   "applied_cap": 637499,
+   "pre_drop_cap": null,
+   "spd": 124.7,
+   "today_flip_max_buy": 1163999,
+   "realfill_at_applied_cap": {
+    "n": 2,
+    "wins": 2,
+    "net": 125611,
+    "net_k2": 125611
+   },
+   "realfill_at_chosen": {
+    "thr": 670000,
+    "n": 4,
+    "wins": 4,
+    "net": 182640,
+    "net_k2": 182640,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 125140,
+     "net_k2": 125140
+    },
+    "h2": {
+     "n": 1,
+     "wins": 1,
+     "net": 38251,
+     "net_k2": 38251
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 670000,
+   "reason": "Raise cap 637,499 -> 670,000: real-fill plain-flip profit +125,611 (n=2) at the old cap vs +182,640 (n=4, +125,140/38,251 by half) at the new one; new cap is under today's flip max buy 1,163,999"
+  },
+  {
+   "id": 7661,
+   "item_id": 1102008,
+   "name": "Black Napoleon, acc 4, luk 3, slots 5, wdef 20",
+   "group": "one-rule",
+   "rules": {
+    "luk": {
+     "min": 3,
+     "max": 3
+    },
+    "wdef": {
+     "min": 20,
+     "max": 20
+    },
+    "acc": {
+     "min": 4,
+     "max": 4
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    }
+   },
+   "applied_dec8": "CHANGE",
+   "applied_cap": 199919,
+   "pre_drop_cap": null,
+   "spd": 20.4,
+   "today_flip_max_buy": 290999,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "KEEP",
+   "new_cap": 199919,
+   "reason": "No real-fill trigger in the listings era (cap 199,919 is far under today's flip max buy 290,999); costs nothing, earns nothing; no better cap passes the test"
+  },
+  {
+   "id": 10557,
+   "item_id": 1082056,
+   "name": "Blue Arten",
+   "group": "Dec 7 plan",
+   "rules": {
+    "matk": {
+     "min": 4,
+     "max": 4
+    },
+    "int": {
+     "min": 4,
+     "max": 4
+    },
+    "wdef": {
+     "min": 8,
+     "max": 8
+    },
+    "mdef": {
+     "min": 10,
+     "max": 10
+    },
+    "slots": {
+     "min": 3,
+     "max": 3
+    },
+    "crit_rate": {
+     "min": 2,
+     "max": 2
+    }
+   },
+   "applied_dec8": "CHANGE",
+   "applied_cap": 141813,
+   "pre_drop_cap": null,
+   "spd": 20.3,
+   "today_flip_max_buy": 232799,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "KEEP",
+   "new_cap": 141813,
+   "reason": "No real-fill trigger in the listings era (cap 141,813 is far under today's flip max buy 232,799); costs nothing, earns nothing; no better cap passes the test"
+  },
+  {
+   "id": 5963,
+   "item_id": 2044501,
+   "name": "Bow Attack Scroll: Intermediate",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "CHANGE",
+   "applied_cap": 258186,
+   "pre_drop_cap": null,
+   "spd": 176.4,
+   "today_flip_max_buy": 339499,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": {
+    "thr": 339000,
+    "n": 4,
+    "wins": 4,
+    "net": 2601,
+    "net_k2": 2601,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 2101,
+     "net_k2": 2101
+    },
+    "h2": {
+     "n": 1,
+     "wins": 1,
+     "net": 500,
+     "net_k2": 500
+    }
+   },
+   "reaudit": "KEEP",
+   "new_cap": 258186,
+   "reason": "Cap 258,186 never triggered at real fill; best other cap 339,000 gains only +2,601 (n=4), under the 10k bar to re-price"
+  },
+  {
+   "id": 7241,
+   "item_id": 2041017,
+   "name": "Cape INT Scroll: Intermediate",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "CHANGE",
+   "applied_cap": 360710,
+   "pre_drop_cap": null,
+   "spd": 80.6,
+   "today_flip_max_buy": 446199,
+   "realfill_at_applied_cap": {
+    "n": 1,
+    "wins": 1,
+    "net": 4200,
+    "net_k2": 4200
+   },
+   "realfill_at_chosen": {
+    "thr": 445000,
+    "n": 4,
+    "wins": 4,
+    "net": 52440,
+    "net_k2": 52440,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 31840,
+     "net_k2": 31840
+    },
+    "h2": {
+     "n": 1,
+     "wins": 1,
+     "net": 20600,
+     "net_k2": 20600
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 445000,
+   "reason": "Raise cap 360,710 -> 445,000: real-fill plain-flip profit +4,200 (n=1) at the old cap vs +52,440 (n=4, +31,840/20,600 by half) at the new one; new cap is under today's flip max buy 446,199"
+  },
+  {
+   "id": 7232,
+   "item_id": 2041021,
+   "name": "Cape LUK Scroll: Intermediate",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "CHANGE",
+   "applied_cap": 399499,
+   "pre_drop_cap": null,
+   "spd": 356.0,
+   "today_flip_max_buy": 484999,
+   "realfill_at_applied_cap": {
+    "n": 2,
+    "wins": 2,
+    "net": 13079,
+    "net_k2": 13079
+   },
+   "realfill_at_chosen": {
+    "thr": 479999,
+    "n": 5,
+    "wins": 5,
+    "net": 36654,
+    "net_k2": 36654,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 19580,
+     "net_k2": 19580
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 17074,
+     "net_k2": 17074
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 479999,
+   "reason": "Raise cap 399,499 -> 479,999: real-fill plain-flip profit +13,079 (n=2) at the old cap vs +36,654 (n=5, +19,580/17,074 by half) at the new one; new cap is under today's flip max buy 484,999"
+  },
+  {
+   "id": 7662,
+   "item_id": 2041020,
+   "name": "Cape LUK Scroll: Lesser",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "CHANGE",
+   "applied_cap": 72828,
+   "pre_drop_cap": null,
+   "spd": 249.1,
+   "today_flip_max_buy": 155199,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": {
+    "thr": 155000,
+    "n": 5,
+    "wins": 5,
+    "net": 43801,
+    "net_k2": 43801,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 13301,
+     "net_k2": 13301
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 30500,
+     "net_k2": 30500
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 155000,
+   "reason": "Raise cap 72,828 -> 155,000: real-fill plain-flip profit +0 (n=0) at the old cap vs +43,801 (n=5, +13,301/30,500 by half) at the new one; new cap is under today's flip max buy 155,199"
+  },
+  {
+   "id": 7234,
+   "item_id": 2043301,
+   "name": "Dagger Attack Scroll: Intermediate",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "CHANGE",
+   "applied_cap": 589050,
+   "pre_drop_cap": null,
+   "spd": 164.7,
+   "today_flip_max_buy": 678902,
+   "realfill_at_applied_cap": {
+    "n": 2,
+    "wins": 2,
+    "net": 47001,
+    "net_k2": 47001
+   },
+   "realfill_at_chosen": {
+    "thr": 670000,
+    "n": 4,
+    "wins": 4,
+    "net": 86501,
+    "net_k2": 86501,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 77501,
+     "net_k2": 77501
+    },
+    "h2": {
+     "n": 1,
+     "wins": 1,
+     "net": 9000,
+     "net_k2": 9000
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 670000,
+   "reason": "Raise cap 589,050 -> 670,000: real-fill plain-flip profit +47,001 (n=2) at the old cap vs +86,501 (n=4, +77,501/9,000 by half) at the new one; new cap is under today's flip max buy 678,902"
+  },
+  {
+   "id": 7708,
+   "item_id": 2040309,
+   "name": "Earring INT Scroll: Intermediate",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "CHANGE",
+   "applied_cap": 65024,
+   "pre_drop_cap": null,
+   "spd": 474.1,
+   "today_flip_max_buy": 145499,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": {
+    "thr": 142000,
+    "n": 5,
+    "wins": 5,
+    "net": 25272,
+    "net_k2": 25272,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 8512,
+     "net_k2": 8512
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 24581,
+     "net_k2": 24581
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 142000,
+   "reason": "Raise cap 65,024 -> 142,000: real-fill plain-flip profit +0 (n=0) at the old cap vs +25,272 (n=5, +8,512/24,581 by half) at the new one; new cap is under today's flip max buy 145,499"
+  },
+  {
+   "id": 7245,
+   "item_id": 2040313,
+   "name": "Earring LUK Scroll: Intermediate",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "CHANGE",
+   "applied_cap": 65025,
+   "pre_drop_cap": null,
+   "spd": 972.0,
+   "today_flip_max_buy": 149379,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": {
+    "thr": 140000,
+    "n": 5,
+    "wins": 5,
+    "net": 41460,
+    "net_k2": 41460,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 15910,
+     "net_k2": 15910
+    },
+    "h2": {
+     "n": 3,
+     "wins": 3,
+     "net": 31052,
+     "net_k2": 31052
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 140000,
+   "reason": "Raise cap 65,025 -> 140,000: real-fill plain-flip profit +0 (n=0) at the old cap vs +41,460 (n=5, +15,910/31,052 by half) at the new one; new cap is under today's flip max buy 149,379"
+  },
+  {
+   "id": 7589,
+   "item_id": 1032007,
+   "name": "Emerald Earrings, crit_damage 3, mdef 27, 5 slots",
+   "group": "one-rule",
+   "rules": {
+    "mdef": {
+     "min": 27,
+     "max": 27
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "crit_damage": {
+     "min": 3,
+     "max": 3
+    }
+   },
+   "applied_dec8": "CHANGE",
+   "applied_cap": 54611,
+   "pre_drop_cap": null,
+   "spd": 38.3,
+   "today_flip_max_buy": 130949,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "KEEP",
+   "new_cap": 54611,
+   "reason": "No real-fill trigger in the listings era (cap 54,611 is far under today's flip max buy 130,949); costs nothing, earns nothing; no better cap passes the test"
+  },
+  {
+   "id": 7686,
+   "item_id": 2040806,
+   "name": "Gloves Magic Attack Scroll: Greater",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "CHANGE",
+   "applied_cap": 62058,
+   "pre_drop_cap": null,
+   "spd": 395.3,
+   "today_flip_max_buy": 152192,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": {
+    "thr": 123999,
+    "n": 4,
+    "wins": 4,
+    "net": 44452,
+    "net_k2": 44452,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 13251,
+     "net_k2": 13251
+    },
+    "h2": {
+     "n": 1,
+     "wins": 1,
+     "net": 31201,
+     "net_k2": 31201
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 123999,
+   "reason": "Raise cap 62,058 -> 123,999: real-fill plain-flip profit +0 (n=0) at the old cap vs +44,452 (n=4, +13,251/31,201 by half) at the new one; new cap is under today's flip max buy 152,192"
+  },
+  {
+   "id": 7676,
+   "item_id": 2040805,
+   "name": "Gloves Magic Attack Scroll: Intermediate",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "CHANGE",
+   "applied_cap": 302599,
+   "pre_drop_cap": null,
+   "spd": 613.6,
+   "today_flip_max_buy": 387999,
+   "realfill_at_applied_cap": {
+    "n": 2,
+    "wins": 2,
+    "net": 28560,
+    "net_k2": 28560
+   },
+   "realfill_at_chosen": {
+    "thr": 379999,
+    "n": 5,
+    "wins": 5,
+    "net": 54882,
+    "net_k2": 54882,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 19181,
+     "net_k2": 19181
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 35701,
+     "net_k2": 35701
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 379999,
+   "reason": "Raise cap 302,599 -> 379,999: real-fill plain-flip profit +28,560 (n=2) at the old cap vs +54,882 (n=5, +19,181/35,701 by half) at the new one; new cap is under today's flip max buy 387,999"
+  },
+  {
+   "id": 7671,
+   "item_id": 2070010,
+   "name": "Icicle",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "CHANGE",
+   "applied_cap": 1030625,
+   "pre_drop_cap": null,
+   "spd": 164.0,
+   "today_flip_max_buy": 1086399,
+   "realfill_at_applied_cap": {
+    "n": 1,
+    "wins": 1,
+    "net": 8900,
+    "net_k2": 8900
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "KEEP",
+   "new_cap": 1030625,
+   "reason": "Real-fill profit at this cap +8,900 (n=1); no better cap found"
+  },
+  {
+   "id": 7684,
+   "item_id": 2070002,
+   "name": "Mokbi Throwing Stars",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "CHANGE",
+   "applied_cap": 192270,
+   "pre_drop_cap": null,
+   "spd": 261.3,
+   "today_flip_max_buy": 271599,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": {
+    "thr": 240000,
+    "n": 3,
+    "wins": 3,
+    "net": 80852,
+    "net_k2": 80852,
+    "h1": {
+     "n": 2,
+     "wins": 2,
+     "net": 39552,
+     "net_k2": 39552
+    },
+    "h2": {
+     "n": 1,
+     "wins": 1,
+     "net": 41300,
+     "net_k2": 41300
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 240000,
+   "reason": "Raise cap 192,270 -> 240,000: real-fill plain-flip profit +0 (n=0) at the old cap vs +80,852 (n=3, +39,552/41,300 by half) at the new one; new cap is under today's flip max buy 271,599"
+  },
+  {
+   "id": 7670,
+   "item_id": 2040513,
+   "name": "Overall Armor INT Scroll: Intermediate",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "CHANGE",
+   "applied_cap": 489600,
+   "pre_drop_cap": null,
+   "spd": 162.9,
+   "today_flip_max_buy": 562599,
+   "realfill_at_applied_cap": {
+    "n": 2,
+    "wins": 2,
+    "net": 18520,
+    "net_k2": 18520
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "KEEP",
+   "new_cap": 489600,
+   "reason": "Real-fill profit at this cap +18,520 (n=2); no better cap found"
+  },
+  {
+   "id": 7690,
+   "item_id": 2040504,
+   "name": "Overall Armor STR Scroll: Lesser",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "CHANGE",
+   "applied_cap": 101744,
+   "pre_drop_cap": null,
+   "spd": 46.9,
+   "today_flip_max_buy": 184299,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": {
+    "thr": 175000,
+    "n": 4,
+    "wins": 4,
+    "net": 26831,
+    "net_k2": 26831,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 17531,
+     "net_k2": 17531
+    },
+    "h2": {
+     "n": 1,
+     "wins": 1,
+     "net": 9300,
+     "net_k2": 9300
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 175000,
+   "reason": "Raise cap 101,744 -> 175,000: real-fill plain-flip profit +0 (n=0) at the old cap vs +26,831 (n=4, +17,531/9,300 by half) at the new one; new cap is under today's flip max buy 184,299"
+  },
+  {
+   "id": 7673,
+   "item_id": 1092002,
+   "name": "Pan Lid, slots 7, wdef 44",
+   "group": "one-rule",
+   "rules": {
+    "wdef": {
+     "min": 44,
+     "max": 44
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "applied_dec8": "CHANGE",
+   "applied_cap": 69826,
+   "pre_drop_cap": null,
+   "spd": 76.9,
+   "today_flip_max_buy": 146469,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "KEEP",
+   "new_cap": 69826,
+   "reason": "No real-fill trigger in the listings era (cap 69,826 is far under today's flip max buy 146,469); costs nothing, earns nothing; no better cap passes the test"
+  },
+  {
+   "id": 7714,
+   "item_id": 1092002,
+   "name": "Pan Lid, slots 7, wdef 45",
+   "group": "one-rule",
+   "rules": {
+    "wdef": {
+     "min": 45,
+     "max": 45
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "applied_dec8": "CHANGE",
+   "applied_cap": 93330,
+   "pre_drop_cap": null,
+   "spd": 42.0,
+   "today_flip_max_buy": 179449,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": {
+    "thr": 170000,
+    "n": 3,
+    "wins": 3,
+    "net": 70511,
+    "net_k2": 70511,
+    "h1": {
+     "n": 2,
+     "wins": 2,
+     "net": 46211,
+     "net_k2": 46211
+    },
+    "h2": {
+     "n": 1,
+     "wins": 1,
+     "net": 24300,
+     "net_k2": 24300
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 170000,
+   "reason": "Raise cap 93,330 -> 170,000: real-fill plain-flip profit +0 (n=0) at the old cap vs +70,511 (n=3, +46,211/24,300 by half) at the new one; new cap is under today's flip max buy 179,449"
+  },
+  {
+   "id": 7704,
+   "item_id": 1092002,
+   "name": "Pan Lid, slots 7, wdef 46",
+   "group": "one-rule",
+   "rules": {
+    "wdef": {
+     "min": 46,
+     "max": 46
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "applied_dec8": "CHANGE",
+   "applied_cap": 115599,
+   "pre_drop_cap": null,
+   "spd": 42.9,
+   "today_flip_max_buy": 223099,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": {
+    "thr": 220000,
+    "n": 3,
+    "wins": 3,
+    "net": 59001,
+    "net_k2": 59001,
+    "h1": {
+     "n": 1,
+     "wins": 1,
+     "net": 18251,
+     "net_k2": 18251
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 40750,
+     "net_k2": 40750
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 220000,
+   "reason": "Raise cap 115,599 -> 220,000: real-fill plain-flip profit +0 (n=0) at the old cap vs +59,001 (n=3, +18,251/40,750 by half) at the new one; new cap is under today's flip max buy 223,099"
+  },
+  {
+   "id": 7692,
+   "item_id": 1092002,
+   "name": "Pan Lid, slots 7, wdef 47",
+   "group": "one-rule",
+   "rules": {
+    "wdef": {
+     "min": 47,
+     "max": 47
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "applied_dec8": "CHANGE",
+   "applied_cap": 175375,
+   "pre_drop_cap": null,
+   "spd": 26.6,
+   "today_flip_max_buy": 260929,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "KEEP",
+   "new_cap": 175375,
+   "reason": "No real-fill trigger in the listings era (cap 175,375 is far under today's flip max buy 260,929); costs nothing, earns nothing; no better cap passes the test"
+  },
+  {
+   "id": 7658,
+   "item_id": 2048001,
+   "name": "Pet Equip Speed Scroll: Intermediate",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "CHANGE",
+   "applied_cap": 199920,
+   "pre_drop_cap": null,
+   "spd": 255.9,
+   "today_flip_max_buy": 310399,
+   "realfill_at_applied_cap": {
+    "n": 2,
+    "wins": 2,
+    "net": 5450,
+    "net_k2": 5450
+   },
+   "realfill_at_chosen": {
+    "thr": 265000,
+    "n": 5,
+    "wins": 5,
+    "net": 60550,
+    "net_k2": 60550,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 17800,
+     "net_k2": 17800
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 42750,
+     "net_k2": 42750
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 265000,
+   "reason": "Raise cap 199,920 -> 265,000: real-fill plain-flip profit +5,450 (n=2) at the old cap vs +60,550 (n=5, +17,800/42,750 by half) at the new one; new cap is under today's flip max buy 310,399"
+  },
+  {
+   "id": 7679,
+   "item_id": 2044401,
+   "name": "Polearm Attack Scroll: Intermediate",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "CHANGE",
+   "applied_cap": 306000,
+   "pre_drop_cap": null,
+   "spd": 114.4,
+   "today_flip_max_buy": 387999,
+   "realfill_at_applied_cap": {
+    "n": 2,
+    "wins": 2,
+    "net": 22302,
+    "net_k2": 22302
+   },
+   "realfill_at_chosen": {
+    "thr": 369999,
+    "n": 4,
+    "wins": 4,
+    "net": 24802,
+    "net_k2": 24802,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 6801,
+     "net_k2": 6801
+    },
+    "h2": {
+     "n": 1,
+     "wins": 1,
+     "net": 18001,
+     "net_k2": 18001
+    }
+   },
+   "reaudit": "KEEP",
+   "new_cap": 306000,
+   "reason": "Real-fill profit at this cap +22,302 (n=2); no better cap found"
+  },
+  {
+   "id": 7711,
+   "item_id": 5680001,
+   "name": "Selective 5-slot Coupon",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "CHANGE",
+   "applied_cap": 75096,
+   "pre_drop_cap": null,
+   "spd": 453.4,
+   "today_flip_max_buy": 160049,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": {
+    "thr": 149999,
+    "n": 6,
+    "wins": 6,
+    "net": 56453,
+    "net_k2": 56453,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 18852,
+     "net_k2": 18852
+    },
+    "h2": {
+     "n": 3,
+     "wins": 3,
+     "net": 34093,
+     "net_k2": 34093
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 149999,
+   "reason": "Raise cap 75,096 -> 149,999: real-fill plain-flip profit +0 (n=0) at the old cap vs +56,453 (n=6, +18,852/34,093 by half) at the new one; new cap is under today's flip max buy 160,049"
+  },
+  {
+   "id": 7678,
+   "item_id": 2040705,
+   "name": "Shoes Speed Scroll: Intermediate",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "CHANGE",
+   "applied_cap": 108800,
+   "pre_drop_cap": null,
+   "spd": 297.0,
+   "today_flip_max_buy": 193999,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": {
+    "thr": 185000,
+    "n": 5,
+    "wins": 5,
+    "net": 46442,
+    "net_k2": 46442,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 20682,
+     "net_k2": 20682
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 28881,
+     "net_k2": 28881
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 185000,
+   "reason": "Raise cap 108,800 -> 185,000: real-fill plain-flip profit +0 (n=0) at the old cap vs +46,442 (n=5, +20,682/28,881 by half) at the new one; new cap is under today's flip max buy 193,999"
+  },
+  {
+   "id": 7688,
+   "item_id": 2044301,
+   "name": "Spear Attack Scroll: Intermediate",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "CHANGE",
+   "applied_cap": 210850,
+   "pre_drop_cap": null,
+   "spd": 138.3,
+   "today_flip_max_buy": 310399,
+   "realfill_at_applied_cap": {
+    "n": 2,
+    "wins": 2,
+    "net": 6413,
+    "net_k2": 6413
+   },
+   "realfill_at_chosen": {
+    "thr": 298000,
+    "n": 4,
+    "wins": 4,
+    "net": 20043,
+    "net_k2": 20043,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 8613,
+     "net_k2": 8613
+    },
+    "h2": {
+     "n": 1,
+     "wins": 1,
+     "net": 11430,
+     "net_k2": 11430
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 298000,
+   "reason": "Raise cap 210,850 -> 298,000: real-fill plain-flip profit +6,413 (n=2) at the old cap vs +20,043 (n=4, +8,613/11,430 by half) at the new one; new cap is under today's flip max buy 310,399"
+  },
+  {
+   "id": 10558,
+   "item_id": 1082086,
+   "name": "Steel Pow",
+   "group": "Dec 7 plan",
+   "rules": {
+    "dex": {
+     "min": 6,
+     "max": 6
+    },
+    "wdef": {
+     "min": 26,
+     "max": 26
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "crit_rate": {
+     "min": 3,
+     "max": 3
+    }
+   },
+   "applied_dec8": "CHANGE",
+   "applied_cap": 69373,
+   "pre_drop_cap": null,
+   "spd": 29.4,
+   "today_flip_max_buy": 174599,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": {
+    "thr": 155000,
+    "n": 3,
+    "wins": 3,
+    "net": 28078,
+    "net_k2": 28078,
+    "h1": {
+     "n": 1,
+     "wins": 1,
+     "net": 19600,
+     "net_k2": 19600
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 10700,
+     "net_k2": 10700
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 155000,
+   "reason": "Raise cap 69,373 -> 155,000: real-fill plain-flip profit +0 (n=0) at the old cap vs +28,078 (n=3, +19,600/10,700 by half) at the new one; new cap is under today's flip max buy 174,599"
+  },
+  {
+   "id": 7703,
+   "item_id": 2044101,
+   "name": "Two-handed Axe Attack Scroll: Intermediate",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "CHANGE",
+   "applied_cap": 80325,
+   "pre_drop_cap": null,
+   "spd": 141.7,
+   "today_flip_max_buy": 184299,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": {
+    "thr": 145999,
+    "n": 5,
+    "wins": 5,
+    "net": 42503,
+    "net_k2": 42503,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 21981,
+     "net_k2": 21981
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 9060,
+     "net_k2": 9060
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 145999,
+   "reason": "Raise cap 80,325 -> 145,999: real-fill plain-flip profit +0 (n=0) at the old cap vs +42,503 (n=5, +21,981/9,060 by half) at the new one; new cap is under today's flip max buy 184,299 (old cap was a hold-buy entry; hold buys are OFF)"
+  },
+  {
+   "id": 7219,
+   "item_id": 2044001,
+   "name": "Two-handed Sword Attack Scroll: Intermediate",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "CHANGE",
+   "applied_cap": 170981,
+   "pre_drop_cap": null,
+   "spd": 152.1,
+   "today_flip_max_buy": 252199,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": {
+    "thr": 250000,
+    "n": 4,
+    "wins": 4,
+    "net": 22701,
+    "net_k2": 22701,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 5951,
+     "net_k2": 5951
+    },
+    "h2": {
+     "n": 1,
+     "wins": 1,
+     "net": 16750,
+     "net_k2": 16750
+    }
+   },
+   "reaudit": "CHANGE",
+   "new_cap": 250000,
+   "reason": "Raise cap 170,981 -> 250,000: real-fill plain-flip profit +0 (n=0) at the old cap vs +22,701 (n=4, +5,951/16,750 by half) at the new one; new cap is under today's flip max buy 252,199"
+  },
+  {
+   "id": 7677,
+   "item_id": 2070009,
+   "name": "Wooden Top",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "CHANGE",
+   "applied_cap": 208845,
+   "pre_drop_cap": null,
+   "spd": 192.4,
+   "today_flip_max_buy": 290999,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "KEEP",
+   "new_cap": 208845,
+   "reason": "No real-fill trigger in the listings era (cap 208,845 is far under today's flip max buy 290,999); costs nothing, earns nothing; no better cap passes the test"
+  },
+  {
+   "id": 9661,
+   "item_id": 1472016,
+   "name": "Adamantium Avarice",
+   "group": "play",
+   "rules": {
+    "watk": {
+     "min": 29,
+     "max": 29
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    },
+    "crit_rate": {
+     "min": 1,
+     "max": 1
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 55250,
+   "spd": 47.7,
+   "today_flip_max_buy": 58199,
+   "realfill_at_applied_cap": {
+    "n": 1,
+    "wins": 1,
+    "net": 13050,
+    "net_k2": 13050
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "no cap passes the real-fill test (n>=3, both halves positive)"
+  },
+  {
+   "id": 10572,
+   "item_id": 1082058,
+   "name": "Aqua Brace",
+   "group": "Dec 7 plan",
+   "rules": {
+    "dex": {
+     "min": 5,
+     "max": 5
+    },
+    "wdef": {
+     "min": 18,
+     "max": 18
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "crit_rate": {
+     "min": 2,
+     "max": 2
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 161989,
+   "spd": 6.7,
+   "today_flip_max_buy": 171689,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 10573,
+   "item_id": 1102012,
+   "name": "Black Justice Cape",
+   "group": "Dec 7 plan",
+   "rules": {
+    "luk": {
+     "min": 1,
+     "max": 1
+    },
+    "wdef": {
+     "min": 16,
+     "max": 16
+    },
+    "mdef": {
+     "min": 7,
+     "max": 7
+    },
+    "acc": {
+     "min": 7,
+     "max": 7
+    },
+    "slots": {
+     "min": 0,
+     "max": 0
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 167055,
+   "spd": 2.4,
+   "today_flip_max_buy": 123189,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 7665,
+   "item_id": 1102008,
+   "name": "Black Napoleon, acc 4, luk 3, slots 4, wdef 22",
+   "group": "one-rule",
+   "rules": {
+    "luk": {
+     "min": 3,
+     "max": 3
+    },
+    "wdef": {
+     "min": 22,
+     "max": 22
+    },
+    "acc": {
+     "min": 4,
+     "max": 4
+    },
+    "slots": {
+     "min": 4,
+     "max": 4
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 116399,
+   "spd": 22.4,
+   "today_flip_max_buy": 114459,
+   "realfill_at_applied_cap": {
+    "n": 2,
+    "wins": 2,
+    "net": 74881,
+    "net_k2": 74881
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "no cap passes the real-fill test (n>=3, both halves positive)"
+  },
+  {
+   "id": 7659,
+   "item_id": 1102008,
+   "name": "Black Napoleon, acc 4, luk 3, slots 5, wdef 21",
+   "group": "one-rule",
+   "rules": {
+    "luk": {
+     "min": 3,
+     "max": 3
+    },
+    "wdef": {
+     "min": 21,
+     "max": 21
+    },
+    "acc": {
+     "min": 4,
+     "max": 4
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 237999,
+   "spd": 35.1,
+   "today_flip_max_buy": 289059,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "no cap passes the real-fill test (n>=3, both halves positive)"
+  },
+  {
+   "id": 7660,
+   "item_id": 1102008,
+   "name": "Black Napoleon, acc 4, luk 3, slots 5, wdef 23",
+   "group": "one-rule",
+   "rules": {
+    "luk": {
+     "min": 3,
+     "max": 3
+    },
+    "wdef": {
+     "min": 23,
+     "max": 23
+    },
+    "acc": {
+     "min": 4,
+     "max": 4
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 246499,
+   "spd": 34.4,
+   "today_flip_max_buy": 290999,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "no cap passes the real-fill test (n>=3, both halves positive)"
+  },
+  {
+   "id": 7664,
+   "item_id": 1102008,
+   "name": "Black Napoleon, acc 4, luk 3, slots 5, wdef 24",
+   "group": "one-rule",
+   "rules": {
+    "luk": {
+     "min": 3,
+     "max": 3
+    },
+    "wdef": {
+     "min": 24,
+     "max": 24
+    },
+    "acc": {
+     "min": 4,
+     "max": 4
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 250749,
+   "spd": 18.6,
+   "today_flip_max_buy": 300699,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 7583,
+   "item_id": 1102008,
+   "name": "Black Napoleon, acc 4, luk 3, wdef 22, 5 slots",
+   "group": "one-rule",
+   "rules": {
+    "luk": {
+     "min": 3,
+     "max": 3
+    },
+    "wdef": {
+     "min": 22,
+     "max": 22
+    },
+    "acc": {
+     "min": 4,
+     "max": 4
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 254574,
+   "spd": 110.1,
+   "today_flip_max_buy": 290999,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": {
+    "thr": 288888,
+    "n": 4,
+    "wins": 4,
+    "net": 73084,
+    "net_k2": 73084,
+    "h1": {
+     "n": 2,
+     "wins": 2,
+     "net": 11984,
+     "net_k2": 11984
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 61100,
+     "net_k2": 61100
+    }
+   },
+   "reaudit": "ADD",
+   "new_cap": 288888,
+   "reason": "Dropped Dec 8 as 'no dip or hold entry within 60%', but at real fill a plain-flip cap 288,888 made +73,084 (n=4, +11,984/61,100 by half), 110/day"
+  },
+  {
+   "id": 7693,
+   "item_id": 1082056,
+   "name": "Blue Arten, crit_rate 2, int 4, matk 8, mdef 10, slots 0, wdef 8",
+   "group": "one-rule",
+   "rules": {
+    "matk": {
+     "min": 8,
+     "max": 8
+    },
+    "int": {
+     "min": 4,
+     "max": 4
+    },
+    "wdef": {
+     "min": 8,
+     "max": 8
+    },
+    "mdef": {
+     "min": 10,
+     "max": 10
+    },
+    "slots": {
+     "min": 0,
+     "max": 0
+    },
+    "crit_rate": {
+     "min": 2,
+     "max": 2
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 552500,
+   "spd": 8.1,
+   "today_flip_max_buy": 559689,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 10563,
+   "item_id": 1002165,
+   "name": "Bronze Crusader Helm",
+   "group": "Dec 7 plan",
+   "rules": {
+    "dex": {
+     "min": 6,
+     "max": 6
+    },
+    "wdef": {
+     "min": 56,
+     "max": 56
+    },
+    "acc": {
+     "min": 5,
+     "max": 5
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 324410,
+   "spd": 1.0,
+   "today_flip_max_buy": -1,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 7694,
+   "item_id": 2041012,
+   "name": "Cape DEX Scroll: Lesser",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 110499,
+   "spd": 210.3,
+   "today_flip_max_buy": 121249,
+   "realfill_at_applied_cap": {
+    "n": 3,
+    "wins": 3,
+    "net": 5922,
+    "net_k2": 5922
+   },
+   "realfill_at_chosen": {
+    "thr": 119999,
+    "n": 5,
+    "wins": 5,
+    "net": 18034,
+    "net_k2": 18034,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 5832,
+     "net_k2": 5832
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 12202,
+     "net_k2": 12202
+    }
+   },
+   "reaudit": "ADD",
+   "new_cap": 119999,
+   "reason": "Dropped Dec 8 as 'no dip or hold entry within 60%', but at real fill a plain-flip cap 119,999 made +18,034 (n=5, +5,832/12,202 by half), 210/day"
+  },
+  {
+   "id": 7707,
+   "item_id": 2041016,
+   "name": "Cape INT Scroll: Lesser",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 102000,
+   "spd": 257.7,
+   "today_flip_max_buy": 116399,
+   "realfill_at_applied_cap": {
+    "n": 4,
+    "wins": 4,
+    "net": 29001,
+    "net_k2": 29001
+   },
+   "realfill_at_chosen": {
+    "thr": 108000,
+    "n": 5,
+    "wins": 5,
+    "net": 37401,
+    "net_k2": 37401,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 2901,
+     "net_k2": 2901
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 19245,
+     "net_k2": 19245
+    }
+   },
+   "reaudit": "ADD",
+   "new_cap": 108000,
+   "reason": "Dropped Dec 8 as 'no dip or hold entry within 60%', but at real fill a plain-flip cap 108,000 made +37,401 (n=5, +2,901/19,245 by half), 258/day"
+  },
+  {
+   "id": 7643,
+   "item_id": 2041008,
+   "name": "Cape STR Scroll: Lesser",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 59500,
+   "spd": 352.0,
+   "today_flip_max_buy": 68869,
+   "realfill_at_applied_cap": {
+    "n": 3,
+    "wins": 3,
+    "net": 17812,
+    "net_k2": 17812
+   },
+   "realfill_at_chosen": {
+    "thr": 60000,
+    "n": 5,
+    "wins": 5,
+    "net": 34462,
+    "net_k2": 34462,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 10902,
+     "net_k2": 10902
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 23560,
+     "net_k2": 23560
+    }
+   },
+   "reaudit": "ADD",
+   "new_cap": 60000,
+   "reason": "Dropped Dec 8 as 'no dip or hold entry within 60%', but at real fill a plain-flip cap 60,000 made +34,462 (n=5, +10,902/23,560 by half), 352/day"
+  },
+  {
+   "id": 10559,
+   "item_id": 1442006,
+   "name": "Crescent Polearm",
+   "group": "Dec 7 plan",
+   "rules": {
+    "watk": {
+     "min": 69,
+     "max": 69
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 266749,
+   "spd": 2.7,
+   "today_flip_max_buy": 244439,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 10571,
+   "item_id": 1051016,
+   "name": "Dark Avenger",
+   "group": "Dec 7 plan",
+   "rules": {
+    "luk": {
+     "min": 7,
+     "max": 7
+    },
+    "wdef": {
+     "min": 83,
+     "max": 83
+    },
+    "hp": {
+     "min": 5,
+     "max": 5
+    },
+    "slots": {
+     "min": 10,
+     "max": 10
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 87299,
+   "spd": 14.0,
+   "today_flip_max_buy": 96999,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 10570,
+   "item_id": 1082078,
+   "name": "Dark Clench",
+   "group": "Dec 7 plan",
+   "rules": {
+    "wdef": {
+     "min": 38,
+     "max": 38
+    },
+    "acc": {
+     "min": 6,
+     "max": 6
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "crit_rate": {
+     "min": 3,
+     "max": 3
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 129009,
+   "spd": 1.6,
+   "today_flip_max_buy": 92149,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 10575,
+   "item_id": 1040067,
+   "name": "Dark Shadow",
+   "group": "Dec 7 plan",
+   "rules": {
+    "luk": {
+     "min": 4,
+     "max": 4
+    },
+    "wdef": {
+     "min": 52,
+     "max": 52
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 67899,
+   "spd": 9.3,
+   "today_flip_max_buy": 77599,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 10574,
+   "item_id": 1061068,
+   "name": "Dark Shadow Pants",
+   "group": "Dec 7 plan",
+   "rules": {
+    "luk": {
+     "min": 5,
+     "max": 5
+    },
+    "wdef": {
+     "min": 35,
+     "max": 35
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 116399,
+   "spd": 1.1,
+   "today_flip_max_buy": 116399,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 7713,
+   "item_id": 1040067,
+   "name": "Dark Shadow, luk 4, slots 7, wdef 49",
+   "group": "one-rule",
+   "rules": {
+    "luk": {
+     "min": 4,
+     "max": 4
+    },
+    "wdef": {
+     "min": 49,
+     "max": 49
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 42500,
+   "spd": 33.9,
+   "today_flip_max_buy": 56259,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": {
+    "thr": 49999,
+    "n": 3,
+    "wins": 3,
+    "net": 26692,
+    "net_k2": 26692,
+    "h1": {
+     "n": 2,
+     "wins": 2,
+     "net": 26251,
+     "net_k2": 26251
+    },
+    "h2": {
+     "n": 1,
+     "wins": 1,
+     "net": 441,
+     "net_k2": 441
+    }
+   },
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "falling book"
+  },
+  {
+   "id": 7683,
+   "item_id": 2040305,
+   "name": "Earring DEX Scroll: Intermediate",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 102000,
+   "spd": 427.3,
+   "today_flip_max_buy": 121152,
+   "realfill_at_applied_cap": {
+    "n": 3,
+    "wins": 3,
+    "net": 8591,
+    "net_k2": 8591
+   },
+   "realfill_at_chosen": {
+    "thr": 115000,
+    "n": 5,
+    "wins": 5,
+    "net": 22940,
+    "net_k2": 22940,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 5590,
+     "net_k2": 5590
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 17350,
+     "net_k2": 17350
+    }
+   },
+   "reaudit": "ADD",
+   "new_cap": 115000,
+   "reason": "Dropped Dec 8 as 'no dip or hold entry within 60%', but at real fill a plain-flip cap 115,000 made +22,940 (n=5, +5,590/17,350 by half), 427/day"
+  },
+  {
+   "id": 7663,
+   "item_id": 2040301,
+   "name": "Earring STR Scroll: Intermediate",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 104956,
+   "spd": 488.6,
+   "today_flip_max_buy": 121249,
+   "realfill_at_applied_cap": {
+    "n": 3,
+    "wins": 3,
+    "net": 15844,
+    "net_k2": 15844
+   },
+   "realfill_at_chosen": {
+    "thr": 110000,
+    "n": 5,
+    "wins": 5,
+    "net": 32372,
+    "net_k2": 32372,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 9872,
+     "net_k2": 9872
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 22500,
+     "net_k2": 22500
+    }
+   },
+   "reaudit": "ADD",
+   "new_cap": 110000,
+   "reason": "Dropped Dec 8 as 'no dip or hold entry within 60%', but at real fill a plain-flip cap 110,000 made +32,372 (n=5, +9,872/22,500 by half), 489/day"
+  },
+  {
+   "id": 7680,
+   "item_id": 1032007,
+   "name": "Emerald Earrings, crit_damage 3, mdef 26, slots 5",
+   "group": "one-rule",
+   "rules": {
+    "mdef": {
+     "min": 26,
+     "max": 26
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "crit_damage": {
+     "min": 3,
+     "max": 3
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 113050,
+   "spd": 15.1,
+   "today_flip_max_buy": 126099,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 7699,
+   "item_id": 1032007,
+   "name": "Emerald Earrings, crit_damage 3, mdef 28, slots 5",
+   "group": "one-rule",
+   "rules": {
+    "mdef": {
+     "min": 28,
+     "max": 28
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "crit_damage": {
+     "min": 3,
+     "max": 3
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 127498,
+   "spd": 10.4,
+   "today_flip_max_buy": 145499,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 10553,
+   "item_id": 1702325,
+   "name": "Evil Skull",
+   "group": "Dec 7 plan",
+   "rules": {
+    "slots": {
+     "min": 0,
+     "max": 0
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 2909999,
+   "spd": 11.6,
+   "today_flip_max_buy": 4073999,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 7213,
+   "item_id": 1372006,
+   "name": "Fairy Wand, matk 69, watk 48, 7 slots",
+   "group": "one-rule",
+   "rules": {
+    "watk": {
+     "min": 48,
+     "max": 48
+    },
+    "matk": {
+     "min": 69,
+     "max": 69
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 68000,
+   "spd": 118.3,
+   "today_flip_max_buy": 76629,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": {
+    "thr": 75000,
+    "n": 3,
+    "wins": 3,
+    "net": 29935,
+    "net_k2": 29935,
+    "h1": {
+     "n": 1,
+     "wins": 1,
+     "net": 12945,
+     "net_k2": 12945
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 16990,
+     "net_k2": 16990
+    }
+   },
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "falling book"
+  },
+  {
+   "id": 7211,
+   "item_id": 1372006,
+   "name": "Fairy Wand, matk 83, watk 48, 0 slots",
+   "group": "one-rule",
+   "rules": {
+    "watk": {
+     "min": 48,
+     "max": 48
+    },
+    "matk": {
+     "min": 83,
+     "max": 83
+    },
+    "slots": {
+     "min": 0,
+     "max": 0
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 424999,
+   "spd": 72.7,
+   "today_flip_max_buy": 484999,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": {
+    "thr": 480000,
+    "n": 5,
+    "wins": 5,
+    "net": 181062,
+    "net_k2": 181062,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 132301,
+     "net_k2": 132301
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 40300,
+     "net_k2": 40300
+    }
+   },
+   "reaudit": "ADD",
+   "new_cap": 480000,
+   "reason": "Dropped Dec 8 as 'no dip or hold entry within 60%', but at real fill a plain-flip cap 480,000 made +181,062 (n=5, +132,301/40,300 by half), 73/day"
+  },
+  {
+   "id": 7689,
+   "item_id": 2040815,
+   "name": "Gloves Crit. Rate Scroll: Chaos",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 84149,
+   "spd": 415.3,
+   "today_flip_max_buy": 96999,
+   "realfill_at_applied_cap": {
+    "n": 3,
+    "wins": 3,
+    "net": 15510,
+    "net_k2": 15510
+   },
+   "realfill_at_chosen": {
+    "thr": 90000,
+    "n": 6,
+    "wins": 6,
+    "net": 34721,
+    "net_k2": 34721,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 15510,
+     "net_k2": 15510
+    },
+    "h2": {
+     "n": 3,
+     "wins": 3,
+     "net": 21301,
+     "net_k2": 21301
+    }
+   },
+   "reaudit": "ADD",
+   "new_cap": 90000,
+   "reason": "Dropped Dec 8 as 'no dip or hold entry within 60%', but at real fill a plain-flip cap 90,000 made +34,721 (n=6, +15,510/21,301 by half), 415/day"
+  },
+  {
+   "id": 7638,
+   "item_id": 1102004,
+   "name": "Green Napoleon, acc 4, dex 3, slots 5, wdef 22",
+   "group": "one-rule",
+   "rules": {
+    "dex": {
+     "min": 3,
+     "max": 3
+    },
+    "wdef": {
+     "min": 22,
+     "max": 22
+    },
+    "acc": {
+     "min": 4,
+     "max": 4
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 80750,
+   "spd": 120.3,
+   "today_flip_max_buy": 87299,
+   "realfill_at_applied_cap": {
+    "n": 1,
+    "wins": 1,
+    "net": 15361,
+    "net_k2": 15361
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "no cap passes the real-fill test (n>=3, both halves positive)"
+  },
+  {
+   "id": 10561,
+   "item_id": 2040002,
+   "name": "Hat Accuracy Scroll: Greater",
+   "group": "Dec 7 plan",
+   "rules": {},
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 3879,
+   "spd": 1229.1,
+   "today_flip_max_buy": 4364,
+   "realfill_at_applied_cap": {
+    "n": 6,
+    "wins": 6,
+    "net": 6688,
+    "net_k2": 6688
+   },
+   "realfill_at_chosen": {
+    "thr": 2222,
+    "n": 5,
+    "wins": 5,
+    "net": 8991,
+    "net_k2": 8991,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 3901,
+     "net_k2": 3901
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 5090,
+     "net_k2": 5090
+    }
+   },
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "no cap passes the real-fill test (n>=3, both halves positive)"
+  },
+  {
+   "id": 10567,
+   "item_id": 1092005,
+   "name": "Mystic Shield",
+   "group": "Dec 7 plan",
+   "rules": {
+    "wdef": {
+     "min": 20,
+     "max": 20
+    },
+    "mdef": {
+     "min": 42,
+     "max": 42
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 315249,
+   "spd": 13.9,
+   "today_flip_max_buy": 339499,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 10566,
+   "item_id": 2040501,
+   "name": "Overall Armor DEF Scroll: Intermediate",
+   "group": "Dec 7 plan",
+   "rules": {},
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 16489,
+   "spd": 132.6,
+   "today_flip_max_buy": 17459,
+   "realfill_at_applied_cap": {
+    "n": 1,
+    "wins": 1,
+    "net": 4400,
+    "net_k2": 4400
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "no cap passes the real-fill test (n>=3, both halves positive)"
+  },
+  {
+   "id": 7240,
+   "item_id": 2040509,
+   "name": "Overall Armor DEX Scroll: Intermediate",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 450500,
+   "spd": 155.0,
+   "today_flip_max_buy": 484999,
+   "realfill_at_applied_cap": {
+    "n": 2,
+    "wins": 2,
+    "net": 15452,
+    "net_k2": 15452
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "falling book"
+  },
+  {
+   "id": 7641,
+   "item_id": 2040518,
+   "name": "Overall Armor LUK Scroll: Greater",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 50999,
+   "spd": 922.9,
+   "today_flip_max_buy": 58199,
+   "realfill_at_applied_cap": {
+    "n": 5,
+    "wins": 5,
+    "net": 21864,
+    "net_k2": 21864
+   },
+   "realfill_at_chosen": {
+    "thr": 50000,
+    "n": 5,
+    "wins": 5,
+    "net": 21864,
+    "net_k2": 21864,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 10001,
+     "net_k2": 10001
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 14640,
+     "net_k2": 14640
+    }
+   },
+   "reaudit": "ADD",
+   "new_cap": 50000,
+   "reason": "Dropped Dec 8 as 'no dip or hold entry within 60%', but at real fill a plain-flip cap 50,000 made +21,864 (n=5, +10,001/14,640 by half), 923/day"
+  },
+  {
+   "id": 7233,
+   "item_id": 2040505,
+   "name": "Overall Armor STR Scroll: Intermediate",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 416499,
+   "spd": 204.6,
+   "today_flip_max_buy": 436499,
+   "realfill_at_applied_cap": {
+    "n": 2,
+    "wins": 2,
+    "net": 20817,
+    "net_k2": 20817
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "falling book"
+  },
+  {
+   "id": 7712,
+   "item_id": 1092002,
+   "name": "Pan Lid, slots 7, wdef 42",
+   "group": "one-rule",
+   "rules": {
+    "wdef": {
+     "min": 42,
+     "max": 42
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 84999,
+   "spd": 43.3,
+   "today_flip_max_buy": 92149,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "no cap passes the real-fill test (n>=3, both halves positive)"
+  },
+  {
+   "id": 7691,
+   "item_id": 1092002,
+   "name": "Pan Lid, slots 7, wdef 43",
+   "group": "one-rule",
+   "rules": {
+    "wdef": {
+     "min": 43,
+     "max": 43
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 93500,
+   "spd": 34.7,
+   "today_flip_max_buy": 106699,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "no cap passes the real-fill test (n>=3, both halves positive)"
+  },
+  {
+   "id": 10564,
+   "item_id": 2048002,
+   "name": "Pet Equip Speed Scroll: Greater",
+   "group": "Dec 7 plan",
+   "rules": {},
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 16489,
+   "spd": 136.9,
+   "today_flip_max_buy": 19399,
+   "realfill_at_applied_cap": {
+    "n": 1,
+    "wins": 1,
+    "net": 2461,
+    "net_k2": 2461
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "no cap passes the real-fill test (n>=3, both halves positive)"
+  },
+  {
+   "id": 7635,
+   "item_id": 2048000,
+   "name": "Pet Equip Speed Scroll: Lesser",
+   "group": "one-rule",
+   "rules": {},
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 116157,
+   "spd": 354.4,
+   "today_flip_max_buy": 145402,
+   "realfill_at_applied_cap": {
+    "n": 2,
+    "wins": 2,
+    "net": 17580,
+    "net_k2": 17580
+   },
+   "realfill_at_chosen": {
+    "thr": 129999,
+    "n": 5,
+    "wins": 5,
+    "net": 45682,
+    "net_k2": 45682,
+    "h1": {
+     "n": 3,
+     "wins": 3,
+     "net": 28231,
+     "net_k2": 28231
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 17451,
+     "net_k2": 17451
+    }
+   },
+   "reaudit": "ADD",
+   "new_cap": 129999,
+   "reason": "Dropped Dec 8 as 'no dip or hold entry within 60%', but at real fill a plain-flip cap 129,999 made +45,682 (n=5, +28,231/17,451 by half), 354/day"
+  },
+  {
+   "id": 7681,
+   "item_id": 1032018,
+   "name": "Pink-Flowered Earrings, crit_damage 5, mdef 42, slots 5",
+   "group": "one-rule",
+   "rules": {
+    "mdef": {
+     "min": 42,
+     "max": 42
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "crit_damage": {
+     "min": 5,
+     "max": 5
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 679999,
+   "spd": 8.3,
+   "today_flip_max_buy": 824499,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 7697,
+   "item_id": 1032018,
+   "name": "Pink-Flowered Earrings, crit_damage 5, mdef 43, slots 5",
+   "group": "one-rule",
+   "rules": {
+    "mdef": {
+     "min": 43,
+     "max": 43
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "crit_damage": {
+     "min": 5,
+     "max": 5
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 696265,
+   "spd": 10.0,
+   "today_flip_max_buy": 861359,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 10555,
+   "item_id": 1047060,
+   "name": "Ragged Top",
+   "group": "Dec 7 plan",
+   "rules": {
+    "slots": {
+     "min": 0,
+     "max": 0
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 862221,
+   "spd": 16.7,
+   "today_flip_max_buy": 969999,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 10562,
+   "item_id": 1332015,
+   "name": "Shinkita",
+   "group": "Dec 7 plan",
+   "rules": {
+    "watk": {
+     "min": 76,
+     "max": 76
+    },
+    "slots": {
+     "min": 0,
+     "max": 0
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 760469,
+   "spd": 7.4,
+   "today_flip_max_buy": 721679,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 7682,
+   "item_id": 1332015,
+   "name": "Shinkita, slots 7, watk 68",
+   "group": "one-rule",
+   "rules": {
+    "watk": {
+     "min": 68,
+     "max": 68
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 272000,
+   "spd": 27.9,
+   "today_flip_max_buy": 266749,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "falling book"
+  },
+  {
+   "id": 10568,
+   "item_id": 1072128,
+   "name": "Squishy Shoes",
+   "group": "Dec 7 plan",
+   "rules": {
+    "dex": {
+     "min": 1,
+     "max": 1
+    },
+    "int": {
+     "min": 1,
+     "max": 1
+    },
+    "luk": {
+     "min": 2,
+     "max": 2
+    },
+    "wdef": {
+     "min": 17,
+     "max": 17
+    },
+    "mdef": {
+     "min": 7,
+     "max": 7
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 261899,
+   "spd": 1.3,
+   "today_flip_max_buy": -1,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 10569,
+   "item_id": 1072128,
+   "name": "Squishy Shoes",
+   "group": "Dec 7 plan",
+   "rules": {
+    "dex": {
+     "min": 1,
+     "max": 1
+    },
+    "int": {
+     "min": 1,
+     "max": 1
+    },
+    "luk": {
+     "min": 2,
+     "max": 2
+    },
+    "wdef": {
+     "min": 18,
+     "max": 18
+    },
+    "mdef": {
+     "min": 7,
+     "max": 7
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 280760,
+   "spd": 5.6,
+   "today_flip_max_buy": 339499,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 7666,
+   "item_id": 1472014,
+   "name": "Steel Avarice, slots 7, watk 30",
+   "group": "one-rule",
+   "rules": {
+    "watk": {
+     "min": 30,
+     "max": 30
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 53975,
+   "spd": 18.3,
+   "today_flip_max_buy": 67899,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 7236,
+   "item_id": 1472014,
+   "name": "Steel Avarice, watk 35, 0 slots",
+   "group": "one-rule",
+   "rules": {
+    "watk": {
+     "min": 35,
+     "max": 35
+    },
+    "slots": {
+     "min": 0,
+     "max": 0
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 229499,
+   "spd": 99.9,
+   "today_flip_max_buy": 258019,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": {
+    "thr": 256666,
+    "n": 3,
+    "wins": 3,
+    "net": 167135,
+    "net_k2": 167135,
+    "h1": {
+     "n": 1,
+     "wins": 1,
+     "net": 53734,
+     "net_k2": 53734
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 72301,
+     "net_k2": 72301
+    }
+   },
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "falling book"
+  },
+  {
+   "id": 10565,
+   "item_id": 1442007,
+   "name": "The Nine Dragons",
+   "group": "Dec 7 plan",
+   "rules": {
+    "watk": {
+     "min": 74,
+     "max": 74
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 465599,
+   "spd": 7.6,
+   "today_flip_max_buy": 436499,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 7675,
+   "item_id": 1442007,
+   "name": "The Nine Dragons, slots 7, watk 73",
+   "group": "one-rule",
+   "rules": {
+    "watk": {
+     "min": 73,
+     "max": 73
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 263500,
+   "spd": 7.1,
+   "today_flip_max_buy": 273442,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 7685,
+   "item_id": 1442007,
+   "name": "The Nine Dragons, slots 7, watk 75",
+   "group": "one-rule",
+   "rules": {
+    "watk": {
+     "min": 75,
+     "max": 75
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 755554,
+   "spd": 11.1,
+   "today_flip_max_buy": 872999,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 10556,
+   "item_id": 1067047,
+   "name": "Torn-Up Jeans",
+   "group": "Dec 7 plan",
+   "rules": {
+    "slots": {
+     "min": 0,
+     "max": 0
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 1163999,
+   "spd": 8.0,
+   "today_flip_max_buy": 1260999,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 10554,
+   "item_id": 1082000,
+   "name": "Work Gloves",
+   "group": "Dec 7 plan",
+   "rules": {
+    "watk": {
+     "min": 4,
+     "max": 4
+    },
+    "wdef": {
+     "min": 6,
+     "max": 6
+    },
+    "slots": {
+     "min": 1,
+     "max": 1
+    },
+    "crit_rate": {
+     "min": 2,
+     "max": 2
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 2338776,
+   "spd": 2.4,
+   "today_flip_max_buy": 2133999,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 10560,
+   "item_id": 1082000,
+   "name": "Work Gloves",
+   "group": "Dec 7 plan",
+   "rules": {
+    "wdef": {
+     "min": 6,
+     "max": 6
+    },
+    "slots": {
+     "min": 4,
+     "max": 4
+    },
+    "crit_rate": {
+     "min": 5,
+     "max": 5
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 614332,
+   "spd": 4.9,
+   "today_flip_max_buy": 659599,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 7220,
+   "item_id": 1082000,
+   "name": "Work Gloves, crit 2, 4 slots, wdef 6",
+   "group": "one-rule",
+   "rules": {
+    "wdef": {
+     "min": 6,
+     "max": 6
+    },
+    "slots": {
+     "min": 4,
+     "max": 4
+    },
+    "crit_rate": {
+     "min": 2,
+     "max": 2
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 48499,
+   "spd": 33.9,
+   "today_flip_max_buy": 58199,
+   "realfill_at_applied_cap": {
+    "n": 4,
+    "wins": 4,
+    "net": 43600,
+    "net_k2": 43600
+   },
+   "realfill_at_chosen": {
+    "thr": 34999,
+    "n": 4,
+    "wins": 4,
+    "net": 112246,
+    "net_k2": 112246,
+    "h1": {
+     "n": 2,
+     "wins": 2,
+     "net": 27151,
+     "net_k2": 27151
+    },
+    "h2": {
+     "n": 2,
+     "wins": 2,
+     "net": 85095,
+     "net_k2": 85095
+    }
+   },
+   "reaudit": "ADD",
+   "new_cap": 34999,
+   "reason": "Dropped Dec 8 as 'falling, \u221212%/wk', but at real fill a plain-flip cap 34,999 made +112,246 (n=4, +27,151/85,095 by half), 34/day"
+  },
+  {
+   "id": 7710,
+   "item_id": 1082000,
+   "name": "Work Gloves, crit_rate 2, slots 2, watk 2, wdef 6",
+   "group": "one-rule",
+   "rules": {
+    "watk": {
+     "min": 2,
+     "max": 2
+    },
+    "wdef": {
+     "min": 6,
+     "max": 6
+    },
+    "slots": {
+     "min": 2,
+     "max": 2
+    },
+    "crit_rate": {
+     "min": 2,
+     "max": 2
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 630499,
+   "spd": 8.6,
+   "today_flip_max_buy": 620799,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 7709,
+   "item_id": 1082000,
+   "name": "Work Gloves, crit_rate 2, slots 3, watk 2, wdef 6",
+   "group": "one-rule",
+   "rules": {
+    "watk": {
+     "min": 2,
+     "max": 2
+    },
+    "wdef": {
+     "min": 6,
+     "max": 6
+    },
+    "slots": {
+     "min": 3,
+     "max": 3
+    },
+    "crit_rate": {
+     "min": 2,
+     "max": 2
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 807499,
+   "spd": 11.4,
+   "today_flip_max_buy": 916649,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 7674,
+   "item_id": 1082000,
+   "name": "Work Gloves, crit_rate 2, slots 5, wdef 5",
+   "group": "one-rule",
+   "rules": {
+    "wdef": {
+     "min": 5,
+     "max": 5
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "crit_rate": {
+     "min": 2,
+     "max": 2
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 616249,
+   "spd": 12.1,
+   "today_flip_max_buy": 1141689,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  },
+  {
+   "id": 7705,
+   "item_id": 1082000,
+   "name": "Work Gloves, crit_rate 2, slots 5, wdef 7",
+   "group": "one-rule",
+   "rules": {
+    "wdef": {
+     "min": 7,
+     "max": 7
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "crit_rate": {
+     "min": 2,
+     "max": 2
+    }
+   },
+   "applied_dec8": "DROPPED",
+   "applied_cap": null,
+   "pre_drop_cap": 679999,
+   "spd": 10.4,
+   "today_flip_max_buy": 1357999,
+   "realfill_at_applied_cap": {
+    "n": 0,
+    "wins": 0,
+    "net": 0,
+    "net_k2": 0
+   },
+   "realfill_at_chosen": null,
+   "reaudit": "STAYS DROPPED",
+   "new_cap": null,
+   "reason": "thin"
+  }
+ ]
+}

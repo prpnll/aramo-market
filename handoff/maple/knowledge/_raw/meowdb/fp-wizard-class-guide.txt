@@ -1,0 +1,290 @@
+
+Level 30 to 70 class guide
+MapleStory Classic F/P Wizard Build and Leveling Guide: Lv 30-70
+Fire/Poison Wizards max Fire Arrow first. It hits one mob hard and burns it for 3 seconds. Poison Breath follows at level 41, for spots where mobs bunch up close enough for its explosion. They are the masters of damage over time effects.
+By Nia Meow · Updated 2026-11-22 · F/P Wizard class page · 
+This guide is based off of a realistic lv 70 F/P Wizard build by Grummash.
+Ad blocked? Fair. NiaDB pays for catnip with ads. No hard feelings.
+Buy us a coffee →
+ProsPoison Breath's explosion hits up to six mobs.
+Fire Arrow deals 25% more damage to fire-weak mobs.
+Meditation gives nearby party members 25 Magic Attack.
+Teleport and MP Eater improve movement and potion use.
+ConsFire-resistant mobs cut Fire Arrow's direct damage by 25%.
+Max Poison Breath costs 40 MP per cast.
+Low HP makes careless Magic Guard use expensive in MP.
+Contents
+Starting at level 30Recommended citizenship
+Accuracy after level 30
+Levels 30-70: F/P Wizard skill build and levelingLevel 30 F/P Wizard job advancement
+Level 70 skill target
+F/P Wizard SP allocation: levels 30-70
+Fire Arrow or Poison Breath first?
+Possible changes to the default order
+F/P Wizard AP allocation: levels 30-70
+Recommended equipmentArmor checkpoints
+M.ATK or Critical Rate on gloves?
+Example builds and Training Advisor maps
+Important F/P Wizard skill mechanicsFire Arrow
+Poison Breath
+Meditation
+Fire and poison on Victoria Island
+Find your build's best training map with Training Advisor
+Recommended potions
+Common F/P Wizard mistakes
+Sample level 70 F/P Wizard build by Grummash
+At level 70: become an F/P Mage
+Starting at level 30
+This guide picks up from our Magician level 1 to 30 guide, which compares these first-job builds by meso cost. Any of them works for an F/P Wizard.
+First-job skill | Energy Bolt plan | Safety plan | Grummash's level 70 | 
+Energy Bolt | 20 | 20 | 1 | 
+Magic Claw | 0 | 0 | 20 | 
+Improved MP Recovery | 15 | 15 | 15 | 
+Max MP Increase | 3 | 3 | 2 | 
+Magic Guard | 3 | 15 | 3 | 
+Magic Armor | 20 | 8 | 20 | 
+The Safety plan moves 12 SP from Magic Armor to Magic Guard. Grummash's level 70 column is where the Magician guide's Magic Claw plan ends, so following that plan from level 10 never needs a reset. From the Energy Bolt or Safety plan, switching takes an SP Reset Scroll, which costs 7,000 NX in the Cash Shop.
+The Energy Bolt and Safety plans end with Max MP Increase 3 and Improved MP Recovery 15. On Grummash's level 70 gear, that is 2,388 Max MP; his split (Max MP Increase 2) has 2,367. All three get +25% MP from items. The Safety plan also keeps Magic Guard 15 (80% of a hit moves to MP) and Magic Armor 8 (+68 WDEF). Grummash runs Magic Guard 3 (36%) and Magic Armor 20 (+120 WDEF).
+Recommended citizenship
+Stay with Kerning City from the Magician guide. Higher citizenship levels open Lesser Overall LUK and INT scrolls for mage robes, which fit the Angel Wings endpoint without giving up damage AP.
+Compare citizenship rewards
+Accuracy after level 30
+A training map only works when your attacks connect. Every miss spends MP, wastes the attack animation, and lowers EXP per minute.
+Magician Base AccuracyLevel, INT, LUK, and direct Accuracy all add to total ACC.
++0.39ACC per level
++0.24ACC per INT
++0.12ACC per LUK
++1.00ACC per direct ACC
+Every mob has Avoidability. Fighting above your level raises the ACC needed to hit, while gaining levels closes that penalty. This is why a lower-level map with clean one- or two-attack kills can beat a higher-level map with misses.
+Read the full Magician Accuracy explanationOpen Accuracy Simulator
+Levels 30-70: F/P Wizard skill build and leveling
+Level 30 F/P Wizard job advancement
+Start the second-job advancement with Grendel the Really Old in Ellinia.
+Carry Grendel's letter to the Magician Job Instructor in The Forest North of Ellinia.
+Gather 30 Dark Marbles in the test and trade them for The Proof of a Hero.
+Give the proof to Grendel and become an F/P Wizard.
+Grendel the Really OldStarts and finishes the F/P Wizard advancement in Ellinia.
+Magician Job InstructorRuns the Dark Marble test north of Ellinia.
+First F/P Wizard SP: Teleport 1. The first point gives immediate map movement at a steep 55 MP. Use it for platforms and emergencies until later skill levels make regular Teleport cheaper.
+Level 70 skill target
+Skill | SP | Result at the saved skill level | 
+MP Eater | 20 / 20 | For every attack, 50% success rate, absorb 50% of the enemy's Max MP | 
+Meditation | 20 / 20 | MP -25; Party's Magic Attack +25 for 300 sec | 
+Teleport | 20 / 20 | MP -15; Teleport, with 150 in distance | 
+Slow | 1 / 20 | MP -15; Enemy Speed -10, Evasion -1 for 10 sec | 
+Fire Arrow | 30 / 30 | MP -28; Basic Attack 180, Mastery level 10; Deals 50 Basic Attack over 3 sec | 
+Poison Breath | 30 / 30 | MP -40; Basic Attack 90, Mastery level 10; 75% success rate, deals 40 Basic Attack over 5 sec | 
+F/P Wizard SP allocation: levels 30-70
+Following an older build? Check the current skill changes before choosing your SP order.
+Levels | Spend | Running total | Reason | 
+30 | Teleport +1 | Teleport 1 | Immediate movement and platform access. | 
+31-39 | Fire Arrow +27 | Fire Arrow 27 | Build the main single-target spell. | 
+40 | Fire Arrow +3 | Fire Arrow 30 | Max direct damage, Mastery, and burn power. | 
+41-49 | Poison Breath +27 | Poison Breath 27 | Build the six-target contact explosion. | 
+50 | Poison Breath +3 | Poison Breath 30 | Max the six-target contact explosion. | 
+51 | MP Eater +3 | MP Eater 3 | Unlock Meditation. | 
+52-57 | Meditation +18 | Meditation 18 | Raise party Magic Attack. | 
+58 | Meditation +2, MP Eater +1 | Meditation 20 / Eater 4 | Max the party buff. | 
+59-63 | MP Eater +15 | MP Eater 19 | Build the potion-saving passive. | 
+64 | MP Eater +1, Teleport +2 | Eater 20 / Teleport 3 | Max MP Eater. | 
+65-69 | Teleport +15 | Teleport 18 | Cut MP cost and raise distance. | 
+70 | Teleport +2, Slow +1 | Teleport 20 / Slow 1 | Finish Grummash's endpoint. | 
+Second-job SP cannot be spent on first-job skills, so finish the first-job plan by level 30. Character Builder flags any build that breaks it.
+Fire Arrow or Poison Breath first?
+Fire Arrow hits one mob hard. Poison Breath's contact explosion hits up to six mobs, but deals far less damage to each one. Which to max first depends on how many mobs each Poison Breath actually hits.
+Poison Breath is ahead when it hits 3+ mobs per cast. On 2 mobs, its 90 Basic Attack twice only ties Fire Arrow's 180, for 40 MP against 28. We max Fire Arrow first because most casts do not hit 3+ mobs when they are spread out, while Fire Arrow works on every map.
+Against elemental-neutral mobs, keep using Energy Bolt or Magic Claw as your main attack until Fire Arrow reaches skill Lv21 at level 37. Against mobs weak to Fire, Fire Arrow is the better skill from skill Lv14 at level 35. Fire-resistant mobs such as Fire Boar need Fire Arrow 30 before it beats Energy Bolt.
+The dad
+Random Dad Joke
+I have a whole net of fishing puns. This one is a keeper.
+Possible changes to the default order
+Poison Breath first
+If you consistently hit 3 or more mobs per cast, swap levels 31-40 and 41-50: max Poison Breath first, then Fire Arrow. From skill Lv16, the explosion is 300 pixels wide instead of 260.
+Meditation before Poison Breath
+Mostly fighting one mob at a time? After Fire Arrow 30, take MP Eater 3 at level 41 and max Meditation before Poison Breath. Poison Breath adds little on a single target, while Meditation raises every spell.
+Teleport 10 sooner
+Raise Teleport after max Fire Arrow if platform movement matters more than early Poison Breath. Skill Lv10 costs 37 MP and moves 128 px.
+xBucc's F/P Wizard build
+xBucc has two F/P builds. With a reset, he spends levels 30-37 on Teleport, MP Eater and Meditation, then resets at level 37 into Fire Arrow. Without one, he puts every point in Fire Arrow from level 31. Fire Arrow is maxed at level 41 either way. AP: LUK equal to your level minus 5 with a staff or minus 10 with a wand, the rest in INT.
+With an SP reset at level 37
+Level | Skill levels reached | 
+30-37 | Teleport 1, MP Eater 3, Meditation 18 | 
+37 (reset) | Energy Bolt 1, Magic Claw 1, Improved MP Recovery 15, Max MP Increase 15, Magic Armor 20, Magic Guard 9; Teleport 1, MP Eater 1, Poison Breath 1, Fire Arrow 19 | 
+38-41 | Fire Arrow 30, MP Eater 2 | 
+42-48 | MP Eater 3, Meditation 20 | 
+49-64 | Teleport 20, Poison Breath 30 | 
+65-70 | MP Eater 20, Slow 1 | 
+Without a reset
+Level | Skill levels reached | 
+30 | Teleport 1 | 
+31 | MP Eater 1, Fire Arrow 1, Poison Breath 1 | 
+32-41 | Fire Arrow 30, MP Eater 2 | 
+42-48 | MP Eater 3, Meditation 20 | 
+49-64 | Teleport 20, Poison Breath 30 | 
+65-70 | MP Eater 20, Slow 1 | 
+From xBucc's Lv 1-70 build guide video (Fire/Poison Mage chapter, October 29) and his one-page class guides.
+F/P Wizard AP allocation: levels 30-70
+Every wand, staff and mage shield needs a minimum total INT and LUK. INT is your main stat, so the INT side is always covered. Your total LUK is base LUK plus LUK from equipment. Raise LUK only until your total reaches the next one you will equip, then put every other AP into INT for more damage, MP and Accuracy.
+The first table shows the AP to put in at every level; the second is what each wand, staff and shield needs. Base LUK alone covers each item through level 55. The level 70 row is Grummash's build, which gets 2 LUK from equipment.
+Levels | AP each level | Base INT / LUK at the end | 
+30 | From the Magician 1-30 guide | 142 / 20 | 
+31-34 | INT +5 | 162 / 20 | 
+35 | LUK +5 | 162 / 25 | 
+36-39 | INT +5 | 182 / 25 | 
+40 | LUK +5 | 182 / 30 | 
+41-48 | INT +5 | 222 / 30 | 
+49-50 | LUK +5 | 222 / 40 | 
+51-53 | INT +5 | 237 / 40 | 
+54-55 | LUK +5 | 237 / 50 | 
+56-67 | INT +5 | 297 / 50 | 
+68 | INT +2, LUK +3 | 299 / 53 | 
+69-70 | LUK +5 | 299 / 63 | 
+Level | Equipment | Total LUK needed | Total INT needed | 
+30 | Mithril Wand | 20 | 60 | 
+35 | Wizard Wand | 25 | 70 | 
+40 | Fairy Wand | 30 | 80 | 
+50 | Cromi | 40 | 100 | 
+55 | Thorns | 50 | 110 | 
+70 | Angel Wings | 65 | 140 | 
+Grummash reaches Angel Wings' 65 with 63 base LUK and 2 LUK from equipment. Skip Arc Staff: it needs 40 LUK at level 45 and adds only 4 M.ATK over Fairy Wand, so stay on Fairy Wand until Cromi at 50.
+Thorns and Angel Wings are the only reason for the LUK at levels 54-55 and 68-70. Until you hold the weapon that needs it, keep those points in INT.
+You can also craft Fairy Wand with Arcforge 8. Arcforge 8 needs character level 40, so you can only craft it at 40 if your Arcforge kept up with your level. The recipe takes one Fairy Wing. Arwen the Fairy in Ellinia gives a Fairy Wing or a Piece of Ice for each Arwen's Glass Shoe you bring her, and Fire Boars drop the shoe.
+Recommended equipment
+Level | Item | Why it matters | 
+10 | Pan Lid | Any class. 44 WDEF gives an 8.09% Guard chance, the best block rate for a mage. | 
+30 | Mithril Wand | 55 M.ATK. Requires 60 INT and 20 LUK. | 
+35 | Wizard Wand | 62 M.ATK. Requires 70 INT and 25 LUK. | 
+40 | Fairy Wand | 69 M.ATK. Requires 80 INT and 30 LUK. | 
+45 | Arc Staff | 73 M.ATK. Requires 90 INT and 40 LUK. Skip it on this AP plan. | 
+50 | Cromi | 83 M.ATK before scrolling. Requires 100 INT and 40 LUK. | 
+55 | Thorns | 87 M.ATK. Requires 110 INT and 50 LUK. | 
+Keep the level 50 gear until level 70. Most level 60 and 70 gear will not be available until Ossyria opens.
+F/P Wizards can hold a shield with either a wand or a staff. Spell cast time does not change with weapon speed, so take the highest M.ATK you can equip. Pan Lid blocks more often than Esther Shield (8.09% against 5.30% Guard chance), while Esther Shield adds 55 MDEF against magic attacks. Every WDEF scroll on the shield raises Guard chance further.
+Armor checkpoints
+Brown JesterBlue Doros RobeWhite GuiltianBrown StarlightFlame Golden CircletRed Calas
+These are clean level 30, 40 and 50 hat-and-robe checkpoints from the current item database. A cheaper robe with useful INT or LUK can be better than forcing every tier.
+A rolled stat sits close to the clean item. It moves at most 1 point either way on a stat under 10, 2 from 10, 3 from 20, 4 from 30 and 5 from 40 up, so the +5 INT Red Calas rolls between +4 and +6 INT.
+The robes in this strip are male-only. Female Magicians wear the Brown Doroness Robe at level 30, Brown Moonlight at 40 and Red Calaf at 50. The three overalls have the same stats and requirements as the robes they replace. At level 30, the Blue Wizard Robe has +6 INT, one more than the Blue Doros Robe. It is male-only; female Magicians get the same +6 INT from the Blue Fairy Top and Blue Fairy Skirt (+3 each).
+M.ATK or Critical Rate on gloves?
+Both options use the same five glove slots.
+5x Gloves Magic Attack Scroll: Lesser
++10 M.ATK
+5x Gloves Crit. Rate Scroll: Lesser
++5% Critical Rate
+Pick Magic Attack. Five Magic Attack scrolls add more expected damage than five Critical Rate scrolls.
+W.ATK does not increase spell damage. The matching Magic Attack scroll gives twice as much M.ATK as the Critical Rate scroll gives Critical Rate.
+The ratio is the same at every grade. Lesser gives +1 W.ATK or +1% Critical Rate (+2 M.ATK), Intermediate +2/+2% (+4 M.ATK), Greater +3/+3% (+6 M.ATK), and Chaos +4/+4% (+8 M.ATK). Matching grades have the same success and destruction rates.
+Example builds and Training Advisor maps
+Good maps for each level range, in no particular order. The Training Advisor recommends the best map based on your level, equipment, and expected EXP efficiency. A map's Training loop tab shows the lap of spawn points your build walks there and its EXP per hour: try Excavation Site III.
+Levels | Good maps | 
+30-39 | Line 1 <Area 1>
+Tree Dungeon, Forest Up North IV
+Line 2 <Area 1>
+Forgotten Entrance III (from level 36; Raffles are fire-weak) | 
+40-49 | Excavation Site III
+Ant Tunnel II
+Hanging Gardens of Rot (Rafflesias are fire-weak)
+Forbidden Entrance (from level 46; Rafflesias are fire-weak) | 
+50-59 | Ant Tunnel IV
+Tree Dungeon, Forest Up North IX
+Precipice of Darkness (Rotten Mushrooms resist poison)
+Another Sanctuary (from level 56; Sporewoods are fire-weak) | 
+60-70 | Ant Tunnel III
+Tree Dungeon, Forest Up North IX
+Another Path
+Another Sanctuary (Sporewoods are fire-weak) | 
+Find your best map in Training Advisor
+Run Fire Arrow and Poison Breath as separate Advisor checks because their target caps and elements produce different winners. Poison damage over time is not counted; Training Advisor only models direct attacks.
+The dad
+Random Dad Joke
+I have a whole net of fishing puns. This one is a keeper.
+Important F/P Wizard skill mechanics
+Fire Arrow
+Max Fire Arrow has 180 Basic Attack and Mastery 10 for 28 MP. Fire-weak mobs take 25% more direct damage. Fire-resistant mobs take 25% less direct damage and can't be burned. Each hit also burns the target for 50 Basic Attack over 3 seconds, ticking once per second.
+Poison Breath
+The projectile hits one mob, then the contact explosion can damage up to six nearby mobs. Max Poison Breath has 90 Basic Attack, Mastery 10, a 75% poison chance, and costs 40 MP.
+Poison ticks once per second for 5 seconds. It does not stack: casting again on a poisoned mob refreshes the 5 seconds instead of adding a second poison. Poison-resistant mobs can't be poisoned.
+Meditation
+Max Meditation costs 25 MP and gives 25 Magic Attack to nearby party members for 300 seconds. It only boosts spell damage, and does not affect weapon damage.
+Fire and poison on Victoria Island
+Fire Arrow has plenty of weak targets on Victoria Island. Poison Breath has three weak mobs and nine that resist it.
+Weak mobs take 25% more damage. Resistant mobs take 25% less and can't be burned or poisoned by that element. The table covers regular spawns from level 20 up.
+Element | Weak | Resistant | 
+Fire | Dark Axe Stump (Lv 23)
+Ligator (Lv 31)
+Jr. Wraith (Lv 34)
+Cold Eye (Lv 40)
+Raffle (Lv 40)
+Rafflesia (Lv 47)
+Croco (Lv 52)
+Myewood (Lv 54)
+Sporewood (Lv 59)
+ | Fire Boar (Lv 32)
+Copper Drake (Lv 45)
+Drake (Lv 50)
+Malady (Lv 55)
+Dark Stone Golem (Lv 58)
+Red Drake (Lv 60)
+ | 
+Poison | Fairy 2 (Lv 29)
+Fairy 3 (Lv 29)
+Fairy 4 (Lv 29)
+ | Curse Eye (Lv 33)
+Jr. Boogie 1 (Lv 35)
+Jr. Boogie 2 (Lv 35)
+Rafflesia (Lv 47)
+Duskmander (Lv 50)
+Stone Golem (Lv 56)
+Rotten Mushroom (Lv 56)
+Dark Stone Golem (Lv 58)
+Sporewood (Lv 59)
+ | 
+Dark Stone Golem resists both. Green Mushrooms take no damage from poison at all. Fairy 2, 3, and 4 are the only poison-weak mobs, and their 500 MDEF is the highest in this table.
+MP Eater drains at most once every 5 seconds, and it gets nothing from mobs with 0 MP. On Victoria Island that means Pig, Ribbon Pig, Wild Boar, Ligator, Fire Boar, Rocky Mask, Skeledog, Mummydog, Skeleton Soldier, Officer Skeleton, and Commander Skeleton. Bring extra MP potions when you farm fire-weak Ligators.
+Find Your Build's Best Training Map with Training Advisor
+Danger measures how hard a mob hits you for: under 10% of your HP is Safe, 10-24% is Caution, 25-49% is Danger, and 50%+ is Lethal.
+F/P has two different map lists: Fire Arrow wants a valuable fire weakness, while Poison Breath wants enough nearby mobs to use its six-target contact explosion.
+Load your F/P Wizard with the actual INT, LUK, Magic Attack, skills, shield, scrolls, and buffs.
+Run Fire Arrow first, set reliability to 100%, and check whether each mob is fire-weak, neutral, or resistant.
+Run Poison Breath again. Its Advisor damage covers the direct contact explosion. Poison ticks are outside this calculation.
+Leave Factor Danger into recommendations enabled so HP, WDEF, and MDEF affect the ranking. Press Turn Magic Guard off, since you train without it.
+Compare the best direct one- or two-cast results, then check spawn density and Teleport access on the map page.
+Check the nearest potion shop before committing to a map. A nearest-town scroll gets you back to town, but you still have to walk back to the map after every refill.
+The saved F/P Wizard build in Training Advisor: current hit rate, danger, damage, and EXP per hour for the equipped character.Open this F/P Wizard in Training AdvisorOpen this F/P Wizard in Damage Simulator
+Recommended potions
+Fire Arrow is fairly cheap; Poison Breath and early Teleport are not. Full Magic Guard adds another large MP expense when mobs hit you: at the basic shop rates, every 100 incoming damage costs about 90 mesos to refill through MG 15, compared with 50 mesos when MG stays off. Keep Magic Guard off while you train and turn it on only for bosses and field bosses.
+BEST TO BUYBest HP or MP recovered per meso
+Red Potion50 mesos · 100 HP2 HP per meso
+Fried Chicken60 mesos · 120 HP2 HP per meso
+Meat80 mesos · 160 HP2 HP per meso
+Orange50 mesos · 50 MP1 MP per meso
+Lemon150 mesos · 150 MP1 MP per meso
+SituationalBuy only when the buff reaches a useful breakpoint
+Magic Potion500 mesos · +10 M.ATK for 10 minUse for a damage breakpoint
+Sniper Potion500 mesos · +5 ACC for 10 minUse to remove misses
+Supreme Sniper Potion600 mesos · +7 ACC for 15 minBest shop ACC buff
+DON'T BUYWorse recovery per meso than the choices above
+White Potion350 mesos · 500 HP1.43 HP per meso
+Blue Potion220 mesos · 200 MP0.91 MP per meso
+Mana Elixir restores 50% of your max MP and has a 30-second cooldown. No NPC sells it. Shumi's B3 jump quest (level 35) gives 30; for drops, check the item page.
+Compare shop potion efficiency
+Common F/P Wizard mistakes
+Ignoring elemental resistance. Fire Arrow loses damage against fire-resistant mobs. Check the mob page before committing to a map.
+Spamming Teleport 1. It costs 55 MP. Early Teleport is for useful gaps and emergencies.
+Casting Meditation for physical attackers. It adds Magic Attack, so it helps magical damage.
+Adding LUK after the weapon requirement is met. Check Total LUK from gear before spending more base AP.
+Sample level 70 F/P Wizard build by Grummash
+All available equipment slots carry successful Lesser scrolls. This is the same gear as Grummash's level 70 Cleric, and he notes most of it won't be available until Ossyria opens. Expect lower numbers until then.
+Angel Wings
+Blue Infinium Circlet
+Blue Requiem
+Blue Lorin
+Brown Lapiz Sandals
+Blue Gaia Cape
+Metal Silver Earrings
+Esther Shield
+Open Grummash's level 70 build
+At level 70: become an F/P Mage
+RobeiraHandles the F/P Mage advancement in El Nath.
+F/P Wizards become F/P Mages through Robeira in El Nath. Third job and El Nath are not in the game yet. Nexon has no date for them and plans a 3rd job test server in early 2027.
+See F/P Mage skills from the second closed test

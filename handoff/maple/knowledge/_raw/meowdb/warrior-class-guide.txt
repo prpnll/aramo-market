@@ -1,0 +1,566 @@
+
+Level 1 to 30 class guide
+MapleStory Classic Warrior Build and Leveling Guide: Lv 1-30
+Warriors are MapleStory's front-line melee class. They train under Dances with Balrog in Perion, build around STR, and spend their first 30 levels learning Power Strike and Slash Blast before choosing Fighter, Page, or Spearman.
+By Nia Meow · Updated 2026-11-22 · Warrior class page · 
+Ad blocked? Fair. NiaDB pays for catnip with ads. No hard feelings.
+Buy us a coffee →
+ProsSlash Blast hits up to six mobs from its first point.
+High HP and strong physical armor.
+Power Strike and Slash Blast are extremely DMG/MP efficient.
+Access to the widest variety of weapon families.
+ConsShort melee reach and limited mobility.
+Frequently getting hit by mobs.
+Likely to get KS'd.
+Contents
+Understanding Warrior's Accuracy and how much DEX you need
+Levels 1-10: Beginner to WarriorBeginner skill build
+AP allocation: levels 1-10
+Level 10 example build
+Levels 10-30: Warrior skill build and levelingRecommended citizenship at level 12
+Power Strike or Slash Blast?
+Level 30 Warrior skill target (Accuracy build)
+How Max HP Increase changed in MSClassic
+Meso Saver Warrior SP allocation: levels 10-30
+Accuracy Warrior SP allocation: levels 10-30
+Warrior AP allocation: levels 10-30
+Recommended equipment: levels 10-30
+Gender and early Warrior overalls
+Training maps: levels 10-30
+Level 30 example build
+Weapon Reach (Hitbox)Which Warrior skills use weapon reach?
+Recommended potions
+Common Warrior mistakes
+Choose your second job at level 30Fighter
+Page
+Spearman
+Understanding Warrior's Accuracy & How Much Dex You Need
+Before any build guide, we need to understand how Warrior Accuracy works in MapleStory Classic World. It affects every build and every recommended training spot.
+Base Accuracy
+floor((1.2 x Total DEX + 2 x Level + 0.6 x Total LUK) / 2.5 + 10)
+Total Accuracy is Base Accuracy plus direct Accuracy from equipment, scrolls, skills, and potions.
++0.80
+Base ACC per level
++0.48
+Base ACC per DEX
++0.24
+Base ACC per LUK
++1.00
+Total ACC per direct ACC
+Warrior Accuracy comes from character level, DEX, LUK, direct Accuracy, and their passive Precise Strikes. Character level contributes more Accuracy for Warriors than for any other advancing class.
+One character level adds as much Base Accuracy as about 1.67 DEX. Level also closes the penalty for fighting a higher-level mob. This is why gaining a few levels can fix a "bad map" faster than adding more base DEX.
+Hit rate: level gap and mob Avoidability
+L = max(0, Mob Level - Your Level)
+A = Total Accuracy x 100 / (10 x L + 255)
+D = A - Mob Avoidability
+Every mob has its own Avoidability value, which is its evasion stat. Your level gap adjusts Total Accuracy first, then the result is compared against the mob's Avoidability. A higher mob Avoidability or a mob above your level both raise the Accuracy you need.
+Max Precise Strikes adds 20 direct Accuracy and 5% Critical Rate. Check your level, gear, and Accuracy potion before committing more AP to DEX. STR gives Warriors much more damage.
+Open Accuracy Simulator
+Levels 1-10: Beginner to Warrior
+Follow the Maple Island quests, equip the strongest weapon they give you, and leave for Victoria Island at level 10. Go to Perion and talk to Dances with Balrog for the Warrior advancement.
+Fun fact: The Wooden Club is the best starting weapon for levels 1-4 because it is more likely than the Sword or Hand Axe to kill Maple Island mobs with one fewer hit on average. At level 5, switch to the Razor.
+Beginner skill build
+Three Snails 3
+Ranged shell attack
+Recovery 3
+Short HP recovery
+Nimble Feet 3
+Short Speed buff
+You get 9 Beginner SP by level 10, enough to max all three skills at 3/3/3. Level them in whichever order you prefer.
+AP allocation: levels 1-10
+Fresh characters start with 12 STR / 5 DEX / 4 INT / 4 LUK. Put all 5 AP into STR every level through level 10. This reaches 57 STR / 5 DEX at level 10. You can only lower the starting 5 DEX to 4 later with an AP Reset.
+Level | 
+AP gained | 
+Spend | 
+Base stats after spending | 
+Total AP | 
+1 | 
+25 starting AP | 
+STR +8, DEX +1 | 
+12 STR / 5 DEX / 4 INT / 4 LUK | 
+25 | 
+2 | 
++5 | 
+STR +5 | 
+17 STR / 5 DEX / 4 INT / 4 LUK | 
+30 | 
+3 | 
++5 | 
+STR +5 | 
+22 STR / 5 DEX / 4 INT / 4 LUK | 
+35 | 
+4 | 
++5 | 
+STR +5 | 
+27 STR / 5 DEX / 4 INT / 4 LUK | 
+40 | 
+5 | 
++5 | 
+STR +5 | 
+32 STR / 5 DEX / 4 INT / 4 LUK | 
+45 | 
+6 | 
++5 | 
+STR +5 | 
+37 STR / 5 DEX / 4 INT / 4 LUK | 
+50 | 
+7 | 
++5 | 
+STR +5 | 
+42 STR / 5 DEX / 4 INT / 4 LUK | 
+55 | 
+8 | 
++5 | 
+STR +5 | 
+47 STR / 5 DEX / 4 INT / 4 LUK | 
+60 | 
+9 | 
++5 | 
+STR +5 | 
+52 STR / 5 DEX / 4 INT / 4 LUK | 
+65 | 
+10 | 
++5 | 
+STR +5 | 
+57 STR / 5 DEX / 4 INT / 4 LUK
+ | 
+70
+ | 
+Level 10 Warrior example build
+57 base STR / 5 base DEX
+57 STR / 6 DEX / 30 W.ATK / 23 ACC with gear
+Skills: Power Strike 1. Three Snails, Recovery, and Nimble Feet 3.
+Wooden Sword
+Bronze Koif
+Juno
+River sells Wooden Sword and Harry sells Bronze Koif in Perion. Juno drops from Stump or can be crafted at Smithing 2.
+Levels 10-30: Warrior skill build and leveling
+Build Power Strike first for reliable kills, then raise Slash Blast and finish Precise Strikes.
+Recommended citizenship at level 12
+Henesys is the best general citizenship for a Warrior. Citizenship opens at level 12. Go to Henesys Town Hall and sign with Arthur. Raymond sells Supreme Sniper Potion for +7 Accuracy over 15 minutes. Flint's later shop ranks add Overall Armor STR Scroll: Lesser and Gloves Attack Scroll: Lesser.
+Kerning City favors evasion, crit damage, LUK, and INT. Citizenship discounts apply to eligible prices in your active town, so the discount does not reduce every shop item in the game.
+Compare citizenship towns and ranks
+Power Strike or Slash Blast?
+Power Strike costs 12 MP at max. Slash Blast costs 14 MP and 16 HP. Use Slash Blast when you can hit at least three mobs.
+Slash Blast gets a small range increase at skill level 11. Its reach changes from 130 px to 150 px. It already targets up to six mobs at skill Lv1.
+Level 30 Warrior skill target (Accuracy build)
+Skill | 
+Target | 
+Result | 
+Improved HP Recovery
+ | 
+3 / 15 | 
+Opens Max HP Increase; item HP recovery +24%. | 
+Max HP Increase
+ | 
+3 / 15 | 
++12% Max HP. | 
+Precise Strikes
+ | 
+15 / 15 | 
++20 Accuracy and +5% Critical Rate. | 
+Iron Body
+ | 
+1 / 20 | 
++20% Weapon Def. for 300 sec, 15 MP. | 
+Power Strike
+ | 
+20 / 20 | 
+260% damage for 12 MP. | 
+Slash Blast
+ | 
+19 / 20 | 
+124% damage to six mobs for 15 HP and 13 MP. | 
+Points in Improved HP Recovery save potions. Each point adds 2% item HP recovery: 24% at skill level 3, 30% at 6 and 46% at 14, and level 15 gives 50%.
+Meso Saver is our default build: max Power Strike and Improved HP Recovery, and skip Slash Blast. Power Strike 20, Precise Strikes 15, Improved HP Recovery 15, Max HP Increase 3, and Iron Body 8 also spend all 61 SP. Since the October 21 patch, Improved HP Recovery runs from 20% at skill level 1 to 50% at 15. The cost is mobbing. Without Slash Blast you hit one mob at a time. To keep Slash Blast as well, take Power Strike 20, Slash Blast 20, Improved HP Recovery 15, Max HP Increase 3, Iron Body 1, and Precise Strikes 2. That build gives up Accuracy. Precise Strikes 2 gives +6 Accuracy and +1% Critical Rate, against +20 and +5% at 15. Those 14 Accuracy equal about 29 DEX of Base Accuracy, so check your hit rate in the Accuracy Simulator before you pick it.
+How Max HP Increase changed in MSClassic
+In pre-Big-Bang MapleStory, Max HP Increase added bonus Max HP every time a Warrior leveled. Taking it late meant permanently missing HP, so Warriors maxed it as early as possible.
+MapleStory Classic World changed the skill to an immediate percentage of base Max HP. Skill Lv3 gives +12% Max HP and skill Lv15 gives +25%. Delaying it no longer costs HP from earlier levels. Classic World also raised base HP for every class, and Warriors receive the largest HP bonus from job advancements. Max HP Increase is still "a tad" useful, but maxing it is no longer recommended given limited SP in 1st job.
+The dad
+Random Dad Joke
+I have a whole net of fishing puns. This one is a keeper.
+Meso Saver Warrior SP allocation: levels 10-30
+Our default first-job order. Warriors take a lot of hits, and Improved HP Recovery 15 makes your HP potions heal 50% more. No Slash Blast: at max it costs 16 HP and 14 MP per cast. You fight one mob at a time with Power Strike, which costs 12 MP and no HP. Precise Strikes comes last: every mob on the level 10-30 maps below gets hit without it, and its Accuracy starts to matter on harder maps from level 40.
+Level | 
+Spend | 
+Running result | 
+Reason | 
+10 | 
+Power Strike +1 | 
+Power Strike 1 | 
+Starts one-target training. Power Strike costs no HP. | 
+11-13 | 
+Power Strike +9 | 
+Power Strike 10 | 
+Raises one-target damage. | 
+14 | 
+Improved HP Recovery +3 | 
+HP Recovery 3 | 
+Item HP recovery +24%. | 
+15-17 | 
+Power Strike +9 | 
+Power Strike 19 | 
+Raises one-target damage. | 
+18 | 
+Power Strike +1, Improved HP Recovery +2 | 
+PS 20, HP Recovery 5 | 
+Max Power Strike for 260% damage. Item HP recovery +28%. | 
+19-21 | 
+Improved HP Recovery +9 | 
+HP Recovery 14 | 
+Item HP recovery +46%. | 
+22 | 
+Improved HP Recovery +1, Max HP Increase +2 | 
+HP Recovery 15, Max HP 2 | 
+Max Improved HP Recovery for +50% item HP recovery. +11% Max HP. | 
+23 | 
+Max HP Increase +1, Precise Strikes +2 | 
+Max HP 3, Precise 2 | 
++12% Max HP, which opens Iron Body. +6 Accuracy. | 
+24-27 | 
+Precise Strikes +12 | 
+Precise 14 | 
++18 Accuracy, +4% Critical Rate. | 
+28 | 
+Precise Strikes +1, Iron Body +2 | 
+Precise 15, Iron Body 2 | 
+Max Precise Strikes for +20 Accuracy and +5% Critical Rate. | 
+29-30 | 
+Iron Body +6 | 
+Iron Body 8 | 
+Weapon Def. +27% for 405 sec. | 
+Accuracy Warrior SP allocation: levels 10-30
+Pick this order when Power Strike misses on your map. Following an older build? Check the current skill changes before choosing your SP order.
+Level | 
+Spend | 
+Running result | 
+Reason | 
+10 | 
+Power Strike +1 | 
+Power Strike 1 | 
+Opens Slash Blast. | 
+11 | 
+Power Strike +2, Slash Blast +1 | 
+PS 3, SB 1 | 
+Gets six-target mobbing immediately. | 
+12 | 
+Power Strike +1, Slash Blast +2 | 
+PS 4, SB 3 | 
+Keeps both attacks useful. | 
+13 | 
+Slash Blast +1, Precise Strikes +2 | 
+SB 4, Precise 2 | 
+Starts the Accuracy passive. | 
+14 | 
+Precise Strikes +3 | 
+Precise 5 | 
+Helps with early hit rate. | 
+15-19 | 
+Power Strike +15 | 
+Power Strike 19 | 
+Raises one-target damage. | 
+20 | 
+Power Strike +1, Slash Blast +2 | 
+PS 20, SB 6 | 
+Finishes Power Strike. | 
+21-24 | 
+Slash Blast +12 | 
+Slash Blast 18 | 
+Raises damage against grouped mobs. | 
+25 | 
+Slash Blast +1, Precise Strikes +1, Improved HP Recovery +1 | 
+SB 19, Precise 6, HP Recovery 1 | 
+Saves a point for Iron Body; item HP recovery +20%. | 
+26-28 | 
+Precise Strikes +9 | 
+Precise Strikes 15 | 
+Finishes Accuracy and Critical Rate. | 
+29 | 
+Improved HP Recovery +2, Max HP Increase +1 | 
+HP Recovery 3, Max HP 1 | 
+Opens Max HP Increase for +10% Max HP. | 
+30 | 
+Max HP Increase +2, Iron Body +1 | 
+Max HP 3, Iron Body 1 | 
++12% Max HP, then Iron Body for +20% Weapon Def. | 
+Second-job SP cannot be spent on first-job skills, so finish the first-job plan by level 30. Character Builder flags any build that breaks it.
+Raise Precise Strikes earlier if accuracy issues are hurting your preferred grind map. MP potions cost real money and you can't afford to waste MP on missed hits. A mob-heavy party grind can also move Slash Blast ahead of Power Strike.
+Levels 10 to 30 hand you 61 SP and the six first-job skills cost 105 to max. Power Strike and Precise Strikes earn their points on every map. Slash Blast is the one to trim when you train where mobs rarely clump. Since the October 21 patch, one point of Iron Body gives +20% Weapon Def., half of its max, so it takes Slash Blast's last point (130% to 124% damage).
+Power Strike costs 4 MP from skill level 1 to 4 (175% damage at 4), 5 MP from 5 to 7 (190% at 7), 6 MP at 8 and 12 MP at level 20 (260% damage). If mesos are short, hold it at 4 or 7 for a while. Levels 5 and 8 each add 1 MP per cast for a slightly stronger hit.
+Power Strike: your 260% one-target skill from level 10 through 70.
+Slash Blast: hits up to six from lv 1; small range increase at lv 11.
+Warrior AP allocation: levels 10-30
+Every weapon needs a minimum total STR and DEX. STR is your main stat, so the STR side is always covered. Your total DEX is base DEX plus DEX from equipment. Raise DEX only until your total reaches the next weapon you will equip, then put every other AP into STR. INT and LUK stay at 4.
+The AP table follows the example builds, including Mithril Axe at level 25. It counts +2 DEX from equipment at levels 15-25 and +3 at level 30. If you choose a different weapon or gear, use the total requirements in the second table.
+Switching to Broadsword or Two-Handed Axe at level 25? You need 25 total DEX. The AP table leaves you at 18 base DEX for Mithril Axe. With +2 DEX from gear, you need 5 more base DEX for either two-handed weapon. With +4 from gear, you need 3 more: 18 + 4 + 3 = 25. Put that many upcoming AP into DEX instead of STR before switching, then count those points toward your next weapon's requirement.
+Levels | 
+AP each level | 
+Base STR / DEX at the end | 
+10 | 
+All AP in STR through level 10 | 
+57 / 5 | 
+11-14 | 
+STR +5 | 
+77 / 5 | 
+15 | 
+STR +2, DEX +3 | 
+79 / 8 | 
+16-18 | 
+STR +5 | 
+94 / 8 | 
+19-20 | 
+DEX +5 | 
+94 / 18 | 
+21-28 | 
+STR +5 | 
+134 / 18 | 
+29 | 
+STR +1, DEX +4 | 
+135 / 22 | 
+30 | 
+DEX +5 | 
+135 / 27 | 
+Level | 
+Weapons | 
+Total DEX | 
+Total STR | 
+10 | 
+Long Sword | 
+0 | 
+20 | 
+10 | 
+Wooden Sword / Metal Axe | 
+0 | 
+25 | 
+15 | 
+Sabre / Battle Axe | 
+10 | 
+30 | 
+20 | 
+Viking Sword | 
+15 | 
+40 | 
+20 | 
+Two-Handed Sword / Iron Axe | 
+20 | 
+45 | 
+25 | 
+Mithril Axe | 
+20 | 
+50 | 
+25 | 
+Broadsword / Two-Handed Axe | 
+25 | 
+55 | 
+30 | 
+Fireman's Axe | 
+25 | 
+60 | 
+30 | 
+Gladius / Scimitar / Blue Axe | 
+30 | 
+65 | 
+The level 30 Blue Axe needs 30 total DEX, including equipment. This example uses 27 base DEX and +3 DEX from Jousting Helmet. If your gear gives less DEX, add only enough base DEX to reach 30 total.
+Recommended equipment: levels 10-30
+Weapon upgrades matter most. Buy Accuracy gear or use ACC potions only when it helps you grind a better map / reduce misses. Expensive armor upgrades can wait.
+Level | 
+Weapon choices | 
+Useful gear | 
+Where to get it | 
+10-14 | 
+Long Sword
+27 W.ATK, Speed 4
+Wooden Sword
+30 W.ATK, Speed 5
+Metal Axe
+30 W.ATK, Speed 5
+ | 
+Bronze Koif
++1 DEX, +1 ACC
+Juno
++1 ACC, +1% Critical Rate
+ | 
+River sells the weapons, and Harry sells the Bronze Koif in Perion. You can also craft a Metal Koif (+1 DEX, +2 ACC, +10 HP) from a Bronze Koif and 2 Iron Ingots with Smithing 1, which needs character level 10. Juno drops from Stump or can be crafted with Smithing 2. | 
+15 | 
+Sabre
+32 W.ATK, Speed 4
+Battle Axe
+32 W.ATK, Speed 4
+ | 
+Steel Fitted Mail
++2 STR, +1 DEX
+Steel Fingerless Gloves
++1 ACC, +1% Critical Rate
+ | 
+River and Harry sell all three in Perion. Craft the gloves with Smithing 3, or get them from Horny Mushrooms and Zombie Mushrooms. | 
+20 | 
+Viking Sword
+37 W.ATK, Speed 4
+Two-Handed Sword
+40 W.ATK, Speed 5
+Iron Axe
+35 W.ATK, Speed 5
+ | 
+Red Kendo Robe
++4 STR
+Bronze Viking Helm
++2 DEX, +2 ACC
+ | 
+River sells the weapons, and Harry sells the robe and the Bronze Viking Helm in Perion. You can also craft an Iron Viking Helm (+2 DEX, +3 ACC) from a Bronze Viking Helm and 4 Iron Ingots with Smithing 4, which needs character level 20. | 
+25 | 
+Mithril Axe
+45 W.ATK, needs 20 total DEX
+Broadsword
+45 W.ATK, needs 25 total DEX
+Two-Handed Axe
+45 W.ATK, needs 25 total DEX
+ | 
+Black Cat Gloves
++2 ACC, +1% Critical Rate
+ | 
+River sells the weapons in Perion. Craft the Black Cat Gloves with Smithing 4. You can also craft White Fingerless Gloves (+2 ACC, +1% Critical Rate) with Smithing 5, which needs character level 25. | 
+30 | 
+Gladius
+47 W.ATK, Speed 4
+Fireman's Axe
+47 W.ATK, Speed 4
+Scimitar
+53 W.ATK, Speed 6
+Blue Axe
+50 W.ATK, Speed 5
+ | 
+Red Cross Shield
+110 WDEF, 18.0% guard
+Jousting Helmet
++3 DEX, +3 ACC
+White Fingerless Gloves
++2 ACC, +5 HP, +1% Critical Rate
+Silver Battle Grieves
++1 DEX, +3 Avoidability, +2 Jump
+ | 
+Craft White Fingerless Gloves with Smithing 5. Iron Hogs drop Silver Battle Grieves. You can also craft Steel Missel (+3 STR, +1 ACC, +2% Critical Rate) and Emerald Battle Grieves (+3 DEX, +3 Avoidability) with Smithing 6, which needs character level 30. | 
+Heading to Spearman? River in Perion also sells two spears, Spear (level 10, 32 W.ATK) and Fork on a Stick (level 15, 37 W.ATK), and three polearms: Pole Arm (level 10, 35 W.ATK), Iron Ball (level 15, 40 W.ATK, needs 15 total DEX) and Studded Polearm (level 20, 42 W.ATK, needs 20 total DEX). Janitor's Mop is a level 25 polearm with 50 W.ATK. It is a Weaponcrafting 5 craft and has no DEX requirement. Weaponcrafting 5 needs character level 25, so you can only craft it at 25 if your Weaponcrafting kept up with your level.
+Two early quests give Warrior gear. Fixing Blackbull's House (level 11, Perion) gives a Wooden Buckler (90%) or a Steel Shield (10%). Camila's Gem (level 24, Henesys) gives 30 Cake (70%) or a Pig Illustrated (30%).
+Any class can earn a cape early: Jane Doe's Stranger's Identity (level 23, Kerning City) gives Old Raggedy Cape, a level 25 cape with +1 Accuracy.
+The dad
+Random Dad Joke
+I have a whole net of fishing puns. This one is a keeper.
+Gender and early Warrior overalls
+Female Warriors can equip Steel Fitted Mail at level 15. Male Warriors get their first class overalls at level 20 with the Kendo Robe line. That gives female Warriors five extra levels with an overall that can take STR or DEX scrolls.
+Why overalls matter: Lesser Overall STR, DEX, INT, and LUK scrolls give +1 at 100%. Intermediate scrolls give +2 at 60%. There are no STR, DEX, INT, or LUK scrolls for tops or bottoms in the current item data.
+Every job can equip a Sauna Robe at level 30: Blue Sauna Robe for male characters and Red Sauna Robe for female characters. You earn it from level 32 through Mr. Wetbottom's quest chain in Sleepywood. Warriors already have class overalls before then, so compare the base stats and scroll result before switching.
+At level 30, Torin's Cave Fairy Store in Forgotten Hollow sells two Warrior overalls for 21,600 mesos: Black Dragon Robe (+3 STR, +3 DEX) for male Warriors and Yellow Engrit (+30 HP, +30 MP) for female Warriors. Both ways into the Hollow cross maps with monsters from level 39 up.
+Training maps: levels 10-30
+Good maps for each level range, in no particular order. The Training Advisor recommends the best map based on your level, equipment, and expected EXP efficiency. A map's Training loop tab shows the lap of spawn points your build walks there and its EXP per hour: try Mushroom Garden.
+Levels | Good maps | 
+10-19 | The Rain-Forest East of Henesys
+An Empty House
+Mushroom Garden | 
+20-30 | Tree Dungeon, Forest Up North IV
+Dungeon, Southern Forest III
+Line 1 <Area 1> | 
+Find your best map in Training Advisor
+From level 21, a party can run the Kerning City Party Quest. The KPQ guide covers who can join, the stages and the King Slime fight.
+Level 30 Warrior example build
+135 base STR / 27 base DEX
+135 STR / 30 DEX / 50 W.ATK / 74 ACC with gear
+Skills: Power Strike 20, Slash Blast 19, Precise Strikes 15, Improved HP Recovery 3, Max HP Increase 3, and Iron Body 1.
+Meso Saver skills: Power Strike 20, Precise Strikes 15, Improved HP Recovery 15, Max HP Increase 3, and Iron Body 8. Improved HP Recovery 15 makes potions heal 50% more (24% at 3). It skips Slash Blast.
+Heavy potion use skills: Power Strike 20, Slash Blast 20, Improved HP Recovery 15, Max HP Increase 3, Iron Body 1, and Precise Strikes 2. Potions heal 50% more and Slash Blast stays maxed. Precise Strikes 2 gives +6 Accuracy and +1% Critical Rate (+20 and +5% at 15).
+Blue Axe
+Jousting Helmet
+White Fingerless Gloves
+White Fingerless Gloves are a Smithing 5 craft.
+Running out of mesos is a real progression problem. Max Power Strike costs 12 MP per cast. Use normal attacks when they finish a low-HP mob, use Slash Blast only when enough mobs are in range, and compare your EXP gain with the number of Lemons you burn.
+Weapon Reach (Hitbox)
+Your hitbox is the box in front of your character where a melee attack lands. Weapon reach is how far forward that box goes. Every Warrior weapon has five basic attacks, three swings and two thrusts, and each one has its own box. The game picks one of the five at random for every attack. The numbers below are the average reach of one basic attack.
+Sword, Swing 1. Any monster whose body touches the blue box gets hit: 18-88 px in front of you, from 6 to 62 px above your feet.
+Two-handed weapons reach a little farther. Scimitar averages 102 px per basic attack. The other two-handed swords and axes average 87-90 px, most one-handed swords and axes 86 px, and Long Sword and Gladius 74 px. Reach has a direct effect on DPS in practice. Longer reach makes mobs easier to hit from a distance and keeps them from getting close enough to hit you. Compare every weapon family in the weapon reach guide.
+122 px avg reach
+Pole Arm (Lv 10)
+Spear (Lv 10)
+Fork on a Stick (Lv 15)
+Iron Ball (Lv 15)
+Studded Polearm (Lv 20)
+Janitor's Mop (Lv 25)
+Forked Spear (Lv 30)
+Mithril Pole Arm (Lv 30)
+102 px avg reach
+Scimitar (Lv 30)
+90 px avg reach
+Metal Axe (Lv 10)
+Wooden Mallet (Lv 10)
+Heavy Mace (Lv 15)
+Iron Axe (Lv 20)
+Pickaxe (Lv 20)
+Square Hammer (Lv 20)
+Monkey Wrench (Lv 25)
+Two-Handed Axe (Lv 25)
+Blue Axe (Lv 30)
+Mithril Maul (Lv 30)
+87 px avg reach
+Wooden Sword (Lv 10)
+Two-Handed Sword (Lv 20)
+Broadsword (Lv 25)
+86 px avg reach
+Hand Axe (Lv 0)
+Sword (Lv 0)
+Battle Axe (Lv 15)
+Sabre (Lv 15)
+Machete (Lv 20)
+Viking Sword (Lv 20)
+Eloon (Lv 25)
+Mithril Axe (Lv 25)
+Fireman's Axe (Lv 30)
+81 px avg reach
+Wooden Club (Lv 0)
+Mace (Lv 15)
+Square Shovel (Lv 17)
+Iron Mace (Lv 20)
+Pointed Shovel (Lv 22)
+Fusion Mace (Lv 25)
+War Hammer (Lv 30)
+74 px avg reach
+Long Sword (Lv 10)
+Gladius (Lv 30)
+Which Warrior skills use weapon reach?
+Skill | Uses weapon reach? | Hitbox | 
+Basic attack | Yes | One of your weapon's five attacks, picked at random. | 
+Power Strike | Yes | The same five attacks and boxes as your basic attack. | 
+Slash Blast | Yes | The same five attacks and boxes as your basic attack. Once a monster is inside that box, Slash Blast's additional hits can reach mobs 130 px in front, or 150 px from skill Lv 11, with any weapon. | 
+ Recommended potions
+Running short on mesos? Compare potion recovery per meso, read Grummash's community meso-management guide, or record your own wallet change and potion purchases in the Grind Tracker.
+ Power Strike and Slash Blast are MP efficient. Buy the most cost-efficient potions and keep Accuracy potions for maps that need them.
+ Keep casting Beginner Recovery whenever its cooldown ends, up to second job. Its 15 MP (15 mesos of Lemons) heals 72 HP (36 mesos of Meat), so each cast saves 21 mesos.
+ BEST TO BUYBest shop recovery per meso
+ Red Potion100 HP for 50 mesos0.5 meso per HP
+ Fried Chicken120 HP for 60 mesos0.5 meso per HP
+ Meat160 HP for 80 mesos0.5 meso per HP
+ Orange50 MP for 50 mesos1 meso per MP
+ Lemon150 MP for 150 mesos1 meso per MP
+ SITUATIONALBuy for a damage or Accuracy breakpoint
+ Sniper Potion+5 Accuracy for 10 minFixes a small hit-rate gap
+ Supreme Sniper Potion+7 Accuracy for 15 minSold by Raymond in Henesys
+ Warrior Potion+10 Attack Power for 10 minPhysical damage buff
+ DON'T BUY FOR VALUEMore recovery per use, worse recovery per meso
+ White Potion500 HP for 350 mesos0.7 meso per HP
+ Blue Potion200 MP for 220 mesos1.1 mesos per MP
+ Compare shop potion efficiency
+ Common Warrior mistakes
+ Adding DEX for first-job advancement. MSClassic World has no stat requirement. Add DEX when equipment or a real Accuracy breakpoint needs it.
+ Maxing Max HP Increase early from old habit. It now gives a flat percentage of base HP. Delaying it does not permanently lose HP.
+ Moving to a map where Power Strike misses. A miss spends the same MP and deals no damage.
+ Ignoring danger and the refill walk. Warriors face tank often. A slightly lower EXP estimate can be better when the map is safer and much closer to town.
+Choose your second job at level 30
+Return to Dances with Balrog in Perion after finishing the Warrior test. Your first-job AP and SP stay with you.
+Fighter
+Swords or axes, Rage for nearby party members, and the highest Damage/MP result among Grummash's realistic level 70 builds.
+Continue with the Fighter level 30-70 guide
+Page
+Swords or blunt weapons, Threaten for enemy Speed and WDEF, plus the option to use a shield with one-handed weapons.
+Continue with the Page level 30-70 guide
+Spearman
+Spears or polearms, Iron Will for personal defense, long weapon reach, and no shield slot.
+Continue with the Spearman level 30-70 guide
+Compare all three Warrior branches
+Spot a Warrior value that does not match MapleStory Classic World? Tell us which item, skill, quest step, or level range is wrong and what you see in game. We will trace it and correct the guide.

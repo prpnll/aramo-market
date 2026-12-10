@@ -1,0 +1,18 @@
+[Completed] Unscheduled Maintenance - October 22, 2026
+2026-10-22T12:00:22Z
+
+[Updated 10/22 at 2:14 PM PDT] The maintenance has been completed and we have extended Cash Shop items in your inventory for 2 hours. Please restart your Nexon Launcher or Steam to ensure you receive the latest client update.
+We will be performing an unscheduled maintenance starting on Thursday, October 22, 2026 at 1:00 PM PDT (4:00 PM EDT / 10:00 PM CEST / 7:00 AM AEDT October 23). We anticipate the maintenance to last approximately 2 hours, concluding around 3:00 PM PDT (6:00 PM EDT / 12:00 AM CEST October 23 / 9:00 AM AEDT October 23).
+Times:
+Thursday, October 22, 2026
+PDT (UTC -7): 1:00 PM - 3:00 PM
+EDT (UTC -4): 4:00 PM - 6:00 PM
+CEST (UTC +2): 10:00 PM - 12:00 AM October 23
+AEDT (UTC +11): 7:00 AM October 23 - 9:00 AM October 23
+What will be unavailable:
+All MapleStory Classic World game servers.
+Changes and Updates:
+Due to the larger than expected number of players following the Grand Launch, we are implementing additional optimizations and preventative measures to help maintain service stability.
+Added the Debt System. Please read the full details HERE.
+Resolved an issue where the color Green was not a selectable option when using the Signature Eye Color Coupon.
+Resolved an issue where accounts that have not met the trade requirements (reaching Lv.15 and waiting 24 hours) could not drop Kerning City Party Quest coupons and passes.

@@ -1,0 +1,4 @@
+DIP_BUY logged: 0 live, 0 paper (thin filter on; 0 dip calls dropped as thin)
+wrote trend-work/plan-dipon.md and trend-work/relist-dipon.md in 55s
+plan ready, 24 buys, 4 relists; THIN_FILTER on: 1052 cheap-flip candidates under 20/day dropped
+exit 0

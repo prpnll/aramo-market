@@ -1,0 +1,232 @@
+← All guides
+Mechanics5 min read·By Nia Meow·Updated 2026-11-11
+EXP Table Lv 1-100
+Damage FormulaAtk SpeedAttack StylesMob Hit BoxesHP/MP GainEXP TableSpawn RateShop Item EfficiencyContentsPer-level EXP requirement1/7
+Every EXP requirement in MapleStory Classic World. Did you know levels 1 to 89 use the exact same rates as pre-Big-Bang MapleStory? From level 90, every level costs 2.1 times the one before it.
+Contents
+Per-level EXP requirement
+The EXP Formula
+Party EXP
+EXP magnitude at a glance
+Observations about the curve
+Practical grind numbers
+Frequently asked questions
+Per-level EXP requirement
+Level | EXP to next | Cumulative from lv 1 | Milestone | 
+1 | 15 | 15 | | 
+2 | 34 | 49 | | 
+3 | 57 | 106 | | 
+4 | 92 | 198 | | 
+5 | 135 | 333 | | 
+6 | 372 | 705 | | 
+7 | 560 | 1,265 | | 
+8 | 840 | 2,105 | First Victoria Island quests become available. | 
+9 | 1,242 | 3,347 | | 
+10 | 1,716 | 5,063 | 1st job advancement. Crafting unlocks. | 
+11 | 2,360 | 7,423 | | 
+12 | 3,216 | 10,639 | Citizenship opens. 80 quests gate here. | 
+13 | 4,200 | 14,839 | | 
+14 | 5,460 | 20,299 | | 
+15 | 7,050 | 27,349 | Mages and Warriors get access to Overalls. | 
+16 | 8,840 | 36,189 | | 
+17 | 11,040 | 47,229 | The fossil research chain (6 quests) and 10 more Citizenship quests become available. | 
+18 | 13,716 | 60,945 | | 
+19 | 16,680 | 77,625 | | 
+20 | 20,216 | 97,841 | | 
+21 | 24,402 | 122,243 | Kerning PQ, First Time Together. | 
+22 | 28,980 | 151,223 | | 
+23 | 34,320 | 185,543 | | 
+24 | 40,512 | 226,055 | | 
+25 | 47,216 | 273,271 | First Sleepywood quests become available. | 
+26 | 54,900 | 328,171 | | 
+27 | 63,666 | 391,837 | | 
+28 | 73,080 | 464,917 | | 
+29 | 83,720 | 548,637 | | 
+30 | 95,700 | 644,337 | 2nd job advancement.
+Bowman and Thief get their first Overalls. | 
+31 | 108,480 | 752,817 | | 
+32 | 122,760 | 875,577 | | 
+33 | 138,666 | 1,014,243 | Cumulative EXP passes 1 million. | 
+34 | 155,540 | 1,169,783 | | 
+35 | 174,216 | 1,343,999 | | 
+36 | 194,832 | 1,538,831 | | 
+37 | 216,600 | 1,755,431 | First Florina Beach quests become available. | 
+38 | 240,500 | 1,995,931 | | 
+39 | 266,682 | 2,262,613 | First Forgotten Hollow quests become available. | 
+40 | 294,216 | 2,556,829 | | 
+41 | 324,240 | 2,881,069 | | 
+42 | 356,916 | 3,237,985 | | 
+43 | 391,160 | 3,629,145 | | 
+44 | 428,280 | 4,057,425 | | 
+45 | 468,450 | 4,525,875 | | 
+46 | 510,420 | 5,036,295 | | 
+47 | 555,680 | 5,591,975 | | 
+48 | 604,416 | 6,196,391 | | 
+49 | 655,200 | 6,851,591 | Level 50 reached. Still under 0.04% of the climb to 100. | 
+50 | 709,716 | 7,561,307 | | 
+51 | 748,608 | 8,309,915 | | 
+52 | 789,631 | 9,099,546 | | 
+53 | 832,902 | 9,932,448 | | 
+54 | 878,545 | 10,810,993 | | 
+55 | 926,689 | 11,737,682 | | 
+56 | 977,471 | 12,715,153 | | 
+57 | 1,031,036 | 13,746,189 | First level requiring more than 1 million EXP. | 
+58 | 1,087,536 | 14,833,725 | | 
+59 | 1,147,132 | 15,980,857 | | 
+60 | 1,209,994 | 17,190,851 | | 
+61 | 1,276,301 | 18,467,152 | | 
+62 | 1,346,242 | 19,813,394 | | 
+63 | 1,420,016 | 21,233,410 | | 
+64 | 1,497,832 | 22,731,242 | | 
+65 | 1,579,913 | 24,311,155 | | 
+66 | 1,666,492 | 25,977,647 | | 
+67 | 1,757,815 | 27,735,462 | | 
+68 | 1,854,143 | 29,589,605 | | 
+69 | 1,955,750 | 31,545,355 | | 
+70 | 2,062,925 | 33,608,280 | 3rd job advancement, confirmed for a later update. | 
+71 | 2,175,973 | 35,784,253 | | 
+72 | 2,295,216 | 38,079,469 | | 
+73 | 2,420,993 | 40,500,462 | | 
+74 | 2,553,663 | 43,054,125 | | 
+75 | 2,693,603 | 45,747,728 | | 
+76 | 2,841,212 | 48,588,940 | | 
+77 | 2,996,910 | 51,585,850 | | 
+78 | 3,161,140 | 54,746,990 | | 
+79 | 3,334,370 | 58,081,360 | | 
+80 | 3,517,093 | 61,598,453 | | 
+81 | 3,709,829 | 65,308,282 | | 
+82 | 3,913,127 | 69,221,409 | | 
+83 | 4,127,566 | 73,348,975 | | 
+84 | 4,353,756 | 77,702,731 | | 
+85 | 4,592,341 | 82,295,072 | | 
+86 | 4,844,001 | 87,139,073 | | 
+87 | 5,109,452 | 92,248,525 | First level requiring more than 5 million EXP. | 
+88 | 5,389,449 | 97,637,974 | | 
+89 | 5,684,790 | 103,322,764 | | 
+90 | 11,938,059 | 115,260,823 | First level requiring more than 10 million EXP. Every level from here costs 2.1 times the one before it. | 
+91 | 25,069,923 | 140,330,746 | | 
+92 | 52,646,838 | 192,977,584 | | 
+93 | 110,558,359 | 303,535,943 | First level requiring more than 100 million EXP. | 
+94 | 232,172,553 | 535,708,496 | | 
+95 | 487,562,361 | 1,023,270,857 | | 
+96 | 1,023,880,958 | 2,047,151,815 | First level requiring more than 1 billion EXP. Cumulative EXP passes 10% of the Lv 1-100 total. | 
+97 | 2,150,150,011 | 4,197,301,826 | | 
+98 | 4,515,315,023 | 8,712,616,849 | Cumulative EXP passes 25% of the Lv 1-100 total. | 
+99 | 9,482,161,548 | 18,194,778,397 | Level 100 reached, the highest level anyone got to in COT2. This level alone is 52% of the Lv 1-100 total. | 
+Level 90 is where the climb changes. Levels 90 to 99 each cost 2.1 times the level before. Level 90 needs 11,938,059 EXP and level 99 needs 9,482,161,548.
+The level cap is 100. Level 99 is the last level with an EXP requirement.
+Ossyria and 3rd job are not in the initial launch. As Nexon's August 21 report confirmed, Orbis, El Nath, and 3rd Job Advancement were not included in Founder's Access or Grand Launch. They are being reworked and will be introduced gradually later.
+The EXP Formula
+Four formulas represent every level from 1 to 100.
+Levels | Formula | Worked example | 
+1 to 5 | `(floor(level² / 2) + 15) × level` | Level 5: (12 + 15) × 5 = 135 | 
+6 to 50 | `q = floor(level² / 3)`, then `(q + 19) × q` | Level 49: (800 + 19) × 800 = 655,200 | 
+51 to 89 | `trunc(previous level's EXP × 1.0548)` | Level 51: trunc(709,716 × 1.0548) = 748,608 | 
+90 to 99 | `trunc(previous level's EXP × 2.1)` | Level 90: trunc(5,684,790 × 2.1) = 11,938,059 | 
+From level 51 to 89, every level costs 5.48% more than the one before it. From level 90 to 99, every level costs 2.1 times the one before it.
+Ad blocked? Fair. NiaDB pays for catnip with ads. No hard feelings.Tip jar →
+Party EXP
+80% of the party's EXP pool is split by level and 20% by damage dealt to the monster. The party bonus is then added to each member's share.
+Formula | 
+Pool = MobEXP × PartyDamage / MobMaxHP
+Share = max(1, round(Pool × (0.8 × YourLevel / EligibleLevels
+ + 0.2 × YourDamage / PartyDamage)))
+Bonus = min(0.30, 0.10 × (EligibleMembers - 1))
+ + 0.05 × (MembersWhoDamagedIt - 1)
+BonusEXP = Bonus > 0 ? max(1, round(Share × Bonus)) : 0
+TotalEXP = Share + BonusEXP | 
+MobEXP and MobMaxHP are the monster's base EXP and maximum HP. PartyDamage is the party's counted damage to that monster; YourDamage is your part of it.
+EligibleLevels is the sum of eligible members' levels, including yours. EligibleMembers includes you; MembersWhoDamagedIt counts eligible members who damaged this monster.
+Eligible members are on the same map and have attacked, taken damage, or used a skill within the previous 10 seconds.
+Round the share first, then the bonus. Round halves up: 7.5 becomes 8. A zero bonus gives 0 bonus EXP.
+Six eligible members with one attacker get a 30% bonus. If all six hit the same monster, the bonus is 55%. The bonus applies to your share.
+A member who deals no damage still gets the 80% level part while eligible. Using a buff every 10 seconds keeps them eligible.
+Eligible members | 1 hits | 2 hit | 3 hit | 4 hit | 5 hit | 6 hit | 
+1 | 0% | - | - | - | - | - | 
+2 | 10% | 15% | - | - | - | - | 
+3 | 20% | 25% | 30% | - | - | - | 
+4 | 30% | 35% | 40% | 45% | - | - | 
+5 | 30% | 35% | 40% | 45% | 50% | - | 
+6 | 30% | 35% | 40% | 45% | 50% | 55% | 
+EXP magnitude at a glance
+Raw numbers hide how steep the back half is. Each bar below is scaled against level 99, the most expensive level in the table.
+Level | EXP to next | Relative cost | 
+1 | 15 | | 
+10 | 1,716 | | 
+20 | 20,216 | | 
+30 | 95,700 | | 
+40 | 294,216 | | 
+50 | 709,716 | | 
+60 | 1,209,994 | | 
+70 | 2,062,925 | | 
+80 | 3,517,093 | | 
+90 | 11,938,059 | | 
+99 | 9,482,161,548 | ████████████████████████████████████████ | 
+Everything below level 99 is invisible at this scale. Level 99 costs 9,482,161,548 EXP on its own, more than every level before it put together.
+Observations about the curve
+The level 10 advancement is cheap. 3,347 total EXP to hit 10. The Maple Island questline rewards 680 EXP, enough for level 6 on quests alone, and the rest falls quickly from the mobs around you.
+Level 50 is under 0.04% of the way to 100. 6,851,591 total to reach 50, against 18,194,778,397 to reach 100. Level 99 alone is over half the climb.
+Almost all of the climb sits above level 90. Reaching level 90 costs 103,322,764, which is 0.6% of the total. The remaining 99.4% is levels 90 to 100.
+The curve settles at 51, then takes off at 90. Below 50 each level costs between 1.08 and 2.76 times the one before it. From 51 to 89 the multiplier locks at 1.0548. From 90 to 99 it is 2.1, so every level costs more than double the last.
+Practical grind numbers
+Translating the table into on-the-ground decisions. All mob EXP values below are taken straight from the monster database and assume solo EXP.
+Ribbon Pig (lv 10, 19 EXP). Going from 10 to 11 needs 1,716 EXP, which is about 91 kills.
+Stirge (lv 20, 37 EXP). Going from 20 to 21 needs 20,216 EXP, which is about 547 kills.
+Ligator (lv 31, 58 EXP). Going from 30 to 31 needs 95,700 EXP, about 1,650 kills.
+Cold Eye (lv 40, 85 EXP). Going from 40 to 41 needs 294,216 EXP, about 3,462 kills.
+Clang (lv 49, 127 EXP). The last level before 50 costs 655,200 EXP, about 5,160 kills solo.
+Tauromacis (lv 70, 337 EXP). The 3rd job level costs 2,062,925 EXP, about 6,122 kills.
+Death EXP loss. LUK lowers the EXP lost when your character dies.
+Frequently asked questions
+How long does it take to reach level 20 or 30?
+In the closed online tests, testers clocked about 3 to 4 hours from level 10 to 20 and about 8 to 9 hours from 20 to 30. The first character to reach level 30 in the second closed test took 14 hours in total. Your own pace moves with class, map and party size, so measure it with the grind tracker.
+Classes11 min read
+Beginner's Guide: MapleStory Classic World
+Your first hours in MapleStory Classic World: Maple Island, first job, AP, potions that stretch your mesos, and quests worth doing to level 55.
+Classes20 min read
+MapleStory Classic Warrior Build and Leveling Guide: Lv 1-30
+MapleStory Classic Warrior guide for levels 1-30 with AP, Accuracy, skills, equipment, Training Advisor maps, and second-job choices.
+Classes29 min read
+MapleStory Classic Magician Build and Leveling Guide: Lv 1-30
+Magician guide for levels 1-30 with AP and SP allocation, Energy Bolt vs Magic Claw, equipment, shields, potions, and Training Advisor maps.
+Classes19 min read
+MapleStory Classic Bowman Build and Leveling Guide: Lv 1-30
+Bowman guide for levels 1-30 with AP and SP allocation, Arrow Blow vs Double Shot, bows, crossbows, arrows, gear, and Training Advisor maps.
+Classes24 min read
+MapleStory Classic Thief Build and Leveling Guide: Lv 1-30
+MapleStory Classic Thief guide for levels 1-30 with Lucky Seven SP, AP, Accuracy, equipment, Sindit advice, and Training Advisor maps.
+Mechanics16 min read
+MapleStory Classic Damage Formula
+Physical and magic damage formulas for MapleStory Classic, with a compact cheat sheet. Expand the exact combat rules when you need them.
+Mechanics10 min read
+Best Grind Maps for Every Level 1-70
+The best training spots and grind maps in MapleStory Classic World for every level from 1 to 70, ranked by the EXP per hour players log there.
+Mechanics6 min read
+MapleStory Classic World Glossary
+Every acronym, slang term, and game mechanic you need to know for MapleStory Classic World, grouped by category from leveling to economy.
+See also
+Grind tracker (measure your real EXP per hour) →
+Damage calculator methodology (turn EXP into faster kills) →
+Quest tracker (every quest with EXP and level range) →
+Monster database (EXP per kill, HP, spawn locations) →
+Map database (mob counts and spawn points for grind planning) →
+Class tier list (pick a class that matches your pace) →
+Contents7
+1Per-level EXP requirement
+2The EXP Formula
+3Party EXP
+4EXP magnitude at a glance
+5Observations about the curve
+6Practical grind numbers
+7Frequently asked questions
+Random Dad Joke
+I lent the Red Snail my guide. It came back with every page underlined in red.
+More guides
+World
+What is MapleStory Classic World?
+World
+Forgotten Hollow Guide: Quests, Monsters and Maps (Lv 39-60)
+Classes
+Beginner's Guide: MapleStory Classic World
+Comments
+Loading comments...

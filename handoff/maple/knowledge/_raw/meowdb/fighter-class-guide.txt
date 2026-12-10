@@ -1,0 +1,582 @@
+
+Level 30 to 70 class guide
+MapleStory Classic Fighter Build and Leveling Guide: Lv 30-70
+Fighters are MapleStory's front-line brawlers. They train under Dances with Balrog, carry swords or axes, and do their best work by face tanking everything, getting up close and personal with mobs.
+By Nia Meow · Updated 2026-11-19 · Fighter class page · 
+This guide is based off of a realistic lv 70 Fighter build by Grummash.
+Ad blocked? Fair. NiaDB pays for catnip with ads. No hard feelings.
+Buy us a coffee →
+ProsVery mana efficient when it comes to dealing damage.
+Max Rage gives nearby party members +40 Attack Power and -40 WDEF; decent boost to physical damage.
+Huge variety of weapon options: 1H sword/axe and 2H sword/axe.
+ConsShort reach and limited mobility; constantly face tanking.
+Weapon Mastery, Booster, and Final Attack lock SP to one weapon path.
+Power Strike and Slash Blast remain the main DPS skills until third job, which has no date yet.
+Contents
+Starting at level 30
+Accuracy after level 30
+Levels 30-70: Fighter skill build and levelingLevel 30 Fighter job advancement
+Level 70 Fighter skill target
+Fighter SP allocation: levels 30-70
+Possible changes to the default order
+Fighter AP allocation: levels 30-70
+Recommended equipment: levels 30-70
+Training maps: levels 30-70
+Rage explainedHow Attack Power affects Warrior damage
+What max Rage adds
+Final Attack explained
+Should you use a shield?One-handed with shield: Guard Mechanic
+Two-handed
+Shield scrolling
+Swords vs. axes: which is best?
+Weapon Reach (Hitbox)Which Fighter skills use weapon reach?
+W.ATK or Critical Rate on gloves?
+Find your build's best training map with Training Advisor
+Recommended potions
+Common Fighter mistakes
+Sample level 70 Fighter build by GrummashEquipment and scrolls
+Realistic level 70 sword endpoint
+At level 70: become a Crusader
+Starting at level 30
+New Warrior? Finish the Warrior level 1-30 guide first. The Accuracy formula, first-job SP allocation, early equipment, citizenship, and training maps are on there.
+First-job endpointPower Strike 20, Slash Blast 19, Precise Strikes 15, Improved HP Recovery 3, Max HP Increase 3, and Iron Body 1.
+Meso Saver endpointPower Strike 20, Precise Strikes 15, Improved HP Recovery 15, Max HP Increase 3, and Iron Body 8. Improved HP Recovery 15 makes potions heal 50% more (24% at 3). It skips Slash Blast.
+Heavy potion use endpointPower Strike 20, Slash Blast 20, Improved HP Recovery 15, Max HP Increase 3, Iron Body 1, and Precise Strikes 2. Potions heal 50% more and Slash Blast stays maxed. Precise Strikes 2 gives +6 Accuracy and +1% Critical Rate (+20 and +5% at 15).
+Reference level 30 stats135 base STR / 27 base DEX
+135 STR / 30 DEX / 74 ACC with the sample gear
+After the job advancementPut the first Fighter SP into Rush.
+Blue Axe50 W.ATK before scrolling.
+Accuracy after level 30
+Your Accuracy has to keep up with the mobs you train on. Fighting a mob above your level raises the Accuracy it takes to hit it.
+Read the full Warrior Accuracy explanationOpen Accuracy Simulator
+Levels 30-70: Fighter skill build and leveling
+The default order takes Rush at level 30 and Rage at level 31, unlocks Booster and Final Attack, maxes Mastery, then finishes Rage, Final Attack, Booster, and Rush. It considers party value, minimum damage, MP upkeep, and mobility.
+Level 30 Fighter job advancement
+Talk to Dances with Balrog in Perion and start The Warrior's Next Journey.
+Take his letter to the Warrior Job Instructor in West Rocky Mountain IV.
+Enter the test, defeat the monsters, and collect 30 Dark Marbles.
+Return with The Proof of a Hero and choose Fighter.
+Power Guard is a third-job skill in Classic World. Fighter gets Rush during second job. Power Guard appears in the Crusader skill book.
+Grummash's realistic level 70 two-handed axe Fighter is the reference build for the main SP order.
+Rush arrives immediately: Rush 1 moves the Fighter forward, pushes up to six mobs, prevents knockback during the movement, and costs 35 MP. It has a 2-second cooldown.
+Level 70 Fighter skill target
+Skill | 
+Axe build | 
+Sword build | 
+Max-level result | 
+Sword Mastery
+ | 
+0 / 20 | 
+20 / 20 | 
+Mastery 10 and +20 Accuracy. | 
+Axe Mastery
+ | 
+20 / 20 | 
+0 / 20 | 
+Mastery 10 and 25% bleed chance for 100% total damage as three equal ticks, one second apart. | 
+Final Attack: Sword
+ | 
+0 / 30 | 
+30 / 30 | 
+25% chance, 200% damage, up to three mobs, 20 HP and 18 MP per use. | 
+Final Attack: Axe
+ | 
+30 / 30 | 
+0 / 30 | 
+25% chance, 200% damage, up to three mobs, 20 HP and 18 MP per use. | 
+Sword Booster
+ | 
+0 / 20 | 
+20 / 20 | 
++2 Attack Speed stages for 300 seconds. | 
+Axe Booster
+ | 
+20 / 20 | 
+0 / 20 | 
++2 Attack Speed stages for 300 seconds. | 
+Rage
+ | 
+30 / 30 | 
+30 / 30 | 
++40 Attack Power and -40 WDEF for 300 seconds. | 
+Rush
+ | 
+20 / 20 | 
+20 / 20 | 
+80% damage, six mobs, 150 distance, 15 MP. | 
+Second-job SP used | 
+120 / 121 | 
+120 / 121 | 
+Park the last SP in Sword Mastery. | 
+Fighter SP allocation: levels 30-70
+Following an older build? Check the current skill changes and the Final Attack comparison before choosing your SP order.
+Going sword? Follow the same order, but use Sword Mastery, Final Attack: Sword, and Sword Booster wherever the table lists the matching axe skill.
+Level | 
+Spend | 
+Running result | 
+Reason | 
+30 | 
+Rush +1 | 
+Rush 1 | 
+Gets movement, grouping, and knockback protection immediately. Skill Lv1 costs 35 MP. | 
+31 | 
+Rage +1, Axe Mastery +2 | 
+Rush 1, Rage 1, Mastery 2 | 
+Rage gives the party +10 Attack Power for 10 MP. Mastery starts raising minimum damage. | 
+32 | 
+Axe Mastery +3 | 
+Axe Mastery 5 | 
+Opens Axe Booster. | 
+33 | 
+Axe Booster +1, Final Attack: Axe +1, Axe Mastery +1 | 
+Booster 1, FA 1, Mastery 6 | 
+Gets +2 Attack Speed, Final Attack, and more minimum damage. | 
+34-37 | 
+Axe Mastery +12 | 
+Axe Mastery 18 | 
+Raises minimum damage and axe bleed chance. | 
+38 | 
+Axe Mastery +2, Final Attack: Axe +1 | 
+Mastery 20, FA 2 | 
+Finishes Mastery. | 
+39-47 | 
+Rage +27 | 
+Rage 28 | 
+Raises your physical damage and party damage. | 
+48 | 
+Rage +2, Final Attack: Axe +1 | 
+Rage 30, FA 3 | 
+Finishes Rage. | 
+49-57 | 
+Final Attack: Axe +27 | 
+Final Attack 30 | 
+Raises its damage to 200%. The cost rises to 20 HP and 18 MP. | 
+58-63 | 
+Axe Booster +18 | 
+Axe Booster 19 | 
+Extends duration and lowers its HP and MP cost. | 
+64 | 
+Axe Booster +1, Rush +2 | 
+Booster 20, Rush 3 | 
+Finishes Booster. | 
+65-69 | 
+Rush +15 | 
+Rush 18 | 
+Lowers Rush MP cost and raises its damage. | 
+70 | 
+Rush +2, Sword Mastery +1 | 
+Rush 20, Sword Mastery 1 | 
+Max Rush and park the final spare SP, as Grummash's saved build does. | 
+Second-job SP cannot be spent on first-job skills, so finish the first-job plan by level 30. Character Builder flags any build that breaks it.
+Possible changes to the default order
+Booster 10 earlier
+Booster 1 already gives +2 Attack Speed stages. Taking it to 10 after Mastery 20 reduces upkeep and recasting. This is the best QoL change when MP is tight.
+Rush 10 earlier
+Rush 10 increases its distance by a bit and costs 26 MP. Add SP here when grouping or crossing the map saves more time than another point in a damage skill.
+Sword Booster: faster sword attacks after five points in Sword Mastery.
+Axe Booster: faster axe attacks after five points in Axe Mastery.
+Rush: movement, grouping, and protection from knockback during the dash.
+Simple grinding loop: Max Rage and Booster both last 300 seconds, so refresh them together. Keep Final Attack on when its three-target follow-up improves your clear speed, use Rush to group the mobs, then Power Strike one target or Slash Blast several.
+Ducky Duck Gaming's Fighter overview also walks through this buff cycle.
+xBucc's Fighter build
+xBucc's Fighter build uses a sword. He maxes Rage before Final Attack and takes Rush to 10 at level 51. AP: DEX equal to your level, the rest in STR.
+Level | Skill levels reached | 
+30 | Rush 1 | 
+31-32 | Sword Mastery 5, Sword Booster 1 | 
+33-37 | Final Attack: Sword 1, Sword Mastery 19 | 
+38-47 | Sword Mastery 20, Rage 29 | 
+48-50 | Rage 30, Rush 9 | 
+51-60 | Rush 10, Final Attack: Sword 30 | 
+61-69 | Sword Booster 20, Rush 18 | 
+70 | Rush 20, Axe Mastery 1 | 
+From xBucc's Lv 1-70 build guide video (Fighter chapter, October 29) and his one-page class guides.
+Fighter AP allocation: levels 30-70
+Every weapon needs a minimum total STR and DEX. STR is your main stat, so the STR side is always covered. Your total DEX is base DEX plus DEX from equipment. Raise DEX only until your total reaches the next weapon you will equip, then put every other AP into STR.
+The first table shows the AP to put in at every level; the second is what each weapon needs. The plan counts the DEX on the sample gear: 3 at level 30, 4 at level 40, 7 at level 50, and 10 at level 70.
+Levels | AP each level | Base STR / DEX at the end | 
+30 | From the Warrior 1-30 guide | 135 / 27 | 
+31-38 | STR +5 | 175 / 27 | 
+39 | STR +1, DEX +4 | 176 / 31 | 
+40 | DEX +5 | 176 / 36 | 
+41-48 | STR +5 | 216 / 36 | 
+49 | STR +3, DEX +2 | 219 / 38 | 
+50 | DEX +5 | 219 / 43 | 
+51-66 | STR +5 | 299 / 43 | 
+67 | STR +3, DEX +2 | 302 / 45 | 
+68-70 | DEX +5 | 302 / 60 | 
+Level | 
+One-handed sword / axe | 
+Total DEX | 
+Two-handed sword / axe | 
+Total DEX | 
+30 | 
+Gladius / Fireman's Axe | 
+30 / 25 | 
+Scimitar / Blue Axe | 
+30 | 
+40 | 
+Traus / Blue Counter | 
+35 | 
+Zard / Sabretooth | 
+40 | 
+50 | 
+Hero's Gladius / Buck | 
+40 / 45 | 
+Lion's Fang / The Rising | 
+50 | 
+70 | 
+Red Katana / Mikhail | 
+65 | 
+Doombringer / Chrono | 
+70 | 
+Warrior armor needs 10 less DEX than its level, so the weapon sets your DEX. Grummash's level 70 build reaches 70 with 60 base DEX and 10 DEX from his hat and shoes.
+Capes and earrings have no STR or DEX requirement. Any DEX on them counts toward a weapon's total DEX without raising what you need to wear them.
+The dad
+Random Dad Joke
+I have a whole net of fishing puns. This one is a keeper.
+Recommended equipment: levels 30-70
+Choose sword or axe before spending weapon-specific SP. Within that family, you can swap between one-handed and two-handed weapons without changing Mastery, Booster, or Final Attack.
+Level | 
+1H choices | 
+2H choices | 
+Accuracy and damage gear | 
+30 | 
+Gladius
+47 W.ATK, Speed 4
+Fireman's Axe
+47 W.ATK, Speed 4
+ | 
+Scimitar
+53 W.ATK, Speed 6
+Blue Axe
+50 W.ATK, Speed 5
+ | 
+Red Cross Shield
+110 WDEF, 18.0% guard
+Jousting Helmet
++3 DEX, +3 ACC
+White Fingerless Gloves
++2 ACC, +5 HP, +1% crit
+ | 
+40 | 
+Traus
+60 W.ATK, Speed 5
+Blue Counter
+57 W.ATK, Speed 4
+ | 
+Zard
+60 W.ATK, Speed 5
+Sabretooth
+60 W.ATK, Speed 5
+ | 
+Steel Nordic Helm
++4 DEX, +4 ACC
+Steel Briggon
++3 STR, +5 HP, +2% crit
+ | 
+50 | 
+Hero's Gladius
+62 W.ATK, Speed 4
+Buck
+70 W.ATK, Speed 5
+ | 
+Lion's Fang
+73 W.ATK, Speed 6
+The Rising
+73 W.ATK, Speed 6
+ | 
+Bronze Crusader Helm
++5 DEX, +5 ACC
+Iron Knuckle
++4 STR, +1 ACC, +2% crit
+ | 
+Lion's Fang was added in the November 18 update (v.2.0).
+Keep the level 50 gear until level 70. Most level 60 and 70 gear will not be available until Ossyria opens.
+You can also craft Steel Missel (+3 STR) with Smithing 6, and Gold Nordic Helm (+5 ACC), Iron Knuckle or Mithril Tower Shield with Smithing 8. Smithing 6 needs character level 30 and Smithing 8 needs 40, so you can only craft them at 30 and 40 if your Smithing kept up with your level.
+Niam is a level 35 two-handed axe with 55 W.ATK. It needs 35 total DEX, 5 more than Blue Axe.
+You can also craft Aluminum Baseball Bat (level 30 two-handed sword, 50 W.ATK) with Weaponcrafting 6, Niam with Weaponcrafting 7 and Sabretooth with Weaponcrafting 8. Weaponcrafting 6 needs character level 30, 7 needs 35 and 8 needs 40. To craft each weapon at its own level, your Weaponcrafting has to keep pace.
+Capes with Accuracy: the level 46 Green Icarus Cape (+2 DEX), Yellow Icarus Cape (+2 Speed) and Blue Icarus Cape (+2 INT) each add +3 Accuracy, and the level 50 Green Napoleon adds +3 DEX and +4 Accuracy.
+Training maps: levels 30-70
+Good maps for each level range, in no particular order. The Training Advisor recommends the best map based on your level, equipment, and expected EXP efficiency. A map's Training loop tab shows the lap of spawn points your build walks there and its EXP per hour: try Ant Tunnel II.
+Levels | Good maps | 
+30-39 | Line 1 <Area 1>
+Tree Dungeon, Forest Up North IV
+Ant Tunnel II
+Forgotten Entrance III (from level 36) | 
+40-49 | Ant Tunnel Park
+Deep Ant Tunnel II
+The Burnt Land I
+Hanging Gardens of Rot
+Forbidden Entrance (from level 46) | 
+50-59 | Monkey Forest II
+Tree Dungeon, Monkey Forest II
+The Forest of Evil II
+Precipice of Darkness
+Another Sanctuary (from level 56) | 
+60-70 | The Forest of Evil II
+Another Path
+Line 2 <Area 3>
+Another Sanctuary | 
+Find your best map in Training Advisor
+Rage explained
+Rage raises Attack Power for nearby party members and lowers WDEF. Attack Power is used by physical attacks. Magic spells use Magic Attack, so Rage does not affect their spell damage.
+Rage skill Lv | 
+MP | 
+Attack Power | 
+WDEF | 
+Duration | 
+Party area | 
+1 | 
+10 | 
++10 | 
+-10 | 
+150 sec | 
+500 x 300 px | 
+16 | 
+17 | 
++25 | 
+-25 | 
+225 sec | 
+600 x 400 px | 
+30 | 
+25 | 
++40 | 
+-40 | 
+300 sec | 
+600 x 400 px | 
+The party area grows at lv 16. See the level 1 and level 30 diagrams below.
+Level 1
+500 x 300 px
+250 px left and right, 150 px up and down.
+Level 30
+600 x 400 px
+300 px left and right, 200 px up and down. The dashed line shows the level 1 area.
+How Attack Power affects Warrior damage
+Raw physical damage
+MAX = (1 + (STR x Weapon Multiplier + DEX) / 100 + Attack Power / 50) x W.ATK x Skill Power
+MIN = (0.8 + (STR x Weapon Multiplier x Mastery + DEX) / 100 + Attack Power / 50) x W.ATK x Skill Power
+Mastery = (Mastery Level / 10 + 0.1) x 0.7
+Rage boosts both the MIN and MAX damage range.
+What max Rage adds
+Max Rage adds the same amount to your minimum and your maximum hit, so it raises your weakest roll too. In the formula above, +40 Attack Power counts as much as +80 DEX. Rage is a meaningful physical damage buff for you and your party.
+Rage: skill Lv16 is the party-range breakpoint; skill Lv30 gives +40 Attack Power for five minutes.
+View every Rage skill level
+Read the damage formula
+Final Attack explained
+You turn Final Attack on, and it stays on for 60 seconds. While it is on, each attack skill has a 25% chance to proc a 200% follow-up against up to three mobs at max. Each proc costs 20 HP and 18 MP.
+Page and Spearman Final Attacks hit one target. Fighter's three-target follow-up is the better fit for grouped grinding, especially after Slash Blast leaves several mobs alive.
+Each FA proc plays its own attack animation after your skill finishes, about 0.6 seconds with Booster. Fighter's Final Attack: Sword and Final Attack: Axe spread to up to three mobs, so you do more damage overall against two or three mobs. With Power Strike against one mob, FA lowers your one-minute damage. Leave it off there.
+Keep it on while Slash Blast is hitting five mobs or fewer. Leave it off for bosses and single mob farming.
+Each proc costs 18 MP and 20 HP at max, so Final Attack does not save potions. When MP is your limit, keep it on only while Slash Blast is hitting three mobs or fewer.
+Final Attack: Axe: 25% chance, 200% damage, and up to three mobs at skill Lv30.
+Final Attack: Axe skill levels
+Final Attack: Sword skill levels
+Should you use a shield?
+One-handed Fighters attack faster and can equip a shield. Two-handed Fighters get higher W.ATK, slightly longer attack range, and stronger weapon multipliers. Sword and axe both work; the choice changes your Mastery, Booster, and Final Attack skill path.
+One-handed with shield: Guard Mechanic
+The shield can fully block eligible regular physical hits. Guard chance is the shield's own WDEF divided by that WDEF plus 500, and never below 5%. Only shield WDEF and shield scrolls raise it; Iron Body and WDEF from other armor do not. Red Cross Shield has 110 WDEF, seven slots, and 18.0% Guard chance before scrolling. Gold Ancient Shield has 192 WDEF, +35 HP, seven slots, and 27.7% Guard chance before scrolling. Shield WDEF also lowers the hits that get through. Magic attacks cannot trigger Shield Guard, and some special attacks can bypass it.
+Two-handed
+Higher W.ATK and stronger damage multipliers give two-handed weapons more Power Strike damage at level 30 and at level 70. The higher minimum damage also makes guaranteed one-shot and two-shot kills easier to reach.
+Shield scrolling
+Shield DEF Scroll: Lesser has a 100% success rate and adds 2 WDEF per slot. The extra WDEF also raises Guard chance.
+Shield | Clean | 7x DEF Lesser | 
+Red Cross Shield | 110 WDEF
+18.0% Guard | 124 WDEF
+19.9% Guard | 
+Steel Tower Shield | 130 WDEF
+20.6% Guard | 144 WDEF
+22.4% Guard | 
+Skull Shield | 150 WDEF
+23.1% Guard | 164 WDEF
+24.7% Guard | 
+Use Shield DEF Scroll: Lesser. Seven Shield Accuracy Scrolls: Lesser add only +7 ACC, too little to change your training maps.
+Swords vs. axes: which is best?
+Axe deals more average damage. Its stronger swing multiplier puts it ahead of the sword at level 30 and at level 70, one-handed and two-handed, before Axe Mastery's bleed adds another chance for damage.
+Sword gives steadier damage. Swords use the same multiplier on swing and stab actions, so their minimum and maximum hits stay closer together. This helps when even the sword's weakest hit can guarantee a one-shot or two-shot kill. Sword Mastery also gives +20 Accuracy.
+Pick axe for higher average damage and bleed. Pick sword for more consistent damage rolls and extra Accuracy. After choosing the weapon family, decide whether you want a shield or the higher damage of a two-handed weapon.
+One-handed sword: fast attacks, shield access, and a fixed 1.8 multiplier.
+Two-handed axe: slower attacks with the highest Fighter swing multiplier.
+The dad
+Random Dad Joke
+I have a whole net of fishing puns. This one is a keeper.
+Weapon Reach (Hitbox)
+Every melee hit lands inside a box in front of you, called the hitbox. Its length is your weapon's reach. A sword or axe has five basic attacks, three swings and two thrusts, with a box for each. Each attack uses one of the five at random. The strips list the average reach of one basic attack for the level 30-70 weapons.
+Scimitar, Swing 1. Any monster whose body touches the blue box gets hit: 47-100 px in front of you, from 2 px below your feet to 95 px above them.
+Some two-handed weapons reach farther. Scimitar, Lion's Fang, Sparta, and Doombringer average 102 px per basic attack. Two-handed axes and the other two-handed swords average 87-90 px, while one-handed swords and axes average 74-86 px. Reach has a direct effect on DPS in practice. Longer reach makes mobs easier to hit from a distance and keeps them from getting close enough to hit you. Our weapon reach guide charts every weapon family.
+102 px avg reach
+Scimitar (Lv 30)
+Lion's Fang (Lv 50)
+Sparta (Lv 60)
+Doombringer (Lv 70)
+90 px avg reach
+Blue Axe (Lv 30)
+Niam (Lv 35)
+Sabretooth (Lv 40)
+The Rising (Lv 50)
+The Shining (Lv 60)
+Chrono (Lv 70)
+87 px avg reach
+Lionheart (Lv 35)
+Zard (Lv 40)
+86 px avg reach
+Fireman's Axe (Lv 30)
+Cutlus (Lv 35)
+Dankke (Lv 35)
+Blue Counter (Lv 40)
+Buck (Lv 50)
+Neocora (Lv 60)
+Hawkhead (Lv 60)
+Red Katana (Lv 70)
+Mikhail (Lv 70)
+74 px avg reach
+Gladius (Lv 30)
+Traus (Lv 40)
+Hero's Gladius (Lv 45)
+Jeweled Katar (Lv 50)
+Which Fighter skills use weapon reach?
+Skill | Uses weapon reach? | Hitbox | 
+Basic attack | Yes | One of your weapon's five attacks, picked at random. | 
+Power Strike | Yes | The same five attacks and boxes as your basic attack. | 
+Slash Blast | Yes | The same five attacks and boxes as your basic attack. Once a monster is inside that box, Slash Blast's additional hits can reach mobs 130 px in front, or 150 px from skill Lv 11, with any weapon. | 
+Rush | No | Rush has its own box: 200 px in front of you and 50 px tall, or 220 px from skill Lv 11. | 
+Final Attack | Yes, its own two attacks | A Final Attack hit uses a wide swing or a deep thrust, picked at random, and each has its own box. They reach 92-135 px, depending on the weapon. It picks its own targets inside that box, up to 3 monsters. Once a monster is inside the box, it also reaches 130 px, or 150 px from skill Lv 16. | 
+W.ATK or Critical Rate on gloves?
+Both options use the same five glove slots.
+5x Gloves Attack Scroll: Lesser
++5 W.ATK
+5x Gloves Crit. Rate Scroll: Lesser
++5% Critical Rate
+Pick Attack. Five Attack scrolls add more expected damage than five Critical Rate scrolls.
+Fighter's Critical Damage is low, so Critical Rate does not gain enough per point to challenge W.ATK.
+The ratio is the same at every grade. Lesser gives +1 W.ATK or +1% Critical Rate (+2 M.ATK), Intermediate +2/+2% (+4 M.ATK), Greater +3/+3% (+6 M.ATK), and Chaos +4/+4% (+8 M.ATK). Matching grades have the same success and destruction rates.
+W.ATK also helps guaranteed kills. It raises every physical hit, including your weakest normal roll and every critical hit. Critical Rate changes how often a critical occurs, so it cannot improve the weakest non-critical roll.
+Find Your Build's Best Training Map with Training Advisor
+Danger measures how hard a mob hits you for: under 10% of your HP is Safe, 10-24% is Caution, 25-49% is Danger, and 50%+ is Lethal.
+Guaranteed Power Strike kills
+Guaranteed 1-shot: Min / hit >= Mob HP
+Guaranteed 2-shot: 2 x Min / hit >= Mob HP
+Min / hit is your weakest possible hit. If that number is at least the mob's HP, every Power Strike kills it in one hit. A guarantee also requires 100% hit rate because a miss deals no damage.
+Open your saved build in Character Builder and enter your real level, AP, equipment, scrolls, skill levels, HP, MP, WDEF, and MDEF.
+Choose Power Strike. Enable Rage only when you expect to keep it active while training.
+Open By mob and enable Show min damage per hit. Check Hit Rate, Min / hit, Hits / kill, and MP / kill.
+Open By map and compare EXP, Danger, and the walk to the nearest potion shop.
+Temporary potion and buff scenarios change the calculation without changing the saved build. This makes it easy to compare no buff, Rage, Accuracy potion, and Attack Power potion results.
+Grummash's Fighter in Training Advisor: personalized hit rate, damage, kills, MP use, and EXP per hour for the equipped build.
+Open this Fighter in Training Advisor
+Open this Fighter in Damage Simulator
+Recommended potions
+Fighters are MP efficient, but Power Strike, Slash Blast, Booster, Rage, and Rush still drain a new player's wallet. Buy the most cost-efficient potions.
+BEST TO BUY
+Best HP or MP recovered per meso
+Red Potion
+50 mesos · 100 HP
+2 HP per meso
+Fried Chicken
+60 mesos · 120 HP
+2 HP per meso
+Meat
+80 mesos · 160 HP
+2 HP per meso
+Orange
+50 mesos · 50 MP
+1 MP per meso
+Lemon
+150 mesos · 150 MP
+1 MP per meso
+Situational
+Buy only when the buff reaches a useful breakpoint
+Sniper Potion
+500 mesos · +5 ACC for 10 min
+Use to remove misses
+Supreme Sniper Potion
+600 mesos · +7 ACC for 15 min
+Best shop ACC buff
+Warrior Potion
+500 mesos · +10 Attack Power for 10 min
+Use for a damage breakpoint
+DON'T BUY
+Worse recovery per meso than the choices above
+White Potion
+350 mesos · 500 HP
+1.43 HP per meso
+Blue Potion
+220 mesos · 200 MP
+0.91 MP per meso
+Lemon matches Orange at 1 MP per meso, restores three times as much MP per use, and is sold in every major training region.
+Level 70 cost example: Grummash's Chrono build uses about 83 Power Strikes per minute. At 12 MP each, that is 996 MP, or 6.6 Lemons and 996 mesos per minute before Rage, Booster, Rush, HP food, or misses.
+Accuracy potions are worth it when they remove misses or unlock a faster EXP farming map. Test the potion in Training Advisor first. If your hit rate stays at 100% without it, spend the mesos elsewhere.
+Compare shop potion efficiency
+Common Fighter mistakes
+Most bad Fighter builds come from locking in weapon SP too early, forcing maps the character cannot hit, or spending mesos faster than the build earns them.
+Spending Mastery SP before choosing sword or axe. One-handed and two-handed weapons share the same family skills. Sword and axe do not.
+Moving to a higher-level map with poor hit rate. A miss still consumes the attack's HP and MP. Check 100% hit and how many of your weakest hits are needed to kill first.
+Maxing Rush early. Rush 1 is useful, but it costs 35 MP. Early skill levels can empty your MP bar and meso wallet.
+Leaving Final Attack on without testing it. It helps when the follow-up attack can defeat mobs and wastes time or MP when Power Strike already guarantees the kill.
+Treating a shield as plain WDEF. A shield can Guard and fully block eligible physical hits. Clean Guard chance is 18.0% on Red Cross Shield and 27.7% on Gold Ancient Shield. Shield DEF scrolls raise WDEF and Guard chance.
+Assuming Rage buffs magic. Rage raises Attack Power used by physical attacks. It does not raise Magic Attack.
+Buying every armor upgrade while short on potions. A weapon or Accuracy breakpoint matters more than a small WDEF increase. Keep enough mesos for HP food and Lemons.
+Sample level 70 Fighter build by Grummash
+This is a realistic two-handed axe endpoint with every equipment slot filled and scrolled with Lesser scrolls. It shows what the guide's AP and axe SP path is building toward.
+Equipment and scrolls
+Slot | 
+Item | 
+Useful base stats | 
+Scrolls | 
+Source example | 
+Hat | 
+Mithril Planet
+ | 
++7 DEX, +7 ACC, 70 WDEF, 29 MDEF, +10 MP | 
+Hat Accuracy Scroll: Lesser x7 | 
+Check the item page | 
+Earrings | 
+Metal Silver Earrings
+ | 
++6% Critical Damage, 49 MDEF | 
+Earring STR Scroll: Lesser x5 | 
+Check the item page | 
+Cape | 
+Red Gaia Cape
+ | 
++4 STR, +5 ACC | 
+Cape STR Scroll: Lesser x5 | 
+Free Market | 
+Top | 
+Bronze Platine
+ | 
++7 STR, 95 WDEF | 
+Topwear HP Scroll: Lesser x7 | 
+Check the item page | 
+Weapon | 
+Chrono
+ | 
+93 W.ATK, Speed 6 | 
+Two-handed Axe Attack Scroll: Lesser x7 | 
+Check the item page | 
+Gloves | 
+Bronze Husk
+ | 
++7 STR, +1 ACC, +4% Critical Rate | 
+Gloves Attack Scroll: Lesser x5 | 
+Check the item page | 
+Bottom | 
+Bronze Platine Pants
+ | 
++7 STR, 73 WDEF | 
+Bottomwear HP Scroll: Lesser x7 | 
+Check the item page | 
+Shoes | 
+Blue Carzen Boots
+ | 
++3 DEX, +7 Avoidability, +4 Speed | 
+Shoes Speed Scroll: Lesser x5 | 
+Free Market | 
+Realistic level 70 sword endpoint
+Keep the same AP, armor, accessories, and Lesser scrolling standard. Replace Chrono with a 
+Doombringer scrolled with Two-handed Sword Attack Scroll: Lesser x7. Use Sword Mastery 20, Final Attack: Sword 30, and Sword Booster 20 at the same levels as the axe skills.
+Open Grummash's complete Fighter build
+Use this build in Training Advisor
+At level 70: become a Crusader
+Fighter advances to Crusader through Tylus in El Nath. Third job and El Nath are not in the game yet. Nexon has no date for them and plans a 3rd job test server in early 2027. This guide stops before third-job SP. Finish the second-job build, then plan around the Crusader skill book.
+Crusader skills from the second closed test
+Spot a Fighter value that does not match MapleStory Classic World? Tell us which item, skill, quest step, or level range is wrong and what you see in game. We will trace it and correct the guide.

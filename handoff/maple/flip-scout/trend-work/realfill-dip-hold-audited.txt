@@ -1,0 +1,151 @@
+AUDITED REAL-FILL (dr eggbot, 2026-12-08). 273 items, data to 2026-12-08 10:19, listings from 2026-11-25 23:51. 3 calls excluded because their window runs past the data end.
+listings era: decision+fill = 2nd-lowest live ask at t. sales-proxy era: decision ask = last sale before t, fill = first sale after t. Sell needs a sale >= target >=1h after t (k1) or two (k2). Unsold marked to market (fee 3% floored).
+Slots: one open per item; cap = max open positions; cash cap 12M. peak = max open at once.
+== cutoff/mode 10|unconstrained   selected=1078 peak_open=208
+  [k1] DIP_BUY     listings    n=   2 wins=   2 hit=1.0 net=+420,501 per=+210,250 ex-top=+115,501 (Icicle) worst=+115,501 filled/marked/dumped=2/0/0 items=2 n<10
+  [k1] DIP_BUY     sales-proxy n=   6 wins=   3 hit=0.5 net=-282,611 per=-47,101 ex-top=-437,212 (Overall Armor STR Scroll: Lesser) worst=-218,969 filled/marked/dumped=5/1/0 items=5 n<10
+  [k1] DIP_BUY     all         n=   8 wins=   5 hit=0.625 net=+137,890 per=+17,236 ex-top=-167,110 (Icicle) worst=-218,969 filled/marked/dumped=7/1/0 items=7 n<10
+  [k1] BUY_TO_HOLD sales-proxy n=   6 wins=   4 hit=0.667 net=+730,780 per=+121,796 ex-top=-47,346 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/2/0 items=5 n<10
+  [k1] BUY_TO_HOLD all         n=   6 wins=   4 hit=0.667 net=+730,780 per=+121,796 ex-top=-47,346 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/2/0 items=5 n<10
+  [k1] OLD_FLIP    listings    n= 528 wins= 527 hit=0.998 net=+2,283,650 per=+4,325 ex-top=+2,131,194 (Tobi Throwing Stars) worst=-49,489 filled/marked/dumped=527/1/0 items=228
+  [k1] OLD_FLIP    sales-proxy n= 536 wins= 527 hit=0.983 net=+4,135,234 per=+7,714 ex-top=+3,849,717 (Overall Armor STR Scroll: Lesser) worst=-131,500 filled/marked/dumped=532/4/0 items=88
+  [k1] OLD_FLIP    all         n=1064 wins=1054 hit=0.991 net=+6,418,885 per=+6,032 ex-top=+6,109,120 (Overall Armor STR Scroll: Lesser) worst=-131,500 filled/marked/dumped=1059/5/0 items=233
+  [k2] DIP_BUY     listings    n=   2 wins=   2 hit=1.0 net=+129,501 per=+64,750 ex-top=+14,000 (Kumbi Throwing Stars) worst=+14,000 filled/marked/dumped=2/0/0 items=2 n<10
+  [k2] DIP_BUY     sales-proxy n=   6 wins=   3 hit=0.5 net=-282,611 per=-47,101 ex-top=-437,212 (Overall Armor STR Scroll: Lesser) worst=-218,969 filled/marked/dumped=5/1/0 items=5 n<10
+  [k2] DIP_BUY     all         n=   8 wins=   5 hit=0.625 net=-153,110 per=-19,138 ex-top=-307,711 (Overall Armor STR Scroll: Lesser) worst=-218,969 filled/marked/dumped=7/1/0 items=7 n<10
+  [k2] BUY_TO_HOLD sales-proxy n=   6 wins=   4 hit=0.667 net=+730,780 per=+121,796 ex-top=-47,346 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/2/0 items=5 n<10
+  [k2] BUY_TO_HOLD all         n=   6 wins=   4 hit=0.667 net=+730,780 per=+121,796 ex-top=-47,346 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/2/0 items=5 n<10
+  [k2] OLD_FLIP    listings    n= 528 wins= 526 hit=0.996 net=+1,040,972 per=+1,971 ex-top=+923,724 (Black Friday Mystery Fashion Crate) worst=-1,090,222 filled/marked/dumped=527/1/0 items=228
+  [k2] OLD_FLIP    sales-proxy n= 536 wins= 524 hit=0.978 net=+3,601,734 per=+6,719 ex-top=+3,316,217 (Overall Armor STR Scroll: Lesser) worst=-217,199 filled/marked/dumped=532/4/0 items=88
+  [k2] OLD_FLIP    all         n=1064 wins=1050 hit=0.987 net=+4,642,707 per=+4,363 ex-top=+4,332,942 (Overall Armor STR Scroll: Lesser) worst=-1,090,222 filled/marked/dumped=1059/5/0 items=233
+== cutoff/mode 10|cap24+12M   selected=432 peak_open=24
+  [k1] DIP_BUY     listings    n=   3 wins=   3 hit=1.0 net=+977,724 per=+325,908 ex-top=+434,612 (Tobi Throwing Stars) worst=+129,612 filled/marked/dumped=3/0/0 items=3 n<10
+  [k1] DIP_BUY     sales-proxy n=   6 wins=   3 hit=0.5 net=-362,620 per=-60,436 ex-top=-363,120 (Overall Armor STR Scroll: Intermediate) worst=-218,969 filled/marked/dumped=5/1/0 items=4 n<10
+  [k1] DIP_BUY     all         n=   9 wins=   6 hit=0.667 net=+615,104 per=+68,344 ex-top=+71,992 (Tobi Throwing Stars) worst=-218,969 filled/marked/dumped=8/1/0 items=7 n<10
+  [k1] BUY_TO_HOLD listings    n=   1 wins=   0 hit=0.0 net=-117,052 per=-117,052 ex-top=+0 (Claw Attack Scroll: Intermediate) worst=-117,052 filled/marked/dumped=0/1/0 items=1 n<10
+  [k1] BUY_TO_HOLD sales-proxy n=   5 wins=   4 hit=0.8 net=+1,023,125 per=+204,625 ex-top=+130,354 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/1/0 items=4 n<10
+  [k1] BUY_TO_HOLD all         n=   6 wins=   4 hit=0.667 net=+906,073 per=+151,012 ex-top=+13,302 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/2/0 items=5 n<10
+  [k1] OLD_FLIP    listings    n= 123 wins= 123 hit=1.0 net=+704,573 per=+5,728 ex-top=+528,408 (Black Friday Mystery Fashion Crate) worst=+2 filled/marked/dumped=123/0/0 items=65
+  [k1] OLD_FLIP    sales-proxy n= 294 wins= 291 hit=0.99 net=+3,038,351 per=+10,334 ex-top=+2,781,695 (Overall Armor STR Scroll: Lesser) worst=-68,000 filled/marked/dumped=292/2/0 items=74
+  [k1] OLD_FLIP    all         n= 417 wins= 414 hit=0.993 net=+3,742,924 per=+8,975 ex-top=+3,486,268 (Overall Armor STR Scroll: Lesser) worst=-68,000 filled/marked/dumped=415/2/0 items=103
+  [k2] DIP_BUY     listings    n=   3 wins=   2 hit=0.667 net=-195,976 per=-65,325 ex-top=-325,588 (Kumbi Throwing Stars) worst=-339,588 filled/marked/dumped=3/0/0 items=3 n<10
+  [k2] DIP_BUY     sales-proxy n=   6 wins=   3 hit=0.5 net=-362,620 per=-60,436 ex-top=-363,120 (Overall Armor STR Scroll: Intermediate) worst=-218,969 filled/marked/dumped=5/1/0 items=4 n<10
+  [k2] DIP_BUY     all         n=   9 wins=   5 hit=0.556 net=-558,596 per=-62,066 ex-top=-688,208 (Kumbi Throwing Stars) worst=-339,588 filled/marked/dumped=8/1/0 items=7 n<10
+  [k2] BUY_TO_HOLD listings    n=   1 wins=   0 hit=0.0 net=-117,052 per=-117,052 ex-top=+0 (Claw Attack Scroll: Intermediate) worst=-117,052 filled/marked/dumped=0/1/0 items=1 n<10
+  [k2] BUY_TO_HOLD sales-proxy n=   5 wins=   4 hit=0.8 net=+1,023,125 per=+204,625 ex-top=+130,354 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/1/0 items=4 n<10
+  [k2] BUY_TO_HOLD all         n=   6 wins=   4 hit=0.667 net=+906,073 per=+151,012 ex-top=+13,302 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/2/0 items=5 n<10
+  [k2] OLD_FLIP    listings    n= 123 wins= 123 hit=1.0 net=+704,573 per=+5,728 ex-top=+528,408 (Black Friday Mystery Fashion Crate) worst=+2 filled/marked/dumped=123/0/0 items=65
+  [k2] OLD_FLIP    sales-proxy n= 294 wins= 289 hit=0.983 net=+2,727,951 per=+9,278 ex-top=+2,471,295 (Overall Armor STR Scroll: Lesser) worst=-155,300 filled/marked/dumped=292/2/0 items=74
+  [k2] OLD_FLIP    all         n= 417 wins= 412 hit=0.988 net=+3,432,524 per=+8,231 ex-top=+3,175,868 (Overall Armor STR Scroll: Lesser) worst=-155,300 filled/marked/dumped=415/2/0 items=103
+== cutoff/mode 10|cap17+12M   selected=307 peak_open=17
+  [k1] DIP_BUY     listings    n=   3 wins=   3 hit=1.0 net=+977,724 per=+325,908 ex-top=+434,612 (Tobi Throwing Stars) worst=+129,612 filled/marked/dumped=3/0/0 items=3 n<10
+  [k1] DIP_BUY     sales-proxy n=   6 wins=   3 hit=0.5 net=-362,620 per=-60,436 ex-top=-363,120 (Overall Armor STR Scroll: Intermediate) worst=-218,969 filled/marked/dumped=5/1/0 items=4 n<10
+  [k1] DIP_BUY     all         n=   9 wins=   6 hit=0.667 net=+615,104 per=+68,344 ex-top=+71,992 (Tobi Throwing Stars) worst=-218,969 filled/marked/dumped=8/1/0 items=7 n<10
+  [k1] BUY_TO_HOLD listings    n=   1 wins=   0 hit=0.0 net=-117,052 per=-117,052 ex-top=+0 (Claw Attack Scroll: Intermediate) worst=-117,052 filled/marked/dumped=0/1/0 items=1 n<10
+  [k1] BUY_TO_HOLD sales-proxy n=   5 wins=   4 hit=0.8 net=+1,023,125 per=+204,625 ex-top=+130,354 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/1/0 items=4 n<10
+  [k1] BUY_TO_HOLD all         n=   6 wins=   4 hit=0.667 net=+906,073 per=+151,012 ex-top=+13,302 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/2/0 items=5 n<10
+  [k1] OLD_FLIP    listings    n=  89 wins=  89 hit=1.0 net=+405,077 per=+4,551 ex-top=+243,372 (Black Friday Mystery Fashion Crate) worst=+4 filled/marked/dumped=89/0/0 items=50
+  [k1] OLD_FLIP    sales-proxy n= 203 wins= 201 hit=0.99 net=+2,664,868 per=+13,127 ex-top=+2,413,968 (Overall Armor DEX Scroll: Intermediate) worst=+0 filled/marked/dumped=203/0/0 items=69
+  [k1] OLD_FLIP    all         n= 292 wins= 290 hit=0.993 net=+3,069,945 per=+10,513 ex-top=+2,819,045 (Overall Armor DEX Scroll: Intermediate) worst=+0 filled/marked/dumped=292/0/0 items=93
+  [k2] DIP_BUY     listings    n=   3 wins=   2 hit=0.667 net=-195,976 per=-65,325 ex-top=-325,588 (Kumbi Throwing Stars) worst=-339,588 filled/marked/dumped=3/0/0 items=3 n<10
+  [k2] DIP_BUY     sales-proxy n=   6 wins=   3 hit=0.5 net=-362,620 per=-60,436 ex-top=-363,120 (Overall Armor STR Scroll: Intermediate) worst=-218,969 filled/marked/dumped=5/1/0 items=4 n<10
+  [k2] DIP_BUY     all         n=   9 wins=   5 hit=0.556 net=-558,596 per=-62,066 ex-top=-688,208 (Kumbi Throwing Stars) worst=-339,588 filled/marked/dumped=8/1/0 items=7 n<10
+  [k2] BUY_TO_HOLD listings    n=   1 wins=   0 hit=0.0 net=-117,052 per=-117,052 ex-top=+0 (Claw Attack Scroll: Intermediate) worst=-117,052 filled/marked/dumped=0/1/0 items=1 n<10
+  [k2] BUY_TO_HOLD sales-proxy n=   5 wins=   4 hit=0.8 net=+1,023,125 per=+204,625 ex-top=+130,354 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/1/0 items=4 n<10
+  [k2] BUY_TO_HOLD all         n=   6 wins=   4 hit=0.667 net=+906,073 per=+151,012 ex-top=+13,302 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/2/0 items=5 n<10
+  [k2] OLD_FLIP    listings    n=  89 wins=  89 hit=1.0 net=+405,077 per=+4,551 ex-top=+243,372 (Black Friday Mystery Fashion Crate) worst=+4 filled/marked/dumped=89/0/0 items=50
+  [k2] OLD_FLIP    sales-proxy n= 203 wins= 200 hit=0.985 net=+2,577,568 per=+12,697 ex-top=+2,326,668 (Overall Armor DEX Scroll: Intermediate) worst=-15,699 filled/marked/dumped=203/0/0 items=69
+  [k2] OLD_FLIP    all         n= 292 wins= 289 hit=0.99 net=+2,982,645 per=+10,214 ex-top=+2,731,745 (Overall Armor DEX Scroll: Intermediate) worst=-15,699 filled/marked/dumped=292/0/0 items=93
+== cutoff/mode 10|cap24+12M, flips margin>=3%   selected=424 peak_open=24
+  [k1] DIP_BUY     listings    n=   3 wins=   3 hit=1.0 net=+977,724 per=+325,908 ex-top=+434,612 (Tobi Throwing Stars) worst=+129,612 filled/marked/dumped=3/0/0 items=3 n<10
+  [k1] DIP_BUY     sales-proxy n=   5 wins=   2 hit=0.4 net=-437,212 per=-87,442 ex-top=-437,712 (Overall Armor STR Scroll: Intermediate) worst=-218,969 filled/marked/dumped=4/1/0 items=4 n<10
+  [k1] DIP_BUY     all         n=   8 wins=   5 hit=0.625 net=+540,512 per=+67,564 ex-top=-2,600 (Tobi Throwing Stars) worst=-218,969 filled/marked/dumped=7/1/0 items=7 n<10
+  [k1] BUY_TO_HOLD listings    n=   1 wins=   0 hit=0.0 net=-117,052 per=-117,052 ex-top=+0 (Claw Attack Scroll: Intermediate) worst=-117,052 filled/marked/dumped=0/1/0 items=1 n<10
+  [k1] BUY_TO_HOLD sales-proxy n=   6 wins=   4 hit=0.667 net=+845,425 per=+140,904 ex-top=-47,346 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/2/0 items=5 n<10
+  [k1] BUY_TO_HOLD all         n=   7 wins=   4 hit=0.571 net=+728,373 per=+104,053 ex-top=-164,398 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/3/0 items=6 n<10
+  [k1] OLD_FLIP    listings    n= 121 wins= 121 hit=1.0 net=+678,506 per=+5,607 ex-top=+516,895 (Black Friday Mystery Fashion Crate) worst=+2 filled/marked/dumped=121/0/0 items=68
+  [k1] OLD_FLIP    sales-proxy n= 288 wins= 286 hit=0.993 net=+3,383,332 per=+11,747 ex-top=+3,129,537 (Overall Armor STR Scroll: Lesser) worst=-68,000 filled/marked/dumped=286/2/0 items=76
+  [k1] OLD_FLIP    all         n= 409 wins= 407 hit=0.995 net=+4,061,839 per=+9,931 ex-top=+3,808,044 (Overall Armor STR Scroll: Lesser) worst=-68,000 filled/marked/dumped=407/2/0 items=106
+  [k2] DIP_BUY     listings    n=   3 wins=   2 hit=0.667 net=-195,976 per=-65,325 ex-top=-325,588 (Kumbi Throwing Stars) worst=-339,588 filled/marked/dumped=3/0/0 items=3 n<10
+  [k2] DIP_BUY     sales-proxy n=   5 wins=   2 hit=0.4 net=-437,212 per=-87,442 ex-top=-437,712 (Overall Armor STR Scroll: Intermediate) worst=-218,969 filled/marked/dumped=4/1/0 items=4 n<10
+  [k2] DIP_BUY     all         n=   8 wins=   4 hit=0.5 net=-633,188 per=-79,148 ex-top=-762,800 (Kumbi Throwing Stars) worst=-339,588 filled/marked/dumped=7/1/0 items=7 n<10
+  [k2] BUY_TO_HOLD listings    n=   1 wins=   0 hit=0.0 net=-117,052 per=-117,052 ex-top=+0 (Claw Attack Scroll: Intermediate) worst=-117,052 filled/marked/dumped=0/1/0 items=1 n<10
+  [k2] BUY_TO_HOLD sales-proxy n=   6 wins=   4 hit=0.667 net=+845,425 per=+140,904 ex-top=-47,346 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/2/0 items=5 n<10
+  [k2] BUY_TO_HOLD all         n=   7 wins=   4 hit=0.571 net=+728,373 per=+104,053 ex-top=-164,398 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/3/0 items=6 n<10
+  [k2] OLD_FLIP    listings    n= 121 wins= 121 hit=1.0 net=+678,506 per=+5,607 ex-top=+516,895 (Black Friday Mystery Fashion Crate) worst=+2 filled/marked/dumped=121/0/0 items=68
+  [k2] OLD_FLIP    sales-proxy n= 288 wins= 284 hit=0.986 net=+3,072,932 per=+10,669 ex-top=+2,819,137 (Overall Armor STR Scroll: Lesser) worst=-155,300 filled/marked/dumped=286/2/0 items=76
+  [k2] OLD_FLIP    all         n= 409 wins= 405 hit=0.99 net=+3,751,439 per=+9,172 ex-top=+3,497,644 (Overall Armor STR Scroll: Lesser) worst=-155,300 filled/marked/dumped=407/2/0 items=106
+== cutoff/mode 20|unconstrained   selected=1047 peak_open=203
+  [k1] DIP_BUY     listings    n=   2 wins=   2 hit=1.0 net=+420,501 per=+210,250 ex-top=+115,501 (Icicle) worst=+115,501 filled/marked/dumped=2/0/0 items=2 n<10
+  [k1] DIP_BUY     sales-proxy n=   4 wins=   2 hit=0.5 net=-75,042 per=-18,760 ex-top=-229,643 (Overall Armor STR Scroll: Lesser) worst=-212,499 filled/marked/dumped=3/1/0 items=4 n<10
+  [k1] DIP_BUY     all         n=   6 wins=   4 hit=0.667 net=+345,459 per=+57,576 ex-top=+40,459 (Icicle) worst=-212,499 filled/marked/dumped=5/1/0 items=6 n<10
+  [k1] BUY_TO_HOLD sales-proxy n=   7 wins=   4 hit=0.571 net=+612,780 per=+87,540 ex-top=-165,346 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/3/0 items=6 n<10
+  [k1] BUY_TO_HOLD all         n=   7 wins=   4 hit=0.571 net=+612,780 per=+87,540 ex-top=-165,346 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/3/0 items=6 n<10
+  [k1] OLD_FLIP    listings    n= 511 wins= 510 hit=0.998 net=+2,235,373 per=+4,374 ex-top=+2,082,917 (Tobi Throwing Stars) worst=-49,489 filled/marked/dumped=510/1/0 items=220
+  [k1] OLD_FLIP    sales-proxy n= 523 wins= 516 hit=0.987 net=+4,101,077 per=+7,841 ex-top=+3,844,421 (Overall Armor STR Scroll: Lesser) worst=-131,500 filled/marked/dumped=521/2/0 items=83
+  [k1] OLD_FLIP    all         n=1034 wins=1026 hit=0.992 net=+6,336,451 per=+6,128 ex-top=+6,024,772 (Overall Armor DEX Scroll: Intermediate) worst=-131,500 filled/marked/dumped=1031/3/0 items=223
+  [k2] DIP_BUY     listings    n=   2 wins=   2 hit=1.0 net=+129,501 per=+64,750 ex-top=+14,000 (Kumbi Throwing Stars) worst=+14,000 filled/marked/dumped=2/0/0 items=2 n<10
+  [k2] DIP_BUY     sales-proxy n=   4 wins=   2 hit=0.5 net=-75,042 per=-18,760 ex-top=-229,643 (Overall Armor STR Scroll: Lesser) worst=-212,499 filled/marked/dumped=3/1/0 items=4 n<10
+  [k2] DIP_BUY     all         n=   6 wins=   4 hit=0.667 net=+54,459 per=+9,076 ex-top=-100,142 (Overall Armor STR Scroll: Lesser) worst=-212,499 filled/marked/dumped=5/1/0 items=6 n<10
+  [k2] BUY_TO_HOLD sales-proxy n=   7 wins=   4 hit=0.571 net=+612,780 per=+87,540 ex-top=-165,346 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/3/0 items=6 n<10
+  [k2] BUY_TO_HOLD all         n=   7 wins=   4 hit=0.571 net=+612,780 per=+87,540 ex-top=-165,346 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/3/0 items=6 n<10
+  [k2] OLD_FLIP    listings    n= 511 wins= 509 hit=0.996 net=+992,695 per=+1,942 ex-top=+870,593 (Black Friday Mystery Fashion Crate) worst=-1,090,222 filled/marked/dumped=510/1/0 items=220
+  [k2] OLD_FLIP    sales-proxy n= 523 wins= 513 hit=0.981 net=+3,567,577 per=+6,821 ex-top=+3,310,921 (Overall Armor STR Scroll: Lesser) worst=-217,199 filled/marked/dumped=521/2/0 items=83
+  [k2] OLD_FLIP    all         n=1034 wins=1022 hit=0.988 net=+4,560,273 per=+4,410 ex-top=+4,279,369 (Overall Armor STR Scroll: Lesser) worst=-1,090,222 filled/marked/dumped=1031/3/0 items=223
+== cutoff/mode 20|cap24+12M   selected=429 peak_open=24
+  [k1] DIP_BUY     listings    n=   3 wins=   3 hit=1.0 net=+977,724 per=+325,908 ex-top=+434,612 (Tobi Throwing Stars) worst=+129,612 filled/marked/dumped=3/0/0 items=3 n<10
+  [k1] DIP_BUY     sales-proxy n=   4 wins=   2 hit=0.5 net=-155,051 per=-38,762 ex-top=-155,551 (Overall Armor STR Scroll: Intermediate) worst=-212,499 filled/marked/dumped=3/1/0 items=3 n<10
+  [k1] DIP_BUY     all         n=   7 wins=   5 hit=0.714 net=+822,673 per=+117,524 ex-top=+279,561 (Tobi Throwing Stars) worst=-212,499 filled/marked/dumped=6/1/0 items=6 n<10
+  [k1] BUY_TO_HOLD listings    n=   1 wins=   0 hit=0.0 net=-117,052 per=-117,052 ex-top=+0 (Claw Attack Scroll: Intermediate) worst=-117,052 filled/marked/dumped=0/1/0 items=1 n<10
+  [k1] BUY_TO_HOLD sales-proxy n=   6 wins=   4 hit=0.667 net=+905,125 per=+150,854 ex-top=+12,354 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/2/0 items=5 n<10
+  [k1] BUY_TO_HOLD all         n=   7 wins=   4 hit=0.571 net=+788,073 per=+112,581 ex-top=-104,698 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/3/0 items=6 n<10
+  [k1] OLD_FLIP    listings    n= 122 wins= 122 hit=1.0 net=+631,702 per=+5,177 ex-top=+539,855 (Black Friday Mystery Fashion Crate) worst=+2 filled/marked/dumped=122/0/0 items=62
+  [k1] OLD_FLIP    sales-proxy n= 293 wins= 291 hit=0.993 net=+3,049,186 per=+10,406 ex-top=+2,795,391 (Overall Armor STR Scroll: Lesser) worst=-31,399 filled/marked/dumped=292/1/0 items=74
+  [k1] OLD_FLIP    all         n= 415 wins= 413 hit=0.995 net=+3,680,888 per=+8,869 ex-top=+3,427,093 (Overall Armor STR Scroll: Lesser) worst=-31,399 filled/marked/dumped=414/1/0 items=99
+  [k2] DIP_BUY     listings    n=   3 wins=   2 hit=0.667 net=-195,976 per=-65,325 ex-top=-325,588 (Kumbi Throwing Stars) worst=-339,588 filled/marked/dumped=3/0/0 items=3 n<10
+  [k2] DIP_BUY     sales-proxy n=   4 wins=   2 hit=0.5 net=-155,051 per=-38,762 ex-top=-155,551 (Overall Armor STR Scroll: Intermediate) worst=-212,499 filled/marked/dumped=3/1/0 items=3 n<10
+  [k2] DIP_BUY     all         n=   7 wins=   4 hit=0.571 net=-351,027 per=-50,146 ex-top=-480,639 (Kumbi Throwing Stars) worst=-339,588 filled/marked/dumped=6/1/0 items=6 n<10
+  [k2] BUY_TO_HOLD listings    n=   1 wins=   0 hit=0.0 net=-117,052 per=-117,052 ex-top=+0 (Claw Attack Scroll: Intermediate) worst=-117,052 filled/marked/dumped=0/1/0 items=1 n<10
+  [k2] BUY_TO_HOLD sales-proxy n=   6 wins=   4 hit=0.667 net=+905,125 per=+150,854 ex-top=+12,354 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/2/0 items=5 n<10
+  [k2] BUY_TO_HOLD all         n=   7 wins=   4 hit=0.571 net=+788,073 per=+112,581 ex-top=-104,698 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/3/0 items=6 n<10
+  [k2] OLD_FLIP    listings    n= 122 wins= 122 hit=1.0 net=+631,702 per=+5,177 ex-top=+539,855 (Black Friday Mystery Fashion Crate) worst=+2 filled/marked/dumped=122/0/0 items=62
+  [k2] OLD_FLIP    sales-proxy n= 293 wins= 289 hit=0.986 net=+2,738,786 per=+9,347 ex-top=+2,484,991 (Overall Armor STR Scroll: Lesser) worst=-155,300 filled/marked/dumped=292/1/0 items=74
+  [k2] OLD_FLIP    all         n= 415 wins= 411 hit=0.99 net=+3,370,488 per=+8,121 ex-top=+3,116,693 (Overall Armor STR Scroll: Lesser) worst=-155,300 filled/marked/dumped=414/1/0 items=99
+== cutoff/mode 20|cap17+12M   selected=303 peak_open=17
+  [k1] DIP_BUY     listings    n=   3 wins=   3 hit=1.0 net=+977,724 per=+325,908 ex-top=+434,612 (Tobi Throwing Stars) worst=+129,612 filled/marked/dumped=3/0/0 items=3 n<10
+  [k1] DIP_BUY     sales-proxy n=   4 wins=   2 hit=0.5 net=-155,051 per=-38,762 ex-top=-155,551 (Overall Armor STR Scroll: Intermediate) worst=-212,499 filled/marked/dumped=3/1/0 items=3 n<10
+  [k1] DIP_BUY     all         n=   7 wins=   5 hit=0.714 net=+822,673 per=+117,524 ex-top=+279,561 (Tobi Throwing Stars) worst=-212,499 filled/marked/dumped=6/1/0 items=6 n<10
+  [k1] BUY_TO_HOLD listings    n=   1 wins=   0 hit=0.0 net=-117,052 per=-117,052 ex-top=+0 (Claw Attack Scroll: Intermediate) worst=-117,052 filled/marked/dumped=0/1/0 items=1 n<10
+  [k1] BUY_TO_HOLD sales-proxy n=   6 wins=   4 hit=0.667 net=+905,125 per=+150,854 ex-top=+12,354 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/2/0 items=5 n<10
+  [k1] BUY_TO_HOLD all         n=   7 wins=   4 hit=0.571 net=+788,073 per=+112,581 ex-top=-104,698 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/3/0 items=6 n<10
+  [k1] OLD_FLIP    listings    n=  87 wins=  87 hit=1.0 net=+327,806 per=+3,767 ex-top=+250,419 (Black Friday Mystery Fashion Crate) worst=+4 filled/marked/dumped=87/0/0 items=47
+  [k1] OLD_FLIP    sales-proxy n= 202 wins= 201 hit=0.995 net=+2,543,826 per=+12,593 ex-top=+2,265,165 (Overall Armor STR Scroll: Lesser) worst=+0 filled/marked/dumped=202/0/0 items=64
+  [k1] OLD_FLIP    all         n= 289 wins= 288 hit=0.997 net=+2,871,632 per=+9,936 ex-top=+2,592,971 (Overall Armor STR Scroll: Lesser) worst=+0 filled/marked/dumped=289/0/0 items=85
+  [k2] DIP_BUY     listings    n=   3 wins=   2 hit=0.667 net=-195,976 per=-65,325 ex-top=-325,588 (Kumbi Throwing Stars) worst=-339,588 filled/marked/dumped=3/0/0 items=3 n<10
+  [k2] DIP_BUY     sales-proxy n=   4 wins=   2 hit=0.5 net=-155,051 per=-38,762 ex-top=-155,551 (Overall Armor STR Scroll: Intermediate) worst=-212,499 filled/marked/dumped=3/1/0 items=3 n<10
+  [k2] DIP_BUY     all         n=   7 wins=   4 hit=0.571 net=-351,027 per=-50,146 ex-top=-480,639 (Kumbi Throwing Stars) worst=-339,588 filled/marked/dumped=6/1/0 items=6 n<10
+  [k2] BUY_TO_HOLD listings    n=   1 wins=   0 hit=0.0 net=-117,052 per=-117,052 ex-top=+0 (Claw Attack Scroll: Intermediate) worst=-117,052 filled/marked/dumped=0/1/0 items=1 n<10
+  [k2] BUY_TO_HOLD sales-proxy n=   6 wins=   4 hit=0.667 net=+905,125 per=+150,854 ex-top=+12,354 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/2/0 items=5 n<10
+  [k2] BUY_TO_HOLD all         n=   7 wins=   4 hit=0.571 net=+788,073 per=+112,581 ex-top=-104,698 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=4/3/0 items=6 n<10
+  [k2] OLD_FLIP    listings    n=  87 wins=  87 hit=1.0 net=+327,806 per=+3,767 ex-top=+250,419 (Black Friday Mystery Fashion Crate) worst=+4 filled/marked/dumped=87/0/0 items=47
+  [k2] OLD_FLIP    sales-proxy n= 202 wins= 200 hit=0.99 net=+2,456,526 per=+12,161 ex-top=+2,177,865 (Overall Armor STR Scroll: Lesser) worst=-15,699 filled/marked/dumped=202/0/0 items=64
+  [k2] OLD_FLIP    all         n= 289 wins= 287 hit=0.993 net=+2,784,332 per=+9,634 ex-top=+2,505,671 (Overall Armor STR Scroll: Lesser) worst=-15,699 filled/marked/dumped=289/0/0 items=85
+== cutoff/mode 20|cap24+12M, flips margin>=3%   selected=422 peak_open=24
+  [k1] DIP_BUY     listings    n=   3 wins=   3 hit=1.0 net=+977,724 per=+325,908 ex-top=+434,612 (Tobi Throwing Stars) worst=+129,612 filled/marked/dumped=3/0/0 items=3 n<10
+  [k1] DIP_BUY     sales-proxy n=   3 wins=   2 hit=0.667 net=-57,398 per=-19,132 ex-top=-211,999 (Overall Armor STR Scroll: Lesser) worst=-212,499 filled/marked/dumped=2/1/0 items=3 n<10
+  [k1] DIP_BUY     all         n=   6 wins=   5 hit=0.833 net=+920,326 per=+153,387 ex-top=+377,214 (Tobi Throwing Stars) worst=-212,499 filled/marked/dumped=5/1/0 items=6 n<10
+  [k1] BUY_TO_HOLD listings    n=   1 wins=   0 hit=0.0 net=-117,052 per=-117,052 ex-top=+0 (Claw Attack Scroll: Intermediate) worst=-117,052 filled/marked/dumped=0/1/0 items=1 n<10
+  [k1] BUY_TO_HOLD sales-proxy n=   8 wins=   5 hit=0.625 net=+824,151 per=+103,018 ex-top=-68,620 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=5/3/0 items=7 n<10
+  [k1] BUY_TO_HOLD all         n=   9 wins=   5 hit=0.556 net=+707,099 per=+78,566 ex-top=-185,672 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=5/4/0 items=8 n<10
+  [k1] OLD_FLIP    listings    n= 121 wins= 121 hit=1.0 net=+701,740 per=+5,799 ex-top=+525,575 (Black Friday Mystery Fashion Crate) worst=+2 filled/marked/dumped=121/0/0 items=65
+  [k1] OLD_FLIP    sales-proxy n= 286 wins= 285 hit=0.997 net=+3,419,425 per=+11,956 ex-top=+3,140,764 (Overall Armor STR Scroll: Lesser) worst=-31,399 filled/marked/dumped=285/1/0 items=77
+  [k1] OLD_FLIP    all         n= 407 wins= 406 hit=0.998 net=+4,121,165 per=+10,125 ex-top=+3,842,504 (Overall Armor STR Scroll: Lesser) worst=-31,399 filled/marked/dumped=406/1/0 items=104
+  [k2] DIP_BUY     listings    n=   3 wins=   2 hit=0.667 net=-195,976 per=-65,325 ex-top=-325,588 (Kumbi Throwing Stars) worst=-339,588 filled/marked/dumped=3/0/0 items=3 n<10
+  [k2] DIP_BUY     sales-proxy n=   3 wins=   2 hit=0.667 net=-57,398 per=-19,132 ex-top=-211,999 (Overall Armor STR Scroll: Lesser) worst=-212,499 filled/marked/dumped=2/1/0 items=3 n<10
+  [k2] DIP_BUY     all         n=   6 wins=   4 hit=0.667 net=-253,374 per=-42,229 ex-top=-407,975 (Overall Armor STR Scroll: Lesser) worst=-339,588 filled/marked/dumped=5/1/0 items=6 n<10
+  [k2] BUY_TO_HOLD listings    n=   1 wins=   0 hit=0.0 net=-117,052 per=-117,052 ex-top=+0 (Claw Attack Scroll: Intermediate) worst=-117,052 filled/marked/dumped=0/1/0 items=1 n<10
+  [k2] BUY_TO_HOLD sales-proxy n=   8 wins=   5 hit=0.625 net=+824,151 per=+103,018 ex-top=-68,620 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=5/3/0 items=7 n<10
+  [k2] BUY_TO_HOLD all         n=   9 wins=   5 hit=0.556 net=+707,099 per=+78,566 ex-top=-185,672 (Tobi Throwing Stars) worst=-611,878 filled/marked/dumped=5/4/0 items=8 n<10
+  [k2] OLD_FLIP    listings    n= 121 wins= 121 hit=1.0 net=+701,740 per=+5,799 ex-top=+525,575 (Black Friday Mystery Fashion Crate) worst=+2 filled/marked/dumped=121/0/0 items=65
+  [k2] OLD_FLIP    sales-proxy n= 286 wins= 283 hit=0.99 net=+3,109,025 per=+10,870 ex-top=+2,830,364 (Overall Armor STR Scroll: Lesser) worst=-155,300 filled/marked/dumped=285/1/0 items=77
+  [k2] OLD_FLIP    all         n= 407 wins= 404 hit=0.993 net=+3,810,765 per=+9,363 ex-top=+3,532,104 (Overall Armor STR Scroll: Lesser) worst=-155,300 filled/marked/dumped=406/1/0 items=104

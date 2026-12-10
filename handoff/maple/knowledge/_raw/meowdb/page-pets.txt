@@ -1,0 +1,50 @@
+ | NiaMeowDB | / | Pets | Pets
+ | Every pet in MapleStory Classic World. Open one to see how it moves and talks, and to play with it.
+ | How pet levels and hunger work | → | 
+ | The New Journey Begins runs from November 18 (after maintenance) to December 16, 2026. During the event, you can earn a free Snail. At level 10, accept [Event] The New Journey Begins from Maple Administrator. Collect 30 Maple Leaves from monsters level 10 or above and exchange them for your first check-in reward. You can claim it once in each world. The Snail is untradable, expires December 16, 2026 at 3:59 PM PST, and cannot be revived.
+ | Event details from Nexon | → | Browse all pet gear | → | 
+ | All | In Cash Shop | Easiest to level | 
+ | Brown Kitty | Lifespan | 30 days | Hunger | 2 | Lv 30 in ~25.0k commands | In Cash Shop | 
+ | Brown Puppy | Lifespan | 30 days | Hunger | 3 | Lv 30 in ~32.8k commands | In Cash Shop | 
+ | Pink Bunny | Lifespan | 30 days | Hunger | 2 | Lv 30 in ~25.0k commands | In Cash Shop | 
+ | Mini Kargo | Lifespan | 90 days | Hunger | 3 | Lv 30 in ~23.1k commands | Not sold right now | 
+ | Black Kitty | Lifespan | 30 days | Hunger | 2 | Lv 30 in ~25.0k commands | In Cash Shop | 
+ | White Bunny | Lifespan | 30 days | Hunger | 2 | Lv 30 in ~25.0k commands | In Cash Shop | 
+ | Husky | Lifespan | 7 days | Hunger | 2 | Lv 30 in ~21.4k commands | Not sold right now | 
+ | Black Pig | Lifespan | 30 days | Hunger | 5 | Lv 30 in ~19.1k commands | In Cash Shop | 
+ | Panda | Lifespan | 3 days | Hunger | 4 | Lv 30 in ~21.7k commands | Not sold right now | 
+ | Dino Boy | Lifespan | 3 days | Hunger | 4 | Lv 30 in ~21.7k commands | Not sold right now | 
+ | Dino Girl | Lifespan | 90 days | Hunger | 4 | Lv 30 in ~21.7k commands | Not sold right now | 
+ | Maple Snail | Lifespan | 30 days | Hunger | 1 | Lv 30 in ~30.0k commands | Not sold right now | 
+ | Monkey | Lifespan | 90 days | Hunger | 4 | Lv 30 in ~21.7k commands | Not sold right now | 
+ | White Tiger | Lifespan | 90 days | Hunger | 2 | Lv 30 in ~16.5k commands | Not sold right now | 
+ | Elephant | Lifespan | 90 days | Hunger | 5 | Lv 30 in ~21.7k commands | Not sold right now | 
+ | Dasher | Lifespan | 90 days | Hunger | 2 | Lv 30 in ~26.7k commands | Not sold right now | 
+ | Robot | Lifespan | 90 days | Hunger | 2 | Lv 30 in ~16.3k commands | Not sold right now | 
+ | Mini Yeti | Lifespan | 90 days | Hunger | 3 | Lv 30 in ~15.1k commands | Not sold right now | 
+ | Turkey | Lifespan | 30 days | Hunger | 2 | Lv 30 in ~31.4k commands | Not sold right now | 
+ | Penguin | Lifespan | 90 days | Hunger | 2 | Lv 30 in ~23.7k commands | Not sold right now | 
+ | Black Bunny | Lifespan | 30 days | Hunger | 2 | Lv 30 in ~25.0k commands | Not sold right now | 
+ | Husky (Alt) | Lifespan | 30 days | Hunger | 2 | Lv 30 in ~21.4k commands | Not sold right now | 
+ | Porcupine | Lifespan | 90 days | Hunger | 3 | Lv 30 in ~12.4k commands | Not sold right now | 
+ | Jr. Reaper | Lifespan | 90 days | Hunger | 2 | Lv 30 in ~18.5k commands | Not sold right now | 
+ | Snowman | Lifespan | 90 days | Hunger | 2 | Lv 30 in ~15.5k commands | Not sold right now | 
+ | Orange Tiger | Lifespan | 90 days | Hunger | 2 | Lv 30 in ~16.5k commands | Not sold right now | 
+ | Skunk | Lifespan | 90 days | Hunger | 2 | Lv 30 in ~20.4k commands | Not sold right now | 
+ | Kino | Lifespan | 90 days | Hunger | 2 | Lv 30 in ~17.3k commands | Not sold right now | 
+ | Gorilla Robo | Lifespan | 90 days | Hunger | 2 | Not sold right now | 
+ | Crys.Rudolph | Lifespan | 90 days | Hunger | 3 | Lv 30 in ~18.3k commands | Not sold right now | 
+ | Toucan | Lifespan | 90 days | Hunger | 3 | Lv 30 in ~29.5k commands | Not sold right now | 
+ | White Duck | Lifespan | 90 days | Hunger | 3 | Lv 30 in ~16.3k commands | Not sold right now | 
+ | Golden Pig | Lifespan | 90 days | Hunger | 5 | Lv 30 in ~17.8k commands | Not sold right now | 
+ | Snail (Alt) | Lifespan | Until November 19, 2026 | Hunger | 1 | Lv 30 in ~30.0k commands | Not sold right now | 
+ | Snail | Lifespan | 5 hours | Hunger | 1 | Lv 30 in ~30.0k commands | Not sold right now | 
+ | Pet questions
+ | Can you get a free pet in MapleStory Classic?
+ | Yes. A free Snail pet is the Day 1 reward of two check-in events: The Journey Begins (October 21 to November 18, 2026) and The New Journey Begins (November 18 to December 16, 2026). For The New Journey Begins, accept [Event] The New Journey Begins from Maple Administrator at level 10 or above, then hand in 30 Maple Leaves from monsters level 10 or above. You can claim that Snail once in each world. Both Snails are untradable. Each one expires when its event ends and cannot be revived.
+ | Check-in rewards | → | 
+ | A cozy fan database kept by a little cat family: the dad, the mom, and baby Nia. Say hi on | our Discord | . | 
+ | Browse all | MapleStory Classic | · | Items | · | Monsters | · | NPCs | · | Quests | · | Events | · | Maps | · | Classes | · | Crafting | · | Shops | · | Tier List | · | News | · | Guides | · | Builds | 
+ | Privacy | · | Ad preferences | · | Terms | · | Reuse | · | Security | · | Business | · | Credits | · | Report content | · | Report bug | · | Do Not Sell or Share My Personal Information | English | EN | 
+ | Meet at the town square | Forum | → | Community Polls | → | Browse builds | → | 
+ | members archive | 

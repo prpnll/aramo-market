@@ -1,0 +1,28 @@
+# Market data: too big for git, backed up separately
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+*.gz
+*.part[0-9]*
+handoff/Aramo/
+
+# Secrets: never committed
+.env
+*.env
+secrets/
+private/
+**/hits-page/secrets/
+*.pem
+*.key
+id_*
+store.db
+
+# Noise
+.DS_Store
+__pycache__/
+*.pyc
+**/collector/logs/
+.wrangler/
+node_modules/

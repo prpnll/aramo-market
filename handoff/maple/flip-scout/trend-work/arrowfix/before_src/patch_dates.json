@@ -1,0 +1,20 @@
+{
+  "_doc": "Game patches / maintenances with game changes, for research change 8 (prices not called stable until 72h after a patch; top-scrolled copies get 14 more days). Built 2026-12-06 from /workspace/maple/news/timeline.json (categories patch/maintenance/update with implemented_at; billing-only and cash-shop rows left out) and knowledge/events/patch-timeline.md. Times are ISO with offset. Add new patches here (or re-run research_rules.py --rebuild-patches).",
+  "stable_hours": 72,
+  "top_scrolled_extra_days": 14,
+  "past": [
+    {"id": "45621", "at": "2026-10-06T20:00:00+02:00", "what": "Founder's Access launch"},
+    {"id": "46321", "at": "2026-10-08T17:25:00+02:00", "what": "Unscheduled maintenance (Coconut NPC price)"},
+    {"id": "46523", "at": "2026-10-15T19:50:00+02:00", "what": "Minor patch (exploit fixes)"},
+    {"id": "46506", "at": "2026-10-21T20:00:00+02:00", "what": "Grand Launch v1.0.0"},
+    {"id": "47098", "at": "2026-10-22T23:14:00+02:00", "what": "Debt System maintenance"},
+    {"id": "47298", "at": "2026-10-29T16:54:00+01:00", "what": "Maint v1.1.0"},
+    {"id": "47370", "at": "2026-10-31T00:25:00+01:00", "what": "Emergency maint (spawn system)"},
+    {"id": "47580", "at": "2026-11-05T01:54:00+01:00", "what": "Unscheduled maint (bot detection)"},
+    {"id": "48255", "at": "2026-11-18T19:37:00+01:00", "what": "Update v2.0.0 Forgotten Hollow (Crafting Lv 9, new weapons)", "top_scrolled": true},
+    {"id": "49052", "at": "2026-11-24T18:16:00+01:00", "what": "Maint v2.1.0 (Black Sack ban lifted, Lorang/Clang changes)"}
+  ],
+  "upcoming": [
+    {"id": "49181", "date": "2026-12-09", "at": null, "what": "Hearth and Hollow update (guilds, King Clang, Zelya PQ, Job Balancing, new equips). Date from Nexon press release; maintenance time not posted.", "top_scrolled": true}
+  ]
+}

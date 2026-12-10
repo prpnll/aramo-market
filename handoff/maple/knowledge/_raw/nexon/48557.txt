@@ -1,0 +1,17 @@
+[Completed] Scheduled Game Update - November 18, 2026
+2026-11-18T10:00:22Z
+
+[Updated 11/18 at 10:37 AM PDT] The maintenance has been completed and we have extended Cash Shop items in your inventory for 6 hours. Please restart your Nexon Launcher or Steam to ensure you receive the latest client update.
+MapleStory Classic World will be performing a scheduled maintenance starting on Wednesday, November 18, 2026 at 5:00 AM PST (8:00 AM EST / 2:00 PM CET / 12:00 AM AEDT November 19). We anticipate the maintenance to last approximately 5 hours, concluding around 10:00 AM PST (1:00 PM EST / 7:00 PM CET / 5:00 AM AEDT November 19).
+Times:
+Wednesday, November 18, 2026
+PST (UTC -8): 5:00 AM - 10:00 AM
+EST (UTC -5): 8:00 AM - 1:00 PM
+CET (UTC +1): 2:00 PM - 7:00 PM 
+AEDT (UTC +11): 12:00 AM November 19 - 5:00 AM November 19
+What will be unavailable:
+All MapleStory Classic World game servers.
+Changes and Updates:
+MapleStory Classic World will be updated to v.2.0.0.
+Monthly Windows Update.
+Patch Notes are available here

@@ -1,0 +1,306 @@
+
+Level 30 to 70 class guide
+MapleStory Classic Spearman Build and Leveling Guide: Lv 30-70
+Spearmen fight with the longest Warrior weapons. Spears and polearms have farther hitboxes/reach than swords or axes, Rush groups mobs, and Final Attack can add a heavy second hit that restores HP.
+By Nia Meow · Updated 2026-11-19 · Spearman class page · 
+This guide is based off of a realistic lv 70 Spearman build by Grummash.
+Ad blocked? Fair. NiaDB pays for catnip with ads. No hard feelings.
+Buy us a coffee →
+ProsExcellent damage per point of MP spent.
+Spear and polearm give Warriors their longest basic melee reach.
+Polearm Mastery adds +20 Movement Speed without using a gear slot.
+ConsThe spear path gets no passive Speed; Polearm fixes mobility only after Mastery investment.
+No party buff or debuff before third job: Hyper Body is a Dragon Knight skill.
+No shield option; Spearmen do not get the Guard passive that can negate physical attacks.
+Mastery, Booster, and Final Attack lock SP to spear or polearm.
+Power Strike and Slash Blast remain the main DPS skills until third job, which has no date yet.
+Contents
+Starting at level 30
+Accuracy after level 30
+Levels 30-70: Spearman skill build and levelingLevel 30 Spearman job advancement
+Level 70 Spear sample skill target
+Spearman SP allocation: levels 30-70
+Possible changes to the default order
+Spearman AP allocation: levels 30-70
+Recommended equipment: levels 30-70
+Training maps: levels 30-70
+Spear vs. polearm: which one is best?The 60/40 swing and stab split
+Polearm vs. Spear: levels 10-70
+Weapon Reach (Hitbox)Which Spearman skills use weapon reach?
+Mastery and Booster explained
+Final Attack explained
+Iron Will and Rush explained
+W.ATK or Critical Rate on gloves?
+Find your build's best training map with Training Advisor
+Recommended potions
+Common Spearman mistakes
+Sample level 70 Spearman build by GrummashEquipment and scrolls
+At level 70: become a Dragon Knight
+Starting at level 30
+New Warrior? Finish the Warrior level 1-30 guide first. The Accuracy formula, first-job SP allocation, early equipment, citizenship, and training maps are on there.
+First-job endpointPower Strike 20, Slash Blast 19, Precise Strikes 15, Improved HP Recovery 3, Max HP Increase 3, and Iron Body 1.
+Meso Saver endpointPower Strike 20, Precise Strikes 15, Improved HP Recovery 15, Max HP Increase 3, and Iron Body 8. Improved HP Recovery 15 makes potions heal 50% more (24% at 3). It skips Slash Blast.
+Heavy potion use endpointPower Strike 20, Slash Blast 20, Improved HP Recovery 15, Max HP Increase 3, Iron Body 1, and Precise Strikes 2. Potions heal 50% more and Slash Blast stays maxed. Precise Strikes 2 gives +6 Accuracy and +1% Critical Rate (+20 and +5% at 15).
+Reference level 30 stats135 base STR / 27 base DEX
+135 STR / 30 DEX / 74 ACC with the sample gear
+After the job advancementPut the first Spearman SP into Rush.
+Forked Spear52 W.ATK before scrolling.
+Accuracy after level 30
+Your Accuracy has to keep up with the mobs you train on. Fighting a mob above your level raises the Accuracy it takes to hit it.
+Read the full Warrior Accuracy explanationOpen Accuracy Simulator
+Levels 30-70: Spearman Skill Build and Leveling
+Polearm is the easier second-job default, but the detailed order uses Spear to match Grummash's realistic level 70 build. For Polearm, replace Spear Mastery, Final Attack: Spear, and Spear Booster with their Polearm versions at the same levels.
+Level 30 Spearman job advancement
+Return to Dances with Balrog in Perion and begin the Warrior's second-job advancement. Complete the instructor's test, bring back the Proof of a Hero, and choose Spearman.
+Put the first second-job SP into Rush. Rush 1 gives immediate movement and crowd control. It costs 35 MP, so use it sparingly and to group mobs together.
+Level 70 Spear sample skill target
+ | Skill | SP | Max result | 
+ | Spear Mastery | 20 / 20 | Mastery 10 and a 20% chance to ignore enemy WDEF. | 
+ | Polearm Mastery | 1 / 20 | Saved spare point. The Spear build does not use its stats. | 
+ | Final Attack: Spear | 30 / 30 | 25% proc, 350% damage, absorbs 10% as HP, 16 MP per use. | 
+ | Spear Booster | 20 / 20 | +2 Attack Speed stages for 300 seconds. | 
+ | Iron Will | 30 / 30 | +50 WDEF and 35% chance to ignore knockback for 300 seconds. | 
+ | Rush | 20 / 20 | 150 distance, 80% damage, up to six mobs, 15 MP. | 
+Spearman SP allocation: levels 30-70
+Following an older build? Check the current skill changes before choosing your SP order.
+Level | Spend | Running total | Reason | 
+30 | Rush +1 | Rush 1 | Movement and mob control immediately. | 
+31 | Spear Mastery +3 | Mastery 3 | Unlock Final Attack. | 
+32 | Spear Mastery +2, Spear Booster +1 | Mastery 5 / Booster 1 | Unlock Booster and take one point for QoL. | 
+33 | Spear Mastery +1, Final Attack +2 | M 6 / FA 2 | Keep building the two damage skills. | 
+34-37 | Spear Mastery +12 | Mastery 18 | Raise minimum damage and the chance to ignore WDEF. | 
+38 | Spear Mastery +2, Final Attack +1 | Mastery 20 / FA 3 | Max Mastery. | 
+39-47 | Final Attack +27 | Final Attack 30 | Max the follow-up damage and HP recovery. | 
+48 | Spear Booster +3 | Booster 4 | Extend the speed buff. | 
+49-53 | Spear Booster +15 | Booster 19 | Longer duration and cheaper recasts. | 
+54 | Spear Booster +1, Rush +2 | Booster 20 / Rush 3 | Max Booster and return to Rush. | 
+55-59 | Rush +15 | Rush 18 | Raise distance, damage, and MP efficiency. | 
+60 | Rush +2, Iron Will +1 | Rush 20 / IW 1 | Max Rush, then unlock Iron Will. | 
+61-69 | Iron Will +27 | Iron Will 28 | Spend the remaining utility SP. | 
+70 | Iron Will +2, Polearm Mastery +1 | IW 30 / Polearm Mastery 1 | Finish Iron Will; park the final spare SP. | 
+Second-job SP cannot be spent on first-job skills, so finish the first-job plan by level 30. Character Builder flags any build that breaks it.
+Possible changes to the default order
+Booster 10 earlier
+Take more Booster after max Mastery if the shorter uptime annoys you. Lv 10 lasts 190 seconds but still costs 21 HP and 21 MP. This delays Final Attack damage and healing.
+Rush 10 earlier
+Rush reaches its full 150 movement distance at lv 10 and drops to 26 MP. Raise it after max Mastery when map layout and mob control matter more to you than Final Attack.
+Iron Will 1 early
+Iron Will needs no other skill, so one point can go in right after max Mastery. That first point already gives +20 of the skill's 50 max WDEF, plus a 5% chance to ignore knockback, for 150 seconds at 10 MP. Worth it when touch damage is eating your potions. The default order takes that point at level 60, so everything in between moves back one SP.
+Polearm path
+Use Polearm Mastery, Final Attack: Polearm, and Polearm Booster in the same slots. Polearm Mastery adds +20 Speed, and Weaponcrafting gives you three polearm upgrades. Put the spare level 70 point in Spear Mastery.
+xBucc's Spearman build
+xBucc's Spearman build uses a polearm and maxes Iron Will before Final Attack. He plans an SP reset in third job if the spear pulls ahead of the polearm. AP: DEX equal to your level, the rest in STR.
+Level | Skill levels reached | 
+30 | Rush 1 | 
+31-32 | Polearm Mastery 5, Polearm Booster 1 | 
+33-37 | Final Attack: Polearm 1, Polearm Mastery 19 | 
+38-47 | Polearm Mastery 20, Iron Will 29 | 
+48-50 | Iron Will 30, Rush 9 | 
+51-60 | Rush 10, Final Attack: Polearm 30 | 
+61-69 | Polearm Booster 20, Rush 18 | 
+70 | Rush 20, Spear Mastery 1 | 
+From xBucc's Lv 1-70 build guide video (Spearman chapter, October 29) and his one-page class guides.
+Spearman AP allocation: levels 30-70
+Every weapon needs a minimum total STR and DEX. STR is your main stat, so the STR side is always covered. Your total DEX is base DEX plus DEX from equipment. Raise DEX only until your total reaches the next weapon you will equip, then put every other AP into STR. Most spears and polearms need DEX equal to their level. The level 45 Bamboo Spear and the Yellow, White and Indigo Mops need no DEX.
+The first table shows the AP to put in at every level; the second is what each weapon needs. The plan counts the DEX on the sample gear: 3 at levels 30-35, 4 at levels 40-45, 7 at level 50, and 10 at level 70.
+Levels | AP each level | Base STR / DEX at the end | 
+30 | From the Warrior 1-30 guide | 135 / 27 | 
+31-34 | STR +5 | 155 / 27 | 
+35 | DEX +5 | 155 / 32 | 
+36-39 | STR +5 | 175 / 32 | 
+40 | STR +1, DEX +4 | 176 / 36 | 
+41-48 | STR +5 | 216 / 36 | 
+49 | STR +3, DEX +2 | 219 / 38 | 
+50 | DEX +5 | 219 / 43 | 
+51-66 | STR +5 | 299 / 43 | 
+67 | STR +3, DEX +2 | 302 / 45 | 
+68-70 | DEX +5 | 302 / 60 | 
+Level | Spear | Polearm | Total DEX needed | 
+30 | Forked Spear | Mithril Pole Arm | 30 | 
+35 | Nakamaki | Axe Pole Arm | 35 | 
+40 | Zeco | Axe Pole Arm | 40 / 35 | 
+45 | Zeco | Crescent Polearm | 40 | 
+50 | Serpent's Tongue | The Nine Dragons | 50 | 
+70 | Redemption | The Gold Dragon | 70 | 
+Grummash's level 70 build reaches Redemption's 70 with 60 base DEX and 10 DEX from equipment.
+Recommended equipment: levels 30-70
+Use the weapon that reaches the better guaranteed kill until your Spearman SP commits you to a family. After Mastery starts, swapping families turns off Mastery, Booster, and Final Attack.
+Level | Spear | Polearm | 
+30 | Forked Spear
+52 W.ATK, Speed 7 | Mithril Pole Arm
+55 W.ATK, Speed 8 | 
+35 | Nakamaki
+57 W.ATK, Speed 7 | Axe Pole Arm
+60 W.ATK, Speed 8 | 
+40 | Zeco
+59 W.ATK, Speed 6 | Axe Pole Arm
+60 W.ATK, Speed 8 | 
+50 | Serpent's Tongue
+69 W.ATK, Speed 6 | The Nine Dragons
+75 W.ATK, Speed 8 | 
+Keep the level 50 gear until level 70. Most level 60 and 70 gear will not be available until Ossyria opens.
+Capes with Accuracy: the level 46 Green Icarus Cape (+2 DEX), Yellow Icarus Cape (+2 Speed) and Blue Icarus Cape (+2 INT) each add +3 Accuracy, and the level 50 Green Napoleon adds +3 DEX and +4 Accuracy.
+The dad
+Random Dad Joke
+I have a whole net of fishing puns. This one is a keeper.
+Training maps: levels 30-70
+Good maps for each level range, in no particular order. The Training Advisor recommends the best map based on your level, equipment, and expected EXP efficiency. A map's Training loop tab shows the lap of spawn points your build walks there and its EXP per hour: try Ant Tunnel II.
+Levels | Good maps | 
+30-39 | Line 1 <Area 1>
+Tree Dungeon, Forest Up North IV
+Ant Tunnel IV
+Forgotten Entrance III (from level 36) | 
+40-49 | Ant Tunnel II
+Ant Tunnel III
+Hanging Gardens of Rot
+Forbidden Entrance (from level 46) | 
+50-59 | The Burnt Land I
+The Burnt Land III
+Precipice of Darkness
+Another Sanctuary (from level 56) | 
+60-70 | Tree Dungeon, Forest Up North IX
+Tree Dungeon, Forest Up North VIII
+The Forest of Evil II
+Another Sanctuary | 
+Find your best map in Training Advisor
+Spear vs. Polearm: Which One Is Best?
+Polearm can deal slightly more Power Strike and Slash Blast damage from levels 10-70. Polearm Mastery also gives +20 Movement Speed. Spear has faster weapons at several levels, so the damage gap narrows by level 70.
+The 60/40 swing and stab split
+Power Strike and Slash Blast use the ordinary Warrior attack split: 60% of attacks swing and 40% stab. Spear is stronger when it stabs. Polearm is stronger when it swings.
+60%Swing chance
+40%Stab chance
+2.30×Spear average
+2.70×Polearm average
+Weapon | 60% swing | 40% stab | Weighted average | Max Mastery bonus | 
+Spear | 1.5× weak roll | 3.5× strong roll | 2.30× | 20% chance to ignore enemy WDEF | 
+Polearm | 3.5× strong roll | 1.5× weak roll | 2.70× | +20 Movement Speed | 
+Weighted action multipliersSpear: (60% × 1.5) + (40% × 3.5) = 2.30
+Polearm: (60% × 3.5) + (40% × 1.5) = 2.70
+Polearm gets its strong action more often because swings are more common than stabs.
+Polearm's average STR multiplier is about 17.4% higher. That does not mean 17.4% more total damage. W.ATK, DEX, the base damage roll, Critical Rate, weapon speed, enemy WDEF, and guaranteed kill breakpoints still affect the final result.
+See the full Warrior damage formula
+Polearm vs. Spear: Levels 10-70
+Levels | The case for Polearms | The case for Spears | 
+10-29 | The 3.5× strong roll happens on 60% of attacks, and the listed polearms usually carry more W.ATK. | The spears in this level range are usually faster. Fish Spear also gives +1 ACC. | 
+30-69 | The guide's polearms carry 3-6 more W.ATK at most listed tiers, on top of the 2.70× average multiplier. Polearm Mastery also gives +20 Movement Speed. | Spear Mastery adds a 20% chance to ignore enemy WDEF, and several spears remain faster. | 
+70 | The sample Polearm build still leads Power Strike damage per minute. | Redemption is one Attack Speed stage faster, and third-job attacks remove Polearm's normal swing advantage. | 
+Three questions settle the choice for most players:
+Do you want +20 Movement Speed or a 20% chance to ignore enemy WDEF? Choose Polearm for movement or Spear for the WDEF ignore.
+Do you prefer faster attacks? Spear spends less time in each attack animation, which can reduce the hits you take while face tanking.
+How easy is the next weapon to get? Weaponcrafting offers Janitor's Mop at skill level 5, Axe Pole Arm at 7, and Crescent Polearm at 8. Those skill levels need character levels 25, 35 and 40, so you can only craft each one at its level if your Weaponcrafting kept up with your level. It has no spear recipe, but a cheap scrolled spear from the Free Market can still flip the decision.
+What +20 Speed means: Blue Carzen Boots add 4 Speed, five Lesser Speed scrolls add 5, and White Napoleon adds 3. That is +12 from both gear slots, while Polearm Mastery gives +20 without using either slot.
+Polearm deals more Power Strike damage than spear at level 30 and at level 70. It gets the stronger action more often, and the guide's polearms carry a little more W.ATK. Redemption's faster speed makes up part of the swing advantage at level 70. Piercing Crusher uses the same 2.5× multiplier for spear and polearm. Grummash's saved build finishes on Spear.
+Spear Mastery's WDEF ignore matters against armored mobs. At max Spear Mastery, each spear hit has a 20% chance to ignore the mob's WDEF and deal full damage. Against high-WDEF mobs that narrows Polearm's lead; against 0 WDEF mobs it adds nothing.
+Spear thrust: Spears and polearms share this hit zone. Spear gets its stronger damage roll on this action.Polearm swing: Polearm gets its stronger damage roll on this action.
+Weapon Reach (Hitbox)
+A melee hit lands inside a box in front of you. That box is the hitbox, and weapon reach is how far forward it goes. Spears and polearms have five basic attacks, three swings and two thrusts, each with its own box. Each attack uses one of the five at random, so the number below is the average reach of one basic attack.
+Forked Spear, Overhead swing. Any monster whose body touches the blue box gets hit: 51-133 px in front of you, from 24 px below your feet to 120 px above them.
+Spears and polearms have the longest melee reach of any weapon. They average 122 px per basic attack. Scimitar, Lion's Fang, Sparta, and Doombringer come next at 102 px, and two-handed axes and blunt weapons average 90 px. Spear and polearm share the same hit zones, so reach does not change which one you pick. Reach has a direct effect on DPS in practice. Longer reach makes mobs easier to hit from a distance and keeps them from getting close enough to hit you. See the full comparison in the weapon reach guide.
+122 px avg reach
+Forked Spear (Lv 30)
+Mithril Pole Arm (Lv 30)
+Axe Pole Arm (Lv 35)
+Nakamaki (Lv 35)
+Crescent Polearm (Lv 40)
+Zeco (Lv 40)
+Serpent's Tongue (Lv 50)
+The Nine Dragons (Lv 50)
+Holy Spear (Lv 60)
+Skylar (Lv 60)
+Redemption (Lv 70)
+The Gold Dragon (Lv 70)
+Which Spearman skills use weapon reach?
+Skill | Uses weapon reach? | Hitbox | 
+Basic attack | Yes | One of your weapon's five attacks, picked at random. | 
+Power Strike | Yes | The same five attacks and boxes as your basic attack. | 
+Slash Blast | Yes | The same five attacks and boxes as your basic attack. Once a monster is inside that box, Slash Blast's additional hits can reach mobs 130 px in front, or 150 px from skill Lv 11, with any weapon. | 
+Rush | No | Rush has its own box: 200 px in front of you and 50 px tall, or 220 px from skill Lv 11. | 
+Final Attack | Yes, its own two attacks | A Final Attack hit uses a wide swing or a deep thrust, picked at random, and each has its own box. They reach 124-144 px, depending on the weapon. It picks its own target inside that box, up to 1 monster. | 
+Mastery and Booster Explained
+Mastery raises your minimum damage. Booster makes you attack faster. Both only work with their matching weapon family.
+At max, both Masteries raise the weapon's Mastery level to 10. This lifts the STR term used by the weakest damage roll, so your minimum hit rises much more than your maximum. That is exactly what a guaranteed one-shot or two-shot build wants.
+Booster shifts the matching weapon two Attack Speed stages from skill Lv1. Higher skill levels increase the duration and lower the HP and MP cost.
+Level 70 Booster example: Grummash's Redemption build uses 70.4 Power Strikes per minute without Booster and 81.0 with Booster. That is 15.1% more attacks. Average damage per cast stays at 2,439, while one-minute damage rises from about 171,734 to 197,492.
+Spear Booster: Shamana's skill animation. Skill Lv1 already gives the full two-stage speed increase.
+Final Attack Explained
+You turn Final Attack on, and it stays on for 60 seconds. While it is on and an attack skill leaves a target in range, the matching weapon version has a 25% chance to add a second attack.
+25%Proc chance
+350%Single-target damage
+10%Damage absorbed as HP
+15%Max-HP absorption cap
+At max, the follow-up deals 350% damage to one mob and absorbs 10% of the damage dealt as HP. The HP gained per proc cannot exceed 15% of your Max HP or the enemy's Max HP.
+Leave it on when the extra hit removes a Power Strike or Slash Blast from the kill. Leave it off when your first skill already guarantees the kill, because an unnecessary follow-up costs animation time and 16 MP at max.
+Each FA proc plays its own attack animation, about 0.7 seconds with Booster. Spearman's Final Attack: Spear and Final Attack: Polearm only hit 1 mob and are always a damage boost if you're using Power Strike. They may be a damage boost when using Slash Blast, depending on the number of targets.
+Keep it on with Power Strike. With Slash Blast it helps on two mobs and costs damage on four, so leave it off for big groups.
+Final Attack: Spear: one target, heavy follow-up damage, and HP absorption.
+The dad
+Random Dad Joke
+I have a whole net of fishing puns. This one is a keeper.
+Iron Will and Rush Explained
+These are Spearman's survivability and map-control tools. Neither one replaces good HP potions or 100% hit rate.
+Iron Will
+Iron Will is self-only. At max skill level it gives +50 WDEF and a 35% chance to ignore knockback for 300 seconds. The WDEF lowers eligible physical damage; it does nothing against magic damage. Ignoring knockback keeps you planted close enough to continue swinging. Level it after Rush because it is the weakest part of the Spearman build.
+Rush
+Rush 1 moves 130 distance, attacks and knocks back up to six mobs, costs 35 MP, and has a 2-second cooldown. Rush reaches 150 distance at skill Lv10. At max skill level it deals 80% damage and costs 15 MP. You cannot be knocked back during the Rush itself.
+Simple grinding loop: Max Booster and Iron Will both last 300 seconds, so recast them together. Turn Final Attack back on when it runs out. Rush groups mobs, then Power Strike handles one target and Slash Blast handles several.
+Iron Will: +50 WDEF and 35% knockback ignore at max.Rush: Shamana pushes mobs forward with the Spearman version of the skill.
+W.ATK or Critical Rate on gloves?
+Both options use the same five glove slots.
+5x Gloves Attack Scroll: Lesser
++5 W.ATK
+5x Gloves Crit. Rate Scroll: Lesser
++5% Critical Rate
+Pick Attack. Five Attack scrolls add more expected damage than five Critical Rate scrolls.
+Spearman's Critical Damage is low, so more Critical Rate has a small effect.
+The ratio is the same at every grade. Lesser gives +1 W.ATK or +1% Critical Rate (+2 M.ATK), Intermediate +2/+2% (+4 M.ATK), Greater +3/+3% (+6 M.ATK), and Chaos +4/+4% (+8 M.ATK). Matching grades have the same success and destruction rates.
+W.ATK also helps guaranteed kills. It raises every physical hit, including your weakest normal roll and every critical hit. Critical Rate changes how often a critical occurs, so it cannot improve the weakest non-critical roll.
+Find Your Build's Best Training Map with Training Advisor
+Danger measures how hard a mob hits you for: under 10% of your HP is Safe, 10-24% is Caution, 25-49% is Danger, and 50%+ is Lethal.
+Guaranteed Power Strike killsGuaranteed 1-shot: Minimum damage per hit ≥ Mob HP
+Guaranteed 2-shot: 2 × Minimum damage per hit ≥ Mob HP
+Minimum damage is your weakest possible hit. If it is at least the mob's HP, every Power Strike kills in one hit, even when the game gives you the lowest damage roll. A guarantee also requires 100% hit rate because a miss deals no damage.
+Open your saved build in Character Builder and enter your real level, AP, equipment, scrolls, skill levels, HP, MP, WDEF, and MDEF.
+Choose Power Strike.
+Open By mob and enable Show min damage per hit. Check Hit Rate, Min / hit, Hits / kill, and MP / kill.
+Open By map and compare EXP, Danger, and the walk to the nearest potion shop.
+Temporary potion and buff scenarios change the calculation without changing the saved build. This makes it easy to compare no potion, Accuracy potion, Attack Power potion, Spear, and Polearm results.
+Grummash's Spearman in Training Advisor: personalized hit rate, damage, kills, MP use, and EXP per hour for the equipped build.Open this Spearman in Training AdvisorOpen this Spearman in Damage Simulator
+Recommended Potions
+Spearmen are MP efficient, but Power Strike, Slash Blast, Booster, and Rush still drain a new player's wallet. Buy the most cost-efficient potions.
+BEST TO BUYBest HP or MP recovered per meso
+Red Potion50 mesos · 100 HP2 HP per mesoFried Chicken60 mesos · 120 HP2 HP per mesoMeat80 mesos · 160 HP2 HP per mesoOrange50 mesos · 50 MP1 MP per mesoLemon150 mesos · 150 MP1 MP per meso
+SituationalBuy when the buff reaches a useful breakpoint
+Sniper Potion500 mesos · +5 ACC for 10 minUse to remove missesSupreme Sniper Potion600 mesos · +7 ACC for 15 minBest shop ACC buffWarrior Potion500 mesos · +10 Attack Power for 10 minUse for a damage breakpoint
+DON'T BUYWorse recovery per meso than the choices above
+White Potion350 mesos · 500 HP1.43 HP per mesoBlue Potion220 mesos · 200 MP0.91 MP per meso
+Lemon matches Orange at 1 MP per meso, restores three times as much MP per use, and is sold in every major training region.
+Level 70 cost example: Grummash's Redemption build uses about 81 Power Strikes per minute. At 12 MP each, that is about 972 MP, or 6.5 Lemons and 972 mesos per minute before Booster, Iron Will, Rush, HP food, or misses.
+Accuracy potions are worth it when they remove misses or unlock a faster EXP farming map. Test the potion in Training Advisor first. If your hit rate stays at 100% without it, spend the mesos elsewhere.
+Compare shop potion efficiency
+Common Spearman Mistakes
+Most bad Spearman builds come from splitting weapon SP, trusting average damage instead of weak hits, or burning mesos on Rush and potions without checking the map result.
+Splitting SP between Spear and Polearm. Mastery, Booster, and Final Attack only work with the matching family. Pick one main path.
+Assuming Polearm always wins because its average multiplier is higher. Weapon speed, scrolls, and guaranteed kill breakpoints can change the result. Compare both weapons in Character Builder.
+Moving to a higher-level map with poor hit rate. A miss still consumes the attack's HP and MP. Look for mobs where you keep 100% hit rate.
+Spamming Rush. Rush 1 is useful, but it costs 35 MP. Early spam can empty your MP bar and wallet.
+Leaving Final Attack on without testing it. The follow-up helps when it finishes a mob and wastes time if you already 1-hit mobs.
+Expecting Iron Will to buff the party. It only buffs the Spearman. Hyper Body is not available until third job.
+Buying every armor upgrade while short on potions. A weapon or Accuracy breakpoint matters more than a small WDEF increase. Keep enough mesos for HP food and Lemons. Warrior tops and bottoms carry about 1 point of STR or DEX per 10 levels, and overalls about 2. A level 35 or 45 piece has the same stats as the level 30 or 40 one, so it mostly adds WDEF.
+Sample Level 70 Spearman Build by Grummash
+This is a realistic Spear endpoint with every equipment slot filled and scrolled with Lesser scrolls. It shows what the guide's AP and SP path is building toward.
+Equipment and scrolls
+Slot | Item | Useful base stats | Scrolls | 
+Hat | Mithril Planet | +7 DEX, +7 ACC, 70 WDEF, 29 MDEF, +10 MP | Hat Accuracy Scroll: Lesser ×7 | 
+Earrings | Metal Silver Earrings | +6% Critical Damage, 49 MDEF | Earring STR Scroll: Lesser ×5 | 
+Cape | Red Gaia Cape | +4 STR, +5 ACC | Cape STR Scroll: Lesser ×5 | 
+Top | Bronze Platine | +7 STR, 95 WDEF | Topwear HP Scroll: Lesser ×7 | 
+Weapon | Redemption | 95 W.ATK, Speed 7 | Spear Attack Scroll: Lesser ×7 | 
+Gloves | Bronze Husk | +7 STR, +1 ACC, +4% Critical Rate | Gloves Attack Scroll: Lesser ×5 | 
+Bottom | Bronze Platine Pants | +7 STR, 73 WDEF | Bottomwear HP Scroll: Lesser ×7 | 
+Shoes | Blue Carzen Boots | +3 DEX, +7 Avoidability, +4 Speed | Shoes Speed Scroll: Lesser ×5 | 
+Bronze Platine and Bronze Platine Pants are for male characters. The female versions are Bloody Platina (+7 STR, 95 WDEF) and Blood Platina Pants (+7 STR, 73 WDEF).
+Open Grummash's complete Spearman buildUse this build in Training Advisor
+At Level 70: Become a Dragon Knight
+Spearman advances to Dragon Knight through Tylus in El Nath. Third job and El Nath are not in the game yet. Nexon has no date for them and plans a 3rd job test server in early 2027. This guide stops before third-job SP. Finish the second-job build, then plan around the Dragon Knight skill book.
+Dragon Knight skills from the second closed test
+Spot a Spearman value that does not match MapleStory Classic World? Tell us which item, skill, quest step, or level range is wrong and what you see in game. We will trace it and correct the guide.

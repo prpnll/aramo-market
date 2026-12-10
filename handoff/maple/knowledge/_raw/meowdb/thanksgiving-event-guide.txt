@@ -1,0 +1,106 @@
+← All guides
+World4 min read·By Nia Meow·Updated 2026-11-24
+Thanksgiving Guide: Recipes and Town Turkeys
+ContentsStart both quests before hunting1/5
+Talk to Grandma Benson, accept the two Thanksgiving quests, then hunt monsters Lv 10 and above for pie ingredients. Turkeys also show up in towns every hour. Bring the ingredients back for Pumpkin Pie and housing furniture.
+Grandma Benson accepts the ingredients for pies and furniture.Event rule | Details | 
+Required level | 10 or higher | 
+NPC locations | Henesys and Kerning City | 
+Event ends | December 8, 2026 at 11:59 PM UTC | 
+Ingredient expiry | December 8, 2026 at 11:59 PM UTC | 
+Food expiry | January 6, 2027 at 12:00 AM UTC | 
+Furniture | Permanent | 
+Start both quests before hunting
+Accept [Event] Thanksgiving Pumpkin Pie from Grandma Benson.
+Accept [Event] Escaped Thanksgiving Turkey from Grandma Benson.
+Hunt monsters Lv 10 and above for Pumpkin Piece, Pie Flour, and Milk Jug.
+Defeat the Turkeys that show up in towns every hour. Each one leaves after 3 minutes.
+Return to Grandma Benson to exchange ingredients. The furniture recipes also use ordinary crafting materials.
+Grandma Benson's recipes
+Each furniture reward is available once. For Pumpkin Pie, the trade window lets you choose 1 to 100 pies at a time; the recipe below is for one pie.
+Pumpkin Pie
+Pumpkin Piece x3, Pie Flour x3, Milk Jug x3
+Roast Turkey Platter
+Pumpkin Piece x30, Pie Flour x30, Milk Jug x30
+Harvest Feast Table
+Pumpkin Piece x50, Processed Wood x50, Processed Cloth x30, Screw x50
+Harvest Hay Bale
+Pumpkin Piece x100, Tree Branch x80, Processed Wood x80, Processed Parchment x30
+Pumpkin Harvest Wagon
+Pumpkin Piece x200, Processed Wood x100, Processed Cloth x80, Processed Parchment x50, Screw x500
+Reward | Ingredients | 
+Pumpkin Pie | Pumpkin Piece x3, Pie Flour x3, Milk Jug x3 | 
+Roast Turkey Platter | Pumpkin Piece x30, Pie Flour x30, Milk Jug x30 | 
+Harvest Feast Table | Pumpkin Piece x50, Processed Wood x50, Processed Cloth x30, Screw x50 | 
+Harvest Hay Bale | Pumpkin Piece x100, Tree Branch x80, Processed Wood x80, Processed Parchment x30 | 
+Pumpkin Harvest Wagon | Pumpkin Piece x200, Processed Wood x100, Processed Cloth x80, Processed Parchment x50, Screw x500 | 
+Ad blocked? Fair. NiaDB pays for catnip with ads. No hard feelings.Tip jar →
+Materials for all four furniture rewards
+These totals include one of each furniture item. Add 3 of each pie ingredient for every extra Pumpkin Pie you want to make.
+Pumpkin Piece
+Total 380
+Any Lv 10+ monster while [Event] Thanksgiving Pumpkin Pie is active.
+Pie Flour
+Total 30
+Any Lv 10+ monster while [Event] Thanksgiving Pumpkin Pie is active.
+Milk Jug
+Total 30
+Any Lv 10+ monster while [Event] Thanksgiving Pumpkin Pie is active.
+Processed Wood
+Total 230
+Woodcrafting Lv 1: 10 Tree Branch + 100 mesos makes 1. Or Lv 2: 5 Firewood + 200 mesos makes 1.
+Processed Cloth
+Total 110
+Tailoring Lv 1: use 10 Pig's Ribbon, 10 Leaf, or 5 Animal Fur Bundle. Each recipe costs 100 mesos and makes 1.
+Processed Parchment
+Total 80
+Arcforge Lv 2: 3 Leather + 200 mesos makes 1.
+Screw
+Total 550
+Weaponcrafting Lv 1: 1 Bronze Ingot + 1 Iron Ingot makes 10.
+Tree Branch
+Total 80
+Dropped by Stump and Dark Stump.
+Material | Total | Source | 
+Pumpkin Piece | 380 | Any Lv 10+ monster while [Event] Thanksgiving Pumpkin Pie is active. | 
+Pie Flour | 30 | Any Lv 10+ monster while [Event] Thanksgiving Pumpkin Pie is active. | 
+Milk Jug | 30 | Any Lv 10+ monster while [Event] Thanksgiving Pumpkin Pie is active. | 
+Processed Wood | 230 | Woodcrafting Lv 1: 10 Tree Branch + 100 mesos makes 1. Or Lv 2: 5 Firewood + 200 mesos makes 1. | 
+Processed Cloth | 110 | Tailoring Lv 1: use 10 Pig's Ribbon, 10 Leaf, or 5 Animal Fur Bundle. Each recipe costs 100 mesos and makes 1. | 
+Processed Parchment | 80 | Arcforge Lv 2: 3 Leather + 200 mesos makes 1. | 
+Screw | 550 | Weaponcrafting Lv 1: 1 Bronze Ingot + 1 Iron Ingot makes 10. | 
+Tree Branch | 80 | Dropped by Stump and Dark Stump. | 
+Town Turkeys and food rewards
+Turkeys now show up in towns at random every hour. Each one leaves after 3 minutes. Since the November 24 update a Turkey is Lv 10 with 3,440 HP and 24 attack. It gives 33 EXP. Any player Lv 10 and above can take one down. Defeat one for a chance to obtain pie ingredients, food, or an Autumn Leaf Wreath.
+Monsters no longer drop the Turkey Egg. An egg you already have still works: it summons a Turkey that also leaves after 3 minutes.
+Turkey Egg
+Autumn Leaf Wreath
+Food | Effect | 
+Pumpkin Pie | Restores 700 HP and 400 MP; Defense +50 for 10 minutes | 
+Roasted Turkey | Restores 35% HP | 
+Gravy | Restores 35% MP | 
+Turkey Leg | Attack Power +30 for 5 minutes | 
+Cranberry Sauce | Magic Attack +30 for 5 minutes | 
+Use your ingredients and food before they expire
+Pumpkin Piece, Pie Flour, and Milk Jug expire at the event's end. Finish the exchanges before December 8 at 11:59 PM UTC. Food lasts longer. Pumpkin Pie, Roasted Turkey, Gravy, Turkey Leg, and Cranberry Sauce expire on January 6, 2027 at 12:00 AM UTC. That includes the pies from Grandma Benson's recipe. Furniture is permanent and can move between characters in the same world.
+See also
+Thanksgiving event dates →
+Moon Bunny Party Quest walkthrough →
+Crafting materials and recipes →
+Contents5
+1Start both quests before hunting
+2Grandma Benson's recipes
+3Materials for all four furniture rewards
+4Town Turkeys and food rewards
+5Use your ingredients and food before they expire
+Random Dad Joke
+Why does the Octopus read guides so fast? It turns all the pages at once.
+More guides
+World
+What is MapleStory Classic World?
+World
+Forgotten Hollow Guide: Quests, Monsters and Maps (Lv 39-60)
+Classes
+Beginner's Guide: MapleStory Classic World
+Comments
+Loading comments...

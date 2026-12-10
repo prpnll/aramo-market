@@ -1,0 +1,444 @@
+{
+ "meta": {
+  "listings_from": "2026-11-25 23:51 CET",
+  "listings_to": "2026-12-07 19:08 CET",
+  "hours_observed": 180,
+  "occ_mean": 6.78,
+  "occ_max": 23,
+  "occ_mean_frac": 0.2824,
+  "hours_at_24": 0,
+  "hours_ge_18": 6,
+  "hours_ge_20": 4,
+  "shop_slots": 24,
+  "flat_per_day": 40000,
+  "assumption": "Occupancy from Aramo listings_clean, hourly, stack-aware (stack items share a slot). Never observed a full shop (max 23/24). full_only therefore charges 0 unless a hold day had an hour at 24. scaled uses 40k \u00d7 observed occupancy/24 (mean fraction 28.2%; holds with no observed hours, including the pre-listing sales-proxy period, use that global mean). Ledger unit-counts overstate slots (no stacking, HOLD vs listed unclear) and were not used for charges."
+ },
+ "closed_one_position": {
+  "BUY_TO_HOLD": {
+   "1 night": {
+    "full_only": {
+     "n": 36,
+     "wins": 31,
+     "hit": 0.861,
+     "net": 2190365,
+     "per": 60843,
+     "bar": true,
+     "worst": "Icicle 12-02 21:00 gross -382,999 net -382,999",
+     "n_list": 5,
+     "n_proxy": 31,
+     "gross": 2190365
+    },
+    "scaled": {
+     "n": 36,
+     "wins": 31,
+     "hit": 0.861,
+     "net": 1787854,
+     "per": 49662,
+     "bar": true,
+     "worst": "Icicle 12-02 21:00 gross -382,999 net -394,295",
+     "n_list": 5,
+     "n_proxy": 31,
+     "gross": 2190365
+    },
+    "zero": {
+     "n": 36,
+     "wins": 31,
+     "hit": 0.861,
+     "net": 2190365,
+     "per": 60843,
+     "bar": true,
+     "worst": "Icicle 12-02 21:00 gross -382,999 net -382,999",
+     "n_list": 5,
+     "n_proxy": 31,
+     "gross": 2190365
+    },
+    "flat40k": {
+     "n": 36,
+     "wins": 30,
+     "hit": 0.833,
+     "net": 750365,
+     "per": 20843,
+     "bar": true,
+     "worst": "Icicle 12-02 21:00 gross -382,999 net -422,999",
+     "n_list": 5,
+     "n_proxy": 31,
+     "gross": 2190365
+    }
+   },
+   "2 nights": {
+    "full_only": {
+     "n": 31,
+     "wins": 26,
+     "hit": 0.839,
+     "net": 2391944,
+     "per": 77159,
+     "bar": true,
+     "worst": "Icicle 12-02 21:00 gross -305,399 net -305,399",
+     "n_list": 4,
+     "n_proxy": 27,
+     "gross": 2391944
+    },
+    "scaled": {
+     "n": 31,
+     "wins": 26,
+     "hit": 0.839,
+     "net": 1718495,
+     "per": 55435,
+     "bar": true,
+     "worst": "Icicle 12-02 21:00 gross -305,399 net -321,787",
+     "n_list": 4,
+     "n_proxy": 27,
+     "gross": 2391944
+    },
+    "zero": {
+     "n": 31,
+     "wins": 26,
+     "hit": 0.839,
+     "net": 2391944,
+     "per": 77159,
+     "bar": true,
+     "worst": "Icicle 12-02 21:00 gross -305,399 net -305,399",
+     "n_list": 4,
+     "n_proxy": 27,
+     "gross": 2391944
+    },
+    "flat40k": {
+     "n": 31,
+     "wins": 25,
+     "hit": 0.806,
+     "net": -88056,
+     "per": -2840,
+     "bar": false,
+     "worst": "Icicle 12-02 21:00 gross -305,399 net -385,399",
+     "n_list": 4,
+     "n_proxy": 27,
+     "gross": 2391944
+    }
+   },
+   "3 nights": {
+    "full_only": {
+     "n": 28,
+     "wins": 23,
+     "hit": 0.821,
+     "net": 2342620,
+     "per": 83665,
+     "bar": true,
+     "worst": "Gloves Crit. Rate Scroll: Intermediate 11-05 21:00 gross -334,222 net -334,222",
+     "n_list": 3,
+     "n_proxy": 25,
+     "gross": 2342620
+    },
+    "scaled": {
+     "n": 28,
+     "wins": 23,
+     "hit": 0.821,
+     "net": 1393317,
+     "per": 49761,
+     "bar": true,
+     "worst": "Gloves Crit. Rate Scroll: Intermediate 11-05 21:00 gross -334,222 net -368,110",
+     "n_list": 3,
+     "n_proxy": 25,
+     "gross": 2342620
+    },
+    "zero": {
+     "n": 28,
+     "wins": 23,
+     "hit": 0.821,
+     "net": 2342620,
+     "per": 83665,
+     "bar": true,
+     "worst": "Gloves Crit. Rate Scroll: Intermediate 11-05 21:00 gross -334,222 net -334,222",
+     "n_list": 3,
+     "n_proxy": 25,
+     "gross": 2342620
+    },
+    "flat40k": {
+     "n": 28,
+     "wins": 10,
+     "hit": 0.357,
+     "net": -1017380,
+     "per": -36335,
+     "bar": false,
+     "worst": "Gloves Crit. Rate Scroll: Intermediate 11-05 21:00 gross -334,222 net -454,222",
+     "n_list": 3,
+     "n_proxy": 25,
+     "gross": 2342620
+    }
+   },
+   "rule": {
+    "full_only": {
+     "n": 29,
+     "wins": 23,
+     "hit": 0.793,
+     "net": 3379835,
+     "per": 116546,
+     "bar": true,
+     "worst": "Gloves Crit. Rate Scroll: Intermediate 11-05 21:00 gross -334,223 net -334,223",
+     "n_list": 3,
+     "n_proxy": 26,
+     "gross": 3379835
+    },
+    "scaled": {
+     "n": 29,
+     "wins": 23,
+     "hit": 0.793,
+     "net": 2385878,
+     "per": 82271,
+     "bar": true,
+     "worst": "Gloves Crit. Rate Scroll: Intermediate 11-05 21:00 gross -334,223 net -413,297",
+     "n_list": 3,
+     "n_proxy": 26,
+     "gross": 3379835
+    },
+    "zero": {
+     "n": 29,
+     "wins": 23,
+     "hit": 0.793,
+     "net": 3379835,
+     "per": 116546,
+     "bar": true,
+     "worst": "Gloves Crit. Rate Scroll: Intermediate 11-05 21:00 gross -334,223 net -334,223",
+     "n_list": 3,
+     "n_proxy": 26,
+     "gross": 3379835
+    },
+    "flat40k": {
+     "n": 29,
+     "wins": 22,
+     "hit": 0.759,
+     "net": -220165,
+     "per": -7591,
+     "bar": false,
+     "worst": "Gloves Crit. Rate Scroll: Intermediate 11-05 21:00 gross -334,223 net -614,223",
+     "n_list": 3,
+     "n_proxy": 26,
+     "gross": 3379835
+    }
+   }
+  },
+  "DIP_BUY": {
+   "1 night": {
+    "full_only": {
+     "n": 54,
+     "wins": 52,
+     "hit": 0.963,
+     "net": 7948042,
+     "per": 147185,
+     "bar": true,
+     "worst": "Gloves Crit. Rate Scroll: Intermediate 11-06 09:00 gross -68,200 net -68,200",
+     "n_list": 6,
+     "n_proxy": 48,
+     "gross": 7948042
+    },
+    "scaled": {
+     "n": 54,
+     "wins": 52,
+     "hit": 0.963,
+     "net": 7336025,
+     "per": 135852,
+     "bar": true,
+     "worst": "Gloves Crit. Rate Scroll: Intermediate 11-06 09:00 gross -68,200 net -79,496",
+     "n_list": 6,
+     "n_proxy": 48,
+     "gross": 7948042
+    },
+    "zero": {
+     "n": 54,
+     "wins": 52,
+     "hit": 0.963,
+     "net": 7948042,
+     "per": 147185,
+     "bar": true,
+     "worst": "Gloves Crit. Rate Scroll: Intermediate 11-06 09:00 gross -68,200 net -68,200",
+     "n_list": 6,
+     "n_proxy": 48,
+     "gross": 7948042
+    },
+    "flat40k": {
+     "n": 54,
+     "wins": 52,
+     "hit": 0.963,
+     "net": 5788042,
+     "per": 107185,
+     "bar": true,
+     "worst": "Gloves Crit. Rate Scroll: Intermediate 11-06 09:00 gross -68,200 net -108,200",
+     "n_list": 6,
+     "n_proxy": 48,
+     "gross": 7948042
+    }
+   },
+   "2 nights": {
+    "full_only": {
+     "n": 41,
+     "wins": 40,
+     "hit": 0.976,
+     "net": 6161942,
+     "per": 150291,
+     "bar": true,
+     "worst": "Overall Armor DEX Scroll: Intermediate 11-06 09:00 gross -98,000 net -98,000",
+     "n_list": 5,
+     "n_proxy": 36,
+     "gross": 6161942
+    },
+    "scaled": {
+     "n": 41,
+     "wins": 40,
+     "hit": 0.976,
+     "net": 5257524,
+     "per": 128232,
+     "bar": true,
+     "worst": "Overall Armor DEX Scroll: Intermediate 11-06 09:00 gross -98,000 net -120,592",
+     "n_list": 5,
+     "n_proxy": 36,
+     "gross": 6161942
+    },
+    "zero": {
+     "n": 41,
+     "wins": 40,
+     "hit": 0.976,
+     "net": 6161942,
+     "per": 150291,
+     "bar": true,
+     "worst": "Overall Armor DEX Scroll: Intermediate 11-06 09:00 gross -98,000 net -98,000",
+     "n_list": 5,
+     "n_proxy": 36,
+     "gross": 6161942
+    },
+    "flat40k": {
+     "n": 41,
+     "wins": 40,
+     "hit": 0.976,
+     "net": 2881942,
+     "per": 70291,
+     "bar": true,
+     "worst": "Overall Armor DEX Scroll: Intermediate 11-06 09:00 gross -98,000 net -178,000",
+     "n_list": 5,
+     "n_proxy": 36,
+     "gross": 6161942
+    }
+   },
+   "3 nights": {
+    "full_only": {
+     "n": 38,
+     "wins": 37,
+     "hit": 0.974,
+     "net": 5856244,
+     "per": 154111,
+     "bar": true,
+     "worst": "Overall Armor DEX Scroll: Intermediate 11-06 09:00 gross -98,000 net -98,000",
+     "n_list": 5,
+     "n_proxy": 33,
+     "gross": 5856244
+    },
+    "scaled": {
+     "n": 38,
+     "wins": 37,
+     "hit": 0.974,
+     "net": 4613823,
+     "per": 121416,
+     "bar": true,
+     "worst": "Overall Armor DEX Scroll: Intermediate 11-06 09:00 gross -98,000 net -131,888",
+     "n_list": 5,
+     "n_proxy": 33,
+     "gross": 5856244
+    },
+    "zero": {
+     "n": 38,
+     "wins": 37,
+     "hit": 0.974,
+     "net": 5856244,
+     "per": 154111,
+     "bar": true,
+     "worst": "Overall Armor DEX Scroll: Intermediate 11-06 09:00 gross -98,000 net -98,000",
+     "n_list": 5,
+     "n_proxy": 33,
+     "gross": 5856244
+    },
+    "flat40k": {
+     "n": 38,
+     "wins": 16,
+     "hit": 0.421,
+     "net": 1296244,
+     "per": 34111,
+     "bar": true,
+     "worst": "Overall Armor DEX Scroll: Intermediate 11-06 09:00 gross -98,000 net -218,000",
+     "n_list": 5,
+     "n_proxy": 33,
+     "gross": 5856244
+    }
+   },
+   "rule": {
+    "full_only": {
+     "n": 41,
+     "wins": 40,
+     "hit": 0.976,
+     "net": 6161942,
+     "per": 150291,
+     "bar": true,
+     "worst": "Overall Armor DEX Scroll: Intermediate 11-06 09:00 gross -98,000 net -98,000",
+     "n_list": 5,
+     "n_proxy": 36,
+     "gross": 6161942
+    },
+    "scaled": {
+     "n": 41,
+     "wins": 40,
+     "hit": 0.976,
+     "net": 5257524,
+     "per": 128232,
+     "bar": true,
+     "worst": "Overall Armor DEX Scroll: Intermediate 11-06 09:00 gross -98,000 net -120,592",
+     "n_list": 5,
+     "n_proxy": 36,
+     "gross": 6161942
+    },
+    "zero": {
+     "n": 41,
+     "wins": 40,
+     "hit": 0.976,
+     "net": 6161942,
+     "per": 150291,
+     "bar": true,
+     "worst": "Overall Armor DEX Scroll: Intermediate 11-06 09:00 gross -98,000 net -98,000",
+     "n_list": 5,
+     "n_proxy": 36,
+     "gross": 6161942
+    },
+    "flat40k": {
+     "n": 41,
+     "wins": 40,
+     "hit": 0.976,
+     "net": 2881942,
+     "per": 70291,
+     "bar": true,
+     "worst": "Overall Armor DEX Scroll: Intermediate 11-06 09:00 gross -98,000 net -178,000",
+     "n_list": 5,
+     "n_proxy": 36,
+     "gross": 6161942
+    }
+   }
+  }
+ },
+ "ring": {
+  "sold_at": "2026-12-07 05:55 CET",
+  "list": 3499999,
+  "net_got": 3395000,
+  "later_n": 39,
+  "later_through": "2026-12-07 19:07 CET",
+  "later_median": 3869696,
+  "later_p75": 3899999,
+  "later_max": 4300111,
+  "n_at_least_3999999": 6,
+  "n_at_least_4m": 2,
+  "first_4m_class": {
+   "at": "2026-12-07 10:02 CET",
+   "price": 4000000,
+   "extra_net": 485000
+  },
+  "extra_if_sold_at_3999999": 485000,
+  "extra_if_sold_at_4000000": 485000,
+  "extra_if_sold_at_later_median": 358606,
+  "extra_if_sold_at_max": 776108,
+  "nights_2_and_3": "not in the data: sales only run to Dec 7 19:07 CET, so Dec 8\u20139 (2\u20133 more nights) cannot be observed. Dec 9 is the patch."
+ }
+}

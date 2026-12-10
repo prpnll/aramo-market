@@ -1,0 +1,437 @@
+← All guides
+Mechanics12 min read·By Nia Meow·Updated 2026-11-26
+Second-Job DPS Rankings at Lv 70: Single-Target and AoE
+ContentsSingle-target DPS Rankings by Class1/7
+Bandit has the highest modeled single-target result at level 70 while maintaining Steal's short Attack Power buff. Assassin takes second in single-target damage. Fighter is first against a full pack once Axe Mastery Bleed is included. Slash Blast rolls Bleed separately for every target it hits. All ten second-job builds below are measured against a stationary target with no weapon or magic defense.
+We use twenty MeowDB-owned copies of Grummash's builds, ten per tier, linked below. Each copy preserves the source equipment and skill allocation and links to Grummash's original. For AoE DPS, Fighter, Page and Spearman put 20 points in Slash Blast, keeping 1 in Power Strike and taking 1 from Improved HP Recovery. Direct attacks use the same damage model as the DMG Simulator. This level-70 benchmark adds Fighter's expected Axe Mastery Bleed uptime to Power Strike and Slash Blast, plus Poison Breath's sustained poison. Slash Blast gives every target its own Bleed application roll and refresh. Realistic uses Lesser scrolls (100% success, +1 each); Max-Scrolled uses each Chaos scroll's current listed bonus at 10% success: +5 W.ATK on weapons, +10 Magic Attack on wands and staffs, +8 Magic Attack on gloves, +25 HP/MP, +8/+6 defense, and +4 on every other line. Every row uses the skill level saved in that build, except the warriors' Slash Blast rows. Several paired builds also have different SP allocations, so the tier switch includes both gear and SP changes. Every allocated direct attack is in the full DPS table.
+Contents
+Single-target DPS Rankings by Class
+The 1-minute DPS calculation
+AoE DPS Rankings by Class
+Max-Scrolled Saved-Build DPS Ranking
+Attack Speed and the Rankings
+Build Cards: Every Class in Detail
+Limitations and Assumptions in our Calculations
+DPC, damage per cast. One press of the skill, with every direct hit combined. Savage Blow's six hits count as one cast. Persistent ticks stay separate.
+DPM, damage per minute. Everything that lands in 60 seconds of continuous casting, with a matching physical Booster where the saved build has one. Fighter's Power Strike and Slash Blast include expected Bleed refresh uptime. Slash Blast rolls Bleed separately on every target hit. Poison Breath includes one poison stream per target at full uptime. It assumes enough MP or HP to keep casting for the full minute.
+DPMP, damage per MP. Damage bought per point of MP spent. Persistent damage is divided by that minute's casting cost after it is added to DPM. Level 1 attacks stay in the detailed build cards but are excluded from this level-70 efficiency benchmark.
+Single-target DPS Rankings by Class
+DPM: damage per minute
+A full minute of casting with a matching physical Booster where the class has one. Bandit maintains Steal and pays its refresh time and MP. Fighter's Power Strike and Slash Blast include expected Axe Mastery Bleed uptime. Slash Blast rolls Bleed separately for every target hit. Poison Breath adds one full-uptime poison stream per target. F/P, I/L and Cleric have no booster at second job.
+Target matchupNeutralWeak / undead
+RealisticMax-Scrolled
+1
+Bandit
+327,454
+2
+Assassin
+255,978
+3
+Fighter (2H Axe)
+252,103
+4
+Hunter (Bow)
+245,268
+5
+Page (2H Blunt)
+240,879
+6
+Crossbowman
+232,722
+7
+Spearman (Spear)
+219,030
+8
+F/P Wizard
+159,952
+9
+I/L Wizard
+151,062
+10
+Cleric
+131,599
+Tap a bar for build details.WarriorBowmanThiefMagician
+Source: Realistic and Max-Scrolled builds from the meowdb.com Character Builder. Special thanks to Grummash for the builds.
+DPC: damage per cast
+One press of the skill, every direct hit combined. A six-hit cast like Savage Blow counts once here. Persistent ticks stay separate from DPC.
+Target matchupNeutralWeak / undead
+RealisticMax-Scrolled
+1
+Bandit
+3,699
+2
+Fighter (2H Axe)
+2,873
+3
+Crossbowman
+2,786
+4
+Page (2H Blunt)
+2,770
+5
+Hunter (Bow)
+2,627
+6
+Assassin
+2,560
+7
+Spearman (Spear)
+2,439
+8
+F/P Wizard
+2,162
+9
+I/L Wizard
+2,041
+10
+Cleric
+1,778
+Tap a bar for build details.WarriorBowmanThiefMagician
+Source: Realistic and Max-Scrolled builds from the meowdb.com Character Builder. Special thanks to Grummash for the builds.
+DPMP: damage per point of MP
+Damage bought per MP spent. Bandit's maintained rotation includes Steal refresh costs, Fighter includes expected Bleed refresh uptime, and Poison Breath uses its full-uptime DPM. The order here looks nothing like the DPM chart.
+Target matchupNeutralWeak / undead
+RealisticMax-Scrolled
+1
+Fighter (2H Axe)
+253.1
+2
+Page (2H Blunt)
+230.8
+3
+Spearman (Spear)
+203.3
+4
+Assassin
+180.4
+5
+Crossbowman
+174.2
+6
+Bandit
+164.4
+7
+Hunter (Bow)
+164.2
+8
+I/L Wizard
+92.8
+9
+F/P Wizard
+78.1
+10
+Cleric
+72.2
+Tap a bar for build details.WarriorBowmanThiefMagician
+Source: Realistic and Max-Scrolled builds from the meowdb.com Character Builder. Special thanks to Grummash for the builds.
+# | Class | Main skill | DPC | Casts in 1 min | DPM | DPS | MP spent | DPMP | 
+1 | Bandit | Steal refresh + Savage Blow (Steal Lv 30 + Savage Blow Lv 30) | - | 83.0 | 327,454 | 5,458 | 2,316 | 141.4 | 
+2 | Assassin | Lucky Seven (Lv 20) | 2,560 | 100.0 | 255,978 | 4,266 | 1,600 | 160.0 | 
+3 | Fighter (2H Axe) | Power Strike (Lv 20) | 2,873 | 83.0 | 252,103 | 4,202 | 996 | 253.1 | 
+4 | Hunter (Bow) | Double Shot (Lv 20) | 2,627 | 68.1 | 245,268 | 4,088 | 1,426 | 164.2 | 
+5 | Page (2H Blunt) | Power Strike (Lv 20) | 2,770 | 65.3 | 240,879 | 4,015 | 1,042 | 230.8 | 
+6 | Crossbowman | Double Shot (Lv 20) | 2,786 | 61.0 | 232,722 | 3,879 | 1,277 | 174.2 | 
+7 | Spearman (Spear) | Power Strike (Lv 20) | 2,439 | 66.2 | 219,030 | 3,651 | 1,056 | 203.3 | 
+8 | F/P Wizard | Fire Arrow (neutral) (Lv 30) | 2,162 | 74.0 | 159,952 | 2,666 | 2,072 | 77.2 | 
+9 | I/L Wizard | Cold Beam (neutral) (Lv 30) | 2,041 | 74.0 | 151,062 | 2,518 | 1,628 | 92.8 | 
+10 | Cleric | Holy Arrow (neutral) (Lv 30) | 1,778 | 74.0 | 131,599 | 2,193 | 2,072 | 63.5 | 
+The 1-minute DPS calculation
+DPC x casts per minute = direct DPM. Fighter's Power Strike then adds one non-stacking Bleed stream at its expected refresh uptime. Slash Blast adds one independently refreshed stream per target. Poison Breath adds one active poison stream per target at full uptime.
+AoE DPS Rankings by Class
+Each skill is measured at its own target cap. Fighter's Slash Blast total includes one independently refreshed Bleed on each of six targets. Poison Breath assumes all six targets stay poisoned and tick once per second. Cleric is not in these charts: Holy Arrow hits one monster, and Heal damages undead monsters only. Assassin has no multi-target attack in 1st and 2nd job.
+Class | Skill | Target cap | Hits per cast | 
+Fighter (2H Axe) | Slash Blast (Lv 20) | 6 | 1 | 
+Hunter (Bow) | Arrow Bomb (Lv 30) | 6 | 1 | 
+F/P Wizard | Poison Breath (neutral) (Lv 30) | 6 | 1 | 
+Page (2H Blunt) | Slash Blast (Lv 20) | 6 | 1 | 
+Spearman (Spear) | Slash Blast (Lv 20) | 6 | 1 | 
+Crossbowman | Iron Arrow (Lv 30) | 6 | 1 | 
+I/L Wizard | Thunder Bolt (neutral) (Lv 30) | 6 | 1 | 
+Bandit | Steal spam (Steal Lv 30) | 2 | 1 | 
+DPM: damage per minute, at each skill's target cap
+A full minute of casting with a matching physical Booster where the class has one. Bandit maintains Steal and pays its refresh time and MP. Fighter's Power Strike and Slash Blast include expected Axe Mastery Bleed uptime. Slash Blast rolls Bleed separately for every target hit. Poison Breath adds one full-uptime poison stream per target. F/P, I/L and Cleric have no booster at second job.
+Target matchupNeutralWeak / undead
+RealisticMax-Scrolled
+1
+Fighter (2H Axe)
+6 targets
+797,230
+2
+Hunter (Bow)
+6 targets
+708,681
+3
+F/P Wizard
+6 targets
+668,499
+4
+Page (2H Blunt)
+6 targets
+664,788
+5
+Spearman (Spear)
+6 targets
+592,472
+6
+Crossbowman
+6 targets
+585,949
+7
+I/L Wizard
+6 targets
+426,537
+8
+Bandit
+2 targets
+205,529
+Tap a bar for build details.WarriorBowmanThiefMagician
+Source: Realistic and Max-Scrolled builds from the meowdb.com Character Builder. Special thanks to Grummash for the builds.
+DPC: damage per cast, at each skill's target cap
+One press of the skill, every direct hit combined. A six-hit cast like Savage Blow counts once here. Persistent ticks stay separate from DPC.
+Target matchupNeutralWeak / undead
+RealisticMax-Scrolled
+1
+Fighter (2H Axe)
+6 targets
+8,619
+2
+Hunter (Bow)
+6 targets
+8,538
+3
+Page (2H Blunt)
+6 targets
+8,310
+4
+Crossbowman
+6 targets
+7,710
+5
+Spearman (Spear)
+6 targets
+7,317
+6
+F/P Wizard
+6 targets
+6,484
+7
+I/L Wizard
+6 targets
+5,764
+8
+Bandit
+2 targets
+1,787
+Tap a bar for build details.WarriorBowmanThiefMagician
+Source: Realistic and Max-Scrolled builds from the meowdb.com Character Builder. Special thanks to Grummash for the builds.
+DPMP: damage per point of MP
+Damage bought per MP spent. Bandit's maintained rotation includes Steal refresh costs, Fighter includes expected Bleed refresh uptime, and Poison Breath uses its full-uptime DPM. The order here looks nothing like the DPM chart.
+Target matchupNeutralWeak / undead
+RealisticMax-Scrolled
+1
+Fighter (2H Axe)
+6 targets
+686.1
+2
+Page (2H Blunt)
+6 targets
+593.6
+3
+Spearman (Spear)
+6 targets
+522.7
+4
+Hunter (Bow)
+6 targets
+304.9
+5
+Crossbowman
+6 targets
+275.4
+6
+F/P Wizard
+6 targets
+225.8
+7
+I/L Wizard
+6 targets
+144.1
+8
+Bandit
+2 targets
+85.6
+Tap a bar for build details.WarriorBowmanThiefMagician
+Source: Realistic and Max-Scrolled builds from the meowdb.com Character Builder. Special thanks to Grummash for the builds.
+# | Class | Main skill | DPC | Casts in 1 min | DPM | DPS | MP spent | DPMP | 
+1 | Fighter (2H Axe) | Slash Blast (Lv 20) | 8,619 | 83.0 | 797,230 | 13,287 | 1,162 | 686.1 | 
+2 | Hunter (Bow) | Arrow Bomb (Lv 30) | 8,538 | 83.0 | 708,681 | 11,811 | 2,324 | 304.9 | 
+3 | F/P Wizard | Poison Breath (neutral) (Lv 30) | 6,484 | 74.0 | 668,499 | 11,142 | 2,960 | 225.8 | 
+4 | Page (2H Blunt) | Slash Blast (Lv 20) | 8,310 | 80.0 | 664,788 | 11,080 | 1,120 | 593.6 | 
+5 | Spearman (Spear) | Slash Blast (Lv 20) | 7,317 | 81.0 | 592,472 | 9,875 | 1,134 | 522.7 | 
+6 | Crossbowman | Iron Arrow (Lv 30) | 7,710 | 76.0 | 585,949 | 9,766 | 2,128 | 275.4 | 
+7 | I/L Wizard | Thunder Bolt (neutral) (Lv 30) | 5,764 | 74.0 | 426,537 | 7,109 | 2,960 | 144.1 | 
+8 | Bandit | Steal spam (Steal Lv 30) | - | 100.0 | 205,529 | 3,425 | 2,400 | 85.6 | 
+Max-Scrolled Saved-Build DPS Ranking
+Each tier uses that saved build's best allocated neutral single-target skill. The difference includes both equipment and any SP-allocation changes between the two public builds, so it does not isolate Chaos scrolling.
+# | Class | Main skill | Max-Scrolled DPS | Realistic DPS | Difference | 
+1 | Bandit | Steal refresh + Savage Blow (Steal Lv 30 + Savage Blow Lv 30) | 8,794 | 5,458 | +61.1% | 
+2 | Assassin | Lucky Seven (Lv 20) | 7,747 | 4,266 | +81.6% | 
+3 | Fighter (2H Axe) | Power Strike (Lv 20) | 6,753 | 4,202 | +60.7% | 
+4 | Hunter (Bow) | Realistic: Double Shot (Lv 20) / Max-Scrolled: Arrow Blow (Lv 20) | 6,699 | 4,088 | +63.9% | 
+5 | Page (2H Blunt) | Power Strike (Lv 20) | 6,485 | 4,015 | +61.5% | 
+6 | Crossbowman | Realistic: Double Shot (Lv 20) / Max-Scrolled: Arrow Blow (Lv 20) | 6,220 | 3,879 | +60.4% | 
+7 | Spearman (Spear) | Power Strike (Lv 20) | 5,637 | 3,651 | +54.4% | 
+8 | F/P Wizard | Fire Arrow (neutral) (Lv 30) | 4,006 | 2,666 | +50.3% | 
+9 | I/L Wizard | Cold Beam (neutral) (Lv 30) | 3,784 | 2,518 | +50.3% | 
+10 | Cleric | Holy Arrow (neutral) (Lv 30) | 3,364 | 2,193 | +53.4% | 
+This tier is a ceiling. The boomed weapons never show up in a chart like this.
+Ad blocked? Fair. NiaDB pays for catnip with ads. No hard feelings.Tip jar →
+Attack Speed and the Rankings
+Booster moves a weapon two speed tiers. Magicians have none at second job. Cast rate is per skill, and some skills animate on their own frames instead of the weapon's, so two classes on equally fast weapons can cast at different rates.
+Class | Weapon | Weapon speed | Skill | Casts in 1 min | Booster | 
+Assassin | Black Scarab | Fast | Lucky Seven (Lv 20) | 100.0 | Yes, -2 tiers | 
+Fighter (2H Axe) | Chrono | Average | Power Strike (Lv 20) | 83.0 | Yes, -2 tiers | 
+Bandit | Kandine | Fast | Steal refresh + Savage Blow (Steal Lv 30 + Savage Blow Lv 30) | 83.0 | Yes, -2 tiers | 
+F/P Wizard | Angel Wings | Average | Fire Arrow (neutral) (Lv 30) | 74.0 | None at 2nd job | 
+I/L Wizard | Angel Wings | Average | Cold Beam (neutral) (Lv 30) | 74.0 | None at 2nd job | 
+Cleric | Angel Wings | Average | Holy Arrow (neutral) (Lv 30) | 74.0 | None at 2nd job | 
+Hunter (Bow) | Golden Hinkel | Average | Double Shot (Lv 20) | 68.1 | Yes, -2 tiers | 
+Spearman (Spear) | Redemption | Slow | Power Strike (Lv 20) | 66.2 | Yes, -2 tiers | 
+Page (2H Blunt) | Gigantic Sledge | Slow | Power Strike (Lv 20) | 65.3 | Yes, -2 tiers | 
+Crossbowman | Gross Jaeger | Slow | Double Shot (Lv 20) | 61.0 | Yes, -2 tiers | 
+Build Cards: Every Class in Detail
+Every build below is public. Open one to change a scroll or skill level. The ACC shown on physical builds is a character-sheet value; use the Accuracy Simulator for a specific monster.
+Fighter (2H Axe)
+Realistic: MeowDB Lv70 Fighter Realistic. Chrono, 337 primary and 70 secondary, 105 W.ATK, 40 attack power, mastery 10, 14% crit rate and +26% crit damage, 140 ACC.
+Max-Scrolled: MeowDB Lv70 Fighter Max-Scrolled. Chrono, 399 primary, 148 W.ATK.
+Skill | Type | DPC | Casts in 1 min | Realistic DPM | Max-Scrolled DPM | MP spent | DPMP | 
+Power Strike (Lv 20) | ST | 2,873 | 83.0 | 252,103 | 405,154 | 996 | 253.1 | 
+Slash Blast (Lv 20) | AoE | 8,619 | 83.0 | 797,230 | 1,280,879 | 1,162 | 686.1 | 
+Page (2H Blunt)
+Realistic: MeowDB Lv70 Page Realistic. Gigantic Sledge, 337 primary and 70 secondary, 107 W.ATK, 0 attack power, mastery 10, 14% crit rate and +46% crit damage, 140 ACC.
+Max-Scrolled: MeowDB Lv70 Page Max-Scrolled. Gigantic Sledge, 399 primary, 150 W.ATK.
+Skill | Type | DPC | Casts in 1 min | Realistic DPM | Max-Scrolled DPM | MP spent | DPMP | 
+Power Strike (Lv 20) | ST | 2,770 | 65.3 | 240,879 | 389,090 | 1,042 | 230.8 | 
+Slash Blast (Lv 20) | AoE | 8,310 | 80.0 | 664,788 | 1,074,075 | 1,120 | 593.6 | 
+Spearman (Spear)
+Realistic: MeowDB Lv70 Spearman Realistic. Redemption, 337 primary and 70 secondary, 107 W.ATK, 0 attack power, mastery 10, 14% crit rate and +26% crit damage, 140 ACC.
+Max-Scrolled: MeowDB Lv70 Spearman Max-Scrolled. Redemption, 379 primary, 150 W.ATK.
+Skill | Type | DPC | Casts in 1 min | Realistic DPM | Max-Scrolled DPM | MP spent | DPMP | 
+Power Strike (Lv 20) | ST | 2,439 | 66.2 | 219,030 | 338,209 | 1,056 | 203.3 | 
+Slash Blast (Lv 20) | AoE | 7,317 | 81.0 | 592,472 | 914,514 | 1,134 | 522.7 | 
+Hunter (Bow)
+Realistic: MeowDB Lv70 Hunter Realistic. Golden Hinkel, 338 primary and 72 secondary, 103 W.ATK, 0 attack power, mastery 10, 41% crit rate and +41% crit damage, 159 ACC.
+Max-Scrolled: MeowDB Lv70 Hunter Max-Scrolled. Red Hinkel, 400 primary, 148 W.ATK.
+Skill | Type | DPC | Casts in 1 min | Realistic DPM | Max-Scrolled DPM | MP spent | DPMP | 
+Realistic: Arrow Blow (Lv 1) / Max-Scrolled: Arrow Blow (Lv 20) | ST | 1,751 | 68.1 | 185,637 | 401,949 | 745 | 291.9 | 
+Realistic only: Double Shot (Lv 20) | ST | 2,627 | 68.1 | 245,268 | - | 1,426 | 164.2 | 
+Power Knockback (Lv 1) | AoE | 652 | 68.1 | 110,755 | 177,803 | 1,154 | 54.3 | 
+Arrow Bomb (Lv 30) | AoE | 8,538 | 83.0 | 708,681 | 1,161,374 | 2,324 | 304.9 | 
+Crossbowman
+Realistic: MeowDB Lv70 Crossbowman Realistic. Gross Jaeger, 348 primary and 62 secondary, 107 W.ATK, 0 attack power, mastery 10, 29% crit rate and +61% crit damage, 161 ACC.
+Max-Scrolled: MeowDB Lv70 Crossbowman Max-Scrolled. Gross Jaeger, 408 primary, 150 W.ATK.
+Skill | Type | DPC | Casts in 1 min | Realistic DPM | Max-Scrolled DPM | MP spent | DPMP | 
+Realistic: Arrow Blow (Lv 1) / Max-Scrolled: Arrow Blow (Lv 20) | ST | 1,858 | 61.0 | 176,102 | 373,216 | 667 | 309.6 | 
+Realistic only: Double Shot (Lv 20) | ST | 2,786 | 61.0 | 232,722 | - | 1,277 | 174.2 | 
+Power Knockback (Lv 1) | AoE | 772 | 64.2 | 115,826 | 181,503 | 1,087 | 64.3 | 
+Iron Arrow (Lv 30) | AoE | 7,710 | 76.0 | 585,949 | 939,700 | 2,128 | 275.4 | 
+Assassin
+Realistic: MeowDB Lv70 Assassin Realistic. Black Scarab, 337 primary and 74 secondary, 82 W.ATK, 20 attack power, mastery 10, 26% crit rate and +61% crit damage, 148 ACC.
+Max-Scrolled: MeowDB Lv70 Assassin Max-Scrolled. Black Scarab, 395 primary, 131 W.ATK.
+Skill | Type | DPC | Casts in 1 min | Realistic DPM | Max-Scrolled DPM | MP spent | DPMP | 
+Disorder (Lv 3) | ST | 902 | 100.0 | 90,220 | 163,757 | 500 | 180.4 | 
+Drain (Lv 30) | ST | 2,165 | 100.0 | 216,520 | 393,019 | 2,800 | 77.3 | 
+Lucky Seven (Lv 20) | ST | 2,560 | 100.0 | 255,978 | 464,812 | 1,600 | 160.0 | 
+Bandit
+Realistic: MeowDB Lv70 Bandit Realistic. Kandine, 342 primary and 69 secondary, 100 W.ATK, 0 attack power, mastery 10, 29% crit rate and +26% crit damage, 147 ACC.
+Max-Scrolled: MeowDB Lv70 Bandit Max-Scrolled. Kandine, 401 primary, 143 W.ATK.
+Skill | Type | DPC | Casts in 1 min | Realistic DPM | Max-Scrolled DPM | MP spent | DPMP | 
+Realistic: Double Stab (Lv 20) / Max-Scrolled: Double Stab (Lv 6) | ST | 2,630 | 100.0 | 263,024 | 267,517 | 1,600 | 164.4 | 
+Disorder (Lv 20) | ST | 627 | 100.0 | 62,668 | 101,012 | 1,000 | 62.7 | 
+Savage Blow (Lv 30) | ST | 3,699 | 83.0 | 307,022 | 499,571 | 2,324 | 132.1 | 
+Steal (Lv 30) | AoE | 1,787 | 100.0 | 178,734 | 285,047 | 2,400 | 74.5 | 
+F/P Wizard
+Realistic: MeowDB Lv70 F/P Wizard Realistic. Angel Wings, 352 primary and 65 secondary, 336 M.ATK, mastery 0, 9% crit rate and +26% crit damage.
+Max-Scrolled: MeowDB Lv70 F/P Wizard Max-Scrolled. Angel Wings, 411 primary, 451 M.ATK.
+Skill | Type | DPC | Casts in 1 min | Realistic DPM | Max-Scrolled DPM | MP spent | DPMP | 
+Realistic only: Energy Bolt (Lv 1) | ST | 806 | 74.0 | 59,661 | - | 592 | 100.8 | 
+Realistic only: Magic Claw (Lv 20) | ST | 1,561 | 74.0 | 115,521 | - | 1,480 | 78.1 | 
+Fire Arrow (neutral) (Lv 30) | ST | 2,162 | 74.0 | 159,952 | 240,372 | 2,072 | 77.2 | 
+Fire Arrow (vs weak) (Lv 30) | ST | 2,702 | 74.0 | 199,939 | 300,472 | 2,072 | 96.5 | 
+Poison Breath (neutral) (Lv 30) | AoE | 6,484 | 74.0 | 668,499 | 1,005,907 | 2,960 | 225.8 | 
+Poison Breath (vs weak) (Lv 30) | AoE | 8,105 | 74.0 | 835,932 | 1,257,344 | 2,960 | 282.4 | 
+I/L Wizard
+Realistic: MeowDB Lv70 I/L Wizard Realistic. Angel Wings, 352 primary and 65 secondary, 336 M.ATK, mastery 0, 9% crit rate and +26% crit damage.
+Max-Scrolled: MeowDB Lv70 I/L Wizard Max-Scrolled. Angel Wings, 411 primary, 451 M.ATK.
+Skill | Type | DPC | Casts in 1 min | Realistic DPM | Max-Scrolled DPM | MP spent | DPMP | 
+Realistic only: Energy Bolt (Lv 1) | ST | 806 | 74.0 | 59,661 | - | 592 | 100.8 | 
+Realistic only: Magic Claw (Lv 20) | ST | 1,561 | 74.0 | 115,521 | - | 1,480 | 78.1 | 
+Cold Beam (neutral) (Lv 30) | ST | 2,041 | 74.0 | 151,062 | 227,021 | 1,628 | 92.8 | 
+Cold Beam (vs weak) (Lv 30) | ST | 2,552 | 74.0 | 188,829 | 283,774 | 1,628 | 116.0 | 
+Thunder Bolt (neutral) (Lv 30) | AoE | 5,764 | 74.0 | 426,537 | 641,008 | 2,960 | 144.1 | 
+Thunder Bolt (vs weak) (Lv 30) | AoE | 7,205 | 74.0 | 533,177 | 801,267 | 2,960 | 180.1 | 
+Cleric
+Realistic: MeowDB Lv70 Cleric Realistic. Angel Wings, 352 primary and 65 secondary, 311 M.ATK, mastery 0, 9% crit rate and +26% crit damage.
+Max-Scrolled: MeowDB Lv70 Cleric Max-Scrolled. Angel Wings, 411 primary, 426 M.ATK.
+Skill | Type | DPC | Casts in 1 min | Realistic DPM | Max-Scrolled DPM | MP spent | DPMP | 
+Realistic only: Energy Bolt (Lv 1) | ST | 746 | 74.0 | 55,224 | - | 592 | 93.3 | 
+Realistic only: Magic Claw (Lv 20) | ST | 1,445 | 74.0 | 106,919 | - | 1,480 | 72.2 | 
+Holy Arrow (neutral) (Lv 30) | ST | 1,778 | 74.0 | 131,599 | 201,825 | 2,072 | 63.5 | 
+Holy Arrow (vs undead) (Lv 30) | ST | 2,223 | 74.0 | 164,497 | 252,277 | 2,072 | 79.4 | 
+Limitations and Assumptions in our Calculations
+Every hit lands. Accuracy is nowhere in these numbers. Each build card quotes its character sheet value, which says nothing about how often that build connects with a real monster. A build that whiffs a third of its swings does a third less than this page says, and this page will not warn you. Take the matchup to the Accuracy Simulator.
+The target has no defense, and it never moves. No walking, no knockback, nothing to chase between casts. Over a real hour every class here does less, and by different amounts.
+Resources never run out. DPM assumes the build can pay every MP or HP cost for the full minute. MP spent is shown so you can judge that burden separately.
+Bandit maintains Steal in the headline rotation. The saved level 30 skill has a 90% chance to grant +35 Attack Power for 60 seconds. The 60-second single-target test casts Steal once per 41 Savage Blows, so it pays for 2.0 Steal attempts and their animation time instead of treating the buff as permanently active. Success-weighted buff uptime is 93.5%. Every Steal attempt assumes an eligible ordinary target, with no travel time. Once a steal drops loot, that monster cannot be stolen from again, so this refresh model requires new targets.
+Final Attack is active only if it helps with DPS. It helps the single-target damage for Page, Spearman, Hunter and Crossbowman skills.
+AoE assumes a full cap. Arrow Bomb starts on one monster, then the blast can damage up to six monsters total. If your map never gives you six, read the single-target chart instead.
+Axe Mastery Bleed starts inactive. Power Strike uses the saved build's 25% proc chance and 67.9% expected uptime over one minute. It adds 13,641 damage, a 5.7% gain over direct DPM. A proc refreshes the 3-second duration. Bleed cannot stack on the same monster, and a stronger Bleed replaces a weaker one. Slash Blast rolls the same Bleed on all 6 targets it hits; Shout does the same, but is outside this second-job benchmark.
+Poison Breath keeps full poison uptime. Its total includes the linked cloud hit plus one poison on each of six targets. The poison does not stack, and each recast refreshes its 5-second duration.
+Bowmen shoot with Soul Arrow off. Soul Arrow ignores your arrows' weapon attack, and these numbers include the arrows each saved build carries.
+Something here disagree with what you are seeing in game? Tell us, and bring the number. Corrections go straight to the top of this page.
+See also
+Full DPS table (every allocated direct attack, filterable, against any defense) →
+DMG Simulator (plug in your stats, gear, and skill levels) →
+Character Builder (full SP allocation + per-skill damage preview) →
+Scroll simulator (practice Chaos before booming a real weapon) →
+Class tier list →
+Mechanics16 min read
+MapleStory Classic Damage Formula
+Physical and magic damage formulas for MapleStory Classic, with a compact cheat sheet. Expand the exact combat rules when you need them.
+Mechanics10 min read
+Best Grind Maps for Every Level 1-70
+The best training spots and grind maps in MapleStory Classic World for every level from 1 to 70, ranked by the EXP per hour players log there.
+Mechanics5 min read
+EXP Table Lv 1-100
+EXP requirements for levels 1-100 in MapleStory Classic World, with cumulative totals, job advancement milestones and the formula behind every row.
+Classes20 min read
+MapleStory Classic Warrior Build and Leveling Guide: Lv 1-30
+MapleStory Classic Warrior guide for levels 1-30 with AP, Accuracy, skills, equipment, Training Advisor maps, and second-job choices.
+Classes29 min read
+MapleStory Classic Magician Build and Leveling Guide: Lv 1-30
+Magician guide for levels 1-30 with AP and SP allocation, Energy Bolt vs Magic Claw, equipment, shields, potions, and Training Advisor maps.
+Classes19 min read
+MapleStory Classic Bowman Build and Leveling Guide: Lv 1-30
+Bowman guide for levels 1-30 with AP and SP allocation, Arrow Blow vs Double Shot, bows, crossbows, arrows, gear, and Training Advisor maps.
+Classes24 min read
+MapleStory Classic Thief Build and Leveling Guide: Lv 1-30
+MapleStory Classic Thief guide for levels 1-30 with Lucky Seven SP, AP, Accuracy, equipment, Sindit advice, and Training Advisor maps.
+Contents7
+1Single-target DPS Rankings by Class
+2The 1-minute DPS calculation
+3AoE DPS Rankings by Class
+4Max-Scrolled Saved-Build DPS Ranking
+5Attack Speed and the Rankings
+6Build Cards: Every Class in Detail
+7Limitations and Assumptions in our Calculations
+Random Dad Joke
+Why did the guide go to school? It wanted to be well read.
+More guides
+World
+What is MapleStory Classic World?
+World
+Forgotten Hollow Guide: Quests, Monsters and Maps (Lv 39-60)
+Classes
+Beginner's Guide: MapleStory Classic World
+Comments
+Loading comments...

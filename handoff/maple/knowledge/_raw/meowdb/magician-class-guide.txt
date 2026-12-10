@@ -1,0 +1,335 @@
+
+ Level 1 to 30 class guide
+MapleStory Classic Magician Build and Leveling Guide: Lv 1-30
+Magicians train under Grendel the Really Old in Ellinia. They fight with ranged attacks, spend MP on nearly everything, and can choose between cheaper training and stronger emergency protection.
+By Nia Meow · Updated 2026-11-22 · Magician class page · 
+Ad blocked? Fair. NiaDB pays for catnip with ads. No hard feelings.
+Buy us a coffee →
+ ProsMagic Claw hits through walls and platforms.
+Magic Armor lowers physical touch damage.
+Both wands and staves let you equip a shield.
+Surprisingly good base Accuracy.
+ ConsNo first-job mobbing skill.
+Full Magic Guard is expensive to refill.
+MP potions cost twice as much as HP potions per point recovered.
+Skill order and corrections by Grummash.
+Fun fact: Grendel the Really Old has trained Ellinia's Magicians since 2003. Classic World brings him into the Forgotten Hollow questline, which opened on November 18.
+Contents
+ Understanding Magician Accuracy
+ Levels 1-10: Beginner to MagicianBeginner skill build
+Magician AP allocation: levels 1-10
+Level 10 example build
+ Levels 10-30: Magician skill build and levelingRecommended citizenship at level 12
+Energy Bolt or Magic Claw?
+Why Magic Guard 3 instead of 15?
+Guard or Armor? What about MP Recovery?
+Level 30 Magician skill target
+How Max MP Increase works
+Magic Claw SP allocation: levels 10-30
+Energy Bolt SP allocation: levels 10-30
+Magician AP allocation: levels 10-30
+Recommended equipment
+Mage overalls and scrolling
+Wand or staff?
+Magician shields and Guard
+M.ATK or Critical Rate?
+Training maps
+Level 30 example build
+ Recommended potions
+Common mistakes
+Choose your second jobFire/Poison Wizard
+Ice/Lightning Wizard
+Cleric
+Understanding Magician Accuracy
+ Understanding Accuracy is the core of any class guide and training recommendation. A miss still consumes MP, gives no EXP, and wastes the full casting animation. Early Magicians do not have enough mesos to throw attacks away.
+ Magician Base AccuracyLevel, INT, LUK, and direct Accuracy all add to your total ACC.
++0.39ACC per level
++0.24ACC per INT
++0.12ACC per LUK
++1.00ACC per direct ACC
+ INT is both your main damage stat and your strongest AP source of Accuracy. Level also closes the penalty for fighting higher-level mobs. A map can become reliable after one or two levels without changing gear.
+ Open Accuracy Simulator
+Levels 1-10: Beginner to Magician
+Finish the Maple Island quests, sail to Victoria Island, and enter the Library in Ellinia. Grendel the Really Old handles the first-job advancement.
+ Beginner skill build
+Three Snails 3
+Ranged shell attack
+Recovery 3
+Short HP recovery
+Nimble Feet 3
+Short Speed buff
+All three Beginner skills can be maxed by level 10. Start by leveling up Recovery and use it every time that the cooldown expires (2 minutes). Level the rest them in whichever order you prefer.
+ Use the Wooden Club through level 4, then switch to the Razor at level 5. The Wooden Club has the best chance of defeating early Maple Island mobs with 1-hit less than the Sword and Hand Axe. Razor is the better weapon once you can equip it.
+ Magician AP allocation: levels 1-10
+A new Magician starts with 4 STR / 4 DEX / 12 INT / 5 LUK. Put all 45 AP from levels 2-10 into INT. You do not need LUK for job advancement.
+ Level | Spend | Base stats | 
+1 | Starting stats | 4 STR / 4 DEX / 12 INT / 5 LUK | 
+2-9 | INT +40 | 4 STR / 4 DEX / 52 INT / 5 LUK | 
+10 | INT +5 | 4 STR / 4 DEX / 57 INT / 5 LUK | 
+ Level 10 Magician example build
+4 base STR / 4 base DEX / 57 base INT / 5 base LUK
+60 INT / 5 LUK / 27 M.ATK / 38 ACC / 344 HP / 463 MP with gear
+Skills: Energy Bolt 1. Three Snails, Recovery, and Nimble Feet 3.
+Wooden WandWhite BandanaStolen Fence
+You receive the Beginner's Wooden Wand for free when you become a Magician. It has 26 M.ATK, only one less than the Wooden Wand sold by Flora the Fairy in Ellinia.
+The White Bandana has 15 WDEF; the Brown Apprentice Hat has 8 WDEF and 10 MDEF. Grummash takes the bandana because MDEF only helps against magic attacks, and no monster below level 30 has one.
+Levels 10-30: Magician skill build and leveling
+Both the Energy Bolt and the Magic Claw plans are viable, unlike the old days in 2005. If you are brand new to MapleStory or want the convenience of not having to worry about your positioning, we recommend starting with the Magic Claw plan. Slopes and platforms block Energy Bolt, and a blocked bolt still eats your MP. Magic Claw hits right through them. If you are more experienced with the game or are trying to save money, the Energy Bolt Plan will be your go-to.
+ Magic Claw (start here)
+EB 1 / MC 20 / MG 3 / IMR 15 / MMI 2 / MA 20. Matches Grummash's level 70 first-job split without buying an SP Reset Scroll. Magic Claw SP table
+Energy Bolt
+EB 20 / MG 3 / IMR 15 / MMI 3 / MA 20. Cheaper per cast at every level, with 50 px more range. You can keep this split through second job. Energy Bolt SP table
+Safety
+EB 20 / MG 15 / IMR 15 / MMI 3 / MA 8. A bigger Magic Guard for burst protection. Each hit costs more to refill, because the cheapest shop MP costs twice as much per point as HP. Safety SP steps
+ Without an SP reset, the split you reach at level 30 stays. The SP Reset Scroll is a Cash Shop item that resets every skill except Beginner skills. It costs 7,000 NX. Each of the plans work through second job as they are. You only need the scroll to switch the Energy Bolt or Safety plan to Grummash's level 70 split, which the F/P Wizard, I/L Wizard and Cleric guides end on. The level 30 skill target shows the Energy Bolt and Magic Claw plans side by side.
+ Recommended citizenship at level 12
+Kerning City is the best citizenship for a Magician. The scroll shop later unlocks Overall Armor INT and Gloves Magic Attack scrolls. Sign with Roxy in the Civic Center once you complete the citizenship questline that starts in Henesys and opens at level 12.
+Compare citizenship towns and grades
+ Energy Bolt or Magic Claw?
+Both skills reach 130 total Basic Attack with the same 810 ms cast time. Energy Bolt delivers it as one 130-power line. Magic Claw splits it into two separate 65-power lines. Average damage is the same, but Magic Claw has lower damage variance: its two hits give more stable total damage from cast to cast.
+An eligible monster is pushed back when one damage line reaches its Knockback value. Energy Bolt's larger line therefore has a better chance to push an enemy away when either Magic Claw line would fall short. Magic Claw also has a terrain advantage: its two hits can reach through walls and platforms.
+At max level | Energy Bolt | Magic Claw | 
+Damage | 130 x 1 | 65 x 2 | 
+MP | 16 | 20 | 
+SP needed | 20 | 21, including Energy Bolt 1 | 
+Range | 350 px | 300 px | 
+Pros | Better Knockback potential; 1 more SP in MMI | More stable damage; hits through terrain | 
+Why we pick Magic Claw for newer players: terrain can't block it. A blocked Energy Bolt burns its MP and the whole 810ms casting animation for zero damage, and that adds up fast in potions. Magic Claw costs 4 more MP per cast at max level and has 50 px less range. Worth it on any map with slopes or platforms. On a flat map with a clear shot, Energy Bolt is still cheaper and knocks mobs back better.
+Energy Bolt: one larger hit, 350 px, and 16 MP.Magic Claw: two smaller hits and terrain reach.
+Energy Bolt saves 1 SP because Magic Claw requires Energy Bolt 1 before you can invest in it. You can put that spare point into Max MP Increase.
+For a matched Armor 20 build, Energy Bolt can finish at EB 20 / MG 3 / IMR 15 / MMI 3 / MA 20. Magic Claw needs EB 1 / MC 20 / MG 3 / IMR 15 / MMI 2 / MA 20. The 1sp saved from the Energy Bolt Plan raises MMI from 11% to 12%. Not a significant difference, but it's better spent here than in Magic Guard that isn't used.
+ Why Magic Guard 3 instead of 15?
+ Magic Guard 3 is all you need. Classic mages are way tankier than pre-Big Bang mages. Every level adds 16 Max HP, and each job advancement adds 150. Levels 10 to 50 add 790 HP here. Before the Big Bang they added 400 to 560, at 10 to 14 HP per level and nothing at second job. Add Magic Armor 20 and a level 50 mage on Magic Guard 3 already outlasts a level 50 Hunter or Assassin.
+ So why not max it? Magic Guard 3 moves 36% of every hit to MP. Magic Guard 15 moves 80%, and MP is the pricier bar to refill, so you pay more on every hit: 90 mesos per 100 damage against 68 on Magic Guard 3 (refill costs).
+ Sample build | Max HP | Damage taken before dying | Drake hits | Tauromacis hits | 
+ Level 50 Magician, MG 0 | 1,134 | 1,134 | 4 | 3 | 
+Level 50 Magician, MG 3 | 1,134 | 1,772 | 6 | 5 | 
+Level 50 Magician, MG 15 | 1,134 | 3,013 | 10 | 7 | 
+Level 50 Hunter | 1,594 | 1,594 | 5 | 4 | 
+Level 50 Assassin | 1,574 | 1,574 | 5 | 4 | 
+Level 50 Fighter | 2,255 | 2,255 | 8 | 6 | 
+Level 70 F/P Wizard, MG 3 | 1,454 | 2,272 | 8 | 6 | 
+Level 70 I/L Wizard, MG 3 | 1,454 | 2,272 | 8 | 6 | 
+Level 70 Cleric, MG 3 | 1,454 | 2,272 | 8 | 6 | 
+Level 70 Hunter | 2,084 | 2,084 | 8 | 5 | 
+Level 70 Assassin | 2,154 | 2,154 | 8 | 5 | 
+Level 70 Fighter | 3,022 | 3,022 | 13 | 9 | 
+ Each class guide's sample build and gear. Magicians have Magic Armor 20 up. Hits use the strongest touch of a Drake (level 50) and a Tauromacis (level 70) against every build. Magic Guard 15 runs out of MP first, so its damage stops at HP plus MP.
+ Bonus: mages get shields. Wands and staves are one-handed, so the shield slot is always yours. Every shield can fully block an eligible physical hit. The level 50 sample's Pan Lid does it 8.1% of the time, and the level 70 sample's Esther Shield 5.3% (shields and Guard). Bows and claws can't take a shield, and our Fighter sample swings a 2H axe.
+ F2P? Stay on Magic Guard 3. Without an SP Reset Scroll, those points are stuck for good. Grummash's level 70 split, where the Magic Claw plan ends, stops at Magic Guard 3 anyway.
+The dad
+Random Dad Joke
+I have a whole net of fishing puns. This one is a keeper.
+Guard or Armor? What about MP Recovery?
+ Max Improved MP Recovery first for cheaper first-job training. Both SP plans reach Improved MP Recovery 15 at level 22, before any Magic Armor. Magic Guard moves damage from HP to MP, and the cheapest shop MP recovery costs twice as much per point as HP recovery. Full Guard is still the safer choice when a death would cost more than the potions.
+ Improved MP Recovery restores 1% of Max MP every 10 seconds at every skill level. The first point enables this recovery. Later points improve MP from items, from +10% at level 1 to +25% at level 15, while natural recovery stays at 1%.
+Take the first Improved MP Recovery point at level 11. Improved MP Recovery 1 raises MP from items by 10%, so a 150 MP Lemon gives back 15 more MP. The cost is one Energy Bolt level from level 11 to 16. Energy Bolt still maxes at level 17.
+ What 100 post-defense damage costs to refillGuard off: 100 HP x 0.5 = 50 mesos
+Magic Guard 3: 64 HP x 0.5 + 36 MP x 1 = 68 mesos
+Magic Guard 15: 20 HP x 0.5 + 80 MP x 1 = 90 mesos
+Uses Red Potion HP value and Orange or Lemon MP value. Drops and passive recovery change your actual bill. Potion waste and shop discounts do too.
+ Magic Armor reduces the hit before Magic Guard splits it. At level 25, the sample gear has 83 WDEF. Magic Armor 18 raises that to 191 WDEF and lowers a Horny Mushroom's strongest physical touch from 129 to 107 damage.
+ Level 25 choice | First-job skills after attack | Max Horny Mushroom touch | Where it wins | 
+Armor first | MG 3 / IMR 3 / MMI 2 / MA 18 | 107 | Cheaper when you take several hard touches per minute | 
+MP Recovery first (recommended) | MG 3 / IMR 15 / MMI 0 / MA 8 | 114 | Cheaper when you position well and cast constantly | 
+Full Guard first | MG 15 / IMR 3 / MMI 8 / MA 0 | 129 | Largest emergency survival pool | 
+ For that level 25 comparison, casting once every two seconds makes full Improved MP Recovery save about 45 mesos per minute with Energy Bolt or 56 with Magic Claw. Armor 18 catches up at about nine to sixteen hard touches per minute, depending on the spell and whether Guard is active: against the Armor 8 that MP Recovery first already has, it saves only 7 damage per touch. That cutoff belongs to this Horny Mushroom example. It moves with your level and gear. Mob choice and cast rate also matter, along with your potion source.
+ For the Safety plan, follow the Energy Bolt SP table through level 23. From 24 to 29, put 2 points into Magic Guard and 1 into Magic Armor each level, ending at Magic Guard 15 and Magic Armor 8. At 30, put all 3 into Max MP Increase. Magic Armor only needs Magic Guard 3 to unlock, and no other skill needs Magic Armor points.
+ Level 30 Magician skill target
+Skill | Energy Bolt plan | Magic Claw plan | 
+Energy Bolt | 20 / 20
+130 Basic Attack, 10 Mastery, 16 MP | 1 / 20
+Unlocks Magic Claw | 
+Magic Claw | 0 / 20
+Skipped | 20 / 20
+65 Basic Attack x 2, 10 Mastery, 20 MP | 
+Magic Guard | 3 / 15
+36% of incoming HP damage moves to MP | 3 / 15
+36% of incoming HP damage moves to MP | 
+Improved MP Recovery | 15 / 15
+1% Max MP every 10 seconds; +25% MP from items | 15 / 15
+1% Max MP every 10 seconds; +25% MP from items | 
+Max MP Increase | 3 / 15
++12% Max MP | 2 / 15
++11% Max MP | 
+Magic Armor | 20 / 20
++120 WDEF and MDEF for 600 seconds | 20 / 20
++120 WDEF and MDEF for 600 seconds | 
+How Max MP Increase works
+Max MP Increase adds a flat percentage to your base MP. The first point gives +10% Max MP. Each later level adds 1%, up to +23% at skill level 14, and level 15 adds 2% for +25%. So most of the value is in the first point. Taking it later reaches the same final Max MP, so there is no permanent MP loss from building Magic Armor first. The Energy Bolt plan gets to put one more point into Max MP Increase at level 30.
+ Magic Claw SP allocation: levels 10-30
+This plan lands exactly on Grummash's level 70 first-job split, so free-to-play (F2P) Maplers never need an SP Reset Scroll to get there. Magic Claw needs Energy Bolt 1, so from level 17 this plan has one point fewer for its other skills than the Energy Bolt plan below and ends with Max MP Increase 2 instead of 3. Both reach Improved MP Recovery 15 at level 22 and Magic Guard 3 at level 23.
+Following an older build? Check the current skill changes before choosing your SP order.
+Unsure whether another point helps your potions or natural regeneration? Read Improved MP Recovery and Max MP Increase before changing this plan.
+Running result: EB = Energy Bolt, MC = Magic Claw, MG = Magic Guard, IMR = Improved MP Recovery, MMI = Max MP Increase, MA = Magic Armor.
+ Level | Spend | Running result | Reason | 
+ 10 | Energy Bolt +1 | EB 1 | Magic Claw needs Energy Bolt 1. | 
+11 | Magic Claw +2, Improved MP Recovery +1 | EB 1, MC 2, IMR 1 | Same first recovery point as the Energy Bolt plan. | 
+12 | Magic Claw +3 | EB 1, MC 5, IMR 1 | Raise damage first. | 
+13 | Magic Claw +3 | EB 1, MC 8, IMR 1 | Raise damage first. | 
+14 | Magic Claw +3 | EB 1, MC 11, IMR 1 | Raise damage first. | 
+15 | Magic Claw +3 | EB 1, MC 14, IMR 1 | Raise damage first. | 
+16 | Magic Claw +3 | EB 1, MC 17, IMR 1 | Three points from max. | 
+17 | Magic Claw +3 | EB 1, MC 20, IMR 1 | Max damage. | 
+18 | Improved MP Recovery +3 | EB 1, MC 20, IMR 4 | Magic Claw drains your MP very quickly, +13% MP from items | 
+19 | Improved MP Recovery +3 | EB 1, MC 20, IMR 7 | +16% MP from items | 
+20 | Improved MP Recovery +3 | EB 1, MC 20, IMR 10 | +19% MP from items | 
+21 | Improved MP Recovery +2, Magic Guard +1 | EB 1, MC 20, MG 1, IMR 12 | +21% MP from items. +1 Magic Guard only for King Slime in KPQ | 
+22 | Improved MP Recovery +3 | EB 1, MC 20, MG 1, IMR 15 | +25% MP from items | 
+23 | Magic Guard +2, Magic Armor +1 | EB 1, MC 20, MG 3, IMR 15, MA 1 | Unlock Magic Armor. +40 WDEF and MDEF. | 
+24 | Magic Armor +3 | EB 1, MC 20, MG 3, IMR 15, MA 4 | +52 WDEF and MDEF. | 
+25 | Magic Armor +3 | EB 1, MC 20, MG 3, IMR 15, MA 7 | +64 WDEF and MDEF. | 
+26 | Magic Armor +3 | EB 1, MC 20, MG 3, IMR 15, MA 10 | +76 WDEF and MDEF. | 
+27 | Magic Armor +3 | EB 1, MC 20, MG 3, IMR 15, MA 13 | +88 WDEF and MDEF. | 
+28 | Magic Armor +3 | EB 1, MC 20, MG 3, IMR 15, MA 16 | +100 WDEF and MDEF. | 
+29 | Magic Armor +3 | EB 1, MC 20, MG 3, IMR 15, MA 19 | +112 WDEF and MDEF. | 
+30 | Magic Armor +1, Max MP Increase +2 | EB 1, MC 20, MG 3, IMR 15, MMI 2, MA 20 | +120 WDEF and MDEF. +11% Max MP. Grummash's level 70 split is done. | 
+ Why 1 Magic Guard point at level 21? Grummash's reason is King Slime, the KPQ boss. A level 21 Magician in the level 20 sample gear has 520 HP, and King Slime's jump attack hits that gear for up to 465. Magic Guard 1 moves 30% of each hit to MP, so HP takes about 325 instead. After a hit you can't be hit again for 1.5 seconds. Start at full HP and one Meat in that window gets you through the next jump. Without Magic Guard you would need three Meats, and the delay between potions won't let you use three that fast.
+ Per-cast cost on a clear firing path. Energy Bolt 1 comes first, so Magic Claw runs one skill level behind Energy Bolt from level 11 to 16. Both reach 20 at level 17. At the same skill level the two spells have the same total Basic Attack, but Magic Claw costs 2 to 4 more MP per cast and reaches 300 px instead of 350 px. Max MP Increase stops at 2, so the level 30 sample build has 1,400 MP, against 1,413 on the Energy Bolt plan. Improved MP Recovery 15 makes potions restore 25% more MP. Casting once every two seconds at level 30, Magic Claw uses 480 mesos of Lemons per minute and Energy Bolt about 384. That only counts casts that land. Natural recovery and drops lower both bills.
+ Energy Bolt 1 is a cheap finisher. It costs 8 MP. Magic Claw costs 10 MP at skill level 1 and 20 MP at skill level 20. When one Magic Claw leaves a mob low and you have a clear shot, Energy Bolt 1 can finish it for less MP.
+ Both plans train pretty well on the same maps.
+ Energy Bolt SP allocation: levels 10-30
+ Level | Spend | Running result | Reason | 
+ 10 | Energy Bolt +1 | EB 1 | Starts ranged training. | 
+11 | Energy Bolt +2, Improved MP Recovery +1 | EB 3, IMR 1 | Improved MP Recovery 1 adds 10% to MP from items: 15 more MP per 150 MP Lemon. | 
+12 | Energy Bolt +3 | EB 6, IMR 1 | Raise damage first. | 
+13 | Energy Bolt +3 | EB 9, IMR 1 | Raise damage first. | 
+14 | Energy Bolt +3 | EB 12, IMR 1 | Raise damage first. | 
+15 | Energy Bolt +3 | EB 15, IMR 1 | Raise damage first. | 
+16 | Energy Bolt +3 | EB 18, IMR 1 | Two points from max. | 
+17 | Energy Bolt +2, Improved MP Recovery +1 | EB 20, IMR 2 | Max damage and now more MP recovery. +11% MP from items. | 
+18 | Improved MP Recovery +3 | EB 20, IMR 5 | +14% MP from items. | 
+19 | Improved MP Recovery +3 | EB 20, IMR 8 | +17% MP from items. | 
+20 | Improved MP Recovery +3 | EB 20, IMR 11 | +20% MP from items. | 
+21 | Improved MP Recovery +2, Magic Guard +1 | EB 20, MG 1, IMR 13 | +22% MP from items. +1 Magic Guard only for King Slime in KPQ. | 
+22 | Improved MP Recovery +2, Magic Guard +1 | EB 20, MG 2, IMR 15 | +25% MP from items. | 
+23 | Magic Guard +1, Magic Armor +2 | EB 20, MG 3, IMR 15, MA 2 | +44 WDEF and MDEF. | 
+24 | Magic Armor +3 | EB 20, MG 3, IMR 15, MA 5 | +56 WDEF and MDEF. | 
+25 | Magic Armor +3 | EB 20, MG 3, IMR 15, MA 8 | +68 WDEF and MDEF. | 
+26 | Magic Armor +3 | EB 20, MG 3, IMR 15, MA 11 | +80 WDEF and MDEF. | 
+27 | Magic Armor +3 | EB 20, MG 3, IMR 15, MA 14 | +92 WDEF and MDEF. | 
+28 | Magic Armor +3 | EB 20, MG 3, IMR 15, MA 17 | +104 WDEF and MDEF. | 
+29 | Magic Armor +3 | EB 20, MG 3, IMR 15, MA 20 | Max Magic Armor. +120 WDEF and MDEF. | 
+30 | Max MP Increase +3 | EB 20, MG 3, IMR 15, MMI 3, MA 20 | +12% Max MP | 
+ Energy Bolt costs 8 MP from skill level 1 to 4 (96 Basic Attack at 4) and 16 MP at level 20 (130 Basic Attack). If mesos are short, holding it at 4 for a while costs less MP per cast but hits for less.
+ Second-job SP cannot be spent on first-job skills, so finish the first-job plan by level 30. Character Builder flags any build that breaks it.
+The dad
+Random Dad Joke
+I have a whole net of fishing puns. This one is a keeper.
+Magician AP allocation: levels 10-30
+Every wand and staff needs a minimum total INT and LUK. INT is your main stat, so the INT side is always covered. Your total LUK is base LUK plus LUK from equipment. Raise LUK only until your total reaches the next weapon you will equip, then put every other AP into INT for more damage, MP and Accuracy.
+The first table shows the AP to put in at every level; the second is what each wand needs.
+Levels | AP each level | Base INT / LUK at the end | 
+10 | All AP in INT through level 10 | 57 / 5 | 
+11-19 | INT +5 | 102 / 5 | 
+20 | LUK +5 | 102 / 10 | 
+21-24 | INT +5 | 122 / 10 | 
+25 | LUK +5 | 122 / 15 | 
+26-29 | INT +5 | 142 / 15 | 
+30 | LUK +5 | 142 / 20 | 
+Level | Weapon | Total LUK needed | Total INT needed | 
+10 | Wooden Wand | 0 | 20 | 
+15 | Hardwood Wand | 0 | 30 | 
+20 | Metal Wand | 10 | 40 | 
+25 | Ice Wand | 15 | 50 | 
+30 | Mithril Wand | 20 | 60 | 
+In practice, all 5 AP go into LUK at levels 20, 25, and 30, and every other level goes into INT.
+ Recommended equipment: levels 10-30
+Buy the wand first. M.ATK directly raises spell damage, while W.ATK on a wand only affects physical swings.
+Level | Weapon | Useful armor | Source | 
+ 10 | Wooden Wand 27 M.ATK | White Bandana 15 WDEF | Wooden Wand: Flora the Fairy in Ellinia
+White Bandana: Natasha in Lith Harbor or Don Hwang in Kerning City | 
+15 | Hardwood Wand 34 M.ATK | Blue Plain Robe +3 INT, male
+Yellow Arianne + Yellow Arianne Skirt +1 INT each, female | Flora the Fairy and Serabi the Fairy in Ellinia | 
+20 | Metal Wand 41 M.ATK | Lemona +1 INT, +1% Crit | Metal Wand: Flora the Fairy
+Lemona: Slimes drop it, or craft it with Tailoring 3
+You can also craft Blue Morrican (+2 INT, +1% Crit) with Tailoring 4, which needs character level 20. | 
+25 | Ice Wand 48 M.ATK | Blue Doros Robe +5 INT, male
+Brown Doroness Robe +5 INT, female | Flora the Fairy and Serabi the Fairy | 
+30 | Mithril Wand 55 M.ATK | | Mithril Wand: Arcforge 6 craft | 
+ Rolled gear stays within a few points of the clean item: at most 1 point above or below on a stat under 10, 2 from 10, 3 from 20, 4 from 30 and 5 from 40 up. A +3 INT Blue Plain Robe rolls between +2 and +4 INT.
+ Mage overalls and scrolling
+Mage overalls are strong early upgrades, but the blue robes are male-only. Female Magicians get Brown Doroness Robe at level 25. At level 15, their best option is the top and bottom in the table above. Serabi the Fairy in Ellinia sells the level 15 and 25 pieces. Each overall has 10 upgrade slots. The level 30 example build keeps the Blue Doros Robe, and female Magicians keep the Brown Doroness Robe. In Forgotten Hollow, Torin's Cave Fairy Store sells the level 30 Blue Wizard Robe (+6 INT, male) for 21,600 mesos, and the Blue Fairy Top and Blue Fairy Skirt (+3 INT each, female) for 12,000 and 9,600. Both ways into the Hollow cross maps with monsters from level 39 up.
+Overall INT scrolls have no equivalent for Mage tops or bottoms. The Lesser scroll is guaranteed +1 INT. The Intermediate scroll has a 60% success rate and gives +2 INT. Ben in Kerning City Civic Center sells the Lesser scroll for 40,000 mesos, but it requires a citizenship level of Distinguished Citizen, which will take a significant amount of time to achieve.
+El Moth in The Tree That Grew III sells Lesser Wand and Staff Magic Attack scrolls for 60,000 mesos. Scroll the weapon you expect to keep long enough to recover that cost, this is going to be at least at or after level 35.
+ Wand or staff?
+ Use wands from level 10-30. Every comparable wand has 3 more M.ATK and equal or lower LUK requirements. Staves add only 1-2% Critical Damage in this range. However, if you get a lucky Staff drop from a mob, then use it. Weapons are so expensive... beggars can't be choosers.
+ Level | Wand | Staff | Difference | 
+10 | Wooden Wand
+27 M.ATK, Speed 6 | Wooden Staff
+24 M.ATK, Speed 7, +1% Crit DMG | Wand +3 M.ATK | 
+15 | Hardwood Wand
+34 M.ATK, Speed 6, 0 LUK | Sapphire Staff or Emerald Staff
+31 M.ATK, Speed 7, 10 LUK, +1% Crit DMG | Wand +3 M.ATK and -10 LUK | 
+20 | Metal Wand
+41 M.ATK, Speed 6, 10 LUK | Old Wooden Staff
+38 M.ATK, Speed 7, 15 LUK, +2% Crit DMG | Wand +3 M.ATK and -5 LUK | 
+25 | Ice Wand
+48 M.ATK, Speed 6, 15 LUK | Wizard Staff
+45 M.ATK, Speed 7, 20 LUK, +2% Crit DMG | Wand +3 M.ATK and -5 LUK | 
+ Weapon speed changes physical wand and staff swings. Energy Bolt and Magic Claw use fixed magic timing, so Speed 6 versus Speed 7 does not make either spell cast faster.
+ Magician shields and Guard
+ Wands and staves are one-handed, so every Magician should equip a shield. All shields have an innate Guard effect that can fully block an eligible physical hit. The proc chance is based on the shield's own WDEF, and Shield WDEF scrolls can raise it. Tulcus in The Swamp of Despair II sells the Lesser Shield DEF scroll for 20,000 mesos.
+ Nia Fact: The Pan Lid may be the better shield for Mages than the Mystic Shield and Esther Shield due to higher WDEF and a higher Guard rate. MDEF does not affect Guard proc rate. The MDEF will be helpful against magic attacks, but the vast majority of the attacks that you'll be taking are physical until much later in the game.
+ Esther Shield has no known source yet: it has no recipe, no NPC sells it, no quest gives it, and no drop has been confirmed.
+ Grummash Note: King Slime's jump slam attack registers as physical damage, so a shield has the chance to block it!
+ Stolen Fence
+Level 5. 40 WDEF and 7.4% Guard. Silver sells it in Lith Harbor for 2,000 mesos.
+Pan Lid
+Level 10. 44 WDEF and 8.1% Guard. Better physical block chance than Mystic Shield. Green Mushrooms drop it.
+Mystic Shield
+Level 22. 20 WDEF, 42 MDEF, and 5.0% Guard. Requires 34 INT and 12 LUK.
+ M.ATK or Critical Rate on gloves?
+Five successful Lesser Magic Attack scrolls add 10 M.ATK; five Critical Rate scrolls add 5% Critical Rate. Magic Attack adds more expected spell damage.
+Use Gloves Magic Attack Scrolls. W.ATK scrolls do not improve spell damage.
+ Training maps: levels 10-30
+Good maps for each level range, in no particular order. The Training Advisor recommends the best map based on your level, equipment, and expected EXP efficiency. A map's Training loop tab shows the lap of spawn points your build walks there and its EXP per hour: try Transfer Area.
+Levels | Good maps | 
+10-19 | The Rain-Forest East of Henesys
+An Empty House | 
+20-30 | Transfer Area
+Line 1 <Area 1>
+Ant Tunnel II | 
+Find your best map in Training Advisor
+To pick your own targets, sort the monster list by M.DEF: the lower a mob's M.DEF, the harder the same spell hits it.
+From level 21, a party can run the Kerning City Party Quest. The KPQ guide covers who can join, the stages and the King Slime fight.
+ Level 30 Magician example build
+4 base STR / 4 base DEX / 142 base INT / 20 base LUK
+152 INT / 20 LUK / 55 M.ATK / 70 ACC / 814 HP / 1,400 MP with gear
+Magic Claw plan: EB 1, MC 20, MG 3, IMR 15, MMI 2, MA 20.
+Energy Bolt plan: EB 20, MG 3, IMR 15, MMI 3, MA 20, with 1,413 MP on the same gear.
+Mithril WandBrown JesterBlue Doros RobeStolen Fence
+ Recommended potions
+Running short on mesos? Compare potion recovery per meso, read Grummash's community meso-management guide, or record your own wallet change and potion purchases in the Grind Tracker.
+ Every point of damage moved through Magic Guard competes with your attack MP. Buy the most cost-efficient potions, use Armor to reduce incoming damage, and refill before either bar becomes dangerous.
+ BEST TO BUYBest shop recovery per meso
+ Red Potion100 HP for 50 mesos0.5 meso per HP
+ Fried Chicken120 HP for 60 mesos0.5 meso per HP
+ Meat160 HP for 80 mesos0.5 meso per HP
+ Orange50 MP for 50 mesos1 meso per MP
+ Lemon150 MP for 150 mesos1 meso per MP
+ SITUATIONALBuy for a damage or Accuracy breakpoint
+ Magic Potion+10 M.ATK for 10 minRaises magic damage
+ Sniper Potion+5 Accuracy for 10 minFixes a small hit-rate gap
+ Supreme Sniper Potion+7 Accuracy for 15 minSold by Raymond in Henesys
+ DON'T BUY FOR VALUEMore recovery per use, worse recovery per meso
+ White Potion500 HP for 350 mesos0.7 meso per HP
+ Blue Potion200 MP for 220 mesos1.1 mesos per MP
+ A few early quests pay MP potions. Mrs. Ming Ming's First Worry and Estelle's Special Sauce, both level 15 steps of Mrs. Ming Ming's quest chain, give 20 Lemons each. The Faded Ink (level 28) gives 10 Mana Elixir potions. It is one step of Lyn the Librarian's level 28 quest chain, and three other steps of that chain pay Blue Potions.
+ Common Magician mistakes
+ Comparing MP costs without counting terrain. Energy Bolt is cheaper per cast, but a bolt that hits a slope or platform does nothing. Only go Energy Bolt if your training maps give you a clear shot.
+ Adding LUK for first-job advancement. There is no stat requirement. Add LUK only when your weapon or equipment need it.
+ Leaving Magic Guard on while training. At basic shop prices, every 100 damage costs about 68 mesos to refill through MG 3, compared with 50 mesos when it stays on HP. Keep Magic Guard off while you train and turn it on only for bosses and field bosses.
+ Letting Magic Guard drain the last MP. Empty MP means no spell and no transfer pool.
+ Not using a staff because of its slower attack speed. Spells don't care about a weapon's attack speed.
+ Leaving the shield slot empty. Common shields can have more WDEF and Guard chance than early Mage shields.
+ Ignoring the refill walk. A map with nearly equal EXP/min is worse when every potion run takes much longer.
+At level 30: choose your second job
+Fire/Poison Wizard
+Fire Arrow gives strong elemental single-target damage. Poison Breath adds damage over time.
+F/P Wizard Lv 30-70 guideIce/Lightning Wizard
+Cold Beam handles single targets and weaknesses. Thunder Bolt clears up to six mobs.
+I/L Wizard Lv 30-70 guideCleric
+Heal, Bless, and Invincible make Cleric the party-support Magician.
+Cleric Lv 30-70 guide
+Spot a Magician value that does not match MapleStory Classic World? Tell us what is wrong and what you see in-game. We will trace it and correct the guide.

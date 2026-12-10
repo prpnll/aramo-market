@@ -1,0 +1,5 @@
+BUY_TO_HOLD logged: 0 live, 0 paper
+DIP_BUY logged: 0 live, 0 paper (thin filter on; 1 dip calls dropped as thin)
+wrote /workspace/maple/flip-scout/plan-2026-12-07.md and /workspace/maple/flip-scout/relist-sheet-2026-12-07.md in 107s
+plan ready, 40 buys, 4 relists; THIN_FILTER on: 1043 cheap-flip candidates under 20/day dropped
+exit 0

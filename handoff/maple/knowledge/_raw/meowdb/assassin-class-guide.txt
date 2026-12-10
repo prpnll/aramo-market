@@ -1,0 +1,316 @@
+
+ Level 30 to 70 class guide
+ MapleStory Classic Assassin Build and Leveling Guide: Lv 30-70
+ Assassins continue to use Lucky Seven to deal damage from afar, with Haste to get around the map faster. They are still one of the most popular jobs of all time, so expect pricey claws, scrolls, and throwing stars.
+By Nia Meow · Updated 2026-11-22 · Assassin class page · 
+Ad blocked? Fair. NiaDB pays for catnip with ads. No hard feelings.
+Buy us a coffee →
+ Pros
+ Strong single-target damage from range.
+ Haste gives the party Speed and Jump for faster map clears.
+ Claw Mastery, Critical Recovery, and Drain reduce some star and potion costs.
+ More LUK means less EXP loss per death.
+ Cons
+ No real mobbing attack until 3rd job.
+ Throwing stars cost mesos, need multiple inventory stacks, and must be recharged.
+ Low HP and basically no defense.
+ Contents
+ Starting at level 30
+ Recommended citizenship
+ ACC is still a decisive factor in optimal training spots
+ Assassin skill build and SP allocation
+ Level 30 Assassin job advancement
+ Level 70 Assassin skill target
+ Assassin SP allocation: levels 30-70
+ Why max Claw Mastery first over Critical Throw
+ Claw Booster
+ Drain and Critical Recovery
+ Possible changes to the default order
+ Assassin AP allocation
+ Claws, throwing stars, and equipment
+ Claw progression
+ Which level 50 Slain?
+ Throwing-star progression
+ The variable costs of throwing stars
+ Armor and scrolling priorities
+ Female Thieves get a stronger level 35 overall
+ W.ATK or Critical Rate on gloves?
+ Leveling builds and Training Advisor maps
+ Assassin skill mechanics
+ Haste
+ Find your build's best training map with Training Advisor
+ Recommended potions
+ Common mistakes
+ Realistic level 70 Assassin build
+ At level 70: become a Hermit
+ Starting at level 30
+ This guide continues from the level 1 to 30 Thief guide. You should arrive with max Lucky Seven, Keen Eyes, and Nimble Body.
+ Recommended citizenship: Kerning City
+ Keep Kerning City citizenship from the first-job guide. Helpful Stranger unlocks Wolbi Throwing Stars from Max in the Civic Center (1,000 mesos for a set of 500), Distinguished Citizen unlocks the Lesser Overall LUK scroll, and Guardian of the Village unlocks the Lesser Glove Attack scroll. From level 17, Jake's Trauma quest line in the Subway Ticketing Booth gives contribution toward Kerning City citizenship.
+ ACC is still a decisive factor in optimal training spots
+ Assassins gain Accuracy from character level, DEX, LUK, direct Accuracy, and max Nimble Body. A miss still uses two stars, 16 MP, and the full Lucky Seven animation. Check hit rate before moving to a map with better EXP on paper.
+ Base ACC = floor((1.2 x DEX + 2 x Level + 0.6 x LUK) x 0.25 + 15)
+Total ACC = Base ACC + direct Accuracy + Nimble Body
+ +0.50Base ACC per level
+ +0.30Base ACC per DEX
+ +0.15Base ACC per LUK
+ +15ACC from Nimble Body
+ Character level contributes more Accuracy than one point of DEX. It also closes the hit-rate penalty against higher-level mobs. The mob's Avoidability remains part of the requirement.
+ Assassin skill build and SP allocation
+Following an older build? Check the current skill changes before choosing your SP order.
+ Level 30 Assassin job advancement
+ Talk to Dark Lord in Kerning City and accept The Thief's Next Journey.
+ Deliver his letter to the Thief Job Instructor at Construction Site North of Kerning City.
+ Enter the test area, defeat the monsters, and collect 30 Dark Marbles.
+ Take The Proof of a Hero back to Dark Lord and choose Assassin.
+ Dark LordStart and finish the advancement in Kerning City.
+ Thief Job InstructorRuns the Dark Marble test north of Kerning City.
+ First Assassin SP: Haste 1. It immediately gives Speed +10 and Jump +1 for 100 seconds. Mastery starts at level 31 so the next level can unlock Booster cleanly.
+ Level 70 Assassin skill target
+ Skill | Level 70 target | What it does | 
+ Claw Mastery | 20 / 20 | Mastery 10, Attack Power +20, and 25% star retrieval. | 
+ Critical Throw | 30 / 30 | Critical Rate +15% and Critical Damage +35%. | 
+ Critical Recovery | 20 / 20 | Every critical hit recovers 10% HP and MP once its 30-second lockout ends. | 
+ Claw Booster | 20 / 20 | Attack Speed +2 stages for 300 seconds. Costs 10 HP and 10 MP. | 
+ Haste | 20 / 20 | Party Speed +30 and Jump +10 for 300 seconds. | 
+ Drain | 11 / 30 | 200% ranged damage with a 5% chance to absorb 8% of damage as HP. | 
+Assassin SP allocation: levels 30-70
+ Levels | Spend SP on | Result | 
+ 30 | Haste +1 | Haste 1 | 
+ 31 | Claw Mastery +3 | Mastery 3 | 
+ 32 | Claw Mastery +2, Claw Booster +1 | Mastery 5, Booster 1 | 
+ 33-37 | Claw Mastery +15 | Claw Mastery 20 max | 
+ 38-47 | Critical Throw +30 | Critical Throw 30 max | 
+ 48-53 | Haste +18 | Haste 19 | 
+ 54 | Haste +1, Claw Booster +2 | Haste 20 max, Booster 3 | 
+ 55-56 | Claw Booster +6 | Booster 9 | 
+ 57-62 | Critical Recovery +18 | Critical Recovery 18, Drain unlocked | 
+ 63 | Critical Recovery +2, Claw Booster +1 | Critical Recovery 20 max, Booster 10 | 
+ 64-66 | Claw Booster +9 | Booster 19 | 
+ 67 | Claw Booster +1, Drain +2 | Booster 20 max, Drain 2 | 
+ 68-70 | Drain +9 | Drain 11 | 
+ Second-job SP cannot be spent on first-job skills, so finish the first-job plan by level 30. Character Builder flags any build that breaks it.
+ This order ends on our default level 70 skill build. It gets one-point Booster at level 32, maxes Mastery before Critical Throw, and puts the late SP into Critical Recovery and Booster before Drain.
+ Critical Recovery early
+ Claw Mastery 20, Critical Throw 10, Critical Recovery 20, then the rest of Critical Throw and Haste. Pick this plan if you are saving mesos. Levels 30-37 match the table above.
+ Levels | Spend SP on | Result | 
+ 38-40 | Critical Throw +9 | Critical Throw 9 | 
+ 41 | Critical Throw +1, Critical Recovery +2 | Critical Throw 10, Critical Recovery 2 | 
+ 42-47 | Critical Recovery +18 | Critical Recovery 20 max, Drain unlocked | 
+ 48-53 | Critical Throw +18 | Critical Throw 28 | 
+ 54 | Critical Throw +2, Haste +1 | Critical Throw 30 max, Haste 2 | 
+ 55-60 | Haste +18 | Haste 20 max | 
+ 61-66 | Claw Booster +18 | Booster 19 | 
+ 67 | Claw Booster +1, Drain +2 | Booster 20 max, Drain 2 | 
+ 68-70 | Drain +9 | Drain 11 | 
+ EXP matches the default order at most levels. Count the walking between mobs and you fall a little behind at 50-55, because Haste comes later. From level 45 on you keep more mesos after potions, because Critical Recovery refills part of your HP and MP.
+ Critical Recovery needs a critical hit after its 30-second wait. Early on you have little Critical Rate, so it fires less often.
+ Why max Claw Mastery first over Critical Throw
+ Claw Mastery boosts minimum damage for Lucky Seven because it gives you Attack Power, which helps with training recommendations and lets you more reliably 1-hit targets. By level 40, the two skills' average outputs are close, while Mastery-first gets a stronger low roll for guaranteed kills.
+ Claw Booster
+ Claw Booster raises attack speed by two stages at every skill level. Extra SP lowers the HP and MP cost and extends the duration. The default build reaches Lv20 at level 67, where it lasts 300 seconds for 10 HP and 10 MP, as long as max Haste, so you rebuff both together.
+ Drain and Critical Recovery
+ Critical Recovery needs critical hits. At skill Lv20 a critical hit recovers 10% HP and 10% MP once per 30 seconds. Lv12 gives 6% at a 64% chance. On Grummash's level 70 build (26% Critical Rate, 100 Lucky Sevens a minute), a critical lands within a second or two of the lockout ending, so it fires about twice a minute. With that build's 2,154 HP and 1,633 MP, that is about 430 HP and 330 MP a minute at Lv20, against 260 HP and 200 MP at Lv12. The extra MP alone is worth about 7,800 mesos of Lemons an hour.
+ Drain is more of an emergency recovery skill. Max Drain deals 240% damage for 28 MP and has a 12% chance to recover 15% of the damage as HP. One absorb cannot exceed 25% of your max HP or the target's max HP. However, if you want to max Drain over Critical Recovery, then by all means.
+ Lucky Seven stays your main attack. Use Drain when the chance to recover HP has value. At the default Drain 11, it does about half of Lucky Seven's damage for the same MP. Drain uses the ordinary claw damage formula, and Lucky Seven gets more out of every point of LUK.
+The dad
+Random Dad Joke
+I have a whole net of fishing puns. This one is a keeper.
+Possible changes to the default order
+ Skill | Default plan | Swap | 
+ Longer Booster earlier. Take it if recasting Booster every 100 seconds gets annoying. | 
+ Claw Booster | Lv1 through level 53, Lv9 at level 56 (180 seconds) | Lv9 at level 50 (180 seconds) | 
+ Haste | Lv20 at level 54 | Lv20 at level 56 | 
+ Max Drain instead of Critical Recovery. Take it if you cast Drain to heal. | 
+ Critical Recovery | Lv20: recovers 10% HP and MP, 100% chance | Lv12: recovers 6% HP and MP, 64% chance | 
+ Claw Booster | Lv20: 300 seconds for 10 HP and 10 MP | Lv9: 180 seconds for 22 HP and 22 MP | 
+ Drain | Lv11: 200% damage, 5% chance to absorb 8% of damage as HP | Lv30: 240% damage, 12% chance to absorb 15% of damage as HP | 
+ Both swaps spend the same 121 SP. The Booster swap still ends on the default level 70 build. Critical Recovery keeps its 30-second lockout at every level.
+ xBucc's Assassin build
+xBucc's Assassin build takes Claw Booster 1 at level 32 and maxes Claw Mastery before Critical Throw, to raise base damage toward one-shot kills. Haste and Critical Recovery are maxed before Claw Booster, and Drain ends at 11. AP: DEX equal to your level, the rest in LUK.
+Level | Skill levels reached | 
+30 | Haste 1 | 
+31-32 | Claw Mastery 5, Claw Booster 1 | 
+33-37 | Critical Recovery 1, Claw Mastery 19 | 
+38-47 | Claw Mastery 20, Critical Throw 29 | 
+48-53 | Critical Throw 30, Haste 18 | 
+54-60 | Haste 20, Critical Recovery 20 | 
+61-70 | Claw Booster 20, Drain 11 | 
+From xBucc's Lv 1-70 build guide video (Assassin chapter, October 29) and his one-page class guides.
+ Assassin AP allocation: levels 30-70
+ Every claw needs a minimum total DEX and LUK. Your total DEX is base DEX plus DEX from equipment. Raise DEX only until your total reaches the next claw you will equip, then put every other AP into LUK.
+ The first table shows the AP to put in at every level; the second is what each claw needs. The plan counts the DEX on the sample gear: 5 at level 50 and 3 at level 70.
+ Levels | AP each level | Base DEX / LUK at the end | 
+30 | From the Thief 1-30 guide | 30 / 132 | 
+31-34 | LUK +5 | 30 / 152 | 
+35 | DEX +5 | 35 / 152 | 
+36-48 | LUK +5 | 35 / 217 | 
+49-50 | DEX +5 | 45 / 217 | 
+51-65 | LUK +5 | 45 / 292 | 
+66 | DEX +2, LUK +3 | 47 / 295 | 
+67-70 | DEX +5 | 67 / 295 | 
+ Level | Weapon | Total DEX needed | Total LUK needed | 
+ 30 | Steel Guards | 30 | 65 | 
+ 35 | Bronze Guardian | 35 | 75 | 
+ 50 | Steel Slain | 50 | 105 | 
+ 70 | Black Scarab | 70 | 145 | 
+ Claws need DEX equal to their level, and Thief armor never needs more, so the claw sets your DEX.
+ Claws, throwing stars, and equipment
+ Claw progression
+For your other equipment slots, see armor and scrolling priorities.
+ Level | Claw | W.ATK | Extra stat | 
+ 30 | Steel Guards | 22 | None | 
+ 35 | Bronze Guardian | 25 | None | 
+ 50 | Steel Slain | 34 | None | 
+ Keep the level 50 claw until level 70. Most level 60 and 70 gear will not be available until Ossyria opens.
+ You can also craft Adamantium Guards (23 W.ATK, +1% Critical Damage) with Weaponcrafting 6 and Dark Guardian (26 W.ATK, +1% Critical Damage) with Weaponcrafting 7. Weaponcrafting 6 and 7 need character levels 30 and 35, so you can only craft each at its level if your Weaponcrafting kept up with your level.
+ Which level 50 Slain?
+ Sapphire Slain is Steel Slain with 1% Critical Damage, so we'd take it when the prices are close. All four Slains share 34 W.ATK, Fast attack speed, and the same 50 DEX and 105 LUK requirement. Blood adds 1 Accuracy, Sapphire 1% Critical Damage, Dark 1% Critical Rate. One W.ATK is worth more than 1% Crit Rate on the realistic level 70 build (see the glove comparison below), so a scrolled Steel Slain with more final W.ATK beats an unscrolled Sapphire Slain.
+ Claw | Extra stat | 
+ Steel Slain | None | 
+ Blood Slain | 1 Accuracy | 
+ Sapphire Slain | 1% Critical Damage | 
+ Dark Slain | 1% Critical Rate | 
+ Throwing-star progression
+ Claw W.ATK and star W.ATK add together. A 47 W.ATK Black Scarab with 7 Lesser Claw Attack scrolls, 5 W.ATK gloves, and Tobi Throwing Stars reaches 82 total W.ATK.
+ Subi +15 · 500
+ Wolbi +17 · 500
+ Mokbi +19 · 700
+ Kumbi +21 · 700
+ Tobi +23 · 1,000
+ Steely +25 · 1,000
+ Ilbi +27 · 800
+ Hwabi +29 · 800
+ The second number on each star is its maximum stack. Buy the best star you can afford after covering your claw, armor, and potion budget. Carry several stacks. The shop walk matters because every refill stops your EXP.
+ Shops sell only Subi and Wolbi. You can buy Subi in Lith Harbor, Henesys, Ellinia, Perion, Kerning City, Sleepywood and Florina Beach. Max in Kerning City sells Wolbi after Helpful Stranger. No shop sells Mokbi or a stronger star. Jr. Wraiths drop Mokbi. Drakes and Lupins both drop Kumbi; Drakes are likely the better farm. Dark Stone Golems drop Tobi, Red Drakes and Tauromacis drop Steely Throwing Knives, and Mushmom drops Ilbi.
+ The variable costs of throwing stars
+ Claw Mastery returns thrown stars 5% of the time at skill Lv1, 9% at Lv5, and 25% at Lv20. Over 1,000 Lucky Sevens, that's 2,000 stars thrown: Lv1 hands back about 100, Lv5 about 180, Lv20 about 500. One 800-star set lasts about 533 casts at max Mastery instead of 400.
+ Recharging is the smaller bill. We'll assume one Lucky Seven every 2 seconds: 1,800 casts an hour and 3,600 stars thrown. Max Claw Mastery cuts the loss to about 2,700. The last column recharges those 2,700 stars at the NPC.
+ Star | W.ATK | Stars per set | Mesos per star | Mesos per set | Mesos per hour | 
+ Subi | 15 | 500 | 0.3 | 150 | 810 | 
+ Wolbi | 17 | 500 | 0.4 | 200 | 1,080 | 
+ Mokbi | 19 | 700 | 0.5 | 350 | 1,350 | 
+ Kumbi | 21 | 700 | 0.6 | 420 | 1,620 | 
+ Tobi | 23 | 1,000 | 0.7 | 700 | 1,890 | 
+ Steely | 25 | 1,000 | 0.8 | 800 | 2,160 | 
+ Ilbi | 27 | 800 | 0.9 | 720 | 2,430 | 
+ Hwabi | 29 | 800 | 1.0 | 800 | 2,700 | 
+ Hwabi recharges come to under eight White Potions an hour. The expensive part of a high star is buying the first sets. Once you own them, the hourly gap between Wolbi and Hwabi is about 1,600 mesos. Max Claw Mastery saves 900 stars an hour at this pace: 360 mesos on Wolbi, 900 on Hwabi, and fewer trips to town.
+ Wooden Top and Icicle cost the same to run as Mokbi and Kumbi. Wooden Top has Mokbi's 19 W.ATK and recharges at 0.5 mesos a star, 1,350 an hour. Icicle has Kumbi's 21 W.ATK at 0.6 a star, 1,620 an hour. Both hold 800 stars a set instead of 700, so you head back to town less often. Dark Axe Stumps and Stumpy drop Wooden Top, and Cold Eyes drop Icicle. Throw them if you own a set.
+ Armor and scrolling priorities
+ Weapon Attack: claw and glove scrolls give the largest direct damage gain.
+ LUK: cape, overall, and earring LUK raise Lucky Seven damage and Accuracy.
+ Accuracy: use it when Training Advisor shows a miss chance on your target.
+ HP and movement: HP scrolls cover low Thief durability; Speed shoes help before Haste is maxed.
+ Capes with Accuracy: the level 46 Green Icarus Cape (+2 DEX), Yellow Icarus Cape (+2 Speed) and Blue Icarus Cape (+2 INT) each add +3 Accuracy, and the level 50 Green Napoleon adds +3 DEX and +4 Accuracy.
+ Female Thieves get a stronger level 35 overall
+ Every job can equip a Sauna Robe at level 30. You earn it from level 32 through Mr. Wetbottom's quest chain. Blue Sauna Robe is for male characters and Red Sauna Robe is for female characters. Both start with +1 to every stat and 10 slots.
+ Blue Sauna Robe
+ Red Sauna Robe
+ Dark Avenger
+ Female Thieves can equip Dark Avenger at level 35. It starts with +6 LUK, +5 HP, and 10 slots. Ten Lesser Overall LUK scrolls raise it to +16 LUK. The same scrolls raise a Sauna Robe to +11 LUK. Intermediate Overall LUK scrolls add +2 LUK at a 60% success rate.
+ This is a real damage advantage. Tops and bottoms have no STR, DEX, INT, or LUK scrolls. Male Assassins can keep a scrolled Blue Sauna Robe or use Thief top and pants, but Dark Avenger is the stronger offensive body armor at this level.
+ It is one of four level 35 female Thief overalls. All four have 83 WDEF, 10 slots and a 25 DEX, 60 LUK requirement: Red Avenger has +6 STR, Blue Avenger +6 DEX, Purple Avenger +3 DEX and +3 LUK, and Dark Avenger +6 LUK.
+The dad
+Random Dad Joke
+I have a whole net of fishing puns. This one is a keeper.
+ W.ATK or Critical Rate on gloves?
+ Both options use the same five glove slots.
+5x Gloves Attack Scroll: Lesser
++5 W.ATK
+5x Gloves Crit. Rate Scroll: Lesser
++5% Critical Rate
+Pick Attack. Five Attack scrolls add more expected damage than five Critical Rate scrolls.
+Critical Throw gives Assassins high Critical Damage, so Critical Rate comes closest here. Assassin's low total W.ATK also makes each point of W.ATK very strong, so Attack still wins.
+The ratio is the same at every grade. Lesser gives +1 W.ATK or +1% Critical Rate (+2 M.ATK), Intermediate +2/+2% (+4 M.ATK), Greater +3/+3% (+6 M.ATK), and Chaos +4/+4% (+8 M.ATK). Matching grades have the same success and destruction rates.
+ W.ATK also helps guaranteed kills. It raises every physical hit, including your weakest normal roll and every critical hit. Critical Rate changes how often a critical occurs, so it cannot improve the weakest non-critical roll.
+Leveling builds and Training Advisor maps
+Good maps for each level range, in no particular order. The Training Advisor recommends the best map based on your level, equipment, and expected EXP efficiency. A map's Training loop tab shows the lap of spawn points your build walks there and its EXP per hour: try Ant Tunnel II.
+Levels | Good maps | 
+30-39 | Transfer Area
+Dangerous Steam
+Ant Tunnel II
+Forgotten Entrance III (from level 36) | 
+40-49 | Ant Tunnel Park
+Deep Ant Tunnel II
+Hanging Gardens of Rot
+Forbidden Entrance (from level 46) | 
+50-59 | Tree Dungeon, Forest Up North IX
+The Burnt Land IV
+Monkey Forest II
+Precipice of Darkness
+Another Sanctuary (from level 56) | 
+60-70 | Monkey Forest II
+Tree Dungeon, Monkey Forest II
+The Forest of Evil II
+Another Sanctuary | 
+Find your best map in Training Advisor
+Before you settle in: Before leaving town, check both star supply and potions. At the map, count Lucky Seven casts on the common mobs and watch how often you have to reposition.
+ Assassin skill mechanics
+ Claw Booster
+ Haste
+ Drain
+ Haste
+ Max Haste gives nearby party members Speed +30 and Jump +10 for 300 seconds. The damage screen does not show its real value. Faster platform changes, less walking between groups of mobs, and easier spacing for Lucky Seven all improve grinding.
+ Skill Lv | MP | Speed | Jump | Duration | Party area | 
+ 1 | 15 | +10 | +1 | 100 sec | 500 x 300 px | 
+ 20 | 35 | +30 | +10 | 300 sec | 600 x 400 px | 
+ Haste's party range grows at skill Lv11. The caster stays in the center of the area.
+ Skill Lv1500 x 300 px
+ 250 px left and right, 150 px up and down.
+ Skill Lv20600 x 400 px
+ 300 px left and right, 200 px up and down. The dashed line shows the skill Lv1 area.
+ Haste was nerfed from old-school MapleStory. The old version gave +40 Speed and +20 Jump (Ayumilove's 2008 skill list). Classic World max Haste gives +30 Speed and +10 Jump. Jump was cut in half, while Speed was reduced by 10.
+ Find Your Build's Best Training Map with Training Advisor
+Danger measures how hard a mob hits you for: under 10% of your HP is Safe, 10-24% is Caution, 25-49% is Danger, and 50%+ is Lethal.
+ Your claw roll, star, scrolls, skill levels, and Accuracy can change every kill breakpoint.
+ Open Character Builder and enter your real AP, skills, claw, star, and equipment.
+ Open Training Advisor and set reliability to 100%.
+ Leave Factor Danger into recommendations enabled. Lucky Seven is ranged, so dangerous maps receive a smaller EXP penalty than they do for melee attacks.
+ Prioritize maps where every major spawn dies in one or two attacks, including your weakest damage result.
+ Compare EXP per minute, MP use, star use, travel time, and platform spacing.
+ Check the nearest potion shop and star recharge NPC. A nearest-town scroll gets you back to town. Add the walk back to the map when comparing a distant Stirge spot with an easier Kerning map.
+ The saved Assassin build in Training Advisor: current hit rate, danger, damage, and EXP per hour for the equipped character.Open this Assassin in Training AdvisorOpen this Assassin in Damage Simulator
+Recommended potions
+Assassins are MP efficient with Lucky Seven, but constant attacking, Haste, Booster, star recharges, and gear upgrades compete for the same mesos. Buy the most cost-efficient potions.
+BEST TO BUYBest HP or MP recovered per meso
+Red Potion50 mesos · 100 HP2 HP per meso
+Fried Chicken60 mesos · 120 HP2 HP per meso
+Meat80 mesos · 160 HP2 HP per meso
+Orange50 mesos · 50 MP1 MP per meso
+Lemon150 mesos · 150 MP1 MP per meso
+SituationalBuy only when the buff reaches a useful breakpoint
+Sniper Potion500 mesos · +5 ACC for 10 minUse to remove misses
+Supreme Sniper Potion600 mesos · +7 ACC for 15 minBest shop ACC buff
+Warrior Potion500 mesos · +10 Attack Power for 10 minUse for a damage breakpoint
+DON'T BUYWorse recovery per meso than the choices above
+White Potion350 mesos · 500 HP1.43 HP per meso
+Blue Potion220 mesos · 200 MP0.91 MP per meso
+Compare shop potion efficiency
+ Common mistakes
+ Rushing Critical Throw and delaying Booster too long. Claw Mastery gives Attack Power, and Claw Booster needs Claw Mastery Lv5.
+ Buying one expensive star set. One strong stack can run empty in the middle of a grind. Several usable stacks are safer.
+ Ignoring claw punch range. Give Lucky Seven enough space or your claw will punch an enemy and deal almost no damage.
+ Using Drain as the main DPS skill. At the default Lv11 it costs 18 MP (28 MP at Lv30) and deals less expected damage than Lucky Seven.
+ Adding base DEX without counting equipment. Claw requirements use Total DEX.
+ Picking maps by mob level. Check 100% hit rate and guaranteed one- or two-attack kills.
+ Arriving with too few MP potions. Great damage per MP does not help after the last Lemon is gone.
+ Realistic level 70 Assassin build
+ This guide is based on a realistic level 70 Assassin build by Grummash. Every equipment slot uses successful Lesser scrolls. Grummash's saved build maxes Drain with Critical Recovery 12 and Booster 9. Our default moves those 19 SP into Critical Recovery and Booster. Gear, stats, and Training Advisor results are unchanged.
+ Black Scarab
+ White Nightfox
+ Dark Studded Top
+ Dark Studded Pants
+ Gold Rover
+ Blue Mystique Shoes
+ Black Gaia Cape
+ Metal Silver Earrings
+ Tobi Throwing Stars
+ First-job skills | Second-job skills | 
+ Nimble Body 15, Keen Eyes 15, Disorder 3, Dark Sight 8, Lucky Seven 20 | Claw Mastery 20, Critical Throw 30, Critical Recovery 20, Claw Booster 20, Haste 20, Drain 11 | 
+ Open Grummash's level 70 build
+ At level 70: become a Hermit
+ ArecHandles the Hermit advancement in El Nath.
+ Assassin advances to Hermit through Arec in El Nath. Third job and El Nath are not in the game yet. Nexon has no date for them and plans a 3rd job test server in early 2027. This guide stops before third-job SP. Finish the second-job build, then plan around the Hermit skill book from the second closed test.
+ See Hermit skills from the second closed test
+ The damage, Accuracy, skill, item, monster, spawn, and map examples use current MapleStory Classic World data. Training Advisor supplies the map estimates. Community feedback is welcome in forum suggestions.

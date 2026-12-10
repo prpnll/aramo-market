@@ -1,0 +1,100 @@
+LIVE KEEP 7231 Blue Arten, crit_rate 2, int 4 cap 1181499 at cap n=3 +113,342 | best thr=1,111,111 n=2 +216,890 k2=+216,890 marked=0
+LIVE KEEP 6436 Claw Attack Scroll: Intermedia cap 643685 at cap n=2 -17,500 | best thr=745,000 n=5 +22,821 k2=+22,821 marked=0
+LIVE KEEP 7639 Dark Cleave, crit_rate 7, luk  cap 250750 at cap n=0 +0 | best thr=320,000 n=4 +137,403 k2=+40,403 marked=0
+LIVE KEEP 9509 Dark Pilfer cap 180000 at cap n=0 +0 | best thr=250,000 n=5 +127,050 k2=+127,050 marked=0
+LIVE KEEP 7577 Fairy Wing cap 45000 at cap n=1 +6,470 | best thr=51,999 n=4 +17,253 k2=+17,253 marked=0
+LIVE KEEP 5967 Gloves Attack Scroll: Greater cap 722499 at cap n=3 -134,540 | best thr=484,969 n=1 +48,531 k2=+48,531 marked=0
+LIVE KEEP 7637 Hat Accuracy Scroll: Intermedi cap 44999 at cap n=5 +25,923 | best thr=44,000 n=5 +29,553 k2=+29,553 marked=0
+LIVE KEEP 7672 Kumbi Throwing Stars cap 764999 at cap n=1 +14,360 | best thr=777,777 n=2 +38,023 k2=+38,023 marked=0
+LIVE KEEP 9511 Pan Lid cap 140000 at cap n=6 +561,947 | best thr=125,000 n=6 +562,267 k2=+562,267 marked=0
+LIVE KEEP 9512 Shield Accuracy Scroll: Lesser cap 13500 at cap n=1 +954 | best thr=13,000 n=1 +1,453 k2=+1,453 marked=0
+LIVE KEEP 9515 Shoes Speed Scroll: Lesser cap 15000 at cap n=1 +2,460 | best thr=13,636.363636363636 n=1 +3,823 k2=+3,823 marked=0
+LIVE KEEP 7669 Wand Magic Attack Scroll: Inte cap 603499 at cap n=0 +0 | best thr=699,999 n=3 +47,583 k2=+47,583 marked=0
+LIVE KEEP 7238 Work Gloves, crit_rate 2, wdef cap 637499 at cap n=2 +125,611 | best thr=670,000 n=4 +182,640 k2=+182,640 marked=0
+LIVE CHAN 7661 Black Napoleon, acc 4, luk 3,  cap 199919 at cap n=0 +0 | best thr=255,555 n=2 +43,765 k2=+43,765 marked=0
+LIVE CHAN 10557 Blue Arten cap 141813 at cap n=1 +70,030 | best thr=195,000 n=4 +78,443 k2=+78,443 marked=0
+LIVE CHAN 5963 Bow Attack Scroll: Intermediat cap 258186 at cap n=0 +0 | best thr=289,999 n=2 +18,941 k2=+18,941 marked=0
+LIVE CHAN 7241 Cape INT Scroll: Intermediate cap 360710 at cap n=1 -11,990 | best thr=398,888 n=2 +1,372 k2=+1,372 marked=0
+LIVE CHAN 7232 Cape LUK Scroll: Intermediate cap 399499 at cap n=2 -41,687 | best thr=379,999 n=2 +18,524 k2=+18,524 marked=0
+LIVE CHAN 7662 Cape LUK Scroll: Lesser cap 72828 at cap n=0 +0 | best thr=155,000 n=5 +9,397 k2=+9,397 marked=0
+LIVE CHAN 7234 Dagger Attack Scroll: Intermed cap 589050 at cap n=2 -90,699 | best thr=500,000 n=2 +52,450 k2=+52,450 marked=0
+LIVE CHAN 7708 Earring INT Scroll: Intermedia cap 65024 at cap n=0 +0 | best thr=140,000 n=5 +22,392 k2=+22,392 marked=0
+LIVE CHAN 7245 Earring LUK Scroll: Intermedia cap 65025 at cap n=0 +0 | best thr=139,999 n=5 +39,522 k2=+39,522 marked=0
+LIVE CHAN 7589 Emerald Earrings, crit_damage  cap 54611 at cap n=0 +0 | best thr=139,999 n=5 +78,003 k2=+78,003 marked=0
+LIVE CHAN 7686 Gloves Magic Attack Scroll: Gr cap 62058 at cap n=0 +0 | best thr=80,000 n=1 +14,090 k2=+14,090 marked=0
+LIVE CHAN 7676 Gloves Magic Attack Scroll: In cap 302599 at cap n=2 +28,560 | best thr=380,000 n=6 +32,213 k2=+32,213 marked=0
+LIVE CHAN 7671 Icicle cap 1030625 at cap n=1 -49,399 | best thr=1,149,999 n=3 +28,005 k2=+28,005 marked=0
+LIVE CHAN 7684 Mokbi Throwing Stars cap 192270 at cap n=0 +0 | best thr=240,000 n=3 +80,852 k2=+80,852 marked=0
+LIVE CHAN 7670 Overall Armor INT Scroll: Inte cap 489600 at cap n=2 -40,209 | best thr=420,000 n=1 +16,500 k2=+16,500 marked=0
+LIVE CHAN 7690 Overall Armor STR Scroll: Less cap 101744 at cap n=0 +0 | best thr=164,999 n=2 +20,321 k2=+20,321 marked=0
+LIVE CHAN 7673 Pan Lid, slots 7, wdef 44 cap 69826 at cap n=0 +0 | best thr=160,000 n=4 +81,823 k2=+81,823 marked=0
+LIVE CHAN 7714 Pan Lid, slots 7, wdef 45 cap 93330 at cap n=0 +0 | best thr=180,000 n=4 +79,061 k2=+79,061 marked=0
+LIVE CHAN 7704 Pan Lid, slots 7, wdef 46 cap 115599 at cap n=0 +0 | best thr=188,888 n=2 +74,685 k2=+74,685 marked=0
+LIVE CHAN 7692 Pan Lid, slots 7, wdef 47 cap 175375 at cap n=0 +0 | best thr=277,777 n=2 +24,824 k2=+24,824 marked=0
+LIVE CHAN 7658 Pet Equip Speed Scroll: Interm cap 199920 at cap n=2 -9,250 | best thr=185,000 n=2 +18,300 k2=+18,300 marked=0
+LIVE CHAN 7679 Polearm Attack Scroll: Interme cap 306000 at cap n=2 -4,338 | best thr=249,999 n=1 +2,201 k2=+2,201 marked=0
+LIVE CHAN 7711 Selective 5-slot Coupon cap 75096 at cap n=0 +0 | best thr=149,999 n=6 +56,453 k2=+56,453 marked=0
+LIVE CHAN 7678 Shoes Speed Scroll: Intermedia cap 108800 at cap n=0 +0 | best thr=187,000 n=6 +21,043 k2=+21,043 marked=0
+LIVE CHAN 7688 Spear Attack Scroll: Intermedi cap 210850 at cap n=3 -32,397 | best thr=165,000 n=2 +25,151 k2=+25,151 marked=0
+LIVE CHAN 10558 Steel Pow cap 69373 at cap n=0 +0 | best thr=145,000 n=3 +27,012 k2=+27,012 marked=0
+LIVE CHAN 7703 Two-handed Axe Attack Scroll:  cap 80325 at cap n=0 +0 | best thr=106,999 n=3 +15,131 k2=+15,131 marked=0
+LIVE CHAN 7219 Two-handed Sword Attack Scroll cap 170981 at cap n=0 +0 | best thr=188,888 n=2 +7,562 k2=+7,562 marked=0
+LIVE CHAN 7677 Wooden Top cap 208845 at cap n=0 +0 | best thr=259,999 n=2 +23,554 k2=+23,554 marked=0
+drop DROP 9661 Adamantium Avarice cap 55250 at cap n=1 +13,050 | best thr=59,000 n=3 +28,014 k2=+28,014 marked=0
+drop DROP 10572 Aqua Brace cap 161989 at cap n=3 +44,544 | best thr=150,000 n=2 +80,242 k2=+80,242 marked=0
+drop DROP 10573 Black Justice Cape cap 167055 at cap n=0 +0 | best thr=260,000 n=1 -114,500 k2=-114,500 marked=0
+drop DROP 7665 Black Napoleon, acc 4, luk 3,  cap 116399 at cap n=3 +43,532 | best thr=135,000 n=5 +93,359 k2=+93,359 marked=0
+drop DROP 7659 Black Napoleon, acc 4, luk 3,  cap 237999 at cap n=0 +0 | best thr=275,000 n=2 +35,660 k2=+35,660 marked=0
+drop DROP 7660 Black Napoleon, acc 4, luk 3,  cap 246499 at cap n=0 +0 | best thr=315,000 n=5 -27,989 k2=-27,989 marked=0
+drop DROP 7664 Black Napoleon, acc 4, luk 3,  cap 250749 at cap n=0 +0 | best thr=295,000 n=1 -4,000 k2=-4,000 marked=0
+drop DROP 7583 Black Napoleon, acc 4, luk 3,  cap 254574 at cap n=0 +0 | best thr=269,999 n=2 +56,023 k2=+56,023 marked=0
+drop DROP 7693 Blue Arten, crit_rate 2, int 4 cap 552500 at cap n=3 -146,309 | best thr=449,999 n=2 +119,031 k2=+119,031 marked=0
+drop DROP 10563 Bronze Crusader Helm cap 324410 at cap n=0 +0 | none
+drop DROP 7694 Cape DEX Scroll: Lesser cap 110499 at cap n=3 -14,587 | best thr=100,000 n=3 +14,812 k2=+14,812 marked=0
+drop DROP 7707 Cape INT Scroll: Lesser cap 102000 at cap n=4 +17,481 | best thr=108,000 n=5 +20,326 k2=+20,326 marked=0
+drop DROP 7643 Cape STR Scroll: Lesser cap 59500 at cap n=3 +10,872 | best thr=60,000 n=5 +26,551 k2=+26,551 marked=0
+drop DROP 10559 Crescent Polearm cap 266749 at cap n=1 +106,751 | best thr=159,999 n=1 +106,751 k2=+106,751 marked=0
+drop DROP 10571 Dark Avenger cap 87299 at cap n=2 +7,810 | best thr=80,000 n=2 +7,810 k2=+7,810 marked=0
+drop DROP 10570 Dark Clench cap 129009 at cap n=0 +0 | none
+drop DROP 10575 Dark Shadow cap 67899 at cap n=0 +0 | best thr=69,000 n=1 +18,300 k2=-25,350 marked=0
+drop DROP 10574 Dark Shadow Pants cap 116399 at cap n=0 +0 | none
+drop DROP 7713 Dark Shadow, luk 4, slots 7, w cap 42500 at cap n=0 +0 | best thr=59,999 n=5 +29,458 k2=+29,458 marked=0
+drop DROP 7683 Earring DEX Scroll: Intermedia cap 102000 at cap n=3 +701 | best thr=115,000 n=5 +18,051 k2=+18,051 marked=0
+drop DROP 7663 Earring STR Scroll: Intermedia cap 104956 at cap n=3 +3,356 | best thr=110,000 n=5 +25,856 k2=+25,856 marked=0
+drop DROP 7680 Emerald Earrings, crit_damage  cap 113050 at cap n=1 +20,950 | best thr=139,000 n=3 +37,950 k2=+37,950 marked=0
+drop DROP 7699 Emerald Earrings, crit_damage  cap 127498 at cap n=0 +0 | best thr=132,500 n=3 +85,712 k2=+85,712 marked=0
+drop DROP 10553 Evil Skull cap 2909999 at cap n=3 -1,456,886 | best thr=1,489,999 n=1 -83,499 k2=-83,499 marked=0
+drop DROP 7213 Fairy Wand, matk 69, watk 48,  cap 68000 at cap n=0 +0 | best thr=90,000 n=6 +35,045 k2=+35,045 marked=0
+drop DROP 7211 Fairy Wand, matk 83, watk 48,  cap 424999 at cap n=0 +0 | best thr=480,000 n=5 +181,062 k2=+181,062 marked=0
+drop DROP 7689 Gloves Crit. Rate Scroll: Chao cap 84149 at cap n=4 +11,974 | best thr=90,000 n=6 +22,975 k2=+22,975 marked=0
+drop DROP 7638 Green Napoleon, acc 4, dex 3,  cap 80750 at cap n=2 +4,834 | best thr=95,999 n=5 +33,981 k2=+33,981 marked=0
+drop DROP 10561 Hat Accuracy Scroll: Greater cap 3879 at cap n=6 +6,688 | best thr=2,222 n=5 +8,991 k2=+8,991 marked=0
+drop DROP 10567 Mystic Shield cap 315249 at cap n=1 -19,000 | best thr=359,000 n=3 +48,000 k2=+48,000 marked=0
+drop DROP 10566 Overall Armor DEF Scroll: Inte cap 16489 at cap n=1 +520 | best thr=14,000 n=1 +5,400 k2=+5,400 marked=0
+drop DROP 7240 Overall Armor DEX Scroll: Inte cap 450500 at cap n=2 -25,338 | best thr=589,000 n=6 +37,714 k2=+37,714 marked=0
+drop DROP 7641 Overall Armor LUK Scroll: Grea cap 50999 at cap n=5 +19,702 | best thr=50,000 n=5 +19,702 k2=+19,702 marked=0
+drop DROP 7233 Overall Armor STR Scroll: Inte cap 416499 at cap n=2 -5,699 | best thr=333,333 n=2 +20,817 k2=+20,817 marked=0
+drop DROP 7712 Pan Lid, slots 7, wdef 42 cap 84999 at cap n=0 +0 | best thr=110,000 n=5 +43,301 k2=+43,301 marked=0
+drop DROP 7691 Pan Lid, slots 7, wdef 43 cap 93500 at cap n=0 +0 | best thr=120,000 n=4 +64,770 k2=+64,770 marked=0
+drop DROP 10564 Pet Equip Speed Scroll: Greate cap 16489 at cap n=1 +9,250 | best thr=15,000 n=1 +9,250 k2=+9,250 marked=0
+drop DROP 7635 Pet Equip Speed Scroll: Lesser cap 116157 at cap n=2 +17,580 | best thr=129,999 n=5 +45,682 k2=+45,682 marked=0
+drop DROP 7681 Pink-Flowered Earrings, crit_d cap 679999 at cap n=2 -86,520 | best thr=590,000 n=2 -16,820 k2=-16,820 marked=0
+drop DROP 7697 Pink-Flowered Earrings, crit_d cap 696265 at cap n=2 -84,888 | best thr=590,000 n=1 -25,460 k2=-25,460 marked=0
+drop DROP 10555 Ragged Top cap 862221 at cap n=5 -1,272,362 | best thr=234,999 n=1 -19,659 k2=-19,659 marked=0
+drop DROP 10562 Shinkita cap 760469 at cap n=1 +23,964 | best thr=785,000 n=1 +29,800 k2=-38,100 marked=0
+drop DROP 7682 Shinkita, slots 7, watk 68 cap 272000 at cap n=0 +0 | best thr=415,000 n=3 +78,717 k2=+78,717 marked=0
+drop DROP 10568 Squishy Shoes cap 261899 at cap n=0 +0 | best thr=300,000 n=1 -20,640 k2=-20,640 marked=0
+drop DROP 10569 Squishy Shoes cap 280760 at cap n=1 -59,668 | best thr=278,888 n=1 -59,668 k2=-59,668 marked=0
+drop DROP 7666 Steel Avarice, slots 7, watk 3 cap 53975 at cap n=0 +0 | best thr=105,000 n=4 +72,235 k2=+18,885 marked=0
+drop DROP 7236 Steel Avarice, watk 35, 0 slot cap 229499 at cap n=0 +0 | best thr=279,999 n=5 +226,147 k2=+226,147 marked=0
+drop DROP 10565 The Nine Dragons cap 465599 at cap n=0 +0 | best thr=500,000 n=1 +33,500 k2=-160,500 marked=0
+drop DROP 7675 The Nine Dragons, slots 7, wat cap 263500 at cap n=1 +41,000 | best thr=250,000 n=1 +41,000 k2=+41,000 marked=0
+drop DROP 7685 The Nine Dragons, slots 7, wat cap 755554 at cap n=0 +0 | best thr=979,999 n=1 -58,499 k2=-58,499 marked=0
+drop DROP 10556 Torn-Up Jeans cap 1163999 at cap n=3 -754,499 | best thr=599,999 n=1 -114,999 k2=-114,999 marked=0
+drop DROP 10554 Work Gloves cap 2338776 at cap n=0 +0 | none
+drop DROP 10560 Work Gloves cap 614332 at cap n=3 +50,153 | best thr=399,999 n=1 +99,551 k2=+99,551 marked=0
+drop DROP 7220 Work Gloves, crit 2, 4 slots,  cap 48499 at cap n=5 +101,963 | best thr=33,333 n=4 +143,013 k2=+143,013 marked=0
+drop DROP 7710 Work Gloves, crit_rate 2, slot cap 630499 at cap n=3 -161,527 | best thr=577,777 n=2 -46,527 k2=-46,527 marked=0
+drop DROP 7709 Work Gloves, crit_rate 2, slot cap 807499 at cap n=0 +0 | best thr=949,999 n=2 +70,602 k2=+70,602 marked=0
+drop DROP 7674 Work Gloves, crit_rate 2, slot cap 616249 at cap n=0 +0 | best thr=666,666 n=2 +39,394 k2=-18,806 marked=0
+drop DROP 7705 Work Gloves, crit_rate 2, slot cap 679999 at cap n=1 +36,011 | best thr=650,000 n=1 +58,100 k2=+58,100 marked=0

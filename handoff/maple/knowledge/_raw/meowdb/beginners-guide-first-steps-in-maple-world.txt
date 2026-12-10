@@ -1,0 +1,200 @@
+← All guides
+Classes11 min read·By Nia Meow·Updated 2026-11-22
+Beginner's Guide: MapleStory Classic World
+ContentsYou start on Maple Island1/13
+You start on Maple Island
+Your goals on Maple Island:
+Talk to every NPC. Most hand out a one-quest, small-EXP-and-an-item reward.
+Grab the Green Relaxer chair. It's the reward from Pio's quest below, and this is the only place you can get it. If too many players are camping Pio's boxes, buy the Sky-blue Wooden Chair instead.
+By the time you finish all the beginner quests on Maple Island, you'll likely be lv 8. Shanks at the dock sails you to Lith Harbor for 300 mesos once you reach level 7. The boat is one-way. Hand in every Maple Island quest before you board.
+ | Chair | Where | Cost | Restores | 
+ | The Green Relaxer | Pio's quest, Maple Island | Free | 30 HP every 10 s | 
+ | Sky-blue Wooden Chair | Mina, Lith Harbor | 1,000 mesos | 30 HP every 10 s | 
+All 10 Maple Island quests (chains counted once, EXP summed across steps), straight from the quest tracker:
+Quest | From | Lv | EXP | Reward | 
+Sera's Mirror | Heena | 1 | 2 | - | 
+Roger's Apple | Roger | 1 | - | - | 
+Nina and Sen's Dinner Menu | Nina | 1 | 3 | - | 
+Todd's How-to-Hunt | Todd | 1 | 10 | 3x Egg | 
+Sam's Suggestion | Sam | 1 | 30 | 5x Egg | 
+Please bring this letter to Lucas | Maria | 2 | 120 | Random Skullcap or Headband | 
+Mai's Training | Mai | 3 | 200 | 150 mesos, 20x Egg | 
+Biggs's Collection of Items | Biggs | 3 | 120 | Fruit Knife or Razor (random) | 
+Pio's Collecting Recycled Goods | Pio | 5 | 100 | 150 mesos, The Green Relaxer chair | 
+Rain's Maple Quiz (7 parts) | Rain | 5 | 490 | 10x Orange | 
+Plan your AP for the job you want. You set your starting stats on the character creation screen, so pick your class before you make your character. STR gives a Beginner stronger basic attacks than INT does. Putting AP into INT for Magician can mean slower kills before advancement, but your AP does not reset when you take your first job. Keep the points in your future job's primary stat.
+Pick Wooden Club, then Razor at level 5
+Choose the Wooden Club at character creation. It has 19 W.ATK; the Sword and Hand Axe have 17. Club attacks one tier slower than Sword or Hand Axe, but across levels 1 to 4, the Club reaches the useful damage breakpoints more often.
+Against a level 1 Snail with a Warrior's starting stats (12 STR, 5 DEX, 4 INT, 4 LUK), each starter weapon needs:
+ | Weapon | Minimum damage | Average damage | Maximum damage | 
+ | Sword | 4 hits | 3 hits | 3 hits | 
+ | Hand Axe | 4 hits | 3 hits | 3 hits | 
+ | Wooden Club | 3 hits | 3 hits | 2 hits | 
+Club matches or beats both 17 W.ATK weapons on minimum, average, and maximum damage for every class path. Its higher damage can save a hit when it crosses a monster's HP threshold.
+At level 5, switch to Razor. Its 23 W.ATK and faster speed give every class path higher minimum and average damage than Wooden Club.
+Max your Beginner skills by level 10
+You earn 9 SP by the time you hit level 10 (1 per level-up, 9 level-ups from 1 to 10). That's exactly enough to max all three Beginner skills (3 SP each, 9 total).
+ | Skill | Max | At max level | 
+ | Nimble Feet | 3 | Speed +10 for 30s (MP -10). 3 min cooldown. | 
+ | Three Snails | 3 | 40 fixed damage, ranged. Consumes 1 Red Snail Shell + 5 MP per cast. | 
+ | Recovery | 3 | Heals 72 HP over 30s (MP -15). 2 min cooldown. | 
+Nimble Feet: use the short speed boost to travel between maps or reach monsters. It has a 3-minute cooldown.
+Three Snails: ranged fixed damage. The shell and MP cost depend on skill level; at max level it uses a Red Snail Shell and 5 MP for 40 damage.
+Recovery: activate it to recover HP over 30 seconds. At max level it restores 72 HP for 15 MP, with a 2-minute cooldown.
+All three are maxed by level 10, so level them in whichever order you prefer.
+First job advancement at level 10
+Stick to the Lith Harbor beginner quests until you hit level 10, then head to one of four towns:
+Perion: Warriors (Dances With Balrog)
+Ellinia: Magicians (Grendel the Really Old)
+Henesys: Bowmen (Athena Pierce)
+Kerning City: Thieves (Dark Lord)
+Taxis are 90% off while you are still a Beginner. Ride to your job's town before you advance.
+Don't spend AP on the wrong stat thinking advancement will fix it. 1st job has no stat requirements (a 4-INT Beginner can advance to Warrior), but your AP does not reset on advancement. Every misallocated point follows you into your job. The only way to undo it is an AP Reset Scroll from the Cash Shop. It costs 7,000 NX, works from level 10, and resets every stat.
+Ad blocked? Fair. NiaDB pays for catnip with ads. No hard feelings.Tip jar →
+Ability Points allocation
+Every character starts with 25 AP: 12 in your primary stat, 5 in a second stat, and 4 in the other two. After that you get 5 AP per level for STR, DEX, INT, and LUK. Safe split for new players: all of it in your primary until level 10.
+Warrior: STR. Starts with 12 STR and 5 DEX.
+Magician: INT. Starts with 12 INT and 5 LUK.
+Bowman: DEX. Starts with 12 DEX and 5 STR.
+Thief: LUK. Starts with 12 LUK and 5 DEX.
+Potions and mesos
+Potions are most of what you spend mesos on early. Mobs drop them rarely, so buy the ones that restore the most per meso:
+ | Item | Restores | Price | Per meso | 
+ | Meat | 160 HP | 80 | 2.0 HP | 
+ | Red Potion | 100 HP | 50 | 2.0 HP | 
+ | Orange Potion | 250 HP | 150 | 1.67 HP | 
+ | Lemon | 150 MP | 150 | 1.0 MP | 
+ | Blue Potion | 200 MP | 220 | 0.91 MP | 
+Mina's shop in Lith Harbor sells Meat and Lemons. The item efficiency tool ranks every HP and MP item.
+Train where you kill in one or two hits. Every extra hit costs MP and gives the monster another chance to hit you. If a mob takes three hits, move to weaker mobs until your next weapon.
+Higher skill levels cost more MP. Energy Bolt goes from 8 MP at level 1 to 16 at max. Power Strike goes from 4 to 12. A level that doesn't save a hit on your map only raises the cost.
+Finish a nearly dead monster with a basic attack. Basic attacks cost no MP. A second skill cast spends its full MP cost on the last few HP.
+Rest when you run low. Sit in your chair to refill HP. Switch to basic attacks when MP is low; they cost no MP.
+Keep casting Recovery whenever its cooldown ends, up to second job. Its 15 MP (15 mesos of Lemons) heals 72 HP (36 mesos of Meat), so each cast saves 21 mesos.
+Gloves and capes are never sold at NPC shops. They come from drops, crafting, quests, and other players.
+Upgrade your weapon before your armor. A better weapon can save a hit on every kill, while early armor adds only a few WDEF. On a level 25 Magician, even 108 extra WDEF lowers a Horny Mushroom's hardest touch only from 129 to 107 damage.
+From level 10 to 30: follow your class guide
+Lv 10 to 30 is the long middle. The right path depends on the class you picked, so the rest is in the per-class guides:
+Classes20 min read
+MapleStory Classic Warrior Build and Leveling Guide: Lv 1-30
+MapleStory Classic Warrior guide for levels 1-30 with AP, Accuracy, skills, equipment, Training Advisor maps, and second-job choices.
+Classes29 min read
+MapleStory Classic Magician Build and Leveling Guide: Lv 1-30
+Magician guide for levels 1-30 with AP and SP allocation, Energy Bolt vs Magic Claw, equipment, shields, potions, and Training Advisor maps.
+Classes19 min read
+MapleStory Classic Bowman Build and Leveling Guide: Lv 1-30
+Bowman guide for levels 1-30 with AP and SP allocation, Arrow Blow vs Double Shot, bows, crossbows, arrows, gear, and Training Advisor maps.
+Classes24 min read
+MapleStory Classic Thief Build and Leveling Guide: Lv 1-30
+MapleStory Classic Thief guide for levels 1-30 with Lucky Seven SP, AP, Accuracy, equipment, Sindit advice, and Training Advisor maps.
+Lv 30 is 2nd job. Same town, same instructor, and you pick a branch:
+• Warrior: Fighter, Page, Spearman
+• Magician: Cleric, Ice/Lightning, Fire/Poison
+• Bowman: Hunter, Crossbowman
+• Thief: Assassin, Bandit
+The class tier list breaks down each branch.
+Citizenship at level 12
+At level 12 you can become a citizen of Henesys or Kerning City. Daily and weekly town quests earn contribution. Each citizen grade raises your discount: 5% to 25% off shops, taxis, and services in your town, and up to 50% off storage. Your class guide recommends a town. The citizenship page lists every grade. Promotion is not automatic. Once you meet the next grade's contribution and level, talk to your town's citizenship NPC to move up. Contribution earned past that requirement is lost, so promote before you hand in more quests.
+Quests worth doing from level 10 to 55
+These chains reward potions and gear on top of EXP. Rewards are totals for the whole chain.
+Quest Nella & Kerning City Citizen's RequestLv 10Start Nella, Kerning City
+15x Lemon, 20x Cake, Work Gloves, 2x Return Scroll to Kerning City, 564 EXP, 1,053 mesos. Nella charges 1,000 mesos to start.
+Quest Alex the Runaway KidLv 18Start Alex, Kerning City
+5x Meat, 15x Blue Potion, Weighted Earrings or Yellow Square (random), 3,159 EXP, 1,579 mesos
+Quest Jane and the MushroomLv 20Start Jane, Lith Harbor
+1 random weapon Attack Scroll: Intermediate (one of 14 weapon types), 1,610 EXP, 658 mesos
+Quest Mystery of Niora HospitalLv 23Start Jane Doe, Niora Hospital (Kerning City)
+20x Blue Potion, Old Raggedy Cape, 4,860 EXP, 1,490 mesos
+Quest Arwen and the Glass ShoeLv 29Start Arwen the Fairy, Ellinia
+Fairy Wing or Piece of Ice (random), 4,430 EXP, 921 mesos. Fire Boars drop the Arwen's Glass Shoe she asks for, so do not sell it to a shop. You can repeat the quest.
+Quest What Shumi LostLv 35Start Shumi, Kerning City
+30x Blue Potion, 30x Mana Elixir, 23 return scrolls, 20,160 EXP, 12,222 mesos
+Quest Rowen the Fairy and the Cursed Doll (5 parts)Lv 36Start Rowen the Fairy, Ellinia
+Gloves Attack Scroll: Intermediate or Gloves Magic Attack Scroll: Intermediate (50/50) for 150 dolls, a helmet for your class for 200, three random ore stacks, 35,100 EXP, 5,700 mesos. Zombie Lupins drop the 570 Cursed Dolls. Opens after Mr. Wetbottom's Secret Book.
+Quest Jane the Alchemist (3 parts)Lv 44Start Jane, Lith Harbor
+10x Elixir, 15x Power Elixir, one random glove scroll from the final part (Gloves Attack or Gloves Magic Attack, Intermediate or Greater), 29,820 EXP, 4,167 mesos. Opens after Jane and the Mushroom.
+Quest Building a New House For BlackbullLv 48Start Blackbull, Perion
+1 weapon Attack Scroll: Greater of your choice for your class, 11,800 EXP, 1,506 mesos. Needs 10 fame and Fixing Blackbull's House first.
+Quest The Alligators at the Swamp (2 parts)Lv 48Start Ayan, Perion
+1 weapon Attack Scroll: Greater of your choice for your class, then 1 Cape STR, DEX, INT or LUK Scroll: Intermediate of your choice, 23,600 EXP, 3,012 mesos. Opens after I Need to Find My Daughter.
+ | Quest | Lv | Start | Rewards | 
+ | Nella & Kerning City Citizen's Request | 10 | Nella, Kerning City | 15x Lemon, 20x Cake, Work Gloves, 2x Return Scroll to Kerning City, 564 EXP, 1,053 mesos. Nella charges 1,000 mesos to start. | 
+ | Alex the Runaway Kid | 18 | Alex, Kerning City | 5x Meat, 15x Blue Potion, Weighted Earrings or Yellow Square (random), 3,159 EXP, 1,579 mesos | 
+ | Jane and the Mushroom | 20 | Jane, Lith Harbor | 1 random weapon Attack Scroll: Intermediate (one of 14 weapon types), 1,610 EXP, 658 mesos | 
+ | Mystery of Niora Hospital | 23 | Jane Doe, Niora Hospital (Kerning City) | 20x Blue Potion, Old Raggedy Cape, 4,860 EXP, 1,490 mesos | 
+ | Arwen and the Glass Shoe | 29 | Arwen the Fairy, Ellinia | Fairy Wing or Piece of Ice (random), 4,430 EXP, 921 mesos. Fire Boars drop the Arwen's Glass Shoe she asks for, so do not sell it to a shop. You can repeat the quest. | 
+ | What Shumi Lost | 35 | Shumi, Kerning City | 30x Blue Potion, 30x Mana Elixir, 23 return scrolls, 20,160 EXP, 12,222 mesos | 
+ | Rowen the Fairy and the Cursed Doll (5 parts) | 36 | Rowen the Fairy, Ellinia | Gloves Attack Scroll: Intermediate or Gloves Magic Attack Scroll: Intermediate (50/50) for 150 dolls, a helmet for your class for 200, three random ore stacks, 35,100 EXP, 5,700 mesos. Zombie Lupins drop the 570 Cursed Dolls. Opens after Mr. Wetbottom's Secret Book. | 
+ | Jane the Alchemist (3 parts) | 44 | Jane, Lith Harbor | 10x Elixir, 15x Power Elixir, one random glove scroll from the final part (Gloves Attack or Gloves Magic Attack, Intermediate or Greater), 29,820 EXP, 4,167 mesos. Opens after Jane and the Mushroom. | 
+ | Building a New House For Blackbull | 48 | Blackbull, Perion | 1 weapon Attack Scroll: Greater of your choice for your class, 11,800 EXP, 1,506 mesos. Needs 10 fame and Fixing Blackbull's House first. | 
+ | The Alligators at the Swamp (2 parts) | 48 | Ayan, Perion | 1 weapon Attack Scroll: Greater of your choice for your class, then 1 Cape STR, DEX, INT or LUK Scroll: Intermediate of your choice, 23,600 EXP, 3,012 mesos. Opens after I Need to Find My Daughter. | 
+Vendor early weapon drops
+Many consumable and material sell-back values were cut before launch, so random equipment drops matter more than they look. These early weapon drops sell back for:
+ | Drop | Dropped by | NPC sell-back | 
+ | Long Sword | Orange Mushroom | 1,500 | 
+ | Double Axe | Orange Mushroom | 1,500 | 
+ | Wooden Staff | Stump | 1,500 | 
+ | Wooden Sword | Red Snail | 2,500 | 
+ | Metal Axe | Slime | 2,500 | 
+ | Spear | Orange Mushroom | 2,500 | 
+The number above is the NPC sell-back price. Keep one upgrade you can use, then check duplicates in Safe to Sell? for quest and crafting uses before vendoring them.
+Party play
+Party kills give a bonus on top of the EXP each member earns.
+Keep swinging. A member who has not attacked, taken damage, or used a skill for 10 seconds gets no party EXP until they do one of those again.
+A party does not raise spawns. Up to six players fighting on one map get the same number of monsters as one player. The first extra monster comes with a seventh player.
+A few survival tips
+Party up. Classic gives bonus EXP for party kills, and most early quests are faster with two or three people.
+Dying costs EXP, never a level. EXP stops at 0. A Safety Charm in your inventory stops the loss and is used up; it costs 800 NX in the Cash Shop. The death EXP card shows how much you lose.
+Carry a shield if your weapon allows one. A shield can block a regular physical hit entirely. The chance is the larger of 5% or the shield's WDEF / (WDEF + 500), so the 40 WDEF Stolen Fence blocks about 7% of hits.
+Don't sell quest items. The quest tracker lists which inventory items are needed for active quests so you can check before clearing junk.
+Keep your ores and ETC items. Crafting opens at level 10. Many recipes start from common drops: 5 Leather make 1 Processed Leather, and 10 Pig's Ribbons make 1 Processed Cloth. Safe to Sell? shows which quests and recipes use each item, and Crafting lists every recipe.
+Visit the same maps often enough and you'll start recognizing the other players doing the same. That's how parties form.
+Frequently asked questions
+How do I download MapleStory Classic World?
+Through the Nexon Launcher or Steam. On the Nexon Launcher, Classic World is a smaller standalone client, and you do not need MapleStory installed: find MapleStory in your launcher library, switch on the MapleStory Classic World toggle, and download it. On Steam, the two games come bundled under the MapleStory listing, so install MapleStory and let it finish updating first.
+Can I play MapleStory Classic World on a Mac?
+Yes. Both ways to play work on macOS: the Nexon Launcher and Steam's MapleStory listing.
+Can I play on Steam?
+Yes, through Steam's MapleStory listing. Link your Nexon account to your Steam profile first. You can do that from Account Settings on the Nexon website before the download finishes, or sign in with your Nexon account the first time MapleStory starts through Steam.
+Can I play on a phone or tablet?
+No. Classic World is a PC game: you play it through the Nexon Launcher or Steam, on Windows or macOS.
+Is Classic World a separate game from MapleStory?
+It is a separate world with its own characters, but it uses the same Nexon account as MapleStory. Character names are not shared, and NX is the only balance that is. A ban in one game applies to both, and you can only have one of the two open at a time.
+Is MapleStory Classic World pay to win?
+Classic World is free to play, and its Cash Shop has no EXP or drop-rate coupons. It sells outfits, pets and pet skills, hair and face coupons, megaphones, store permits, extra slots, and AP and SP Reset Scrolls at 7,000 NX each. The Cash Shop list has every item and price.
+Can I use a controller?
+Yes. DualSense, DualShock and Xbox controllers work over USB or Bluetooth. Turn on controller support in the game options first. Controls and settings walks through the button layout.
+Which languages can I play in?
+English, and Spanish in beta. Change the language on the login screen or in the game options, then restart the game.
+See also
+Class tier list (which class fits your playstyle?) →
+Quest tracker →
+Citizenship →
+Crafting →
+What is MapleStory Classic World? →
+Controls and settings →
+Contents13
+1You start on Maple Island
+2Pick Wooden Club, then Razor at level 5
+3Max your Beginner skills by level 10
+4First job advancement at level 10
+5Ability Points allocation
+6Potions and mesos
+7From level 10 to 30: follow your class guide
+8Citizenship at level 12
+9Quests worth doing from level 10 to 55
+10Vendor early weapon drops
+11Party play
+12A few survival tips
+13Frequently asked questions
+Random Dad Joke
+My guide to procrastination is almost done. I will finish it tomorrow.
+More guides
+World
+What is MapleStory Classic World?
+World
+Forgotten Hollow Guide: Quests, Monsters and Maps (Lv 39-60)
+Classes
+MapleStory Classic Thief Build and Leveling Guide: Lv 1-30
+Comments
+Loading comments...

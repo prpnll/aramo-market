@@ -1,0 +1,4 @@
+DIP_BUY      Black Napoleon                     ask     300,000 max     365,501 ->     499,999 by Wed 09 Dec EV   +65,501 ROI +21.8% p 0.58 1.57/d | rising +17%/wk (half-momentum), 2 sales/day, 3 sellers 24h, PATCH in 1.2d: Hearth and Hollow update (guilds, King C
+DIP_BUY      Blue Sauna Robe                    ask     600,000 max     626,740 ->     799,999 by Wed 09 Dec EV   +26,740 ROI +4.5% p 0.76 2.29/d | rising +17%/wk (half-momentum), 2 sales/day, 1 sellers 24h, PATCH in 1.2d: Hearth and Hollow update (guilds, King C
+DIP_BUY      Emerald Earrings                   ask      39,000 max      45,284 ->     132,999 by Wed 09 Dec EV    +6,284 ROI +16.1% p 0.25 2.0/d | rising +35%/wk (half-momentum), 2 sales/day, 2 sellers 24h, PATCH in 1.2d: Hearth and Hollow update (guilds, King C
+Counter({'SKIP': 1200, 'SKIP_FALLING': 382, 'WATCH_BOTTOM': 87, 'DIP_BUY': 3})

@@ -1,0 +1,250 @@
+{
+  "at": "2026-12-06 06:52:05 CET",
+  "items": {
+    "1082056": {
+      "name": "Blue Arten",
+      "n": 18392,
+      "oldest": "2026-10-30 01:49:50 CET",
+      "oldest_ts": 1793321390,
+      "newest": "2026-12-06 06:18:55 CET"
+    },
+    "1332016": {
+      "name": "Sai",
+      "n": 3855,
+      "oldest": "2026-11-19 05:15:18 CET",
+      "oldest_ts": 1795061718,
+      "newest": "2026-12-06 06:11:01 CET"
+    },
+    "1472016": {
+      "name": "Adamantium Avarice",
+      "n": 3244,
+      "oldest": "2026-11-19 05:11:29 CET",
+      "oldest_ts": 1795061489,
+      "newest": "2026-12-06 06:07:16 CET"
+    },
+    "1332014": {
+      "name": "Bazlud",
+      "n": 2079,
+      "oldest": "2026-11-25 09:48:23 CET",
+      "oldest_ts": 1795596503,
+      "newest": "2026-12-06 06:24:21 CET"
+    },
+    "1332015": {
+      "name": "Shinkita",
+      "n": 1802,
+      "oldest": "2026-11-25 09:38:01 CET",
+      "oldest_ts": 1795595881,
+      "newest": "2026-12-06 06:15:53 CET"
+    },
+    "1050025": {
+      "name": "Blue Starlight",
+      "n": 309,
+      "oldest": "2026-12-04 21:32:18 CET",
+      "oldest_ts": 1796416338,
+      "newest": "2026-12-05 23:57:42 CET"
+    },
+    "1051012": {
+      "name": "Silver Fitted Mail",
+      "n": 152,
+      "oldest": "2026-12-01 15:05:13 CET",
+      "oldest_ts": 1796133913,
+      "newest": "2026-12-05 10:18:11 CET"
+    },
+    "1032008": {
+      "name": "Star Earrings",
+      "n": 297,
+      "oldest": "2026-12-04 14:41:16 CET",
+      "oldest_ts": 1796391676,
+      "newest": "2026-12-05 23:53:00 CET"
+    },
+    "1051023": {
+      "name": "Blue Calaf",
+      "n": 268,
+      "oldest": "2026-12-04 17:32:24 CET",
+      "oldest_ts": 1796401944,
+      "newest": "2026-12-05 23:46:56 CET"
+    },
+    "1050020": {
+      "name": "Blue Chaos Robe",
+      "n": 217,
+      "oldest": "2026-12-04 00:21:13 CET",
+      "oldest_ts": 1796340073,
+      "newest": "2026-12-05 23:45:13 CET"
+    },
+    "1032005": {
+      "name": "Red Cross Earrings",
+      "n": 244,
+      "oldest": "2026-12-04 08:40:24 CET",
+      "oldest_ts": 1796370024,
+      "newest": "2026-12-05 23:51:26 CET"
+    },
+    "1051009": {
+      "name": "Blood Fitted Mail",
+      "n": 206,
+      "oldest": "2026-12-03 12:04:12 CET",
+      "oldest_ts": 1796295852,
+      "newest": "2026-12-05 22:27:56 CET"
+    },
+    "1032009": {
+      "name": "Sapphire Earrings",
+      "n": 272,
+      "oldest": "2026-12-04 16:35:08 CET",
+      "oldest_ts": 1796398508,
+      "newest": "2026-12-05 23:55:35 CET"
+    },
+    "1050029": {
+      "name": "Blue Calas",
+      "n": 306,
+      "oldest": "2026-12-04 20:59:41 CET",
+      "oldest_ts": 1796414381,
+      "newest": "2026-12-05 23:41:01 CET"
+    },
+    "1050022": {
+      "name": "White Chaos Robe",
+      "n": 151,
+      "oldest": "2026-11-30 19:28:17 CET",
+      "oldest_ts": 1796063297,
+      "newest": "2026-12-05 11:49:37 CET"
+    },
+    "1051016": {
+      "name": "Dark Avenger",
+      "n": 332,
+      "oldest": "2026-12-04 21:04:16 CET",
+      "oldest_ts": 1796414656,
+      "newest": "2026-12-05 23:53:38 CET"
+    },
+    "1050023": {
+      "name": "Brown Starlight",
+      "n": 150,
+      "oldest": "2026-12-01 22:15:20 CET",
+      "oldest_ts": 1796159720,
+      "newest": "2026-12-05 09:32:37 CET"
+    },
+    "1051019": {
+      "name": "Blue Moonlight",
+      "n": 253,
+      "oldest": "2026-12-04 12:06:19 CET",
+      "oldest_ts": 1796382379,
+      "newest": "2026-12-05 23:54:04 CET"
+    },
+    "1050019": {
+      "name": "Blood Chaos Robe",
+      "n": 151,
+      "oldest": "2026-12-01 01:31:06 CET",
+      "oldest_ts": 1796085066,
+      "newest": "2026-12-05 11:57:59 CET"
+    },
+    "1032003": {
+      "name": "Yellow Square",
+      "n": 247,
+      "oldest": "2026-12-04 09:22:55 CET",
+      "oldest_ts": 1796372575,
+      "newest": "2026-12-05 23:51:36 CET"
+    },
+    "1032004": {
+      "name": "Gold Earrings",
+      "n": 205,
+      "oldest": "2026-12-04 09:34:53 CET",
+      "oldest_ts": 1796373293,
+      "newest": "2026-12-05 23:35:18 CET"
+    },
+    "1051014": {
+      "name": "Blue Avenger",
+      "n": 220,
+      "oldest": "2026-12-04 03:03:39 CET",
+      "oldest_ts": 1796349819,
+      "newest": "2026-12-05 22:59:22 CET"
+    },
+    "1051020": {
+      "name": "Purple Moonlight",
+      "n": 152,
+      "oldest": "2026-12-01 23:37:07 CET",
+      "oldest_ts": 1796164627,
+      "newest": "2026-12-05 11:58:36 CET"
+    },
+    "1032023": {
+      "name": "Faded Maple Leaf Earrings",
+      "n": 182,
+      "oldest": "2026-12-02 22:22:42 CET",
+      "oldest_ts": 1796246562,
+      "newest": "2026-12-05 22:32:53 CET"
+    },
+    "1051010": {
+      "name": "Sapphire Fitted Mail",
+      "n": 151,
+      "oldest": "2026-11-30 23:27:31 CET",
+      "oldest_ts": 1796077651,
+      "newest": "2026-12-05 11:52:29 CET"
+    },
+    "1002159": {
+      "name": "Blue Duke",
+      "n": 150,
+      "oldest": "2026-11-30 14:15:05 CET",
+      "oldest_ts": 1796044505,
+      "newest": "2026-12-05 10:01:36 CET"
+    },
+    "1040058": {
+      "name": "Black Knucklevest",
+      "n": 282,
+      "oldest": "2026-12-04 18:00:45 CET",
+      "oldest_ts": 1796403645,
+      "newest": "2026-12-05 23:53:29 CET"
+    },
+    "1050011": {
+      "name": "Black Dragon Robe",
+      "n": 199,
+      "oldest": "2026-12-04 01:59:22 CET",
+      "oldest_ts": 1796345962,
+      "newest": "2026-12-05 22:42:37 CET"
+    },
+    "1032012": {
+      "name": "Pansy Earrings",
+      "n": 685,
+      "oldest": "2026-12-05 05:22:59 CET",
+      "oldest_ts": 1796444579,
+      "newest": "2026-12-05 23:56:27 CET"
+    },
+    "1032010": {
+      "name": "Cat's Eye",
+      "n": 316,
+      "oldest": "2026-12-04 17:24:48 CET",
+      "oldest_ts": 1796401488,
+      "newest": "2026-12-05 23:55:49 CET"
+    },
+    "1002120": {
+      "name": "Great Brown Helmet",
+      "n": 220,
+      "oldest": "2026-12-04 02:45:22 CET",
+      "oldest_ts": 1796348722,
+      "newest": "2026-12-05 22:25:07 CET"
+    },
+    "1002081": {
+      "name": "Brown Bamboo Hat",
+      "n": 193,
+      "oldest": "2026-12-03 07:33:50 CET",
+      "oldest_ts": 1796279630,
+      "newest": "2026-12-05 22:22:07 CET"
+    },
+    "1050033": {
+      "name": "Red-Lined Kismet",
+      "n": 187,
+      "oldest": "2026-12-03 22:52:09 CET",
+      "oldest_ts": 1796334729,
+      "newest": "2026-12-05 21:42:32 CET"
+    },
+    "1051001": {
+      "name": "Brown Doroness Robe",
+      "n": 184,
+      "oldest": "2026-12-03 06:56:57 CET",
+      "oldest_ts": 1796277417,
+      "newest": "2026-12-06 00:52:41 CET"
+    },
+    "1051013": {
+      "name": "Red Avenger",
+      "n": 178,
+      "oldest": "2026-12-03 04:57:24 CET",
+      "oldest_ts": 1796270244,
+      "newest": "2026-12-05 22:31:10 CET"
+    }
+  }
+}

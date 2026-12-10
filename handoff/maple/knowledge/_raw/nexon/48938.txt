@@ -1,0 +1,14 @@
+[Completed]  Scheduled Cash Shop Maintenance - November 19, 2026
+2026-11-19T05:30:17Z
+
+[Updated 11/19 at 6:36 AM PDT] Cash Shop maintenance has been completed. Cash Shop and Billing/Payments have been reenabled thank you for your patience.
+MapleStory Classic World will be performing a Cash Shop maintenance starting on Thursday, November 19, 2026 at 5:00 AM PST (8:00 AM EST / 2:00 PM CET / 12:00 AM AEDT November 20). We anticipate the maintenance to last approximately 3 hours concluding around 8:00 AM PST (11:00 AM EST / 5:00 PM CET / 3:00 AM AEDT November 20).
+This maintenance will not affect your access to log in or play MapleStory Classic World.
+Times:
+Thursday, November 19, 2026
+PST (UTC -8): 5:00 AM - 8:00 AM
+EST (UTC -5): 8:00 AM - 11:00 AM
+CET (UTC +1): 2:00 PM - 5:00 PM 
+AEDT (UTC +11): 12:00 AM November 20 - 3:00 AM November 20
+What will be unavailable:
+MapleStory Classic World Cash Shop and Billing/Payments

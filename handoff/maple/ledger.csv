@@ -1,0 +1,584 @@
+date,item,variant,qty,buy price,alert id,status,suggested list price,sold price,sale date
+2026-11-24,Cape DEX Scroll: Chaos,,1,190000,,SOLD,189999,189999,2026-11-27 20:17
+2026-11-26,Bow Attack Scroll: Intermediate,,1,220000,5963,SOLD,289999,289999,2026-11-26 03:00 CET
+2026-11-26,Light Blue Ripped Jeans,NX (own crate pull),1,0,,SOLD,45499,45499,2026-11-26 02:23 CET
+2026-11-26,Teddy Bear,NX (own),1,0,,SOLD,99999,99999,2026-11-26 03:00 CET
+2026-11-26,Pink Rabbit Puppet,NX (own),1,0,,SOLD,379999,379999,2026-11-26 06:27 CET
+2026-11-26,Bunny Slippers,NX (own),1,0,,SOLD,174999,174999,2026-11-26 03:00 CET
+2026-11-26,BANKROLL,,,,,,,4186820,
+2026-11-26,TRAINING FUND TRANSFER,"+500000 from storage ~17:55 CET; Ryan confirmed by voice, via Chief of Staff",,500000,,TRANSFER,,,
+2026-11-26,RECONCILIATION ADJUSTMENT,unexplained difference: 11:26 cash 4186820 + 500000 transfer = 4686820 vs Ryan 17:55 stated bankroll 4650000 (gap 36820). 11:26 snapshot not edited.,,-36820,,ADJUSTMENT,,,
+2026-11-26,Fairy Wand,matk83 watk48 +7 slots0,1,450000,5954,SOLD,494999,494999,2026-11-27 01:24
+2026-11-26,BANKROLL,"cash 4200000 after Fairy Wand 450000 buy at 18:13 CET; 4,650,000 was counted before the buy; wand is inventory at 450k cost; bankroll stays 4,650,000 in policy.json. Confirmed by Ryan via CoS 18:39 CET. Also held: Cape DEX Chaos 190000 HOLD.",,,,,,4200000,
+2026-11-26,Fluffy Cat Hood,slots0 unequipped/tradeable,1,50000,5974,SOLD,70111,69999,2026-11-26 21:17
+2026-11-26,BANKROLL,"cash 4150000 after Fluffy Cat Hood 50000 buy at 19:37 CET; 4,650,000 stays in policy.json (not edited). Also held: Fairy Wand 450000 OPEN, Cape DEX Chaos 190000 HOLD.",,,,,,4150000,
+2026-11-26,Fairy Wand,matk83 watk48 +7 slots0,1,430000,5954,SOLD,494999,494999,2026-11-27 01:27
+2026-11-26,BANKROLL,"cash 3720000 after second Fairy Wand 430000 buy at 19:41 CET; 4,650,000 stays in policy.json (not edited). Also held: Fairy Wand 450000 OPEN, Fluffy Cat Hood 50000 OPEN, Cape DEX Chaos 190000 HOLD.",,,,,,3720000,
+2026-11-26,Steel Pow,"dex6 wdef26 crit3 slots4 (1 failed) [row-swap fix 2026-11-30 20:52 per Ryan via CoS 20:49: this 80k failed-slot copy is the one that sold 02:10 at 39,999 (listing 1543001); the crit6 slots0 copy is held, now on line 21]",1,80000,6188,SOLD,40999,39999,2026-11-30 02:10
+2026-11-26,BANKROLL,"cash 3640000 after Steel Pow 80000 buy at 19:44 CET; 4,650,000 stays in policy.json (not edited). Also held: two Fairy Wands (450000+430000) OPEN, Fluffy Cat Hood 50000 OPEN, Cape DEX Chaos 190000 HOLD.",,,,,,3640000,
+2026-11-26,Fairy Wand,matk83 watk48 +7 slots0,1,450000,5954,SOLD,494999,494999,2026-11-27 03:01
+2026-11-26,BANKROLL,"cash 3190000 after third Fairy Wand 450000 buy at ~20:01 CET (alert 5954, Misclickm 449999 ch39r13); 4,650,000 stays in policy.json (not edited).",,,,,,3190000,
+2026-11-26,Steel Pow,"dex6 wdef26 crit6 +1 slots0 [row-swap fix 2026-11-30 20:52 per Ryan via CoS 20:49: crit Pow, never sold, still held; was listed 119,999; relist tonight]",1,80000,6188,SOLD,119999,43999,2026-12-01 07:04
+2026-11-26,BANKROLL,"cash 3110000 after Steel Pow 80000 buy at ~19:57 CET (alert 6188, Clerk 79999 ch1r2); 4-slot comps sit below floor 82475 — not listed. policy.json not edited.",,,,,,3110000,
+2026-11-26,Steel Pow,"dex6 wdef26 crit3 slots4 (1 failed); listed above market at Ryan's chosen price, 21:04 CET; realized-loss OK down to ~39k still stands; listed at 59,999 (Ryan's chosen price, 21:15 CET); pulled from shop 03:29 Nov 28 (slots); loss sale needs Ryan OK; Ryan OK'd loss relist at 40,999 (08:56 Nov 30); only failed-slot copy still held per Ryan 20:49 Nov 30",1,120000,6188,SOLD,40999,119999,2026-12-01 07:04
+2026-11-26,BANKROLL,"cash 2990000 after Steel Pow 120000 buy at ~19:50 CET (alert 6188, zoodmme 120000 ch13r2); same 4-slot variant as the 80k 4-slot, comps below floor 123712 — not listed. policy.json not edited.",,,,,,2990000,
+2026-11-26,Cape LUK Scroll: Lesser,,1,85000,5977,SOLD,107888,107888,2026-11-26 21:27
+2026-11-26,BANKROLL,"cash 2905000 after Cape LUK Scroll: Lesser 85000 buy at ~19:57 CET (alert 5977, Suliys 85000 ch28r6, item 2041020). policy.json not edited.",,,,,,2905000,
+2026-11-26,Steel Pow,"dex6 wdef27 crit3 slots4 (1 failed); in inventory, not in shop as of 00:30 Nov 29; lists tomorrow with Ice Cold Red at ~40,999",1,34000,6188,SOLD,40999,39999,2026-11-30 10:44
+2026-11-26,BANKROLL,"cash 2871000 after Steel Pow 34000 buy at ~20:10 CET (alert 6188, AkaZZa 34999 ch2r19). policy.json not edited.",,,,,,2871000,
+2026-11-26,Brown Guiltian,int4 wdef20 mdef22 slots7,1,50000,6187,SOLD,63999,64999,2026-11-27 01:27
+2026-11-26,BANKROLL,"cash 2821000 after Brown Guiltian 50000 buy at ~20:13 CET (alert 6187, nodabeom 50000 ch32r1). Final cash snapshot. policy.json not edited. Also held: 3 Fairy Wands OPEN, 4 Steel Pows (two not listed), Fluffy Cat Hood OPEN, Cape LUK Scroll: Lesser OPEN, Cape DEX Chaos 190000 HOLD.",,,,,,2821000,
+2026-11-26,Mystic Shield,wdef20 mdef42 slots7,1,350000,6147,SOLD,374999,374999,2026-11-26 23:40
+2026-11-26,BANKROLL,"cash 2471000 after Mystic Shield 350000 buy at ~20:31 CET (alert 6147, per CoS; floor 360825; list price pending verification). policy.json not edited.",,,,,,2471000,
+2026-11-26,Ice Cold Red,unequipped/tradeable,1,140000,6191,SOLD,144999,144999,2026-11-27 20:17
+2026-11-26,BANKROLL,"cash 2331000 after Ice Cold Red 140000 buy at ~20:35 CET (alert 6191, per CoS; floor 144330; list price pending verification). policy.json not edited.",,,,,,2331000,
+2026-11-26,BANKROLL,"cash 2330000 at 20:38 CET, confirmed by Ryan via CoS. Adjustment -1000 vs computed 2331000 after Mystic Shield 350000 and Ice Cold Red 140000. Alert 6191 hit was 140000 (MikeG ch39r4 at 20:34:59 CET), not 141000, so the gap is not a mis-logged cost; unexplained, likely a small trade/fee. policy.json not edited.",,,,,,2330000,
+2026-11-26,Ice Cold Red,"unequipped/tradeable; held, no shop room; list at 144329 break-even when a slot frees",1,140000,6191,SOLD,144329,139999,2026-11-29 18:18
+2026-11-26,BANKROLL,"cash 2190000 after second Ice Cold Red 140000 buy at ~20:49 CET (likely alert 6191 hit before cap cut to 125k, per CoS; floor 144330). policy.json not edited.",,,,,,2190000,
+2026-11-26,Man's Shirts,unequipped/tradeable,1,248888,,SOLD,279999,279999,2026-11-26 21:15
+2026-11-26,Man's Shirts,unequipped/tradeable,1,248888,,SOLD,279999,279999,2026-11-26 21:27
+2026-11-26,BANKROLL,"cash 1692224 after Man's Shirts 248888 buy x2 (497776 total) at ~20:53 CET, per CoS; floor 256586 each. policy.json not edited.",,,,,,1692224,
+2026-11-26,BANKROLL,"cash 1965695 after Man's Shirts sold 279999 (net 271599) at ~21:15 CET; FIFO closed first 248888 shirt (+22711). Reconciled to Ryan's shop screenshot: 1694096 before the sale (per CoS 21:16) + 271599 = 1965695. Drift +1872 vs computed 1694096-1692224 before the sale (earlier -1000 gap at 20:38 now net ~+872; unexplained, likely small trades/fees). 2 shirts still listed. policy.json not edited.",,,,,,1965695,
+2026-11-26,BANKROLL,"cash 2033594 after Fluffy Cat Hood sold 69999 (net 67899, cost 50000, +17899) at ~21:17 CET, per CoS: 1965695 + 67899. policy.json not edited.",,,,,,2033594,
+2026-11-26,Moon and Sun Cape,"NX (own pull, cost 0)",1,0,,SOLD,162999,162999,2026-11-27 11:02
+2026-11-26,Yo Yo,"NX (own pull, cost 0)",1,0,,SOLD,249999,249999,2026-11-26 21:43
+2026-11-26,Tania Sword,"NX (own pull, cost 0)",1,0,,SOLD,794999,794999,2026-11-27 11:02
+2026-11-26,Tania Gloves,"NX (own pull, cost 0)",1,0,,SOLD,188999,188999,2026-11-27 11:47
+2026-11-26,Tania Cloak,"NX (own pull, cost 0); sold 649999 at ~00:49 Nov 29, desk-confirmed by Ryan via CoS",1,0,,SOLD,649999,649999,2026-11-29 00:49
+2026-11-26,Man's Shirts,"NX (own pull, cost 0)",1,0,,SOLD,279999,279999,2026-11-27 06:24
+2026-11-26,Steel Sylvia,"own pull, cost 0; luk3 wdef14 crit2 sl5",1,0,,SOLD,10999,10999,2026-11-26 21:43
+2026-11-26,Gold Arbion,"own pull, cost 0; luk3 hp5 wdef16 crit2",1,0,,SOLD,11999,11999,2026-11-26 21:30
+2026-11-26,BANKROLL,"cash 2305193 after Man's Shirts sold 279999 at ~21:27 CET (net 271599, cost 248888, +22711; FIFO closed second bought shirt; own-pull leftover still listed), per CoS. policy.json not edited.",,,,,,2305193,
+2026-11-26,BANKROLL,"cash 2409844 after Cape LUK Scroll: Lesser sold 107888 at ~21:27 CET (net 104651, cost 85000, +19651), per CoS. policy.json not edited.",,,,,,2409844,
+2026-11-26,BANKROLL,"cash 2421483 after Gold Arbion sold 11999 at ~21:30 CET (net 11639, own pull cost 0), per CoS. policy.json not edited.",,,,,,2421483,
+2026-11-26,BANKROLL,"cash 2432152 after Steel Sylvia sold 10999 at ~21:43 CET (net 10669, own pull cost 0), per CoS. policy.json not edited.",,,,,,2432152,
+2026-11-26,BANKROLL,"cash 2674651 after Yo Yo sold 249999 at ~21:43 CET (net 242499, own pull cost 0), per CoS. policy.json not edited.",,,,,,2674651,
+2026-11-26,BANKROLL,"cash 2674658 in-game reconcile per Ryan, +7 drift (computed 2674651 after Yo Yo sold 249999 at 21:43; correction 21:45 CET, no sale prices or realized profit changed). policy.json not edited.",,,,,,2674658,
+2026-11-26,BANKROLL,"cash 3038407 after Mystic Shield sold 374999 at ~23:40 CET (net 363749, cost 350000, +13749), per CoS. policy.json not edited.",,,,,,3038407,
+2026-11-26,BANKROLL,"cash 3038408 in-game reconcile per Ryan, +1 drift (computed 3038407 after Mystic Shield sold 374999 at ~23:40; correction 23:41 CET, no sale prices or realized profit changed). policy.json not edited.",,,,,,3038408,
+2026-11-27,BANKROLL,"cash 3518557 after Fairy Wand sold 494999 at ~01:24 CET (net 480149, cost 450000, +30149; FIFO closed first wand bought 18:13; two wands still listed), per CoS. policy.json not edited.",,,,,,3518557,
+2026-11-27,BANKROLL,"cash 3518558 in-game reconcile per Ryan, +1 drift (computed 3518557 after Fairy Wand sold 494999 at ~01:24; correction 01:26 CET, no sale prices or realized profit changed). policy.json not edited.",,,,,,3518558,
+2026-11-27,BANKROLL,"cash 3998707 after Fairy Wand sold 494999 at ~01:27 CET (net 480149, cost 430000, +50149; FIFO closed second wand bought 19:41; one wand still listed), per CoS. policy.json not edited.",,,,,,3998707,
+2026-11-27,BANKROLL,"cash 4061756 after Brown Guiltian sold 64999 at ~01:27 CET (net 63049, cost 50000, +13049), per CoS. policy.json not edited.",,,,,,4061756,
+2026-11-27,BANKROLL,"cash 4061758 in-game reconcile per Ryan, +2 drift (computed 4061756 after Brown Guiltian sold 64999 at ~01:27; +1 each from the second Fairy Wand 494999 and Brown Guiltian 64999 fee rounding, game floors the 3% fee; correction 01:28 CET, no sale prices or realized profit changed). policy.json not edited.",,,,,,4061758,
+2026-11-27,BANKROLL,"cash 4541908 after Fairy Wand sold 494999 at ~03:01 CET (net 480150, cost 450000, +30150), auto-logged from confirmed_sales.jsonl listing 1162091. policy.json not edited.",,,,,,4541908,
+2026-11-27,BANKROLL,"cash 4813508 after Man's Shirts sold 279999 at ~06:24 CET (net 271600, own pull cost 0), auto-logged from confirmed_sales.jsonl listing 1252703. policy.json not edited.",,,,,,4813508,
+2026-11-27,BANKROLL,"cash 5584658 after Tania Sword sold 794999 at ~11:02 CET (net 771150, own pull cost 0), per CoS (Ryan repriced 10:51 CET). policy.json not edited.",,,,,,5584658,
+2026-11-27,BANKROLL,"cash 5742768 after Moon and Sun Cape sold 162999 at ~11:02 CET (net 158110, own pull cost 0), per CoS (Ryan repriced 10:51 CET). policy.json not edited.",,,,,,5742768,
+2026-11-27,BANKROLL,"cash 5926098 after Tania Gloves sold 188999 at ~11:47 CET (net 183330, own pull cost 0), per CoS (Ryan relisted 11:22 CET). policy.json not edited.",,,,,,5926098,
+2026-11-27,BANKROLL,"cash 6066748 after Ice Cold Red sold 144999 at ~20:17 CET (net 140650, cost 140000, +650), auto-logged from confirmed_sales.jsonl listing 1351105. policy.json not edited.",,,,,,6066748,
+2026-11-27,BANKROLL,"cash 6251048 after Cape DEX Scroll: Chaos sold 189999 at ~20:17 CET (net 184300, cost 190000, -5700), auto-logged from confirmed_sales.jsonl listing 1363100. policy.json not edited.",,,,,,6251048,
+2026-11-28,Earring STR Scroll: Intermediate,shop live 03:35 Nov 28,1,82000,5976,SOLD,99999,99999,2026-11-28 04:15
+2026-11-28,BANKROLL,cash 6169048 after Earring STR Scroll: Intermediate 82000 buy at 00:21 CET (alert 5976). policy.json not edited.,,,,,,6169048,
+2026-11-28,Silver Guardian,33 W.ATK 0 slots +1 crit; shop live as of 00:21 Nov 29,1,320000,,SOLD,332999,332999,2026-11-29 05:26
+2026-11-28,BANKROLL,"cash 5849048 after Silver Guardian 320000 buy at 00:57 CET (flip, listed at 348000). policy.json not edited.",,,,,,5849048,
+2026-11-28,Silver Guardian,"33/0 +1 crit, reclassified to flip 00:21 Nov 29 per Ryan",1,296000,,SOLD,332999,332999,2026-11-29 07:22
+2026-11-28,BANKROLL,"cash 5553048 after Silver Guardian 296000 buy at ~01:23 CET (reclassified to flip 00:21 Nov 29 per Ryan; 2nd copy, same 33/0/+1 stats; posted cash unchanged). policy.json not edited.",,,,,,5553048,
+2026-11-28,Silver Guardian,33 W.ATK 0 slots +1 crit; shop live as of 00:21 Nov 29,1,310000,,SOLD,332999,332999,2026-11-29 10:51
+2026-11-28,BANKROLL,"cash 5243048 after Silver Guardian 310000 buy at ~01:25 CET (flip; 3rd copy, same 33/0/+1 stats). policy.json not edited.",,,,,,5243048,
+2026-11-28,Dark Shadow Pants,7 slots LUK+4 W.DEF 39; shop live 03:35 Nov 28,1,55600,v2,SOLD,69999,69999,2026-11-28 04:15
+2026-11-28,BANKROLL,"cash 5187448 after Dark Shadow Pants 55600 buy at 03:15 CET (v2 alert, cap 57,400). policy.json not edited.",,,,,,5187448,
+2026-11-28,Signature Eye Color Coupon,"own NX buy 03:25 (46,700 NX total, 0 mesos); coupon expires ~Dec 12 03:25, sell by ~Dec 11 02:00; sold 78888 at ~00:35 Nov 29, desk-confirmed by Ryan via CoS",1,0,,SOLD,78888,78888,2026-11-29 00:35
+2026-11-28,Signature Eye Color Coupon,"own NX buy 03:25 (46,700 NX total, 0 mesos); coupon expires ~Dec 12 03:25, sell by ~Dec 11 02:00; sold 78888 at ~00:46 Nov 29, desk-confirmed by Ryan via CoS",1,0,,SOLD,78888,78888,2026-11-29 00:46
+2026-11-28,Signature Eye Color Coupon,"own NX buy 03:25 (46,700 NX total, 0 mesos); coupon expires ~Dec 12 03:25, sell by ~Dec 11 02:00; sold 78888 at ~00:49 Nov 29, desk-confirmed by Ryan via CoS",1,0,,SOLD,78888,78888,2026-11-29 00:49
+2026-11-28,Signature Eye Color Coupon,"own NX buy 03:25 (46,700 NX total, 0 mesos); coupon expires ~Dec 12 03:25, sell by ~Dec 11 02:00; shop live as of 00:21 Nov 29",1,0,,SOLD,78888,78888,2026-11-29 11:34
+2026-11-28,Auto MP Potion Skill,"own NX buy 03:25 (46,700 NX total, 0 mesos); coupon expires ~Dec 12 03:25, sell by ~Dec 11 02:00; shop live 03:35 Nov 28",1,0,,SOLD,82999,82999,2026-11-28 05:25
+2026-11-28,Auto MP Potion Skill,"own NX buy 03:25 (46,700 NX total, 0 mesos); coupon expires ~Dec 12 03:25, sell by ~Dec 11 02:00; shop live as of 00:21 Nov 29",1,0,,SOLD,78888,78888,2026-11-29 01:15
+2026-11-28,Auto MP Potion Skill,"own NX buy 03:25 (46,700 NX total, 0 mesos); coupon expires ~Dec 12 03:25, sell by ~Dec 11 02:00; shop live as of 00:21 Nov 29",1,0,,SOLD,78888,78888,2026-11-29 01:58
+2026-11-28,Auto MP Potion Skill,"own NX buy 03:25 (46,700 NX total, 0 mesos); coupon expires ~Dec 12 03:25, sell by ~Dec 11 02:00; shop live as of 00:21 Nov 29",1,0,,SOLD,78888,78888,2026-11-29 02:38
+2026-11-28,Expanded Auto Move Skill,"own NX buy 03:25 (46,700 NX total, 0 mesos); coupon expires ~Dec 12 03:25, sell by ~Dec 11 02:00; shop live 03:35 Nov 28",1,0,,SOLD,93999,93999,2026-11-28 10:34
+2026-11-28,Expanded Auto Move Skill,"own NX buy 03:25 (46,700 NX total, 0 mesos); coupon expires ~Dec 12 03:25, sell by ~Dec 11 02:00; shop live 03:35 Nov 28",1,0,,SOLD,93999,93999,2026-11-28 10:40
+2026-11-28,Water of Life,"own NX buy 03:25 (46,700 NX total, 0 mesos); expires ~Dec 28 03:25; shop live 03:35 Nov 28",1,0,,SOLD,65000,65000,2026-11-28 03:39
+2026-11-28,Mystery Hair Color Coupon,"own NX buy 03:25 (46,700 NX total, 0 mesos); coupon expires ~Dec 12 03:25, sell by ~Dec 11 02:00; sold 53777 at ~00:23 Nov 29, desk-confirmed by Ryan via CoS",1,0,,SOLD,53777,53777,2026-11-29 00:23
+2026-11-28,Mystery Hair Color Coupon,"own NX buy 03:25 (46,700 NX total, 0 mesos); coupon expires ~Dec 12 03:25, sell by ~Dec 11 02:00; sold 53777 at ~00:45 Nov 29, 1 of 10 sold to one buyer, desk-confirmed by Ryan via CoS",1,0,,SOLD,53777,53777,2026-11-29 00:45
+2026-11-28,Mystery Hair Color Coupon,"own NX buy 03:25 (46,700 NX total, 0 mesos); coupon expires ~Dec 12 03:25, sell by ~Dec 11 02:00; sold 53777 at ~00:45 Nov 29, 1 of 10 sold to one buyer, desk-confirmed by Ryan via CoS",1,0,,SOLD,53777,53777,2026-11-29 00:45
+2026-11-28,Mystery Hair Color Coupon,"own NX buy 03:25 (46,700 NX total, 0 mesos); coupon expires ~Dec 12 03:25, sell by ~Dec 11 02:00; sold 53777 at ~00:45 Nov 29, 1 of 10 sold to one buyer, desk-confirmed by Ryan via CoS",1,0,,SOLD,53777,53777,2026-11-29 00:45
+2026-11-28,Mystery Hair Color Coupon,"own NX buy 03:25 (46,700 NX total, 0 mesos); coupon expires ~Dec 12 03:25, sell by ~Dec 11 02:00; sold 53777 at ~00:45 Nov 29, 1 of 10 sold to one buyer, desk-confirmed by Ryan via CoS",1,0,,SOLD,53777,53777,2026-11-29 00:45
+2026-11-28,Mystery Hair Color Coupon,"own NX buy 03:25 (46,700 NX total, 0 mesos); coupon expires ~Dec 12 03:25, sell by ~Dec 11 02:00; sold 53777 at ~00:45 Nov 29, 1 of 10 sold to one buyer, desk-confirmed by Ryan via CoS",1,0,,SOLD,53777,53777,2026-11-29 00:45
+2026-11-28,Mystery Hair Color Coupon,"own NX buy 03:25 (46,700 NX total, 0 mesos); coupon expires ~Dec 12 03:25, sell by ~Dec 11 02:00; sold 53777 at ~00:45 Nov 29, 1 of 10 sold to one buyer, desk-confirmed by Ryan via CoS",1,0,,SOLD,53777,53777,2026-11-29 00:45
+2026-11-28,Mystery Hair Color Coupon,"own NX buy 03:25 (46,700 NX total, 0 mesos); coupon expires ~Dec 12 03:25, sell by ~Dec 11 02:00; sold 53777 at ~00:45 Nov 29, 1 of 10 sold to one buyer, desk-confirmed by Ryan via CoS",1,0,,SOLD,53777,53777,2026-11-29 00:45
+2026-11-28,Mystery Hair Color Coupon,"own NX buy 03:25 (46,700 NX total, 0 mesos); coupon expires ~Dec 12 03:25, sell by ~Dec 11 02:00; sold 53777 at ~00:45 Nov 29, 1 of 10 sold to one buyer, desk-confirmed by Ryan via CoS",1,0,,SOLD,53777,53777,2026-11-29 00:45
+2026-11-28,Mystery Hair Color Coupon,"own NX buy 03:25 (46,700 NX total, 0 mesos); coupon expires ~Dec 12 03:25, sell by ~Dec 11 02:00; sold 53777 at ~00:45 Nov 29, 1 of 10 sold to one buyer, desk-confirmed by Ryan via CoS",1,0,,SOLD,53777,53777,2026-11-29 00:45
+2026-11-28,Mystery Hair Color Coupon,"own NX buy 03:25 (46,700 NX total, 0 mesos); coupon expires ~Dec 12 03:25, sell by ~Dec 11 02:00; sold 53777 at ~00:45 Nov 29, 1 of 10 sold to one buyer, desk-confirmed by Ryan via CoS",1,0,,SOLD,53777,53777,2026-11-29 00:45
+2026-11-28,BANKROLL,"cash 5183070 in-game reconcile per Ryan at 03:37 CET, -4378 vs computed 5187448 (shop setup/listing fees). No buy or sale prices or realized profit changed.",,,,,,5183070,
+2026-11-28,BANKROLL,"cash 5280070 after Earring STR Scroll: Intermediate sold 99999 at ~04:15 CET (net 97000, cost 82000, +15000), auto-logged from confirmed_sales.jsonl listing 1380578. policy.json not edited.",,,,,,5280070,
+2026-11-28,BANKROLL,"cash 5347970 after Dark Shadow Pants sold 69999 at ~04:15 CET (net 67900, cost 55600, +12300), auto-logged from confirmed_sales.jsonl listing 1380603. policy.json not edited.",,,,,,5347970,
+2026-11-28,BANKROLL,"cash 5411020 after Water of Life sold 65000 at ~03:39 CET (net 63050, own pull cost 0), auto-logged from confirmed_sales.jsonl listing 1380641. policy.json not edited.",,,,,,5411020,
+2026-11-28,BANKROLL,"cash 5491530 after Auto MP Potion Skill sold 82999 at ~05:25 CET (net 80510, own pull cost 0), auto-logged from confirmed_sales.jsonl listing 1382325. policy.json not edited.",,,,,,5491530,
+2026-11-28,BANKROLL,"cash 5582710 after Expanded Auto Move Skill sold 93999 at ~10:34 CET (net 91180, own pull cost 0), auto-logged from confirmed_sales.jsonl listing 1405143. policy.json not edited.",,,,,,5582710,
+2026-11-28,BANKROLL,"cash 5673890 after Expanded Auto Move Skill sold 93999 at ~10:40 CET (net 91180, own pull cost 0), per Ryan via CoS (desk-confirmed). policy.json not edited.",,,,,,5673890,
+2026-11-28,BANKROLL,"cash 5673890 shop CLOSED 11:00 per Ryan (training alt, reopen before 17:00); listings unchanged",,,,,,5673890,
+2026-11-28,Doros Robe,"average white drop from training 16:15 CET, own drop cost 0, stats unverified; not a flip buy",1,0,,HOLD,,,
+2026-11-28,BANKROLL,"cash 5772392 in-game reconcile per Ryan at 16:15 CET, +98502 vs ledger 5673890 is non-flip training income (2h training, meso drops net of potions used, before restocking potions/stars). No buy or sale prices or realized flip profit changed. Per-buy cap 2886196. policy.json not edited.",,,,,,5772392,
+2026-11-28,BANKROLL,"cash 5808058 in-game reconcile per Ryan at ~16:17 CET, +35666 non-flip training income (sold etc drops from training). No buy or sale prices or realized flip profit changed. policy.json not edited.",,,,,,5808058,
+2026-11-28,BANKROLL,"cash 5654984 in-game reconcile per Ryan at ~16:18 CET, -153074 non-flip training spend (restocked stars and lemons). No buy or sale prices or realized flip profit changed. Per-buy cap 2827492. policy.json not edited.",,,,,,5654984,
+2026-11-28,Steel Avarice,"38 W.ATK 0 slots, PERSONAL use, not a flip",1,800000,,HOLD,,,
+2026-11-28,BANKROLL,"cash 4854984 after Steel Avarice 800000 buy at ~16:52 CET (PERSONAL use, not a flip; no buy card). Per-buy cap 2427492. policy.json not edited.",,,,,,4854984,
+2026-11-28,Kumbi Throwing-Stars,"1 set, PERSONAL use, not a flip",1,850000,,HOLD,,,
+2026-11-28,BANKROLL,"cash 4004984 after Kumbi Throwing-Stars 850000 buy at ~16:54 CET (PERSONAL use, not a flip; no buy card). Per-buy cap 2002492. policy.json not edited.",,,,,,4004984,
+2026-11-29,BANKROLL,"cash 4057148 after Mystery Hair Color Coupon sold 53777 at ~00:23 CET (net 52164, own pull cost 0), per Ryan via CoS (desk-confirmed). policy.json not edited.",,,,,,4057148,
+2026-11-29,Mokbi Throwing-Stars,"1 set, PERSONAL use, not a flip",1,280000,,HOLD,,,
+2026-11-29,BANKROLL,"cash 3777148 after Mokbi Throwing-Stars 280000 buy at ~00:23 CET (PERSONAL use, not a flip; no buy card). Per-buy cap 1888574. policy.json not edited.",,,,,,3777148,
+2026-11-29,Mokbi Throwing-Stars,"1 set, PERSONAL use, not a flip",1,280000,,HOLD,,,
+2026-11-29,BANKROLL,"cash 3497148 after Mokbi Throwing-Stars 280000 buy at ~00:23 CET (PERSONAL use, not a flip; no buy card). Per-buy cap 1748574. policy.json not edited.",,,,,,3497148,
+2026-11-29,Mokbi Throwing-Stars,"1 set, PERSONAL use, not a flip",1,285000,,HOLD,,,
+2026-11-29,BANKROLL,"cash 3212148 after Mokbi Throwing-Stars 285000 buy at ~00:23 CET (PERSONAL use, not a flip; no buy card). Per-buy cap 1606074. policy.json not edited.",,,,,,3212148,
+2026-11-29,Mokbi Throwing-Stars,"bought for 90 USD real money, PERSONAL, not a flip, no mesos cost",10,0,,HOLD,,,
+2026-11-28,Work Gloves,"+2 ATK 0 slots 2 crit; bought from arialvy before 20:46 Nov 28; originally personal, reclassified to flip 00:30 Nov 29 per Ryan; listed 589,999",1,550000,,SOLD,589999,589999,2026-11-29 06:04
+2026-11-29,BANKROLL,"cash 2662148 after Work Gloves 550000 buy (backdated: bought 2026-11-28 evening ~20:45 CET, logged 00:32 Nov 29; originally personal, reclassified to flip 00:30 Nov 29 per Ryan, from arialvy; listed at 589999). Per-buy cap 1331074. policy.json not edited.",,,,,,2662148,
+2026-11-28,Work Gloves,"+6 ATK 2 crit; bought ~20:46 Nov 28 for 150 USD real money, PERSONAL gear (worn), not a flip, no mesos cost",1,0,,HOLD,,,
+2026-11-29,BANKROLL,"cash 2738670 after Signature Eye Color Coupon sold 78888 at ~00:35 CET (net 76522, own pull cost 0), per Ryan via CoS (desk-confirmed). Per-buy cap 1369335. policy.json not edited.",,,,,,2738670,
+2026-11-29,BANKROLL,"cash 2022596 in-game reconcile per Ryan 00:35 Nov 29 (PERSONAL ADJUSTMENT -716074 vs ledger 2738670; per Ryan: ~10 Overall LUK 10% scrolls ~30k each (~300k), ~80k potions from grinding, Mokbi stars; Mokbi 845000 already deducted at L120-L125 so it is not part of this gap; ~380000 of the gap is the scrolls and potions, rest unexplained 336074). Per-buy cap 1011298. policy.json not edited.",,,,,,2022596,
+2026-11-29,BANKROLL,"cash 2074760 after Mystery Hair Color Coupon sold 53777 at ~00:45 CET (net 52164, own pull cost 0), 1 of 10 sold to one buyer, per Ryan via CoS (desk-confirmed). policy.json not edited.",,,,,,2074760,
+2026-11-29,BANKROLL,"cash 2126924 after Mystery Hair Color Coupon sold 53777 at ~00:45 CET (net 52164, own pull cost 0), 2 of 10 sold to one buyer, per Ryan via CoS (desk-confirmed). policy.json not edited.",,,,,,2126924,
+2026-11-29,BANKROLL,"cash 2179088 after Mystery Hair Color Coupon sold 53777 at ~00:45 CET (net 52164, own pull cost 0), 3 of 10 sold to one buyer, per Ryan via CoS (desk-confirmed). policy.json not edited.",,,,,,2179088,
+2026-11-29,BANKROLL,"cash 2231252 after Mystery Hair Color Coupon sold 53777 at ~00:45 CET (net 52164, own pull cost 0), 4 of 10 sold to one buyer, per Ryan via CoS (desk-confirmed). policy.json not edited.",,,,,,2231252,
+2026-11-29,BANKROLL,"cash 2283416 after Mystery Hair Color Coupon sold 53777 at ~00:45 CET (net 52164, own pull cost 0), 5 of 10 sold to one buyer, per Ryan via CoS (desk-confirmed). policy.json not edited.",,,,,,2283416,
+2026-11-29,BANKROLL,"cash 2335580 after Mystery Hair Color Coupon sold 53777 at ~00:45 CET (net 52164, own pull cost 0), 6 of 10 sold to one buyer, per Ryan via CoS (desk-confirmed). policy.json not edited.",,,,,,2335580,
+2026-11-29,BANKROLL,"cash 2387744 after Mystery Hair Color Coupon sold 53777 at ~00:45 CET (net 52164, own pull cost 0), 7 of 10 sold to one buyer, per Ryan via CoS (desk-confirmed). policy.json not edited.",,,,,,2387744,
+2026-11-29,BANKROLL,"cash 2439908 after Mystery Hair Color Coupon sold 53777 at ~00:45 CET (net 52164, own pull cost 0), 8 of 10 sold to one buyer, per Ryan via CoS (desk-confirmed). policy.json not edited.",,,,,,2439908,
+2026-11-29,BANKROLL,"cash 2492072 after Mystery Hair Color Coupon sold 53777 at ~00:45 CET (net 52164, own pull cost 0), 9 of 10 sold to one buyer, per Ryan via CoS (desk-confirmed). policy.json not edited.",,,,,,2492072,
+2026-11-29,BANKROLL,"cash 2544236 after Mystery Hair Color Coupon sold 53777 at ~00:45 CET (net 52164, own pull cost 0), 10 of 10 sold to one buyer, per Ryan via CoS (desk-confirmed). The ~336074 unexplained gap from the L131 personal adjustment is still open for tomorrow's tally. Per-buy cap 1272118. policy.json not edited.",,,,,,2544236,
+2026-11-29,BANKROLL,"cash 2620758 after Signature Eye Color Coupon sold 78888 at ~00:46 CET (net 76522, own pull cost 0), per Ryan via CoS (desk-confirmed). Per-buy cap 1310379. policy.json not edited.",,,,,,2620758,
+2026-11-29,BANKROLL,"cash 2697280 after Signature Eye Color Coupon sold 78888 at ~00:49 CET (net 76522, own pull cost 0), per Ryan via CoS (desk-confirmed). policy.json not edited.",,,,,,2697280,
+2026-11-29,BANKROLL,"cash 3327780 after Tania Cloak sold 649999 at ~00:49 CET (net 630500, own pull cost 0, profit 630500), per Ryan via CoS (desk-confirmed). Per-buy cap 1663890. policy.json not edited.",,,,,,3327780,
+2026-11-29,BANKROLL,"cash 3404302 after Auto MP Potion Skill sold 78888 at ~01:15 CET (net 76522, own pull cost 0), auto-logged from confirmed_sales.jsonl listing 1452998. policy.json not edited.",,,,,,3404302,
+2026-11-29,BANKROLL,"cash 3480824 after Auto MP Potion Skill sold 78888 at ~01:58 CET (net 76522, own pull cost 0), auto-logged from confirmed_sales.jsonl listing 1459608. policy.json not edited.",,,,,,3480824,
+2026-11-29,BANKROLL,"cash 3557346 after Auto MP Potion Skill sold 78888 at ~02:38 CET (net 76522, own pull cost 0), auto-logged from confirmed_sales.jsonl listing 1460911. policy.json not edited.",,,,,,3557346,
+2026-11-29,BANKROLL,"cash 3880356 after Silver Guardian sold 332999 at ~05:26 CET (net 323010, cost 320000, +3010), auto-logged from confirmed_sales.jsonl listing 1463596. policy.json not edited.",,,,,,3880356,
+2026-11-29,BANKROLL,"cash 4452656 after Work Gloves sold 589999 at ~06:04 CET (net 572300, cost 550000, +22300), auto-logged from confirmed_sales.jsonl listing 1477157. policy.json not edited.",,,,,,4452656,
+2026-11-29,BANKROLL,"cash 4775666 after Silver Guardian sold 332999 at ~07:22 CET (net 323010, cost 296000, +27010), auto-logged from confirmed_sales.jsonl listing 1478816. policy.json not edited.",,,,,,4775666,
+2026-11-29,BANKROLL,"cash 5098676 after Silver Guardian sold 332999 at ~10:51 CET (net 323010, cost 310000, +13010), auto-logged from confirmed_sales.jsonl listing 1489573. policy.json not edited.",,,,,,5098676,
+2026-11-29,BANKROLL,cash 5175198 in-game reconcile per Ryan at ~11:34 CET (gap +76522 vs ledger 5098676). via ledger_add.py.,,,,,,5175198,
+2026-11-29,BANKROLL,"cash 5175198 in-game reconcile per Ryan at ~12:42 CET (gap +0 vs ledger 5175198). starting budget, shopping session 12:42 per Ryan via ledger_add.py.",,,,,,5175198,
+2026-11-29,BANKROLL,"cash 5251720 after Signature Eye Color Coupon sold 78888 at ~11:34 CET (net 76522, cost 0, profit 76522, tag=own_pull, fee 3%), via ledger_add.py.",,,,,,5251720,
+2026-11-29,BANKROLL,"cash 5175198 in-game reconcile per Ryan at ~13:05 CET (gap -76522 vs ledger 5251720). per Ryan via CoS 13:04: eye coupon L84 net 76522 was already inside the 11:34 reconcile; undo double count, ledger matches in-game via ledger_add.py.",,,,,,5175198,
+2026-11-29,Dark Cleave,"clean, average stats, 5 slots; bought ~13:21; void reversed per Ryan 13:26 (3 Cleaves bought)",1,32000,,SOLD,,47999,2026-11-29 19:44
+2026-11-29,BANKROLL,"cash 5143198 after Dark Cleave 32000 buy at ~13:21 CET (tag=flip, qty 1, total 32000), via ledger_add.py.",,,,,,5143198,
+2026-11-29,Dark Cleave,"clean, +1 above avg wdef, else average, 4 slots; bought ~13:22",1,32000,,SOLD,,34999,2026-11-29 20:17
+2026-11-29,BANKROLL,"cash 5111198 after Dark Cleave 32000 buy at ~13:22 CET (tag=flip, qty 1, total 32000), via ledger_add.py.",,,,,,5111198,
+2026-11-29,Dark Cleave,"clean, average stats, 4 slots; bought ~13:22",1,32000,,SOLD,,34999,2026-11-29 20:17
+2026-11-29,BANKROLL,"cash 5079198 after Dark Cleave 32000 buy at ~13:22 CET (tag=flip, qty 1, total 32000), via ledger_add.py.",,,,,,5079198,
+2026-11-29,Shoes Speed Scroll Intermediate,bought ~13:23,1,100000,,SOLD,,149999,2026-11-29 18:18
+2026-11-29,BANKROLL,"cash 4979198 after Shoes Speed Scroll Intermediate 100000 buy at ~13:23 CET (tag=flip, qty 1, total 100000), via ledger_add.py.",,,,,,4979198,
+2026-11-29,BANKROLL,"cash 5011198 in-game reconcile per Ryan at ~13:24 CET (gap +32000 vs ledger 4979198). correction per Ryan 13:24: voided mistaken 5-slot Dark Cleave buy (32000), refund to ledger cash via ledger_add.py.",,,,,,5011198,
+2026-11-29,BANKROLL,cash 4979198 in-game reconcile per Ryan at ~13:26 CET (gap -32000 vs ledger 5011198). correction per Ryan 13:26: 5-slot Dark Cleave was real (3 bought at 32k); undo 13:24 refund via ledger_add.py.,,,,,,4979198,
+2026-11-29,Storage deposit fee,8 items deposited at 100 each; bought ~13:27,8,100,,HOLD,,,
+2026-11-29,BANKROLL,"cash 4978398 after Storage deposit fee 100 buy at ~13:27 CET (tag=personal, qty 8, total 800), via ledger_add.py.",,,,,,4978398,
+2026-11-29,BANKROLL,cash 4978399 in-game reconcile per Ryan at ~13:28 CET (gap +1 vs ledger 4978398). in-game cash per Ryan 13:28 via ledger_add.py.,,,,,,4978399,
+2026-11-29,Bazlud,"watk 64, 7 slots; bought ~15:26",1,17000,,SOLD,,29999,2026-11-30 02:10
+2026-11-29,BANKROLL,"cash 4961399 after Bazlud 17000 buy at ~15:26 CET (tag=flip, qty 1, total 17000), via ledger_add.py.",,,,,,4961399,
+2026-11-29,Adamantium Avarice,"watk 29, crit 1, 7 slots; bought ~15:26",1,55000,,SOLD,,66666,2026-12-04 01:11
+2026-11-29,BANKROLL,"cash 4906399 after Adamantium Avarice 55000 buy at ~15:26 CET (tag=flip, qty 1, total 55000), via ledger_add.py.",,,,,,4906399,
+2026-11-29,Bazlud,"watk 64, 7 slots; bought ~15:27",1,15000,,SOLD,14999,14999,2026-12-05 01:26
+2026-11-29,BANKROLL,"cash 4891399 after Bazlud 15000 buy at ~15:27 CET (tag=flip, qty 1, total 15000), via ledger_add.py.",,,,,,4891399,
+2026-11-29,BANKROLL,cash 4891401 in-game reconcile per Ryan at ~15:28 CET (gap +2 vs ledger 4891399). in-game cash per Ryan 15:27 via ledger_add.py.,,,,,,4891401,
+2026-11-29,Brown Guiltian,"int 4, wdef 20, mdef 22, 7 slots; bought ~15:29",1,45000,,SOLD,,59999,2026-11-29 18:39
+2026-11-29,BANKROLL,"cash 4846401 after Brown Guiltian 45000 buy at ~15:29 CET (tag=flip, qty 1, total 45000), via ledger_add.py.",,,,,,4846401,
+2026-11-29,BANKROLL,"cash 4847395 in-game reconcile per Ryan at ~15:34 CET (gap +994 vs ledger 4846401). +994 mesos quest reward per Ryan 15:34 (personal income, not flip) via ledger_add.py.",,,,,,4847395,
+2026-11-29,BANKROLL,"cash 4847681 in-game reconcile per Ryan at ~15:34 CET (gap +286 vs ledger 4847395). +286 mesos quest reward per Ryan 15:34 (personal income, not flip) via ledger_add.py.",,,,,,4847681,
+2026-11-29,BANKROLL,"cash 4848763 in-game reconcile per Ryan at ~15:37 CET (gap +1082 vs ledger 4847681). +1082 mesos quest reward per Ryan 15:37 (personal income, not flip) via ledger_add.py.",,,,,,4848763,
+2026-11-29,Iron Hog's Metal Hoof,weaponcrafting Lv7 to Lv8 materials (Screws); bought ~15:53,771,44,,HOLD,,,
+2026-11-29,BANKROLL,"cash 4814839 after Iron Hog's Metal Hoof 44 buy at ~15:53 CET (tag=personal, qty 771, total 33924), via ledger_add.py.",,,,,,4814839,
+2026-11-29,Overall Armor DEX Scroll Intermediate,bought ~16:27,1,450000,,SOLD,,499999,2026-11-29 19:18
+2026-11-29,BANKROLL,"cash 4364839 after Overall Armor DEX Scroll Intermediate 450000 buy at ~16:27 CET (tag=flip, qty 1, total 450000), via ledger_add.py.",,,,,,4364839,
+2026-11-29,Amethyst Ore,Arcforge 5 to 8 materials; bought ~16:37,8,220,,HOLD,,,
+2026-11-29,BANKROLL,"cash 4363079 after Amethyst Ore 220 buy at ~16:37 CET (tag=personal, qty 8, total 1760), via ledger_add.py.",,,,,,4363079,
+2026-11-29,Amethyst Ore,Arcforge 5 to 8 materials; bought ~16:39,2,234,,HOLD,,,
+2026-11-29,BANKROLL,"cash 4362611 after Amethyst Ore 234 buy at ~16:39 CET (tag=personal, qty 2, total 468), via ledger_add.py.",,,,,,4362611,
+2026-11-29,Diamond Ore,Arcforge 5 to 8 materials; bought ~16:41,24,250,,HOLD,,,
+2026-11-29,BANKROLL,"cash 4356611 after Diamond Ore 250 buy at ~16:41 CET (tag=personal, qty 24, total 6000), via ledger_add.py.",,,,,,4356611,
+2026-11-29,Diamond Ore,Arcforge 5 to 8 materials; bought ~16:42,106,250,,HOLD,,,
+2026-11-29,BANKROLL,"cash 4330111 after Diamond Ore 250 buy at ~16:42 CET (tag=personal, qty 106, total 26500), via ledger_add.py.",,,,,,4330111,
+2026-11-29,BANKROLL,"cash 4329711 in-game reconcile per Ryan at ~16:45 CET (gap -400 vs ledger 4330111). Arcforge test refine fee 400 (1 Emerald Ore), personal, per Ryan 16:45 via ledger_add.py.",,,,,,4329711,
+2026-11-29,BANKROLL,"cash 4110311 in-game reconcile per Ryan at ~17:07 CET (gap -219400 vs ledger 4329711). Arcforge 5-8 crafting fees 219,400 (personal), per Ryan's in-game cash 17:07 via ledger_add.py.",,,,,,4110311,
+2026-11-29,Dark Pilfer,hat upgrade for Aramo; bought ~17:21,1,12222,,HOLD,,,
+2026-11-29,BANKROLL,"cash 4098089 after Dark Pilfer 12222 buy at ~17:21 CET (tag=personal, qty 1, total 12222), via ledger_add.py.",,,,,,4098089,
+2026-11-29,BANKROLL,cash 4098089 in-game reconcile per Ryan at ~17:25 CET (gap +0 vs ledger 4098089). pre-shopping cash check per Ryan 17:25 (starting budget) via ledger_add.py.,,,,,,4098089,
+2026-11-29,Steel Avarice,"35 ATT, 0 slots; bought ~17:31",1,270000,,SOLD,,299999,2026-11-30 10:44
+2026-11-29,BANKROLL,"cash 3828089 after Steel Avarice 270000 buy at ~17:31 CET (tag=flip, qty 1, total 270000), via ledger_add.py.",,,,,,3828089,
+2026-11-29,Scroll for Helmet for Accuracy 10%,"used on Dark Pilfer, failed; bought ~17:35",1,3000,,HOLD,,,
+2026-11-29,BANKROLL,"cash 3825089 after Scroll for Helmet for Accuracy 10% 3000 buy at ~17:35 CET (tag=personal, qty 1, total 3000), via ledger_add.py.",,,,,,3825089,
+2026-11-29,Fairy Wand,"+7, 48 WATK, 83 MATK (69+14), 0 slots; bought ~17:37",1,466666,,SOLD,,499999,2026-11-30 00:33
+2026-11-29,BANKROLL,"cash 3358423 after Fairy Wand 466666 buy at ~17:37 CET (tag=flip, qty 1, total 466666), via ledger_add.py.",,,,,,3358423,
+2026-11-29,Hat Accuracy Scroll: Greater,"used on Dark Pilfer, failed; bought ~17:43",1,2999,,HOLD,,,
+2026-11-29,BANKROLL,"cash 3355424 after Hat Accuracy Scroll: Greater 2999 buy at ~17:43 CET (tag=personal, qty 1, total 2999), via ledger_add.py.",,,,,,3355424,
+2026-11-29,Vaulter 2000,"+7, 67 WATK (60+7), 0 slots; bought ~17:46",1,155555,,SOLD,,177999,2026-11-30 10:44
+2026-11-29,BANKROLL,"cash 3199869 after Vaulter 2000 155555 buy at ~17:46 CET (tag=flip, qty 1, total 155555), via ledger_add.py.",,,,,,3199869,
+2026-11-29,Blue Arten,"+3, INT 4, MATK 12, wdef 8, mdef 10, crit 2, 0 slots; bought ~17:51",1,1000000,,SOLD,,1149999,2026-11-29 20:50
+2026-11-29,BANKROLL,"cash 2199869 after Blue Arten 1000000 buy at ~17:51 CET (tag=flip, qty 1, total 1000000), via ledger_add.py.",,,,,,2199869,
+2026-11-29,Gloves Attack Scroll Intermediate,bought ~17:55,1,1700000,,SOLD,,1799999,2026-11-29 18:20
+2026-11-29,BANKROLL,"cash 499869 after Gloves Attack Scroll Intermediate 1700000 buy at ~17:55 CET (tag=flip, qty 1, total 1700000), via ledger_add.py.",,,,,,499869,
+2026-11-29,Steel Avarice,"+7, 35 ATT (28+7), 0 slots; bought ~17:55",1,250000,,SOLD,,284999,2026-12-01 03:29
+2026-11-29,BANKROLL,"cash 249869 after Steel Avarice 250000 buy at ~17:55 CET (tag=flip, qty 1, total 250000), via ledger_add.py.",,,,,,249869,
+2026-11-29,BANKROLL,"cash 385669 after Ice Cold Red sold 139999 at ~18:18 CET (net 135800, cost 140000, profit -4200, tag=flip, fee 3%), via ledger_add.py.",,,,,,385669,
+2026-11-29,BANKROLL,"cash 531169 after Shoes Speed Scroll Intermediate sold 149999 at ~18:18 CET (net 145500, cost 100000, profit 45500, tag=flip, fee 3%), via ledger_add.py.",,,,,,531169,
+2026-11-29,BANKROLL,"cash 2277169 after Gloves Attack Scroll Intermediate sold 1799999 at ~18:20 CET (net 1746000, cost 1700000, profit 46000, tag=flip, fee 3%), via ledger_add.py.",,,,,,2277169,
+2026-11-29,BANKROLL,cash 2277170 in-game reconcile per Ryan at ~18:20 CET (gap +1 vs ledger 2277169). Ryan stated 18:20 via ledger_add.py.,,,,,,2277170,
+2026-11-29,BANKROLL,"cash 2335370 after Brown Guiltian sold 59999 at ~18:39 CET (net 58200, cost 45000, profit 13200, tag=flip, fee 3%), via ledger_add.py.",,,,,,2335370,
+2026-11-29,BANKROLL,"cash 2820370 after Overall Armor DEX Scroll Intermediate sold 499999 at ~19:18 CET (net 485000, cost 450000, profit 35000, tag=flip, fee 3%), via ledger_add.py.",,,,,,2820370,
+2026-11-29,BANKROLL,"cash 2820370 in-game reconcile per Ryan at ~19:29 CET (gap +0 vs ledger 2820370). Ryan bedtime 19:28; personal spend today 307,473 (already logged) via ledger_add.py.",,,,,,2820370,
+2026-11-29,BANKROLL,"cash 2866930 after Dark Cleave sold 47999 at ~19:44 CET (net 46560, cost 32000, +14560), auto-logged from confirmed_sales.jsonl listing 1524090. policy.json not edited.",,,,,,2866930,
+2026-11-29,BANKROLL,"cash 2900880 after Dark Cleave sold 34999 at ~20:17 CET (net 33950, cost 32000, +1950), auto-logged from confirmed_sales.jsonl listing 1525527. policy.json not edited.",,,,,,2900880,
+2026-11-29,BANKROLL,"cash 2934830 after Dark Cleave sold 34999 at ~20:17 CET (net 33950, cost 32000, +1950), auto-logged from confirmed_sales.jsonl listing 1525528. policy.json not edited.",,,,,,2934830,
+2026-11-29,BANKROLL,"cash 4050330 after Blue Arten sold 1149999 at ~20:50 CET (net 1115500, cost 1000000, +115500), auto-logged from confirmed_sales.jsonl listing 1525593. policy.json not edited.",,,,,,4050330,
+2026-11-30,BANKROLL,"cash 4535330 after Fairy Wand sold 499999 at ~00:33 CET (net 485000, cost 466666, +18334), auto-logged from confirmed_sales.jsonl listing 1541572. policy.json not edited.",,,,,,4535330,
+2026-11-30,BANKROLL,"cash 4574130 after Steel Pow sold 39999 at ~02:10 CET (net 38800, cost 80000, -41200), auto-logged from confirmed_sales.jsonl listing 1543001. policy.json not edited.",,,,,,4574130,
+2026-11-30,BANKROLL,"cash 4603230 after Bazlud sold 29999 at ~02:10 CET (net 29100, cost 17000, +12100), auto-logged from confirmed_sales.jsonl listing 1543005. policy.json not edited.",,,,,,4603230,
+2026-11-30,BANKROLL,"cash 4775890 after Vaulter 2000 sold 177999 at ~10:44 CET (net 172660, cost 155555, +17105), auto-logged from confirmed_sales.jsonl listing 1567339. policy.json not edited.",,,,,,4775890,
+2026-11-30,BANKROLL,"cash 5066890 after Steel Avarice sold 299999 at ~10:44 CET (net 291000, cost 270000, +21000), auto-logged from confirmed_sales.jsonl listing 1567342. policy.json not edited.",,,,,,5066890,
+2026-11-30,BANKROLL,"cash 5105690 after Steel Pow sold 39999 at ~10:44 CET (net 38800, cost 34000, profit 4800, tag=flip, fee 3%, listing 1567336), via ledger_add.py.",,,,,,5105690,
+2026-11-30,Leather,"PERSONAL use, not a flip; bought ~21:04",231,68,,HOLD,,,
+2026-11-30,BANKROLL,"cash 5089982 after Leather 68 buy at ~21:04 CET (tag=personal, qty 231, total 15708), via ledger_add.py.",,,,,,5089982,
+2026-11-30,Leather,"PERSONAL use, not a flip; bought ~21:05",40,75,,HOLD,,,
+2026-11-30,BANKROLL,"cash 5086982 after Leather 75 buy at ~21:05 CET (tag=personal, qty 40, total 3000), via ledger_add.py.",,,,,,5086982,
+2026-11-30,Leather,"PERSONAL use, not a flip; bought ~21:07",43,70,,HOLD,,,
+2026-11-30,BANKROLL,"cash 5083972 after Leather 70 buy at ~21:07 CET (tag=personal, qty 43, total 3010), via ledger_add.py.",,,,,,5083972,
+2026-11-30,Jr. Necki Skin,"PERSONAL use, not a flip; bought ~21:09",400,20,,HOLD,,,
+2026-11-30,BANKROLL,"cash 5075972 after Jr. Necki Skin 20 buy at ~21:09 CET (tag=personal, qty 400, total 8000), via ledger_add.py.",,,,,,5075972,
+2026-11-30,Jr. Necki Skin,"PERSONAL use, not a flip; bought ~21:10",200,25,,HOLD,,,
+2026-11-30,BANKROLL,"cash 5070972 after Jr. Necki Skin 25 buy at ~21:10 CET (tag=personal, qty 200, total 5000), via ledger_add.py.",,,,,,5070972,
+2026-11-30,Jr. Necki Skin,"PERSONAL use, not a flip; bought ~21:11",5,25,,HOLD,,,
+2026-11-30,BANKROLL,"cash 5070847 after Jr. Necki Skin 25 buy at ~21:11 CET (tag=personal, qty 5, total 125), via ledger_add.py.",,,,,,5070847,
+2026-11-30,Jr. Necki Skin,"PERSONAL use, not a flip; bought ~21:15",483,27,,HOLD,,,
+2026-11-30,BANKROLL,"cash 5057806 after Jr. Necki Skin 27 buy at ~21:15 CET (tag=personal, qty 483, total 13041), via ledger_add.py.",,,,,,5057806,
+2026-11-30,Spool of Thread,"PERSONAL use, not a flip; bought ~21:17",411,8,,HOLD,,,
+2026-11-30,BANKROLL,"cash 5054518 after Spool of Thread 8 buy at ~21:17 CET (tag=personal, qty 411, total 3288), via ledger_add.py.",,,,,,5054518,
+2026-11-30,Gold Ingot,"PERSONAL use, not a flip; bought ~21:19",6,399,,HOLD,,,
+2026-11-30,BANKROLL,"cash 5052124 after Gold Ingot 399 buy at ~21:19 CET (tag=personal, qty 6, total 2394), via ledger_add.py.",,,,,,5052124,
+2026-11-30,Gold Ingot,"PERSONAL use, not a flip; bought ~21:19",46,399,,HOLD,,,
+2026-11-30,BANKROLL,"cash 5033770 after Gold Ingot 399 buy at ~21:19 CET (tag=personal, qty 46, total 18354), via ledger_add.py.",,,,,,5033770,
+2026-11-30,Iron Ore,"PERSONAL use, not a flip; bought ~21:25",62,200,,HOLD,,,
+2026-11-30,BANKROLL,"cash 5021370 after Iron Ore 200 buy at ~21:25 CET (tag=personal, qty 62, total 12400), via ledger_add.py.",,,,,,5021370,
+2026-11-30,Iron Ore,"PERSONAL use, not a flip; bought ~21:41",38,200,,HOLD,,,
+2026-11-30,BANKROLL,"cash 5013770 after Iron Ore 200 buy at ~21:41 CET (tag=personal, qty 38, total 7600), via ledger_add.py.",,,,,,5013770,
+2026-11-30,BANKROLL,"cash 5014056 in-game reconcile per Ryan at ~21:50 CET (gap +286 vs ledger 5013770). 5,013,770 + 286 quest reward (Ryan 21:50); derived total, not stated by Ryan via ledger_add.py.",,,,,,5014056,
+2026-11-30,Storage fee,"PERSONAL use, not a flip; bought ~23:06",20,100,,HOLD,,,
+2026-11-30,BANKROLL,"cash 5012056 after Storage fee 100 buy at ~23:06 CET (tag=personal, qty 20, total 2000), via ledger_add.py.",,,,,,5012056,
+2026-11-30,BANKROLL,cash 4854792 in-game reconcile per Ryan at ~23:10 CET (gap -157264 vs ledger 5012056). Ryan stated in-game cash 23:10 via ledger_add.py.,,,,,,4854792,
+2026-11-30,Sai,"67 att, 7 slots; bought ~23:27",1,200000,,SOLD,,148887,2026-12-03 21:10
+2026-11-30,BANKROLL,"cash 4654792 after Sai 200000 buy at ~23:27 CET (tag=flip, qty 1, total 200000), via ledger_add.py.",,,,,,4654792,
+2026-11-30,Sai,"67 att, 7 slots; bought ~23:37",1,245000,,SOLD,,148887,2026-12-03 21:10
+2026-11-30,BANKROLL,"cash 4409792 after Sai 245000 buy at ~23:37 CET (tag=flip, qty 1, total 245000), via ledger_add.py.",,,,,,4409792,
+2026-11-30,Sai,"67 att, 7 slots; bought ~23:39",1,234999,,SOLD,,148887,2026-12-03 21:10
+2026-11-30,BANKROLL,"cash 4174793 after Sai 234999 buy at ~23:39 CET (tag=flip, qty 1, total 234999), via ledger_add.py.",,,,,,4174793,
+2026-11-30,Sai,"67 att, 7 slots; bought ~23:41",1,225000,,SOLD,,148887,2026-12-03 21:10
+2026-11-30,BANKROLL,"cash 3949793 after Sai 225000 buy at ~23:41 CET (tag=flip, qty 1, total 225000), via ledger_add.py.",,,,,,3949793,
+2026-11-30,Sai,"67 att, 7 slots; bought ~23:46",1,245999,,SOLD,,148887,2026-12-04 02:55
+2026-11-30,BANKROLL,"cash 3703794 after Sai 245999 buy at ~23:46 CET (tag=flip, qty 1, total 245999), via ledger_add.py.",,,,,,3703794,
+2026-11-30,Fairy Wing,bought ~23:48; consumed into Fairy Wand L296; crafted 2026-12-01 ~02:50,1,59999,,CONSUMED,,,
+2026-11-30,BANKROLL,"cash 3643795 after Fairy Wing 59999 buy at ~23:48 CET (tag=flip, qty 1, total 59999), via ledger_add.py.",,,,,,3643795,
+2026-11-30,Fairy Wing,bought ~23:48; consumed into Fairy Wand L297; crafted 2026-12-01 ~02:50,1,60000,,CONSUMED,,,
+2026-11-30,BANKROLL,"cash 3583795 after Fairy Wing 60000 buy at ~23:48 CET (tag=flip, qty 1, total 60000), via ledger_add.py.",,,,,,3583795,
+2026-11-30,Sai,"67 att, 7 slots; bought ~23:51",1,229999,,SOLD,,148887,2026-12-04 08:43
+2026-11-30,BANKROLL,"cash 3353796 after Sai 229999 buy at ~23:51 CET (tag=flip, qty 1, total 229999), via ledger_add.py.",,,,,,3353796,
+2026-11-30,Fairy Wing,bought ~23:52; consumed into Fairy Wand L298; crafted 2026-12-01 ~02:50,1,60000,,CONSUMED,,,
+2026-11-30,BANKROLL,"cash 3293796 after Fairy Wing 60000 buy at ~23:52 CET (tag=flip, qty 1, total 60000), via ledger_add.py.",,,,,,3293796,
+2026-11-30,Sai,"67 att, 7 slots; bought ~23:59",1,220000,,SOLD,,148887,2026-12-04 08:43
+2026-11-30,BANKROLL,"cash 3073796 after Sai 220000 buy at ~23:59 CET (tag=flip, qty 1, total 220000), via ledger_add.py.",,,,,,3073796,
+2026-11-30,Sai,"67 att, 7 slots; bought ~23:59",1,200000,,SOLD,,148887,2026-12-04 08:43
+2026-11-30,BANKROLL,"cash 2873796 after Sai 200000 buy at ~23:59 CET (tag=flip, qty 1, total 200000), via ledger_add.py.",,,,,,2873796,
+2026-11-30,Vaulter 2000,"+7, 67 att (60+7), 0 slots; bought ~23:59",1,144444,,SOLD,,149999,2026-12-01 03:29
+2026-11-30,BANKROLL,"cash 2729352 after Vaulter 2000 144444 buy at ~23:59 CET (tag=flip, qty 1, total 144444), via ledger_add.py.",,,,,,2729352,
+2026-12-01,Fairy Wing,bought ~00:00; consumed into Fairy Wand L299; crafted 2026-12-01 ~02:50,1,50000,,CONSUMED,,,
+2026-12-01,BANKROLL,"cash 2679352 after Fairy Wing 50000 buy at ~00:00 CET (tag=flip, qty 1, total 50000), via ledger_add.py.",,,,,,2679352,
+2026-12-01,Work Gloves,"6 wdef, +2 crit, 4 slots; bought ~00:10",1,22222,,SOLD,,43999,2026-12-01 03:29
+2026-12-01,BANKROLL,"cash 2657130 after Work Gloves 22222 buy at ~00:10 CET (tag=flip, qty 1, total 22222), via ledger_add.py.",,,,,,2657130,
+2026-12-01,Sai,"67 att, 7 slots; bought ~00:16",1,199999,,SOLD,,148887,2026-12-04 08:43
+2026-12-01,BANKROLL,"cash 2457131 after Sai 199999 buy at ~00:16 CET (tag=flip, qty 1, total 199999), via ledger_add.py.",,,,,,2457131,
+2026-12-01,Sai,"67 att, 7 slots; bought ~00:16",1,199999,,SOLD,,148887,2026-12-04 12:00
+2026-12-01,BANKROLL,"cash 2257132 after Sai 199999 buy at ~00:16 CET (tag=flip, qty 1, total 199999), via ledger_add.py.",,,,,,2257132,
+2026-12-01,Blue Arten,"+3, INT 4, matk 12, wdef 8, mdef 10, crit 2, 0 slots; bought ~00:20",1,1050000,,SOLD,,1199999,2026-12-01 02:36
+2026-12-01,BANKROLL,"cash 1207132 after Blue Arten 1050000 buy at ~00:20 CET (tag=flip, qty 1, total 1050000), via ledger_add.py.",,,,,,1207132,
+2026-12-01,Blue Arten,"+3, INT 4, matk 12, wdef 8, mdef 10, crit 2, 0 slots; bought ~00:20",1,1050000,,SOLD,,1149999,2026-12-01 03:29
+2026-12-01,BANKROLL,"cash 157132 after Blue Arten 1050000 buy at ~00:20 CET (tag=flip, qty 1, total 1050000), via ledger_add.py.",,,,,,157132,
+2026-12-01,BANKROLL,"cash 1321132 after Blue Arten sold 1199999 at ~02:36 CET (net 1164000, cost 1050000, profit 114000, tag=flip, fee 3%), via ledger_add.py.",,,,,,1321132,
+2026-12-01,Fairy Wand,from Fairy Wing L269 (cost 59999) + fee 9500; crafted 2026-12-01 ~02:50,1,69499,,SOLD,89999,89999,2026-12-01 04:52
+2026-12-01,Fairy Wand,from Fairy Wing L271 (cost 60000) + fee 9500; crafted 2026-12-01 ~02:50,1,69500,,SOLD,89999,74998,2026-12-04 02:19
+2026-12-01,Fairy Wand,from Fairy Wing L275 (cost 60000) + fee 9500; crafted 2026-12-01 ~02:50,1,69500,,SOLD,89999,74998,2026-12-04 02:19
+2026-12-01,Fairy Wand,from Fairy Wing L283 (cost 50000) + fee 9500; crafted 2026-12-01 ~02:50,1,59500,,SOLD,89999,74998,2026-12-04 02:55
+2026-12-01,BANKROLL,"cash 1283132 after Fairy Wand craft fees 38000 at ~02:50 CET (4 x 9500, source Fairy Wing L269,271,275,283; no sale revenue), via ledger_add.py.",,,,,,1283132,
+2026-12-01,BANKROLL,"cash 1559582 after Steel Avarice sold 284999 at ~03:29 CET (net 276450, cost 250000, +26450), auto-logged from confirmed_sales.jsonl listing 1691651. policy.json not edited.",,,,,,1559582,
+2026-12-01,BANKROLL,"cash 1602262 after Work Gloves sold 43999 at ~03:29 CET (net 42680, cost 22222, +20458), auto-logged from confirmed_sales.jsonl listing 1691629. policy.json not edited.",,,,,,1602262,
+2026-12-01,BANKROLL,"cash 2717762 after Blue Arten sold 1149999 at ~03:29 CET (net 1115500, cost 1050000, +65500), auto-logged from confirmed_sales.jsonl listing 1691636. policy.json not edited.",,,,,,2717762,
+2026-12-01,BANKROLL,"cash 2863262 after Vaulter 2000 sold 149999 at ~03:29 CET (net 145500, cost 144444, +1056), auto-logged from confirmed_sales.jsonl listing 1691648. policy.json not edited.",,,,,,2863262,
+2026-12-01,BANKROLL,"cash 2950562 after Fairy Wand sold 89999 at ~04:52 CET (net 87300, cost 69499, +17801), auto-logged from confirmed_sales.jsonl listing 1692771. policy.json not edited.",,,,,,2950562,
+2026-12-01,BANKROLL,"cash 2993242 after Steel Pow sold 43999 at ~07:04 CET (net 42680, cost 80000, -37320), auto-logged from confirmed_sales.jsonl listing 1701557. policy.json not edited.",,,,,,2993242,
+2026-12-01,BANKROLL,"cash 3109642 after Steel Pow sold 119999 at ~07:04 CET (net 116400, cost 120000, -3600), auto-logged from confirmed_sales.jsonl listing 1701558. policy.json not edited.",,,,,,3109642,
+2026-12-03,BANKROLL,"cash 3254063 after Sai sold 148887 at ~21:10 CET (net 144421, cost 200000, -55579), auto-logged from confirmed_sales.jsonl listing 1875111. policy.json not edited.",,,,,,3254063,
+2026-12-03,BANKROLL,"cash 3398484 after Sai sold 148887 at ~21:10 CET (net 144421, cost 245000, profit -100579, tag=flip, fee 3%), via ledger_add.py.",,,,,,3398484,
+2026-12-03,BANKROLL,"cash 3542905 after Sai sold 148887 at ~21:10 CET (net 144421, cost 234999, profit -90578, tag=flip, fee 3%), via ledger_add.py.",,,,,,3542905,
+2026-12-03,BANKROLL,"cash 3687326 after Sai sold 148887 at ~21:10 CET (net 144421, cost 225000, profit -80579, tag=flip, fee 3%), via ledger_add.py.",,,,,,3687326,
+2026-12-04,BANKROLL,"cash 3751993 after Adamantium Avarice sold 66666 at ~01:11 CET (net 64667, cost 55000, +9667), auto-logged from confirmed_sales.jsonl listing 1885125. policy.json not edited.",,,,,,3751993,
+2026-12-04,BANKROLL,"cash 3824742 after Fairy Wand sold 74998 at ~02:19 CET (net 72749, cost 69500, +3249), auto-logged from confirmed_sales.jsonl listing 1894008. policy.json not edited.",,,,,,3824742,
+2026-12-04,BANKROLL,"cash 3897491 after Fairy Wand sold 74998 at ~02:19 CET (net 72749, cost 69500, +3249), auto-logged from confirmed_sales.jsonl listing 1894009. policy.json not edited.",,,,,,3897491,
+2026-12-04,BANKROLL,"cash 3970240 after Fairy Wand sold 74998 at ~02:55 CET (net 72749, cost 59500, +13249), auto-logged from confirmed_sales.jsonl listing 1894029. policy.json not edited.",,,,,,3970240,
+2026-12-04,BANKROLL,"cash 4114661 after Sai sold 148887 at ~02:55 CET (net 144421, cost 245999, -101578), auto-logged from confirmed_sales.jsonl listing 1894035. policy.json not edited.",,,,,,4114661,
+2026-12-04,BANKROLL,"cash 4259082 after Sai sold 148887 at ~08:43 CET (net 144421, cost 229999, -85578), auto-logged from confirmed_sales.jsonl listing 1913077. policy.json not edited.",,,,,,4259082,
+2026-12-04,BANKROLL,"cash 4403503 after Sai sold 148887 at ~08:43 CET (net 144421, cost 220000, -75579), auto-logged from confirmed_sales.jsonl listing 1913078. policy.json not edited.",,,,,,4403503,
+2026-12-04,BANKROLL,"cash 4547924 after Sai sold 148887 at ~08:43 CET (net 144421, cost 200000, -55579), auto-logged from confirmed_sales.jsonl listing 1913079. policy.json not edited.",,,,,,4547924,
+2026-12-04,BANKROLL,"cash 4692345 after Sai sold 148887 at ~08:43 CET (net 144421, cost 199999, -55578), auto-logged from confirmed_sales.jsonl listing 1913080. policy.json not edited.",,,,,,4692345,
+2026-12-04,BANKROLL,"cash 4836766 after Sai sold 148887 at ~12:00 CET (net 144421, cost 199999, -55578), auto-logged from confirmed_sales.jsonl listing 1947913. policy.json not edited.",,,,,,4836766,
+2026-12-04,Fairy Wing,bought ~18:51; consumed into Fairy Wand L328; crafted 2026-12-04 ~19:19,1,45000,,CONSUMED,,,
+2026-12-04,BANKROLL,"cash 4791766 after Fairy Wing 45000 buy at ~18:51 CET (tag=flip, qty 1, total 45000), via ledger_add.py.",,,,,,4791766,
+2026-12-04,Fairy Wing,bought ~18:53; consumed into Fairy Wand L394; crafted 2026-12-05 ~11:35,1,49999,,CONSUMED,,,
+2026-12-04,BANKROLL,"cash 4741767 after Fairy Wing 49999 buy at ~18:53 CET (tag=flip, qty 1, total 49999), via ledger_add.py.",,,,,,4741767,
+2026-12-04,Cape INT Scroll: Lesser,bought ~19:04,1,99999,,SOLD,,118888,2026-12-04 20:33
+2026-12-04,BANKROLL,"cash 4641768 after Cape INT Scroll: Lesser 99999 buy at ~19:04 CET (tag=flip, qty 1, total 99999), via ledger_add.py.",,,,,,4641768,
+2026-12-04,Fairy Wand,from Fairy Wing L322 (cost 45000) + fee 9500; crafted 2026-12-04 ~19:19,1,54500,,SOLD,84998,84998,2026-12-05 08:53
+2026-12-04,BANKROLL,"cash 4632268 after Fairy Wand craft fees 9500 at ~19:19 CET (1 x 9500, source Fairy Wing L322; no sale revenue), via ledger_add.py.",,,,,,4632268,
+2026-12-04,BANKROLL,"cash 4747590 after Cape INT Scroll: Lesser sold 118888 at ~20:33 CET (net 115322, cost 99999, +15323), auto-logged from confirmed_sales.jsonl listing 1984635. policy.json not edited.",,,,,,4747590,
+2026-12-05,BANKROLL,"cash 4762140 after Bazlud sold 14999 at ~01:26 CET (net 14550, cost 15000, -450), auto-logged from confirmed_sales.jsonl listing 1994556. policy.json not edited.",,,,,,4762140,
+2026-12-05,BANKROLL,"cash 4844589 after Fairy Wand sold 84998 at ~08:53 CET (net 82449, cost 54500, profit 27949, tag=flip, fee 3%), via ledger_add.py.",,,,,,4844589,
+2026-12-05,Fairy Wing,bought ~09:11; consumed into Fairy Wands L396-L400; crafted 2026-12-05 ~11:35,5,52888,,CONSUMED,,,
+2026-12-05,BANKROLL,"cash 4580149 after Fairy Wing 52888 buy at ~09:11 CET (tag=flip, qty 5, total 264440), via ledger_add.py.",,,,,,4580149,
+2026-12-05,Dark Cleave,"4 slots, crit 2; bought ~09:22",1,27777,,SOLD,,38999,2026-12-05 20:14
+2026-12-05,BANKROLL,"cash 4552372 after Dark Cleave 27777 buy at ~09:22 CET (tag=flip, qty 1, total 27777), via ledger_add.py.",,,,,,4552372,
+2026-12-05,Overall Armor INT Scroll: Greater,bought ~09:43,1,35000,,SOLD,46999,50776,2026-12-06 02:42
+2026-12-05,BANKROLL,"cash 4517372 after Overall Armor INT Scroll: Greater 35000 buy at ~09:43 CET (tag=flip, qty 1, total 35000), via ledger_add.py.",,,,,,4517372,
+2026-12-05,Sapphire,bought ~09:48; consumed into Fairy Wands L394-L400 (3 per wand); crafted 2026-12-05 ~11:35,2,619,,CONSUMED,,,
+2026-12-05,BANKROLL,"cash 4516134 after Sapphire 619 buy at ~09:48 CET (tag=flip, qty 2, total 1238), via ledger_add.py.",,,,,,4516134,
+2026-12-05,Sapphire,bought ~09:49; consumed into Fairy Wands L394-L400 (3 per wand); crafted 2026-12-05 ~11:35,10,639,,CONSUMED,,,
+2026-12-05,BANKROLL,"cash 4509744 after Sapphire 639 buy at ~09:49 CET (tag=flip, qty 10, total 6390), via ledger_add.py.",,,,,,4509744,
+2026-12-05,Topaz,bought ~09:52; consumed into Fairy Wands L394-L400 (8 per wand); crafted 2026-12-05 ~11:35; Ryan 2026-12-06 15:48: none in inventory,37,399,,CONSUMED,,,
+2026-12-05,BANKROLL,"cash 4494981 after Topaz 399 buy at ~09:52 CET (tag=flip, qty 37, total 14763), via ledger_add.py.",,,,,,4494981,
+2026-12-05,Sapphire,bought ~09:56; consumed into Fairy Wands L394-L400 (3 per wand); crafted 2026-12-05 ~11:35,5,659,,CONSUMED,,,
+2026-12-05,BANKROLL,"cash 4491686 after Sapphire 659 buy at ~09:56 CET (tag=flip, qty 5, total 3295), via ledger_add.py.",,,,,,4491686,
+2026-12-05,Steel Avarice,"35 watk, 0 slots; bought ~09:57",1,220000,,SOLD,270000,256665,2026-12-06 03:34
+2026-12-05,BANKROLL,"cash 4271686 after Steel Avarice 220000 buy at ~09:57 CET (tag=flip, qty 1, total 220000), via ledger_add.py.",,,,,,4271686,
+2026-12-05,Steel Avarice,"35 watk, 0 slots; bought ~10:00",1,220000,,SOLD,270000,256665,2026-12-06 04:01
+2026-12-05,BANKROLL,"cash 4051686 after Steel Avarice 220000 buy at ~10:00 CET (tag=flip, qty 1, total 220000), via ledger_add.py.",,,,,,4051686,
+2026-12-05,Dark Cleave,"4 LUK, 2 crit, 4 slots; bought ~10:01",1,28000,,SOLD,33333,32999,2026-12-06 00:18
+2026-12-05,BANKROLL,"cash 4023686 after Dark Cleave 28000 buy at ~10:01 CET (tag=flip, qty 1, total 28000), via ledger_add.py.",,,,,,4023686,
+2026-12-05,Emerald Earrings,"Crit Dmg 3, 5 slots; bought ~10:11",1,122222,,SOLD,139999,155555,2026-12-05 15:07
+2026-12-05,BANKROLL,"cash 3901464 after Emerald Earrings 122222 buy at ~10:11 CET (tag=flip, qty 1, total 122222), via ledger_add.py.",,,,,,3901464,
+2026-12-05,Hat Accuracy Scroll: Intermediate,bought ~10:14,1,52000,,SOLD,,49999,2026-12-06 13:20
+2026-12-05,BANKROLL,"cash 3849464 after Hat Accuracy Scroll: Intermediate 52000 buy at ~10:14 CET (tag=flip, qty 1, total 52000), via ledger_add.py.",,,,,,3849464,
+2026-12-05,Hat Accuracy Scroll: Intermediate,bought ~10:14,3,59999,,SOLD,,49999,2026-12-06 13:20
+2026-12-05,BANKROLL,"cash 3669467 after Hat Accuracy Scroll: Intermediate 59999 buy at ~10:14 CET (tag=flip, qty 3, total 179997), via ledger_add.py.",,,,,,3669467,
+2026-12-05,Hat Accuracy Scroll: Intermediate,bought ~10:14,1,53000,,SOLD,,49999,2026-12-06 13:20
+2026-12-05,BANKROLL,"cash 3616467 after Hat Accuracy Scroll: Intermediate 53000 buy at ~10:14 CET (tag=flip, qty 1, total 53000), via ledger_add.py.",,,,,,3616467,
+2026-12-05,Hat Accuracy Scroll: Intermediate,bought ~10:16,1,59999,,SOLD,,49999,2026-12-06 13:20
+2026-12-05,BANKROLL,"cash 3556468 after Hat Accuracy Scroll: Intermediate 59999 buy at ~10:16 CET (tag=flip, qty 1, total 59999), via ledger_add.py.",,,,,,3556468,
+2026-12-05,Hat Accuracy Scroll: Intermediate,bought ~10:17,1,50000,,SOLD,,49999,2026-12-06 13:20
+2026-12-05,BANKROLL,"cash 3506468 after Hat Accuracy Scroll: Intermediate 50000 buy at ~10:17 CET (tag=flip, qty 1, total 50000), via ledger_add.py.",,,,,,3506468,
+2026-12-05,Hat Accuracy Scroll: Lesser,bought ~10:19,1,15000,,SOLD,,13999,2026-12-06 18:19
+2026-12-05,BANKROLL,"cash 3491468 after Hat Accuracy Scroll: Lesser 15000 buy at ~10:19 CET (tag=flip, qty 1, total 15000), via ledger_add.py.",,,,,,3491468,
+2026-12-05,Shoes Speed Scroll: Lesser,"PERSONAL use, not a flip; bought ~10:21",1,17000,,HOLD,,,
+2026-12-05,BANKROLL,"cash 3474468 after Shoes Speed Scroll: Lesser 17000 buy at ~10:21 CET (tag=personal, qty 1, total 17000), via ledger_add.py.",,,,,,3474468,
+2026-12-05,Pan Lid,7 slots; bought ~10:24,1,180000,,SOLD,,222222,2026-12-07 03:57
+2026-12-05,BANKROLL,"cash 3294468 after Pan Lid 180000 buy at ~10:24 CET (tag=flip, qty 1, total 180000), via ledger_add.py.",,,,,,3294468,
+2026-12-05,Shield Accuracy Scroll: Lesser,bought ~10:29,1,13950,,SOLD,,14299,2026-12-06 18:19
+2026-12-05,BANKROLL,"cash 3224718 after Shield Accuracy Scroll: Lesser 13950 buy at ~10:29 CET (tag=flip, qty 5, total 69750), via ledger_add.py.",,,,,,3224718,
+2026-12-05,Hat Accuracy Scroll: Lesser,bought ~10:30,1,12999,,SOLD,,13999,2026-12-06 18:19
+2026-12-05,BANKROLL,"cash 3198720 after Hat Accuracy Scroll: Lesser 12999 buy at ~10:30 CET (tag=flip, qty 2, total 25998), via ledger_add.py.",,,,,,3198720,
+2026-12-05,Hat Accuracy Scroll: Lesser,bought ~10:40,1,12999,,SOLD,,13999,2026-12-06 18:19
+2026-12-05,BANKROLL,"cash 3185721 after Hat Accuracy Scroll: Lesser 12999 buy at ~10:40 CET (tag=flip, qty 1, total 12999), via ledger_add.py.",,,,,,3185721,
+2026-12-05,BANKROLL,cash 3205721 in-game reconcile per Ryan at ~10:41 CET (gap +20000 vs ledger 3185721). via ledger_add.py.,,,,,,3205721,
+2026-12-05,Overall Armor DEX Scroll: Greater,bought ~10:49,1,25000,,SOLD,29999,29998,2026-12-06 05:29
+2026-12-05,BANKROLL,"cash 3180721 after Overall Armor DEX Scroll: Greater 25000 buy at ~10:49 CET (tag=flip, qty 1, total 25000), via ledger_add.py.",,,,,,3180721,
+2026-12-05,Work Gloves,"crit 2, 4 slots; bought ~10:50",1,28900,,SOLD,42222,49998,2026-12-07 03:57
+2026-12-05,BANKROLL,"cash 3151821 after Work Gloves 28900 buy at ~10:50 CET (tag=flip, qty 1, total 28900), via ledger_add.py.",,,,,,3151821,
+2026-12-05,Bow Attack Scroll: Greater,bought ~10:50,1,29000,,SOLD,34999,33999,2026-12-06 18:50
+2026-12-05,BANKROLL,"cash 3122821 after Bow Attack Scroll: Greater 29000 buy at ~10:50 CET (tag=flip, qty 1, total 29000), via ledger_add.py.",,,,,,3122821,
+2026-12-05,Bow Attack Scroll: Greater,bought ~10:59,1,28888,,SOLD,34999,33999,2026-12-06 18:50
+2026-12-05,BANKROLL,"cash 3093933 after Bow Attack Scroll: Greater 28888 buy at ~10:59 CET (tag=flip, qty 1, total 28888), via ledger_add.py.",,,,,,3093933,
+2026-12-05,Shield Accuracy Scroll: Lesser,bought ~11:00,1,13800,,SOLD,,14299,2026-12-06 18:19
+2026-12-05,BANKROLL,"cash 2983533 after Shield Accuracy Scroll: Lesser 13800 buy at ~11:00 CET (tag=flip, qty 8, total 110400), via ledger_add.py.",,,,,,2983533,
+2026-12-05,Earring LUK Scroll: Intermediate,60%; bought ~11:05,1,123321,,SOLD,150000,155000,2026-12-05 15:07
+2026-12-05,BANKROLL,"cash 2736891 after Earring LUK Scroll: Intermediate 123321 buy at ~11:05 CET (tag=flip, qty 2, total 246642), via ledger_add.py.",,,,,,2736891,
+2026-12-05,Dark Shadow Pants,"LUK 4, 7 slots; bought ~11:13",1,58000,,SOLD,68000,69998,2026-12-06 00:18
+2026-12-05,BANKROLL,"cash 2678891 after Dark Shadow Pants 58000 buy at ~11:13 CET (tag=flip, qty 1, total 58000), via ledger_add.py.",,,,,,2678891,
+2026-12-05,Overall Armor DEX Scroll: Greater,10%; bought ~11:14,1,25000,,SOLD,29999,29999,2026-12-08 14:09
+2026-12-05,BANKROLL,"cash 2653891 after Overall Armor DEX Scroll: Greater 25000 buy at ~11:14 CET (tag=flip, qty 1, total 25000), via ledger_add.py.",,,,,,2653891,
+2026-12-05,Fairy Wand,from Fairy Wing L324 (cost 49999) + fee 9500; crafted 2026-12-05 ~11:35,1,59499,,SOLD,89999,79999,2026-12-06 13:46
+2026-12-05,BANKROLL,"cash 2644391 after Fairy Wand craft fees 9500 at ~11:35 CET (1 x 9500, source Fairy Wing L324; no sale revenue), via ledger_add.py.",,,,,,2644391,
+2026-12-05,Fairy Wand,from Fairy Wing L333 (cost 52888) + fee 9500; crafted 2026-12-05 ~11:35,1,62388,,SOLD,89999,79999,2026-12-06 13:46
+2026-12-05,Fairy Wand,from Fairy Wing L333 (cost 52888) + fee 9500; crafted 2026-12-05 ~11:35,1,62388,,SOLD,89999,79999,2026-12-06 13:46
+2026-12-05,Fairy Wand,from Fairy Wing L333 (cost 52888) + fee 9500; crafted 2026-12-05 ~11:35,1,62388,,SOLD,89999,79999,2026-12-06 13:46
+2026-12-05,Fairy Wand,from Fairy Wing L333 (cost 52888) + fee 9500; crafted 2026-12-05 ~11:35,1,62388,,SOLD,89999,78899,2026-12-08 13:20
+2026-12-05,Fairy Wand,from Fairy Wing L333 (cost 52888) + fee 9500; crafted 2026-12-05 ~11:35,1,62388,,OPEN,89999,,
+2026-12-05,BANKROLL,"cash 2596891 after Fairy Wand craft fees 47500 at ~11:35 CET (5 x 9500, source Fairy Wing L333 qty 5; no sale revenue), manual entry because ledger_add craft needs qty-1 rows.",,,,,,2596891,
+2026-12-05,BANKROLL,"cash 2747780 after Emerald Earrings sold 155555 at ~15:07 CET (net 150889, cost 122222, +28667), auto-logged from confirmed_sales.jsonl listing 2202713. policy.json not edited.",,,,,,2747780,
+2026-12-05,Earring LUK Scroll: Intermediate,60%; bought ~11:05; remainder of L388 after selling 1,1,123321,,SOLD,150000,155000,2026-12-05 15:07
+2026-12-05,BANKROLL,"cash 2898130 after Earring LUK Scroll: Intermediate sold 155000 at ~15:07 CET (net 150350, cost 123321, profit 27029, tag=flip, fee 3%, listing 2202720), via ledger_add.py.",,,,,,2898130,
+2026-12-05,BANKROLL,"cash 3048480 after Earring LUK Scroll: Intermediate sold 155000 at ~15:07 CET (net 150350, cost 123321, profit 27029, tag=flip, fee 3%, listing 2202721), via ledger_add.py.",,,,,,3048480,
+2026-12-05,BANKROLL,cash 3008493 in-game reconcile per Ryan at ~17:00 CET (gap -39987 vs ledger 3048480). via ledger_add.py.,,,,,,3008493,
+2026-12-05,BANKROLL,"cash 3046323 after Dark Cleave sold 38999 at ~20:14 CET (net 37830, cost 27777, +10053), auto-logged from confirmed_sales.jsonl listing 2220914. policy.json not edited.",,,,,,3046323,
+2026-12-06,BANKROLL,"cash 3114222 after Dark Shadow Pants sold 69998 at ~00:18 CET (net 67899, cost 58000, +9899), auto-logged from confirmed_sales.jsonl listing 2279034. policy.json not edited.",,,,,,3114222,
+2026-12-06,BANKROLL,"cash 3146232 after Dark Cleave sold 32999 at ~00:18 CET (net 32010, cost 28000, +4010), auto-logged from confirmed_sales.jsonl listing 2279055. policy.json not edited.",,,,,,3146232,
+2026-12-06,BANKROLL,"cash 3195485 after Overall Armor INT Scroll: Greater sold 50776 at ~02:42 CET (net 49253, cost 35000, +14253), auto-logged from confirmed_sales.jsonl listing 2284323. policy.json not edited.",,,,,,3195485,
+2026-12-06,BANKROLL,"cash 3444451 after Steel Avarice sold 256665 at ~03:34 CET (net 248966, cost 220000, +28966), auto-logged from confirmed_sales.jsonl listing 2292224. policy.json not edited.",,,,,,3444451,
+2026-12-06,BANKROLL,"cash 3693417 after Steel Avarice sold 256665 at ~04:01 CET (net 248966, cost 220000, +28966), auto-logged from confirmed_sales.jsonl listing 2293815. policy.json not edited.",,,,,,3693417,
+2026-12-06,BANKROLL,"cash 3722516 after Overall Armor DEX Scroll: Greater sold 29998 at ~05:29 CET (net 29099, cost 25000, +4099), auto-logged from confirmed_sales.jsonl listing 2295794. policy.json not edited.",,,,,,3722516,
+2026-12-06,Olympus,watk 70; 7 slots; bought ~12:28,1,55555,,SOLD,79999,79999,2026-12-06 14:43
+2026-12-06,BANKROLL,"cash 3666961 after Olympus 55555 buy at ~12:28 CET (tag=flip, qty 1, total 55555), via ledger_add.py.",,,,,,3666961,
+2026-12-06,BANKROLL,"cash 3715461 after Hat Accuracy Scroll: Intermediate sold 49999 at ~13:20 CET (net 48500, cost 52000, profit -3500, tag=flip, fee 3%), via ledger_add.py.",,,,,,3715461,
+2026-12-06,BANKROLL,"cash 3860959 after Hat Accuracy Scroll: Intermediate sold 49999 at ~13:20 CET (net 145498, cost 179997, profit -34499, tag=flip, fee 3%), via ledger_add.py.",,,,,,3860959,
+2026-12-06,BANKROLL,"cash 3909459 after Hat Accuracy Scroll: Intermediate sold 49999 at ~13:20 CET (net 48500, cost 53000, profit -4500, tag=flip, fee 3%), via ledger_add.py.",,,,,,3909459,
+2026-12-06,BANKROLL,"cash 3957959 after Hat Accuracy Scroll: Intermediate sold 49999 at ~13:20 CET (net 48500, cost 59999, profit -11499, tag=flip, fee 3%), via ledger_add.py.",,,,,,3957959,
+2026-12-06,BANKROLL,"cash 4006459 after Hat Accuracy Scroll: Intermediate sold 49999 at ~13:20 CET (net 48500, cost 50000, profit -1500, tag=flip, fee 3%), via ledger_add.py.",,,,,,4006459,
+2026-12-06,Mystery Palette Exchange Coupon,"own pull, cost 0",4,0,,SOLD,,372777,2026-12-06 13:20
+2026-12-06,BANKROLL,"cash 5452834 after Mystery Palette Exchange Coupon sold 372777 at ~13:20 CET (net 1446375, cost 0, profit 1446375, tag=own_pull, fee 3%), via ledger_add.py.",,,,,,5452834,
+2026-12-06,BANKROLL,"cash 5530434 after Fairy Wand sold 79999 at ~13:46 CET (net 77600, cost 59499, +18101), auto-logged from confirmed_sales.jsonl listing 2641188. policy.json not edited.",,,,,,5530434,
+2026-12-06,BANKROLL,"cash 5608034 after Fairy Wand sold 79999 at ~13:46 CET (net 77600, cost 62388, +15212), auto-logged from confirmed_sales.jsonl listing 2641189. policy.json not edited.",,,,,,5608034,
+2026-12-06,BANKROLL,"cash 5685634 after Fairy Wand sold 79999 at ~13:46 CET (net 77600, cost 62388, +15212), auto-logged from confirmed_sales.jsonl listing 2641190. policy.json not edited.",,,,,,5685634,
+2026-12-06,BANKROLL,"cash 5763234 after Fairy Wand sold 79999 at ~13:46 CET (net 77600, cost 62388, +15212), auto-logged from confirmed_sales.jsonl listing 2641191. policy.json not edited.",,,,,,5763234,
+2026-12-06,Mystery Palette Exchange Coupon,"own pull, cost 0",4,0,,SOLD,,372777,2026-12-06 13:46
+2026-12-06,BANKROLL,"cash 7209609 after Mystery Palette Exchange Coupon sold 372777 at ~13:46 CET (net 1446375, cost 0, profit 1446375, tag=own_pull, fee 3%, listing 2641199), via ledger_add.py.",,,,,,7209609,
+2026-12-06,Angelic Ribbon,"own pull, cost 0",1,0,,SOLD,,74999,2026-12-06 13:46
+2026-12-06,BANKROLL,"cash 7282359 after Angelic Ribbon sold 74999 at ~13:46 CET (net 72750, cost 0, profit 72750, tag=own_pull, fee 3%, listing 2641197), via ledger_add.py.",,,,,,7282359,
+2026-12-06,Bunny-Padded Snowboard Pants,"own pull, cost 0",1,0,,SOLD,,74999,2026-12-06 13:46
+2026-12-06,BANKROLL,"cash 7355109 after Bunny-Padded Snowboard Pants sold 74999 at ~13:46 CET (net 72750, cost 0, profit 72750, tag=own_pull, fee 3%, listing 2641198), via ledger_add.py.",,,,,,7355109,
+2026-12-06,BANKROLL,cash 7355108 in-game reconcile per Ryan at ~14:15 CET (gap -1 vs ledger 7355109). Ryan stated bankroll 14:14 via Lead via ledger_add.py.,,,,,,7355108,
+2026-12-06,BANKROLL,"cash 7432708 after Olympus sold 79999 at ~14:43 CET (net 77600, cost 55555, +22045), auto-logged from confirmed_sales.jsonl listing 2778748. policy.json not edited.",,,,,,7432708,
+2026-12-06,Blue Pajama Hat,"own pull, cost 0",1,0,,SOLD,,88999,2026-12-06 14:43
+2026-12-06,BANKROLL,"cash 7519038 after Blue Pajama Hat sold 88999 at ~14:43 CET (net 86330, cost 0, profit 86330, tag=own_pull, fee 3%, listing 2778745), via ledger_add.py.",,,,,,7519038,
+2026-12-06,Black Knucklevest Pants,"own pull, cost 0",1,0,,SOLD,,8999,2026-12-06 16:25
+2026-12-06,BANKROLL,"cash 7527768 after Black Knucklevest Pants sold 8999 at ~16:25 CET (net 8730, cost 0, profit 8730, tag=own_pull, fee 3%), via ledger_add.py.",,,,,,7527768,
+2026-12-06,BANKROLL,"cash 7541348 after Hat Accuracy Scroll: Lesser sold 13999 at ~18:19 CET (net 13580, cost 15000, -1420), auto-logged from confirmed_sales.jsonl listing 2796160. policy.json not edited.",,,,,,7541348,
+2026-12-06,BANKROLL,"cash 7554928 after Hat Accuracy Scroll: Lesser sold 13999 at ~18:19 CET (net 13580, cost 12999, +581), auto-logged from confirmed_sales.jsonl listing 2796161. policy.json not edited.",,,,,,7554928,
+2026-12-05,Hat Accuracy Scroll: Lesser,bought ~10:30; remainder of L373 after selling 1,1,12999,,SOLD,,13999,2026-12-06 18:19
+2026-12-06,BANKROLL,"cash 7568508 after Hat Accuracy Scroll: Lesser sold 13999 at ~18:19 CET (net 13580, cost 12999, +581), auto-logged from confirmed_sales.jsonl listing 2796162. policy.json not edited.",,,,,,7568508,
+2026-12-06,BANKROLL,"cash 7582088 after Hat Accuracy Scroll: Lesser sold 13999 at ~18:19 CET (net 13580, cost 12999, +581), auto-logged from confirmed_sales.jsonl listing 2796163. policy.json not edited.",,,,,,7582088,
+2026-12-05,Shield Accuracy Scroll: Lesser,bought ~10:29; remainder of L371 after selling 1,1,13950,,SOLD,,14299,2026-12-06 18:19
+2026-12-06,BANKROLL,"cash 7595959 after Shield Accuracy Scroll: Lesser sold 14299 at ~18:19 CET (net 13871, cost 13950, -79), auto-logged from confirmed_sales.jsonl listing 2796199. policy.json not edited.",,,,,,7595959,
+2026-12-05,Shield Accuracy Scroll: Lesser,bought ~11:00; remainder of L386 after selling 1,1,13800,,SOLD,,14299,2026-12-06 18:19
+2026-12-06,BANKROLL,"cash 7609830 after Shield Accuracy Scroll: Lesser sold 14299 at ~18:19 CET (net 13871, cost 13800, +71), auto-logged from confirmed_sales.jsonl listing 2796200. policy.json not edited.",,,,,,7609830,
+2026-12-05,Shield Accuracy Scroll: Lesser,bought ~10:29; remainder of L371 after selling 1; remainder of L444 after selling 1,1,13950,,SOLD,,14299,2026-12-06 18:19
+2026-12-06,BANKROLL,"cash 7623701 after Shield Accuracy Scroll: Lesser sold 14299 at ~18:19 CET (net 13871, cost 13950, -79), auto-logged from confirmed_sales.jsonl listing 2796201. policy.json not edited.",,,,,,7623701,
+2026-12-05,Shield Accuracy Scroll: Lesser,bought ~11:00; remainder of L386 after selling 1; remainder of L446 after selling 1,1,13800,,SOLD,,14299,2026-12-06 18:19
+2026-12-06,BANKROLL,"cash 7637572 after Shield Accuracy Scroll: Lesser sold 14299 at ~18:19 CET (net 13871, cost 13800, +71), auto-logged from confirmed_sales.jsonl listing 2796202. policy.json not edited.",,,,,,7637572,
+2026-12-05,Shield Accuracy Scroll: Lesser,bought ~10:29; remainder of L371 after selling 1; remainder of L444 after selling 1; remainder of L448 after selling 1,1,13950,,SOLD,,14299,2026-12-06 18:19
+2026-12-06,BANKROLL,"cash 7651443 after Shield Accuracy Scroll: Lesser sold 14299 at ~18:19 CET (net 13871, cost 13950, -79), auto-logged from confirmed_sales.jsonl listing 2796203. policy.json not edited.",,,,,,7651443,
+2026-12-05,Shield Accuracy Scroll: Lesser,bought ~11:00; remainder of L386 after selling 1; remainder of L446 after selling 1; remainder of L450 after selling 1,1,13800,,SOLD,,14252,2026-12-07 02:13
+2026-12-06,BANKROLL,"cash 7665314 after Shield Accuracy Scroll: Lesser sold 14299 at ~18:19 CET (net 13871, cost 13800, +71), auto-logged from confirmed_sales.jsonl listing 2796204. policy.json not edited.",,,,,,7665314,
+2026-12-05,Shield Accuracy Scroll: Lesser,bought ~10:29; remainder of L371 after selling 1; remainder of L444 after selling 1; remainder of L448 after selling 1; remainder of L452 after selling 1,1,13950,,SOLD,,14252,2026-12-07 02:13
+2026-12-06,BANKROLL,"cash 7679185 after Shield Accuracy Scroll: Lesser sold 14299 at ~18:19 CET (net 13871, cost 13950, -79), auto-logged from confirmed_sales.jsonl listing 2796205. policy.json not edited.",,,,,,7679185,
+2026-12-06,BANKROLL,"cash 7712165 after Bow Attack Scroll: Greater sold 33999 at ~18:50 CET (net 32980, cost 29000, +3980), auto-logged from confirmed_sales.jsonl listing 2800035. policy.json not edited.",,,,,,7712165,
+2026-12-06,BANKROLL,"cash 7745145 after Bow Attack Scroll: Greater sold 33999 at ~18:50 CET (net 32980, cost 28888, +4092), auto-logged from confirmed_sales.jsonl listing 2800036. policy.json not edited.",,,,,,7745145,
+2026-12-06,Black Knucklevest,"own pull, cost 0",1,0,,SOLD,,22222,2026-12-06 22:58
+2026-12-06,BANKROLL,"cash 7766701 after Black Knucklevest sold 22222 at ~22:58 CET (net 21556, cost 0, profit 21556, tag=own_pull, fee 3%, listing 2822710), via ledger_add.py.",,,,,,7766701,
+2026-12-06,Gold Arbion,"own pull, cost 0",1,0,,SOLD,,14999,2026-12-06 22:58
+2026-12-06,BANKROLL,"cash 7781251 after Gold Arbion sold 14999 at ~22:58 CET (net 14550, cost 0, profit 14550, tag=own_pull, fee 3%, listing 2822723), via ledger_add.py.",,,,,,7781251,
+2026-12-06,Silver Guardian,"own pull, cost 0",1,0,,SOLD,,23999,2026-12-06 22:58
+2026-12-06,BANKROLL,"cash 7804531 after Silver Guardian sold 23999 at ~22:58 CET (net 23280, cost 0, profit 23280, tag=own_pull, fee 3%, listing 2822728), via ledger_add.py.",,,,,,7804531,
+2026-12-06,Bomber Jacket,"own pull, cost 0",1,0,,SOLD,,84999,2026-12-06 19:05
+2026-12-06,BANKROLL,"cash 7886981 after Bomber Jacket sold 84999 at ~19:05 CET (net 82450, cost 0, profit 82450, tag=own_pull, fee 3%, listing ryan-confirmed-bomber-1-20261206), via ledger_add.py.",,,,,,7886981,
+2026-12-06,Bomber Jacket,"own pull, cost 0",1,0,,SOLD,,84999,2026-12-06 19:06
+2026-12-06,BANKROLL,"cash 7969431 after Bomber Jacket sold 84999 at ~19:06 CET (net 82450, cost 0, profit 82450, tag=own_pull, fee 3%, listing ryan-confirmed-bomber-2-20261206), via ledger_add.py.",,,,,,7969431,
+2026-12-07,BANKROLL,"cash 7983256 after Shield Accuracy Scroll: Lesser sold 14252 at ~02:13 CET (net 13825, cost 13950, -125), auto-logged from confirmed_sales.jsonl listing 2860985. policy.json not edited.",,,,,,7983256,
+2026-12-05,Shield Accuracy Scroll: Lesser,bought ~11:00; remainder of L386 after selling 1; remainder of L446 after selling 1; remainder of L450 after selling 1; remainder of L454 after selling 1,1,13800,,SOLD,,14252,2026-12-07 02:13
+2026-12-07,BANKROLL,"cash 7997081 after Shield Accuracy Scroll: Lesser sold 14252 at ~02:13 CET (net 13825, cost 13800, +25), auto-logged from confirmed_sales.jsonl listing 2860986. policy.json not edited.",,,,,,7997081,
+2026-12-05,Shield Accuracy Scroll: Lesser,bought ~11:00; remainder of L386 after selling 1; remainder of L446 after selling 1; remainder of L450 after selling 1; remainder of L454 after selling 1; remainder of L471 after selling 1,1,13800,,SOLD,,14252,2026-12-07 02:13
+2026-12-07,BANKROLL,"cash 8010906 after Shield Accuracy Scroll: Lesser sold 14252 at ~02:13 CET (net 13825, cost 13800, +25), auto-logged from confirmed_sales.jsonl listing 2860987. policy.json not edited.",,,,,,8010906,
+2026-12-05,Shield Accuracy Scroll: Lesser,bought ~11:00; remainder of L386 after selling 1; remainder of L446 after selling 1; remainder of L450 after selling 1; remainder of L454 after selling 1; remainder of L471 after selling 1; remainder of L473 after selling 1,1,13800,,SOLD,,14252,2026-12-07 02:13
+2026-12-07,BANKROLL,"cash 8024731 after Shield Accuracy Scroll: Lesser sold 14252 at ~02:13 CET (net 13825, cost 13800, +25), auto-logged from confirmed_sales.jsonl listing 2860988. policy.json not edited.",,,,,,8024731,
+2026-12-05,Shield Accuracy Scroll: Lesser,bought ~11:00; remainder of L386 after selling 1; remainder of L446 after selling 1; remainder of L450 after selling 1; remainder of L454 after selling 1; remainder of L471 after selling 1; remainder of L473 after selling 1; remainder of L475 after selling 1,1,13800,,SOLD,,14252,2026-12-07 02:13
+2026-12-07,BANKROLL,"cash 8038556 after Shield Accuracy Scroll: Lesser sold 14252 at ~02:13 CET (net 13825, cost 13800, +25), auto-logged from confirmed_sales.jsonl listing 2860989. policy.json not edited.",,,,,,8038556,
+2026-12-07,BANKROLL,"cash 8052381 after Shield Accuracy Scroll: Lesser sold 14252 at ~02:13 CET (net 13825, cost 13800, +25), auto-logged from confirmed_sales.jsonl listing 2860990. policy.json not edited.",,,,,,8052381,
+2026-12-07,Dark Guise,"own pull, cost 0; drop pin {""luk"": 4, ""wdef"": 29}",1,0,,SOLD,,26999,2026-12-07 02:40
+2026-12-07,BANKROLL,"cash 8078571 after Dark Guise sold 26999 at ~02:40 CET (net 26190, own pull cost 0), auto-logged from confirmed_sales.jsonl listing 2861091. policy.json not edited.",,,,,,8078571,
+2026-12-07,BANKROLL,"cash 8127070 after Work Gloves sold 49998 at ~03:57 CET (net 48499, cost 28900, +19599), auto-logged from confirmed_sales.jsonl listing 2875798. policy.json not edited.",,,,,,8127070,
+2026-12-07,BANKROLL,"cash 8342626 after Pan Lid sold 222222 at ~03:57 CET (net 215556, cost 180000, +35556), auto-logged from confirmed_sales.jsonl listing 2875815. policy.json not edited.",,,,,,8342626,
+2026-12-06,Old School Uniform Pants,"own pull, cost 0",1,0,,SOLD,,198000,2026-12-06 23:34
+2026-12-06,BANKROLL,"cash 8534686 after Old School Uniform Pants sold 198000 at ~23:34 CET (net 192060, cost 0, profit 192060, tag=own_pull, fee 3%, listing 2841832), via ledger_add.py.",,,,,,8534686,
+2026-12-07,Starry Sky Blue Beanie,"own pull, cost 0",1,0,,SOLD,,89999,2026-12-07 01:28
+2026-12-07,BANKROLL,"cash 8621986 after Starry Sky Blue Beanie sold 89999 at ~01:28 CET (net 87300, cost 0, profit 87300, tag=own_pull, fee 3%, listing 2844685), via ledger_add.py.",,,,,,8621986,
+2026-12-07,Olive Beanie,"own pull, cost 0",1,0,,SOLD,,89999,2026-12-07 03:57
+2026-12-07,BANKROLL,"cash 8709286 after Olive Beanie sold 89999 at ~03:57 CET (net 87300, cost 0, profit 87300, tag=own_pull, fee 3%, listing 2875699), via ledger_add.py.",,,,,,8709286,
+2026-12-07,Ink-and-Wash Thought Bubble Ring,"own pull, cost 0; feed-confirmed listing 2897319 sold 05:55",1,0,,SOLD,,3499999,2026-12-07 05:55
+2026-12-07,BANKROLL,"cash 12104286 after Ink-and-Wash Thought Bubble Ring sold 3499999 at ~05:55 CET (net 3395000, cost 0, profit 3395000, tag=own_pull, fee 3%, listing 2897319; Ryan-confirmed 06:00, feed row arrived later), via ledger_add.py.",,,,,,12104286,
+2026-12-07,White Doros Robe,"own pull, cost 0; drop pin {""int"": 3, ""luk"": 2}",1,0,,SOLD,,5499,2026-12-07 06:13
+2026-12-07,BANKROLL,"cash 12109621 after White Doros Robe sold 5499 at ~06:13 CET (net 5335, own pull cost 0), auto-logged from confirmed_sales.jsonl listing 2897476. policy.json not edited.",,,,,,12109621,
+2026-12-07,Emerald Earrings,"own pull, cost 0; drop pin {""crit_damage"": 2, ""mdef"": 27}",1,0,,SOLD,,9999,2026-12-07 07:14
+2026-12-07,BANKROLL,"cash 12119321 after Emerald Earrings sold 9999 at ~07:14 CET (net 9700, own pull cost 0), auto-logged from confirmed_sales.jsonl listing 2905421. policy.json not edited.",,,,,,12119321,
+2026-12-07,Black Knucklevest,"own pull, cost 0; drop pin {""hp"": 5, ""luk"": 3, ""wdef"": 46}",1,0,,SOLD,,8999,2026-12-07 16:10
+2026-12-07,BANKROLL,"cash 12128051 after Black Knucklevest sold 8999 at ~16:10 CET (net 8730, own pull cost 0), auto-logged from confirmed_sales.jsonl listing 2992518. policy.json not edited.",,,,,,12128051,
+2026-12-07,BANKROLL,cash 12114027 in-game reconcile per Ryan at ~18:10 CET (gap -14024 vs ledger 12128051). via ledger_add.py.,,,,,,12114027,
+2026-12-08,Claw Attack Scroll: Intermediate,bought ~11:22,1,754999,6436,SOLD,794999,794999,2026-12-08 13:45
+2026-12-08,BANKROLL,"cash 11359028 after Claw Attack Scroll: Intermediate 754999 buy at ~11:22 CET (tag=flip, qty 1, total 754999), via ledger_add.py.",,,,,,11359028,
+2026-12-08,Cape STR Scroll: Lesser,bought ~11:23,1,69999,11038,SOLD,70489,70489,2026-12-08 12:55
+2026-12-08,BANKROLL,"cash 11289029 after Cape STR Scroll: Lesser 69999 buy at ~11:23 CET (tag=flip, qty 1, total 69999), via ledger_add.py.",,,,,,11289029,
+2026-12-08,Cape STR Scroll: Lesser,bought ~11:25,1,65000,11038,SOLD,70489,70489,2026-12-08 12:55
+2026-12-08,BANKROLL,"cash 11224029 after Cape STR Scroll: Lesser 65000 buy at ~11:25 CET (tag=flip, qty 1, total 65000), via ledger_add.py.",,,,,,11224029,
+2026-12-08,Shoes Speed Scroll: Intermediate,bought ~11:26,1,192998,7678,SOLD,199999,199999,2026-12-08 21:55
+2026-12-08,BANKROLL,"cash 11031031 after Shoes Speed Scroll: Intermediate 192998 buy at ~11:26 CET (tag=flip, qty 1, total 192998), via ledger_add.py.",,,,,,11031031,
+2026-12-08,Pet Equip Speed Scroll: Lesser,bought ~11:27,1,140000,11044,SOLD,148999,148999,2026-12-08 13:20
+2026-12-08,BANKROLL,"cash 10611031 after Pet Equip Speed Scroll: Lesser 140000 buy at ~11:27 CET (tag=flip, qty 3, total 420000), via ledger_add.py.",,,,,,10611031,
+2026-12-08,Overall Armor LUK Scroll: Greater,bought ~11:27,1,56000,11043,OPEN,60999,,
+2026-12-08,BANKROLL,"cash 10555031 after Overall Armor LUK Scroll: Greater 56000 buy at ~11:27 CET (tag=flip, qty 1, total 56000), via ledger_add.py.",,,,,,10555031,
+2026-12-08,Cape STR Scroll: Lesser,bought ~11:27,1,69999,11038,SOLD,70489,70489,2026-12-08 12:55
+2026-12-08,BANKROLL,"cash 10485032 after Cape STR Scroll: Lesser 69999 buy at ~11:27 CET (tag=flip, qty 1, total 69999), via ledger_add.py.",,,,,,10485032,
+2026-12-08,Pan Lid,wdef 46 · 7 slots; bought ~11:28,1,219000,7704,OPEN,227433,,
+2026-12-08,BANKROLL,"cash 10266032 after Pan Lid 219000 buy at ~11:28 CET (tag=flip, qty 1, total 219000), via ledger_add.py.",,,,,,10266032,
+2026-12-08,Earring STR Scroll: Intermediate,bought ~11:28,1,119999,11040,SOLD,124999,124999,2026-12-08 13:20
+2026-12-08,BANKROLL,"cash 10146033 after Earring STR Scroll: Intermediate 119999 buy at ~11:28 CET (tag=flip, qty 1, total 119999), via ledger_add.py.",,,,,,10146033,
+2026-12-08,Cape STR Scroll: Lesser,bought ~11:28,1,69999,11038,SOLD,70489,70489,2026-12-08 13:20
+2026-12-08,BANKROLL,"cash 10076034 after Cape STR Scroll: Lesser 69999 buy at ~11:28 CET (tag=flip, qty 1, total 69999), via ledger_add.py.",,,,,,10076034,
+2026-12-08,Cape DEX Scroll: Lesser,bought ~11:28,1,119999,11036,SOLD,124999,124999,2026-12-09 04:09
+2026-12-08,BANKROLL,"cash 9956035 after Cape DEX Scroll: Lesser 119999 buy at ~11:28 CET (tag=flip, qty 1, total 119999), via ledger_add.py.",,,,,,9956035,
+2026-12-08,Mokbi Throwing Stars,"PERSONAL use: Ryan keeps these stars (2026-12-09 05:53), not for sale; was flip bought ~11:2x/11:33 Dec 8",1,269999,7684,OPEN,279999,,
+2026-12-08,BANKROLL,"cash 9686036 after Mokbi Throwing Stars 269999 buy at ~11:28 CET (tag=flip, qty 1, total 269999), via ledger_add.py.",,,,,,9686036,
+2026-12-08,Claw Attack Scroll: Intermediate,bought ~11:29,1,755000,6436,SOLD,794999,794999,2026-12-08 13:45
+2026-12-08,BANKROLL,"cash 8931036 after Claw Attack Scroll: Intermediate 755000 buy at ~11:29 CET (tag=flip, qty 1, total 755000), via ledger_add.py.",,,,,,8931036,
+2026-12-08,Cape STR Scroll: Lesser,bought ~11:29,1,69999,11038,SOLD,70489,70489,2026-12-08 13:20
+2026-12-08,BANKROLL,"cash 8861037 after Cape STR Scroll: Lesser 69999 buy at ~11:29 CET (tag=flip, qty 1, total 69999), via ledger_add.py.",,,,,,8861037,
+2026-12-08,Cape STR Scroll: Lesser,bought ~11:31,1,64000,11038,SOLD,70489,70489,2026-12-08 13:45
+2026-12-08,BANKROLL,"cash 8797037 after Cape STR Scroll: Lesser 64000 buy at ~11:31 CET (tag=flip, qty 1, total 64000), via ledger_add.py.",,,,,,8797037,
+2026-12-08,Cape STR Scroll: Lesser,bought ~11:31,1,69000,11038,SOLD,70489,70489,2026-12-08 13:45
+2026-12-08,BANKROLL,"cash 8659037 after Cape STR Scroll: Lesser 69000 buy at ~11:31 CET (tag=flip, qty 2, total 138000), via ledger_add.py.",,,,,,8659037,
+2026-12-08,Pet Equip Speed Scroll: Lesser,bought ~11:31,1,140000,11044,SOLD,148999,148999,2026-12-08 13:20
+2026-12-08,BANKROLL,"cash 8099037 after Pet Equip Speed Scroll: Lesser 140000 buy at ~11:31 CET (tag=flip, qty 4, total 560000), via ledger_add.py.",,,,,,8099037,
+2026-12-08,Pet Equip Speed Scroll: Lesser,bought ~11:32,1,140000,11044,SOLD,148999,148999,2026-12-08 13:20
+2026-12-08,BANKROLL,"cash 7959037 after Pet Equip Speed Scroll: Lesser 140000 buy at ~11:32 CET (tag=flip, qty 1, total 140000), via ledger_add.py.",,,,,,7959037,
+2026-12-08,Black Napoleon,luk 3 · wdef 22 · acc 4; bought ~11:32,1,274999,11035,SOLD,304999,304999,2026-12-08 13:20
+2026-12-08,BANKROLL,"cash 7684038 after Black Napoleon 274999 buy at ~11:32 CET (tag=flip, qty 1, total 274999), via ledger_add.py.",,,,,,7684038,
+2026-12-08,Pan Lid,wdef 46 · 7 slots; bought ~11:33,1,222222,7704,OPEN,227433,,
+2026-12-08,BANKROLL,"cash 7461816 after Pan Lid 222222 buy at ~11:33 CET (tag=flip, qty 1, total 222222), via ledger_add.py.",,,,,,7461816,
+2026-12-08,Mokbi Throwing Stars,"PERSONAL use: Ryan keeps these stars (2026-12-09 05:53), not for sale; was flip bought ~11:2x/11:33 Dec 8",4,269999,7684,OPEN,279999,,
+2026-12-08,BANKROLL,"cash 6381820 after Mokbi Throwing Stars 269999 buy at ~11:33 CET (tag=flip, qty 4, total 1079996), via ledger_add.py.",,,,,,6381820,
+2026-12-08,Earring STR Scroll: Intermediate,bought ~11:33,1,118998,11040,SOLD,124999,124999,2026-12-08 13:20
+2026-12-08,BANKROLL,"cash 6262822 after Earring STR Scroll: Intermediate 118998 buy at ~11:33 CET (tag=flip, qty 1, total 118998), via ledger_add.py.",,,,,,6262822,
+2026-12-08,Claw Attack Scroll: Intermediate,bought ~11:33,1,754000,6436,SOLD,794999,794999,2026-12-08 13:45
+2026-12-08,BANKROLL,"cash 5508822 after Claw Attack Scroll: Intermediate 754000 buy at ~11:33 CET (tag=flip, qty 1, total 754000), via ledger_add.py.",,,,,,5508822,
+2026-12-08,Cape DEX Scroll: Lesser,bought ~11:34,1,118888,11036,SOLD,124999,124999,2026-12-09 04:09
+2026-12-08,BANKROLL,"cash 5389934 after Cape DEX Scroll: Lesser 118888 buy at ~11:34 CET (tag=flip, qty 1, total 118888), via ledger_add.py.",,,,,,5389934,
+2026-12-08,Earring STR Scroll: Intermediate,bought ~11:35,1,119999,11040,SOLD,124999,124999,2026-12-08 13:20
+2026-12-08,BANKROLL,"cash 5269935 after Earring STR Scroll: Intermediate 119999 buy at ~11:35 CET (tag=flip, qty 1, total 119999), via ledger_add.py.",,,,,,5269935,
+2026-12-08,BANKROLL,"cash 5269935 in-game reconcile per Ryan at ~11:47 CET (gap +0 vs ledger 5269935). Ryan stated mesos after alert buy run 11:22-11:35 (okay 11:47 in group, relayed by dr eggbot) via ledger_add.py.",,,,,,5269935,
+2026-12-08,BANKROLL,"cash 5338310 after Cape STR Scroll: Lesser sold 70489 at ~12:55 CET (net 68375, cost 69999, -1624), auto-logged from confirmed_sales.jsonl listing 3164658. policy.json not edited.",,,,,,5338310,
+2026-12-08,BANKROLL,"cash 5406685 after Cape STR Scroll: Lesser sold 70489 at ~12:55 CET (net 68375, cost 65000, +3375), auto-logged from confirmed_sales.jsonl listing 3164659. policy.json not edited.",,,,,,5406685,
+2026-12-08,BANKROLL,"cash 5475060 after Cape STR Scroll: Lesser sold 70489 at ~12:55 CET (net 68375, cost 69999, -1624), auto-logged from confirmed_sales.jsonl listing 3164660. policy.json not edited.",,,,,,5475060,
+2026-12-08,BANKROLL,"cash 5551593 after Fairy Wand sold 78899 at ~13:20 CET (net 76533, cost 62388, +14145), auto-logged from confirmed_sales.jsonl listing 3164670. policy.json not edited.",,,,,,5551593,
+2026-12-08,BANKROLL,"cash 5847443 after Black Napoleon sold 304999 at ~13:20 CET (net 295850, cost 274999, +20851), auto-logged from confirmed_sales.jsonl listing 3164679. policy.json not edited.",,,,,,5847443,
+2026-12-08,BANKROLL,"cash 5968693 after Earring STR Scroll: Intermediate sold 124999 at ~13:20 CET (net 121250, cost 119999, +1251), auto-logged from confirmed_sales.jsonl listing 3164683. policy.json not edited.",,,,,,5968693,
+2026-12-08,BANKROLL,"cash 6089943 after Earring STR Scroll: Intermediate sold 124999 at ~13:20 CET (net 121250, cost 118998, +2252), auto-logged from confirmed_sales.jsonl listing 3164684. policy.json not edited.",,,,,,6089943,
+2026-12-08,BANKROLL,"cash 6211193 after Earring STR Scroll: Intermediate sold 124999 at ~13:20 CET (net 121250, cost 119999, +1251), auto-logged from confirmed_sales.jsonl listing 3164685. policy.json not edited.",,,,,,6211193,
+2026-12-08,BANKROLL,"cash 6279568 after Cape STR Scroll: Lesser sold 70489 at ~13:20 CET (net 68375, cost 69999, -1624), auto-logged from confirmed_sales.jsonl listing 3164715. policy.json not edited.",,,,,,6279568,
+2026-12-08,BANKROLL,"cash 6347943 after Cape STR Scroll: Lesser sold 70489 at ~13:20 CET (net 68375, cost 69999, -1624), auto-logged from confirmed_sales.jsonl listing 3164716. policy.json not edited.",,,,,,6347943,
+2026-12-08,BANKROLL,"cash 6492473 after Pet Equip Speed Scroll: Lesser sold 148999 at ~13:20 CET (net 144530, cost 140000, +4530), auto-logged from confirmed_sales.jsonl listing 3164731. policy.json not edited.",,,,,,6492473,
+2026-12-08,Pet Equip Speed Scroll: Lesser,bought ~11:27; remainder of L507 after selling 1,1,140000,11044,SOLD,148999,148999,2026-12-08 13:20
+2026-12-08,BANKROLL,"cash 6637003 after Pet Equip Speed Scroll: Lesser sold 148999 at ~13:20 CET (net 144530, cost 140000, +4530), auto-logged from confirmed_sales.jsonl listing 3164732. policy.json not edited.",,,,,,6637003,
+2026-12-08,Pet Equip Speed Scroll: Lesser,bought ~11:31; remainder of L531 after selling 1,1,140000,11044,SOLD,148999,148999,2026-12-08 16:58
+2026-12-08,BANKROLL,"cash 6781533 after Pet Equip Speed Scroll: Lesser sold 148999 at ~13:20 CET (net 144530, cost 140000, +4530), auto-logged from confirmed_sales.jsonl listing 3164733. policy.json not edited.",,,,,,6781533,
+2026-12-08,Pet Equip Speed Scroll: Lesser,bought ~11:27; remainder of L507 after selling 1; remainder of L561 after selling 1,1,140000,11044,SOLD,148999,148999,2026-12-08 13:20
+2026-12-08,BANKROLL,"cash 6926063 after Pet Equip Speed Scroll: Lesser sold 148999 at ~13:20 CET (net 144530, cost 140000, +4530), auto-logged from confirmed_sales.jsonl listing 3164734. policy.json not edited.",,,,,,6926063,
+2026-12-08,BANKROLL,"cash 7070593 after Pet Equip Speed Scroll: Lesser sold 148999 at ~13:20 CET (net 144530, cost 140000, +4530), auto-logged from confirmed_sales.jsonl listing 3164735. policy.json not edited.",,,,,,7070593,
+2026-12-08,BANKROLL,"cash 7841743 after Claw Attack Scroll: Intermediate sold 794999 at ~13:45 CET (net 771150, cost 754999, +16151), auto-logged from confirmed_sales.jsonl listing 3167038. policy.json not edited.",,,,,,7841743,
+2026-12-08,BANKROLL,"cash 8612893 after Claw Attack Scroll: Intermediate sold 794999 at ~13:45 CET (net 771150, cost 755000, +16150), auto-logged from confirmed_sales.jsonl listing 3167039. policy.json not edited.",,,,,,8612893,
+2026-12-08,BANKROLL,"cash 9384043 after Claw Attack Scroll: Intermediate sold 794999 at ~13:45 CET (net 771150, cost 754000, +17150), auto-logged from confirmed_sales.jsonl listing 3167040. policy.json not edited.",,,,,,9384043,
+2026-12-08,BANKROLL,"cash 9452418 after Cape STR Scroll: Lesser sold 70489 at ~13:45 CET (net 68375, cost 64000, +4375), auto-logged from confirmed_sales.jsonl listing 3168917. policy.json not edited.",,,,,,9452418,
+2026-12-08,Cape STR Scroll: Lesser,bought ~11:31; remainder of L529 after selling 1,1,69000,11038,SOLD,70489,70489,2026-12-08 13:45
+2026-12-08,BANKROLL,"cash 9520793 after Cape STR Scroll: Lesser sold 70489 at ~13:45 CET (net 68375, cost 69000, -625), auto-logged from confirmed_sales.jsonl listing 3168918. policy.json not edited.",,,,,,9520793,
+2026-12-08,BANKROLL,"cash 9589168 after Cape STR Scroll: Lesser sold 70489 at ~13:45 CET (net 68375, cost 69000, -625), auto-logged from confirmed_sales.jsonl listing 3168919. policy.json not edited.",,,,,,9589168,
+2026-12-08,BANKROLL,"cash 9618268 after Overall Armor DEX Scroll: Greater sold 29999 at ~14:09 CET (net 29100, cost 25000, +4100), auto-logged from confirmed_sales.jsonl listing 3168972. policy.json not edited.",,,,,,9618268,
+2026-12-08,Pet Equip Speed Scroll: Lesser,bought ~11:31; remainder of L531 after selling 1; remainder of L563 after selling 1,1,140000,11044,SOLD,148999,148999,2026-12-08 16:58
+2026-12-08,BANKROLL,"cash 9762798 after Pet Equip Speed Scroll: Lesser sold 148999 at ~16:58 CET (net 144530, cost 140000, +4530), auto-logged from confirmed_sales.jsonl listing 3214853. policy.json not edited.",,,,,,9762798,
+2026-12-08,Pet Equip Speed Scroll: Lesser,bought ~11:31; remainder of L531 after selling 1; remainder of L563 after selling 1; remainder of L576 after selling 1,1,140000,11044,SOLD,148999,148999,2026-12-08 16:58
+2026-12-08,BANKROLL,"cash 9907328 after Pet Equip Speed Scroll: Lesser sold 148999 at ~16:58 CET (net 144530, cost 140000, +4530), auto-logged from confirmed_sales.jsonl listing 3214854. policy.json not edited.",,,,,,9907328,
+2026-12-08,BANKROLL,"cash 10051858 after Pet Equip Speed Scroll: Lesser sold 148999 at ~16:58 CET (net 144530, cost 140000, +4530), auto-logged from confirmed_sales.jsonl listing 3214855. policy.json not edited.",,,,,,10051858,
+2026-12-08,BANKROLL,"cash 10245858 after Shoes Speed Scroll: Intermediate sold 199999 at ~21:55 CET (net 194000, cost 192998, +1002), auto-logged from confirmed_sales.jsonl listing 3229608. policy.json not edited.",,,,,,10245858,
+2026-12-09,BANKROLL,"cash 10367108 after Cape DEX Scroll: Lesser sold 124999 at ~04:09 CET (net 121250, cost 119999, +1251), auto-logged from confirmed_sales.jsonl listing 3268781. policy.json not edited.",,,,,,10367108,
+2026-12-09,BANKROLL,"cash 10488358 after Cape DEX Scroll: Lesser sold 124999 at ~04:09 CET (net 121250, cost 118888, +2362), auto-logged from confirmed_sales.jsonl listing 3268782. policy.json not edited.",,,,,,10488358,
+2026-12-09,BANKROLL,cash 10488345 in-game reconcile per Ryan at ~21:20 CET (gap -13 vs ledger 10488358). via ledger_add.py.,,,,,,10488345,

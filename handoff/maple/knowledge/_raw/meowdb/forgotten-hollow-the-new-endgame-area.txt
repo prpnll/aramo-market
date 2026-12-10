@@ -1,0 +1,435 @@
+← All guides
+World8 min read·By Nia Meow·Updated 2026-11-19
+Forgotten Hollow Guide: Quests, Monsters and Maps (Lv 39-60)
+Contents
+1Forgotten Hollow at a glance
+2Getting into the Hollow
+3The lore (Spoilers)
+4Level range
+5Rewards worth chasing
+6The questline, quest by quest
+7Notable drops
+8The fairy town
+Forgotten Hollow Open now
+Mob levels39-60
+New mobs11
+New drops108+
+Quests34
+New maps29
+Two ways in: The Tree Tunnel At the Forest Up North north of Ellinia, or down from Sleepy Dungeon V.
+Show the way in Pathfinder →
+8:53Forgotten Hollow - Mobs, Maps, and Market Movementsby xBucc
+13:41Forgotten Hollow: Everything You NEED to Knowby ProfessorX Maple
+Monsters
+GlowshroomLv 391,377 HP82 EXPNo weakness
+RaffleLv 401,722 HP85 EXPWeak: FireCan drop the Lv 40 Claw (Blood Avarice).
+Golden StirgeLv 421,278 HP93 EXPNo weaknessSpawns rarely.
+AqumanderLv 432,069 HP98 EXPWeak: LightningCan drop the Lv 40 Hat (Blue Pilfer).
+EchopusLv 452,163 HP107 EXPWeak: LightningCan drop the Lv 50 Overall (Blue Calas).
+RafflesiaLv 472,285 HP117 EXPWeak: FireCan drop Earring LUK scrolls.
+DuskmanderLv 502,682 HP133 EXPWeak: IceCan drop the Lv 50 Dagger (Sai).
+MyewoodLv 543,924 HP160 EXPWeak: Fire
+Rotten MushroomLv 563,520 HP183 EXPWeak: Holy
+SporewoodLv 594,834 HP201 EXPWeak: Holy / FireCan drop the Lv 50 Crossbow (Rower).
+Rotten Mushmom Field boss
+Lv 6086,400 HP844 EXPWeak: Holy / Fire
+Spawns in Someone Else's Grave, a hidden map off Decayed Tunnel I, every 1 to 2 hours.
+Boss page →
+Maps
+MapMonstersxBucc's notes
+East of town
+Primeval Forest IAqumander 9Glowshroom 8Echopus 6Mid 40s. Small top platforms for melee, a long bottom platform for assassins.
+Primeval Forest IIEchopus 9Golden Stirge 6Aqumander 4A good 4-player map with spawns on every floor.
+Hanging Gardens of RotAqumander 29Glowshroom 21Rafflesia 19Lv 50+. A big map of small platforms and ladders over a large bottom floor.
+Primeval Forest IIIAqumander 6Raffle 5
+The Valley of DeathRafflesia 10Zombie Lupin 7Zombie Mushroom 6Jr. Boogie 1 3Four flat platforms. Lv 40s take the top two, Lv 50s the Rafflesias on the bottom two.
+Forgotten Entrance IAqumander 11Raffle 10Golden Stirge 6
+Forgotten Entrance IIRaffle 14Glowshroom 12Lupin 6Lv 40+. Five small platforms with tight spawns over a long bottom platform. Best with 6, an assassin on the bottom.
+Forgotten Entrance IIIGlowshroom 19Raffle 14Curse Eye 11
+West of town
+The End of Fleeting LightRafflesia 12Aqumander 6Duskmander 6Glowshroom 1A 6-player map for Lv 50+. The top two platforms spawn only 3 each, so players may have to share them.
+The Faded CanopyRaffle 12Echopus 12Glowshroom 11
+Forgotten Dungeon TunnelGlowshroom 12Raffle 12Curse Eye 4
+Forbidden EntranceRafflesia 13Duskmander 12Zombie Mushroom 4Golden Stirge 3A 5-player spot for Lv 50+. Clear the Zombie Mushrooms in the top left now and then.
+Deep Passage
+Perilous Descent IEchopus 13Zombie Mushroom 7Jr. Boogie 2 3
+Perilous Descent IIEchopus 11Duskmander 11Zombie Mushroom 5Jr. Boogie 1 2Mid 50s to early 60s. Wide, but works for 6 with one player on the top two platforms.
+Perilous Descent IIIDuskmander 9Echopus 5
+Decayed Tunnel IDuskmander 11Evil Eye 9
+Someone Else's GraveRotten Mushroom 4Zombie Mushroom 2Fairy 3 1Rotten Mushmom 1
+Decayed Tunnel IIRafflesia 11Zombie Lupin 7Golden Stirge 4Jr. Boogie 2 2
+Decayed Tunnel IIIRafflesia 10Myewood 5Golden Stirge 3Weak spawns. Works for 2 or 3 players with an assassin clearing the Rafflesias.
+Lingering RegretMyewood 21Echopus 16Fairy 4 5The bottom two Myewood spawns are fine. The top platforms and slopes are hard to use.
+Precipice of DarknessRotten Mushroom 15Duskmander 9Zombie Lupin 7Zombie Mushroom 6
+Dilapidated TombRotten Mushroom 13Sporewood 8Fairy 2 3A 4-player map for Lv 60+. Rotten Mushrooms and Fairies on the bottom three floors, Sporewoods on top.
+Another SanctuaryRotten Mushroom 15Sporewood 7Jr. Boogie 1 3Golden Stirge 2A 4-player map for Lv 60+. Rotten Mushrooms on the floating platforms, Sporewoods on the floor.
+xBucc's notes from his Forgotten Hollow video.
+Drops
+Confirmed by NiaDB community members.
+Loading drops...
+Quests
+Four chains start at Lv 39 with Grendel the Really Old in Ellinia, and more quests open at Lv 40, 42, 45 and 49: 119,759 EXP and 17,269 mesos in all. Later Hollow quests open at Lv 50, 53 and 55.
+Grendel the Really OldThe Roots of RegretLv 395 quests32,759 EXP
+ZelyaZelya's MapLv 393 quests25,040 EXP
+MyenStores Before the FrostLv 404 quests37,360 EXP
+MyraOld FriendsLv 492 quests24,600 EXP
+All Forgotten Hollow quests →NPC & Shop
+NPCs
+LumaCave Fairy Store
+ZelyaCave Fairy Sanctuary
+MyenForgotten Hollow
+MyraLingering Regret
+NyrothCave Fairy Sanctuary
+TorinCave Fairy Store
+Jaime the ExplorerDecayed Tunnel III
+Daniel the ScholarPrecipice of Darkness
+TamyaHanging Gardens of Rot
+SylkaBygone Days
+GlimmerRotten House
+Luma's shop
+Luma's items and prices, checked in the live game on November 18.
+Red Potion50 mesos
+Orange Potion150 mesos
+White Potion350 mesos
+Blue Potion220 mesos
+Lemon150 mesos
+Unagi1,000 mesos
+Orange Juice540 mesos
+Grape Juice1,260 mesos
+Return Scroll - Nearest Town400 mesos
+Return Scroll to Forgotten Hollow800 mesos
+Arrow for Bow1 mesos
+Arrow for Crossbow1 mesos
+Subi Throwing-Stars500 mesos
+Furniture
+From Nyroth, crafting and quests.
+Glowspore Tree
+Wild Glowshroom
+Wild Plate Mushrooms
+Short Wild Vine
+Long Wild Vine
+Leaf Garland
+Fairy Kitchen Rack
+Mossy Display Shelf
+Fairy Study BooksLeatherwork Lv 9
+Glowspore Pendant Lights
+Fairy Crystal Ball
+Fairy TapestryTailoring Lv 9
+Standing Glowspore Lamp
+Hearthkeeper's Lantern
+Coming soon
+Dec 9Forgotten Hollow party questFrom Lv 41.
+ContentsForgotten Hollow at a glance1/8
+Forgotten Hollow is a brand-new area that exists nowhere else in MapleStory. It's a cave with its own fairy town, eleven new monsters and 34 quests. The story quest starts at level 39 with Grendel the Really Old in Ellinia.
+Forgotten Hollow opened in the November 18 update (v.2.0). It was closed at Grand Launch on October 21. A new Forgotten Hollow party quest, from level 41, follows on December 9.
+The Forgotten Hollow town. Take the upper-left door for the Cave Fairy Sanctuary, or the lower door with the potion sign for the Cave Fairy Store.Getting into the Hollow
+The front door is The Tree Tunnel At the Forest Up North, off The Forest North of Ellinia. The Ellinia quests track the disturbance to that tunnel. Welcome to the Hollow sends you down it. On the Hollow side, Forgotten Entrance III has the portal back up to the tunnel. From there, walk west through Forgotten Entrance II and I, then Primeval Forest III, II and I, to reach town.
+There's a second way in from Sleepywood. A portal at the bottom of Sleepy Dungeon V takes you down to the Forgotten Dungeon Tunnel. Keep heading down through the tunnel and The Faded Canopy, then walk east across The End of Fleeting Light to town.
+Open the Pathfinder tool, select your location and the tool will guide you there.
+A Return Scroll to Forgotten Hollow takes you straight to town. Luma sells them for 800 mesos. Three quests give you seven: Natural Adhesive (2), Supplies for the Hollow (3) and Embers in the Garden (2).
+The lore (Spoilers)
+Grendel the Really Old
+Arwen the Fairy
+Rowen the Fairy
+Myen
+Zelya
+Myra
+Tamya
+Daniel the Scholar
+Jaime the Explorer
+Alston
+Whitney
+Dark Lord
+Glimmer
+Grendel's warning
+Grendel the Really Old senses a magical disturbance from the Magic Library. Bring him 25 Luminous Magical Resonance vials from Lupins and he confirms it: an ancient seal has fractured, and something buried long ago is waking up. He sends you to Arwen the Fairy, because the fairies are native to the forest and feel the distress of the ancient woods.
+Arwen uses Rotten Root Fragments from Cold Eyes as a tracking focus and traces the dark resonance to The Tree Tunnel At the Forest Up North. When you bring that news back, Grendel realizes the seal has failed completely. The way into the Forgotten Hollow is open.
+Long ago the fairies sealed some of their own kin away in the dark. Grendel asks you to go down and see who is left. At the bottom you meet Myen, a cave fairy who chose to stay behind decades ago.
+Zelya's map
+Zelya is a cave fairy whose people once lived deep inside the cave. She drew a map to find her way back, then dropped it when Glowshrooms attacked her on a walk. The monsters tore it to pieces. You gather the fragments and bring Raffle Petals to piece it together. Then you clear the Aqumanders and Echopuses blocking her way home, but monsters keep pouring out from deeper in the cave.
+Winter in the Hollow
+Myen is worried about the winter. Glowshrooms have tainted the Hollow's supplies, and he needs their spores to light his lamps. His plan is a trade with Ellinia. You carry a Glowspore Lamp and Raffle Petals up to Arwen, and Rowen the Fairy packs a Winter Supply Bundle for you to bring back down.
+Zelya has the last idea: lanterns for the first night of winter, built from Echopus Legs and Golden Stirge Wings. The Hollow glows for one night. By morning the spores fade, as they always do.
+Tamya and the Lantern Rite
+Tamya keeps a campfire burning in Hanging Gardens of Rot. Once the Duskmanders stop crawling up toward it, she shows you her grandmother Elda's journal. It's written in the old fairy script. Daniel the Scholar at the Precipice of Darkness can read it.
+The journal describes the Lantern Rite. Hearthkeepers built lantern frames from boughs the Myewoods gave freely, so you gather boughs for Jaime the Explorer. While cleaning Decayed Charms, he finds one with Elda's mark. Daniel reads her last message, and Tamya lights a lantern at her campfire. She keeps the fire now, as a hearthkeeper.
+Alston, Whitney and the Dark Lord
+Someone has been stealing Myen's ward scrolls. The trail leads to Alston, a fence who buys fairy goods on a hidden rooftop in Kerning City. He gives up his best supplier once you return his ledger pages: Whitney, a young thief.
+Whitney steals from the Hollow for medicine money. Her partner Perry is sick with the rot. Daniel's remedy from Untainted Mushroom Caps won't cure him, but it buys him time. Then Whitney overhears the Dark Lord's men planning a raid on the Hollow. Alston tipped them off.
+The chain ends in a truce. Myen gets his scrolls back. Alston speaks for the thieves' guild, and Whitney and her friends keep watch over the way into the Hollow.
+Glimmer's house
+Glimmer is a small firefly who lives alone in Rotten House, next to Someone Else's Grave. Rot from the grave keeps creeping in under her door. You clear the Rotten Mushrooms, bring her Charms of the Undead to burn clean, and carry a Glowspore Ward from Myen to her door.
+The rot has one big source: the Rotten Mushmom at the back of the grave. Glimmer's last quest sends you after it.
+Myra's old friends
+Deep in the cave, Myra grieves for her old companions. They have changed into the Myewoods nearby and the Sporewoods deeper in the cave, and she asks you to put them to rest. Her second quest sends you to her old friend Grendel in Ellinia with an Ominous Rotten Branch. He is shaken to hear that Myra is still alive down there.
+Some quests send you back up. The story starts in Grendel's Magic Library, and Myra's Old Friend ends there too. Myen's winter trade runs through Arwen and Rowen in Ellinia, while Alston, Whitney and the Dark Lord are all in Kerning City.
+Ad blocked? Fair. NiaDB pays for catnip with ads. No hard feelings.Tip jar →
+Level range
+The ten new monsters run from level 39 (Glowshroom) to 59 (Sporewood). Rotten Mushmom is level 60. The quests open in steps: the Ellinia chain and Zelya's first two at 39, Myen at 40, A Step Toward Home at 42, Winter in the Hollow at 45, Myra at 49, Tamya at 50 and The Lantern Rite at 53. Alston's and Glimmer's chains wait until 55. Older monsters share the maps: Zombie Mushrooms, Zombie Lupins, Lupins, Curse Eyes, Evil Eyes, Jr. Boogies and Fairies.
+Rewards worth chasing
+✓Done | Reward | Lv | Quest | After | 
+ | Hat accuracy scrollIntermediate or Greater, 50% each | 39 | Tracing the Resonance | A Fairy's Insight | 
+ | Greater weapon attack scrollRandom, for your class's weapons | 39 | Welcome to the Hollow | The Yawning Abyss | 
+ | Chaos DEF scrollTopwear or Bottomwear, 50% each | 40 | Something to Trade | Stores Before the Frost | 
+ | Greater earring scrollSTR, DEX, INT or LUK, 25% each | 42 | A Step Toward Home | Natural Adhesive | 
+ | Pansy EarringsLevel 45 earring, 5 slots | 45 | A Night of Lights | Supplies for the Hollow | 
+ | Hearthkeeper's LanternHome furniture | 53 | The Last Lantern | The Dilapidated Tomb | 
+ | Greater shoes scrollJump or Speed, 50% each | 55 | The Girl on the Rooftop | No Questions Asked | 
+ | Chaos attack scroll1H sword, 1H axe, 1H blunt or dagger, 25% each | 55 | An Uneasy Truce | Two Thieves, One Plan | 
+ | Chaos cape scrollSTR, DEX, INT or LUK, 25% each | 55 | What Rots Below | Glowspore WardPlus a Rotten Mushmom kill | 
+The questline, quest by quest
+Forgotten Hollow has 34 quests, worth 402,899 EXP and 48,049 mesos in total. The Ellinia chain comes first. Finishing Welcome to the Hollow opens Zelya, Myen, Myra, Tamya and Glimmer at once, as your level allows. Alston's chain opens after Tamya's last quest, The Last Lantern.
+Ellinia: Grendel and Arwen
+The Roots of Regret
+Lvl 39Start and turn-in Grendel the Really Old, Magic Library
+What you do Bring 25 Luminous Magical Resonance from Lupins
+Rewards 7,990 EXP, 1,228 mesos, 20 Orange Potions
+A Fairy's Insight
+Lvl 39Start and turn-in Grendel, then Arwen the Fairy in Ellinia
+What you do Talk to Arwen
+Rewards 5,593 EXP, 859 mesos, 20 Blue Potions
+Tracing the Resonance
+Lvl 39Start and turn-in Arwen the Fairy
+What you do Bring 25 Rotten Root Fragments from Cold Eyes
+Rewards 7,990 EXP, 1,228 mesos, one Hat Accuracy Scroll: Intermediate or Hat Accuracy Scroll: Greater (50% each)
+The Yawning Abyss
+Lvl 39Start and turn-in Arwen, then Grendel
+What you do Report where the resonance leads
+Rewards 5,593 EXP, 859 mesos, 10 Blue Potions
+Welcome to the Hollow
+Lvl 39Start and turn-in Grendel, then Myen in Forgotten Hollow
+What you do Go down through The Tree Tunnel At the Forest Up North or Sleepy Dungeon V
+Rewards 5,593 EXP, 859 mesos, one random Greater attack scroll for a weapon your class uses
+Quest | Lvl | Start and turn-in | What you do | Rewards | 
+The Roots of Regret | 39 | Grendel the Really Old, Magic Library | Bring 25 Luminous Magical Resonance from Lupins | 7,990 EXP, 1,228 mesos, 20 Orange Potions | 
+A Fairy's Insight | 39 | Grendel, then Arwen the Fairy in Ellinia | Talk to Arwen | 5,593 EXP, 859 mesos, 20 Blue Potions | 
+Tracing the Resonance | 39 | Arwen the Fairy | Bring 25 Rotten Root Fragments from Cold Eyes | 7,990 EXP, 1,228 mesos, one Hat Accuracy Scroll: Intermediate or Hat Accuracy Scroll: Greater (50% each) | 
+The Yawning Abyss | 39 | Arwen, then Grendel | Report where the resonance leads | 5,593 EXP, 859 mesos, 10 Blue Potions | 
+Welcome to the Hollow | 39 | Grendel, then Myen in Forgotten Hollow | Go down through The Tree Tunnel At the Forest Up North or Sleepy Dungeon V | 5,593 EXP, 859 mesos, one random Greater attack scroll for a weapon your class uses | 
+Zelya
+Zelya's Map
+Lvl 39Start and turn-in Zelya, Cave Fairy Sanctuary
+What you do Bring 25 Zelya's Map Fragments from Glowshrooms
+Rewards 7,990 EXP, 1,228 mesos, 20 Blue Potions
+Natural Adhesive
+Lvl 39Start and turn-in Zelya
+What you do Defeat 40 Raffles and bring 25 Raffle Petals
+Rewards 7,990 EXP, 1,228 mesos, 2 Return Scrolls to Forgotten Hollow
+A Step Toward Home
+Lvl 42Start and turn-in Zelya
+What you do Defeat 75 Aqumanders and 25 Echopuses
+Rewards 9,060 EXP, 1,330 mesos, one random Greater earring scroll: STR, DEX, INT or LUK (25% each)
+Quest | Lvl | Start and turn-in | What you do | Rewards | 
+Zelya's Map | 39 | Zelya, Cave Fairy Sanctuary | Bring 25 Zelya's Map Fragments from Glowshrooms | 7,990 EXP, 1,228 mesos, 20 Blue Potions | 
+Natural Adhesive | 39 | Zelya | Defeat 40 Raffles and bring 25 Raffle Petals | 7,990 EXP, 1,228 mesos, 2 Return Scrolls to Forgotten Hollow | 
+A Step Toward Home | 42 | Zelya | Defeat 75 Aqumanders and 25 Echopuses | 9,060 EXP, 1,330 mesos, one random Greater earring scroll: STR, DEX, INT or LUK (25% each) | 
+Myen: winter in the Hollow
+Stores Before the Frost
+Lvl 40Start and turn-in Myen, Forgotten Hollow
+What you do Defeat 50 Glowshrooms and bring 30 Glowing Mushroom Spores
+Rewards 8,280 EXP, 1,272 mesos, 15 White Potions, 15 Blue Potions
+Something to Trade
+Lvl 40Start and turn-in Myen, then Arwen the Fairy in Ellinia
+What you do Deliver the Glowspore Lamp and 30 Raffle Petals
+Rewards 8,280 EXP, 1,272 mesos, one Topwear DEF Scroll: Chaos or Bottomwear DEF Scroll: Chaos (50% each)
+Supplies for the Hollow
+Lvl 45Start and turn-in Rowen the Fairy in Ellinia, then Myen
+What you do Carry the Winter Supply Bundle down and defeat 50 Aqumanders
+Rewards 10,400 EXP, 1,418 mesos, 3 Return Scrolls to Forgotten Hollow
+A Night of Lights
+Lvl 45Start and turn-in Zelya, then Myen
+What you do Defeat 50 Echopuses and 50 Golden Stirges. Bring 30 Echopus Legs and 20 Golden Stirge Wings
+Rewards 10,400 EXP, 1,418 mesos, Pansy Earrings, a Standing Glowspore Lamp
+Quest | Lvl | Start and turn-in | What you do | Rewards | 
+Stores Before the Frost | 40 | Myen, Forgotten Hollow | Defeat 50 Glowshrooms and bring 30 Glowing Mushroom Spores | 8,280 EXP, 1,272 mesos, 15 White Potions, 15 Blue Potions | 
+Something to Trade | 40 | Myen, then Arwen the Fairy in Ellinia | Deliver the Glowspore Lamp and 30 Raffle Petals | 8,280 EXP, 1,272 mesos, one Topwear DEF Scroll: Chaos or Bottomwear DEF Scroll: Chaos (50% each) | 
+Supplies for the Hollow | 45 | Rowen the Fairy in Ellinia, then Myen | Carry the Winter Supply Bundle down and defeat 50 Aqumanders | 10,400 EXP, 1,418 mesos, 3 Return Scrolls to Forgotten Hollow | 
+A Night of Lights | 45 | Zelya, then Myen | Defeat 50 Echopuses and 50 Golden Stirges. Bring 30 Echopus Legs and 20 Golden Stirge Wings | 10,400 EXP, 1,418 mesos, Pansy Earrings, a Standing Glowspore Lamp | 
+Myra
+Old Friends
+Lvl 49Start and turn-in Myra, Lingering Regret
+What you do Defeat 50 Myewoods and 50 Sporewoods
+Rewards 12,300 EXP, 1,535 mesos, a Topwear HP Scroll: Intermediate
+Myra's Old Friend
+Lvl 49Start and turn-in Myra, then Grendel the Really Old in Ellinia
+What you do Deliver the Ominous Rotten Branch Myra hands you
+Rewards 12,300 EXP, 1,535 mesos, 15 Mana Elixirs
+Quest | Lvl | Start and turn-in | What you do | Rewards | 
+Old Friends | 49 | Myra, Lingering Regret | Defeat 50 Myewoods and 50 Sporewoods | 12,300 EXP, 1,535 mesos, a Topwear HP Scroll: Intermediate | 
+Myra's Old Friend | 49 | Myra, then Grendel the Really Old in Ellinia | Deliver the Ominous Rotten Branch Myra hands you | 12,300 EXP, 1,535 mesos, 15 Mana Elixirs | 
+Tamya: the Lantern Rite
+Embers in the Garden
+Lvl 50Start and turn-in Tamya, Hanging Gardens of Rot
+What you do Defeat 60 Duskmanders
+Rewards 12,900 EXP, 1,579 mesos, 15 White Potions, 2 Return Scrolls to Forgotten Hollow
+Words Nobody Taught
+Lvl 50Start and turn-in Tamya, then Daniel the Scholar in Precipice of Darkness
+What you do Deliver the Hearthkeeper's Journal
+Rewards 12,900 EXP, 1,579 mesos, 30 Blue Potions
+Boughs for the Lanterns
+Lvl 50Start and turn-in Daniel, then Jaime the Explorer in Decayed Tunnel III
+What you do Defeat 60 Myewoods and bring 30 Giant Tree's Boughs
+Rewards 12,900 EXP, 1,579 mesos, 3 Sap of Ancient Tree
+Charms Gone Gray
+Lvl 53Start and turn-in Jaime the Explorer
+What you do Defeat 60 Rotten Mushrooms and bring 30 Decayed Charms
+Rewards 15,600 EXP, 1,667 mesos, 15 Elixirs
+The Dilapidated Tomb
+Lvl 53Start and turn-in Jaime, then Daniel
+What you do Defeat 60 Sporewoods and deliver Elda's Name-Charm
+Rewards 15,600 EXP, 1,667 mesos, 15 Mana Elixirs
+The Last Lantern
+Lvl 53Start and turn-in Daniel, then Tamya
+What you do Deliver Elda's Last Message
+Rewards 15,600 EXP, 1,667 mesos, a Hearthkeeper's Lantern
+Quest | Lvl | Start and turn-in | What you do | Rewards | 
+Embers in the Garden | 50 | Tamya, Hanging Gardens of Rot | Defeat 60 Duskmanders | 12,900 EXP, 1,579 mesos, 15 White Potions, 2 Return Scrolls to Forgotten Hollow | 
+Words Nobody Taught | 50 | Tamya, then Daniel the Scholar in Precipice of Darkness | Deliver the Hearthkeeper's Journal | 12,900 EXP, 1,579 mesos, 30 Blue Potions | 
+Boughs for the Lanterns | 50 | Daniel, then Jaime the Explorer in Decayed Tunnel III | Defeat 60 Myewoods and bring 30 Giant Tree's Boughs | 12,900 EXP, 1,579 mesos, 3 Sap of Ancient Tree | 
+Charms Gone Gray | 53 | Jaime the Explorer | Defeat 60 Rotten Mushrooms and bring 30 Decayed Charms | 15,600 EXP, 1,667 mesos, 15 Elixirs | 
+The Dilapidated Tomb | 53 | Jaime, then Daniel | Defeat 60 Sporewoods and deliver Elda's Name-Charm | 15,600 EXP, 1,667 mesos, 15 Mana Elixirs | 
+The Last Lantern | 53 | Daniel, then Tamya | Deliver Elda's Last Message | 15,600 EXP, 1,667 mesos, a Hearthkeeper's Lantern | 
+Alston and Whitney
+Missing Pieces
+Lvl 55Start and turn-in Myen, then Alston in Kerning City
+What you do Find Alston on the rooftop above the internet cafe
+Rewards 11,340 EXP, 1,207 mesos, 10 Elixirs, 15 Meat
+No Questions Asked
+Lvl 55Start and turn-in Alston
+What you do Bring 20 Alston's Ledger Pages from Golden Stirges
+Rewards 16,200 EXP, 1,725 mesos, 15 Mana Elixirs
+The Girl on the Rooftop
+Lvl 55Start and turn-in Alston, then Whitney in Kerning City
+What you do Find Whitney on the rooftop above the Hair Salon
+Rewards 11,340 EXP, 1,207 mesos, one Shoes Jump Scroll: Greater or Shoes Speed Scroll: Greater (50% each)
+Medicine Money
+Lvl 55Start and turn-in Whitney, then Daniel the Scholar
+What you do Ask Daniel about Perry
+Rewards 11,340 EXP, 1,207 mesos, 15 Meat
+Buying Time
+Lvl 55Start and turn-in Daniel, then Whitney
+What you do Bring 25 Untainted Mushroom Caps from Rotten Mushrooms
+Rewards 16,200 EXP, 1,725 mesos, 15 Lemons
+Word from the Hideout
+Lvl 55Start and turn-in Whitney, then the Dark Lord in the Thieves' Hideout
+What you do Confront the Dark Lord
+Rewards 11,340 EXP, 1,207 mesos, 15 Blue Potions
+A Rival's Gambit
+Lvl 55Start and turn-in Dark Lord, then Alston
+What you do Take the Dark Lord's offer to Alston
+Rewards 11,340 EXP, 1,207 mesos, 15 Salads
+Two Thieves, One Plan
+Lvl 55Start and turn-in Alston, then Whitney
+What you do Defeat 60 Raffles
+Rewards 16,200 EXP, 1,725 mesos, 3 Dexterity Potions
+An Uneasy Truce
+Lvl 55Start and turn-in Whitney, then Myen
+What you do Deliver Myen's Ward Scrolls
+Rewards 16,200 EXP, 1,725 mesos, one random Chaos attack scroll: One-Handed Sword, One-Handed Axe, One-Handed Blunt Weapon or Dagger (25% each)
+Quest | Lvl | Start and turn-in | What you do | Rewards | 
+Missing Pieces | 55 | Myen, then Alston in Kerning City | Find Alston on the rooftop above the internet cafe | 11,340 EXP, 1,207 mesos, 10 Elixirs, 15 Meat | 
+No Questions Asked | 55 | Alston | Bring 20 Alston's Ledger Pages from Golden Stirges | 16,200 EXP, 1,725 mesos, 15 Mana Elixirs | 
+The Girl on the Rooftop | 55 | Alston, then Whitney in Kerning City | Find Whitney on the rooftop above the Hair Salon | 11,340 EXP, 1,207 mesos, one Shoes Jump Scroll: Greater or Shoes Speed Scroll: Greater (50% each) | 
+Medicine Money | 55 | Whitney, then Daniel the Scholar | Ask Daniel about Perry | 11,340 EXP, 1,207 mesos, 15 Meat | 
+Buying Time | 55 | Daniel, then Whitney | Bring 25 Untainted Mushroom Caps from Rotten Mushrooms | 16,200 EXP, 1,725 mesos, 15 Lemons | 
+Word from the Hideout | 55 | Whitney, then the Dark Lord in the Thieves' Hideout | Confront the Dark Lord | 11,340 EXP, 1,207 mesos, 15 Blue Potions | 
+A Rival's Gambit | 55 | Dark Lord, then Alston | Take the Dark Lord's offer to Alston | 11,340 EXP, 1,207 mesos, 15 Salads | 
+Two Thieves, One Plan | 55 | Alston, then Whitney | Defeat 60 Raffles | 16,200 EXP, 1,725 mesos, 3 Dexterity Potions | 
+An Uneasy Truce | 55 | Whitney, then Myen | Deliver Myen's Ward Scrolls | 16,200 EXP, 1,725 mesos, one random Chaos attack scroll: One-Handed Sword, One-Handed Axe, One-Handed Blunt Weapon or Dagger (25% each) | 
+Glimmer
+Rot at the Door
+Lvl 55Start and turn-in Glimmer, Rotten House
+What you do Defeat 60 Rotten Mushrooms
+Rewards 16,200 EXP, 1,725 mesos, 10 Pure Water
+A Light Against the Rot
+Lvl 55Start and turn-in Glimmer
+What you do Bring 50 Charms of the Undead from Zombie Mushrooms
+Rewards 16,200 EXP, 1,725 mesos, 5 Speed Potions
+A Ward for the Door
+Lvl 55Start and turn-in Glimmer, then Myen
+What you do Bring 30 Giant Tree's Boughs from Myewoods
+Rewards 16,200 EXP, 1,725 mesos, 5 Dexterity Potions
+Glowspore Ward
+Lvl 55Start and turn-in Myen, then Glimmer
+What you do Deliver the Glowspore Ward
+Rewards 11,340 EXP, 1,207 mesos, 10 Pure Water
+What Rots Below
+Lvl 55Start and turn-in Glimmer
+What you do Defeat the Rotten Mushmom and bring its Rotten Mushmom Cap
+Rewards 16,200 EXP, 1,725 mesos, one random Chaos cape scroll: STR, DEX, INT or LUK (25% each)
+Quest | Lvl | Start and turn-in | What you do | Rewards | 
+Rot at the Door | 55 | Glimmer, Rotten House | Defeat 60 Rotten Mushrooms | 16,200 EXP, 1,725 mesos, 10 Pure Water | 
+A Light Against the Rot | 55 | Glimmer | Bring 50 Charms of the Undead from Zombie Mushrooms | 16,200 EXP, 1,725 mesos, 5 Speed Potions | 
+A Ward for the Door | 55 | Glimmer, then Myen | Bring 30 Giant Tree's Boughs from Myewoods | 16,200 EXP, 1,725 mesos, 5 Dexterity Potions | 
+Glowspore Ward | 55 | Myen, then Glimmer | Deliver the Glowspore Ward | 11,340 EXP, 1,207 mesos, 10 Pure Water | 
+What Rots Below | 55 | Glimmer | Defeat the Rotten Mushmom and bring its Rotten Mushmom Cap | 16,200 EXP, 1,725 mesos, one random Chaos cape scroll: STR, DEX, INT or LUK (25% each) | 
+Where to farm each quest target:
+• Lupins: Monkey Swamp I (28 of 31)
+• Cold Eyes: The Tunnel That Lost Light I (32 of 52)
+• Glowshrooms: Hanging Gardens of Rot (21 of 69)
+• Raffles: Forgotten Entrance II and Forgotten Entrance III (14 each)
+• Aqumanders: Hanging Gardens of Rot (29 of 69)
+• Aqumanders and Echopuses together: Primeval Forest I (15 of 23)
+• Golden Stirges: Primeval Forest II and Forgotten Entrance I (6 each)
+• Echopuses and Myewoods: Lingering Regret (16 and 21), where Myra stands
+• Duskmanders: Forbidden Entrance (12 of 32)
+• Rotten Mushrooms: Precipice of Darkness and Another Sanctuary (15 each)
+• Sporewoods: Dilapidated Tomb (8 of 24)
+• Zombie Mushrooms: Ant Tunnel III (61 of 99)
+• Rotten Mushmom: Someone Else's Grave
+Notable drops
+Item | What it is | Dropped by | 
+Lion's Fang | Lv 50 Warrior two-handed sword | Sporewood | 
+Dark Avenger | Lv 35 Thief overall | Duskmander | 
+Gloves Attack Scroll: Lesser | Weapon Attack +1 on gloves, 100% success | Rotten Mushroom | 
+Gloves Magic Attack Scroll: Intermediate | Magic Attack +4 on gloves, 60% success | Raffle | 
+The fairy town
+Myen
+Nyroth
+Arcane Station
+Luma
+Torin
+Cave Fairy's Storage
+Forgotten Hollow itself is a town map with no monsters. Myen and the Cave Fairy's Storage are both there. Two doors lead off it.
+Zelya and Nyroth are in Cave Fairy Sanctuary, along with an Arcane Station for Arcforge crafting. Nyroth sells Nyroth's Mystery Deco Box for 5,000 mesos. Each box holds one random piece of furniture for your home.
+Luma runs the grocery in Cave Fairy Store. Luma's prices:
+ | Item | Mesos | 
+ | Red Potion | 50 | 
+ | Orange Potion | 150 | 
+ | White Potion | 350 | 
+ | Blue Potion | 220 | 
+ | Lemon | 150 | 
+ | Unagi | 1,000 | 
+ | Orange Juice | 540 | 
+ | Grape Juice | 1,260 | 
+ | Return Scroll - Nearest Town | 400 | 
+ | Return Scroll to Forgotten Hollow | 800 | 
+ | Arrow for Bow | 1 | 
+ | Arrow for Crossbow | 1 | 
+ | Subi Throwing-Stars | 500 | 
+Torin, the store's second shopkeeper, stands in the same room.
+See also
+Open the quest tracker →
+Browse the full monster database →
+Best grind maps for every level →
+What is MapleStory Classic World? →
+Contents8
+1Forgotten Hollow at a glance
+2Getting into the Hollow
+3The lore (Spoilers)
+4Level range
+5Rewards worth chasing
+6The questline, quest by quest
+7Notable drops
+8The fairy town
+Random Dad Joke
+What did the Pig say after reading the guide? That was a real pig-ture of success.
+More guides
+World
+What is MapleStory Classic World?
+Classes
+Beginner's Guide: MapleStory Classic World
+Classes
+MapleStory Classic Thief Build and Leveling Guide: Lv 1-30
+Comments
+Loading comments...

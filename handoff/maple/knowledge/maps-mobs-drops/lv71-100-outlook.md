@@ -1,0 +1,15 @@
+# Lv 71–100 outlook (what is and isn't known)
+**Status: the content is not in the game.** Nothing is written for Lv 71–100 training; this file is an outlook with unknowns.
+## Facts
+- Max level is 100 [OFFICIAL] S:NX-GUIDE-46649 / S:NX-GUIDE-46485; Nexon says not to plan to see it "for a while" [OFFICIAL] S:NX-GUIDE-46485.
+- Orbis, El Nath and 3rd job were **not** in Founder's Access or Grand Launch; "being reworked and introduced gradually" [OFFICIAL, via Nexon Aug 21 report as quoted] S:MEOWDB-EXPTABLE (the original post was not re-read; to verify).
+- Roadmap: first raid boss, **3rd job (test server first)** and an Orbis ship tease are listed for **2027, no date**; guilds, Happyville and the Forgotten Hollow PQ on Dec 9 (CET same date). [COMMUNITY] S:MSCLASSICCOM-ROADMAP (Fest panel Oct 17, not written by Nexon; dates can move).
+- EXP table: Lv 70 needs 2,062,925 EXP; the table marks 70 as the 3rd job level "confirmed for a later update". Lv 70→89 grows 5.48% per level; **Lv 90–99 cost ×2.1 each level** (Lv 90: 11,938,059; Lv 99: 9,482,161,548, ~52% of the Lv 1–100 total). [COMMUNITY] S:MEOWDB-EXPTABLE. So the practical wall for any character is **Lv 89→90** and again 96+; formulas are community reconstruction.
+- Top ranks: metacw ranking top around Lv 92–93 (earlier chunk, S:METACW-RANK). Treat as unverified.
+## What exists in the data for Lv 70+
+- Highest Victoria-Island-type mobs in MeowDB (monster, level): Tauromacis 70, Klock 71, Cerebes 72, Commander Skeleton 73, Lucida 73, Buffoon 74, Taurospear 75, Werewolf 75, Dark Klock 76, Deep Buffoon 77, Yeti and Pepe 78, Lycanthrope 80, **Jr. Balrog 80 (field boss, The Cursed Sanctuary)**, Dark Yeti and Pepe 82, Ghost Pirate 83, Death Teddy 85, Dual Ghost Pirate 87, Master Death Teddy 89, Bain 90, Spirit Viking 93, Phantom Watch 95, Gigantic Spirit Viking 98, Grim Phantom Watch 99, **Crimson Balrog 100**, Gatekeeper 108, Thanatos 108. [COMMUNITY] S:MEOWDB-MONSTERS (`_raw/meowdb/api/monster-names.json`). **Presence in the database does not mean the mob is spawnable on a live map.** Only the Lv 60–80 mobs on Victoria Island (Commander Skeleton 73 in Remains <Tomb> IV, Jr. Balrog 80) are confirmed in a live map in the sources; for the rest: unknown / to verify.
+- Four "Super …" Lv 200 mobs are event or test monsters (unknown / to verify).
+- Best-known endgame spot Lv ~70: Camp 3 / Remains <Tomb> IV (Officer Skeleton Lv 63 + Commander Skeleton Lv 73), 138K–195K EXP/hr at Lv 70 player-logged [COMMUNITY] S:MEOWDB-GRIND. Forgotten Hollow (Lv 39+, 108+ drops) is called "the new endgame area" by MeowDB S:MEOWDB-FH (see `forgotten-hollow.md`).
+## Market implications (analysis, not facts)
+- Until 3rd job/Ossyria ship, **Lv 70 equip is the gear ceiling**; "most Lv 60–70 gear not available until Ossyria" [COMMUNITY] S:MEOWDB-ASSASSIN. A 3rd-job/Ossyria announcement is the main supply/demand catalyst to watch. Watch the News Analyst's feed; historical date: none.
+- 3rd job test server first in 2027 → no live-market effect from it before then (inference).

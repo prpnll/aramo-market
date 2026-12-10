@@ -1,0 +1,338 @@
+
+ Level 1 to 30 class guide
+ MapleStory Classic Thief Build and Leveling Guide: Lv 1-30
+ Thieves train under the Dark Lord beneath Kerning City. Lucky Seven is the faster level 10-30 build for future Assassins and Bandits. Many Bandits will play as Sindits, then move their first-job SP into dagger skills after the second-job advancement with SP reset. Bandits who skip the reset can level with Double Stab from level 10 instead.
+By Nia Meow · Updated 2026-11-22 · Thief class page · 
+Ad blocked? Fair. NiaDB pays for catnip with ads. No hard feelings.
+Buy us a coffee →
+ Pros
+ Lucky Seven: innate skill mastery, long range, can jump and attack.
+ Excellent at KS-ing due to ranged attacks.
+ High Evasion from LUK and Nimble Body.
+ Cons
+ No mobbing skill until 3rd job realistically.
+ Claw punching stays in Classic World, requiring you to position yourself further from mobs.
+ Stronger throwing stars are expensive; Tobis/Steelys are not a realistic early purchase.
+ Likely super expensive scrolled Claws in FM.
+ Contents
+ Understanding Thief Accuracy
+ Levels 1-10: Beginner to Thief
+ Beginner skill build
+ AP allocation: levels 1-10
+ Level 10 example build
+ Levels 10-30: Thief skill build and leveling
+ Recommended citizenship at level 12
+ Level 30 Thief skill target
+ Thief SP allocation: levels 10-30
+ F2P no-reset Bandit SP allocation: levels 10-30
+ Thief AP allocation: levels 10-30
+ STR Bandit AP allocation: levels 10-30
+ Why most Thieves level with Lucky Seven
+ How Thief stats affect damage
+ Recommended equipment: levels 10-30
+ How good is Meba?
+ Daggers and shields
+ W.ATK or Critical Rate on gloves?
+ Gender and Thief overalls
+ Training maps: levels 10-30
+ Level 30 example build
+ Weapon Reach (Hitbox)
+ Which Thief skills use weapon reach?
+ Potions and throwing-star refills
+ Common Thief mistakes
+ Choose your second job at level 30
+ Assassin
+ Bandit
+ Understanding Thief Accuracy
+ Understanding accuracy is the core of any class guide and training recommendation. A miss still consumes MP and throwing stars... and you can't afford that with an intense lack of potions and mesos in the early game.
+ Base Accuracy
+ floor((1.2 x Total DEX + 2 x Level + 0.6 x Total LUK) x 0.25 + 15)
+ Total Accuracy is Base Accuracy plus direct Accuracy from Nimble Body, gear, or potions.
+ +0.50Base ACC per level
+ +0.30Base ACC per DEX
+ +0.15Base ACC per LUK
+ +1.00Total ACC per direct ACC
+ DEX is not your only Accuracy stat. Character level and LUK also raise Base Accuracy, while max Nimble Body adds 15 direct Accuracy. Every mob has Avoidability, and fighting mobs above your level raises the Accuracy requirement further. A "bad" training map can turn good simply by leveling up or raising more LUK.
+ Hit rate: level gap and mob Avoidability
+ L = max(0, Mob Level - Your Level)
+A = Total Accuracy x 100 / (10 x L + 255)
+D = A - Mob Avoidability
+ A mob with higher Avoidability is harder to hit. A positive level gap also reduces the value of your Accuracy before the game checks the mob's Avoidability.
+ Open Accuracy Simulator
+ Levels 1-10: Beginner to Thief
+Follow the Maple Island quests through level 10, take the ship to Victoria Island, and go to the Dark Lord beneath the Fusion Jazz Bar in Kerning City. MapleStory Classic World removed every stat requirement for first-job advancement.
+ Beginner skill build
+ Three Snails 3
+Ranged shell attack
+ Recovery 3
+Short HP recovery
+ Nimble Feet 3
+Short Speed buff
+ You get 9 Beginner SP by level 10, enough to max all three skills at 3/3/3. Level them in whichever order you prefer.
+ Use the Wooden Club through level 4, then switch to Razor at level 5. The Wooden Club has the best chance of saving a basic attack against early Maple Island mobs. Razor is the better weapon once you can equip it. After becoming a Thief, equip Beginner's Garnier and Subi Throwing-Stars.
+ AP allocation: levels 1-10
+ The sample below starts at 4 STR / 5 DEX / 4 INT / 12 LUK. Put every AP gained from levels 2-10 into LUK.
+ Level | AP gained | Spend | Base stats after spending | Total AP | 
+ 1 | 25 starting AP | Starting stats | 4 STR / 5 DEX / 4 INT / 12 LUK | 25 | 
+ 2 | +5 | LUK +5 | 4 STR / 5 DEX / 4 INT / 17 LUK | 30 | 
+ 3 | +5 | LUK +5 | 4 STR / 5 DEX / 4 INT / 22 LUK | 35 | 
+ 4 | +5 | LUK +5 | 4 STR / 5 DEX / 4 INT / 27 LUK | 40 | 
+ 5 | +5 | LUK +5 | 4 STR / 5 DEX / 4 INT / 32 LUK | 45 | 
+ 6 | +5 | LUK +5 | 4 STR / 5 DEX / 4 INT / 37 LUK | 50 | 
+ 7 | +5 | LUK +5 | 4 STR / 5 DEX / 4 INT / 42 LUK | 55 | 
+ 8 | +5 | LUK +5 | 4 STR / 5 DEX / 4 INT / 47 LUK | 60 | 
+ 9 | +5 | LUK +5 | 4 STR / 5 DEX / 4 INT / 52 LUK | 65 | 
+ 10 | +5 | LUK +5 | 4 STR / 5 DEX / 4 INT / 57 LUK | 70 | 
+ Level 10 Thief example build
+ 4 base STR / 5 base DEX / 4 base INT / 57 base LUK
+4 STR / 5 DEX / 4 INT / 60 LUK / 25 total W.ATK / 30 ACC with gear
+ Skills: Lucky Seven 1. Three Snails, Recovery, and Nimble Feet 3.
+ Beginner's Garnier
+ Subi Throwing-Stars
+ Black Ghetto Beanie
+ Black Cloth Vest
+ Black Cloth Pants
+ Blue Gidder Shoes
+ Dr. Faymus sells Subis, and Don Hwang sells the level 10 Thief armor in Kerning City.
+ Levels 10-30: Thief skill build and leveling
+ Use Lucky Seven for the fast path. One point in Keen Eyes gives +50 throwing range early, then max Lucky Seven before finishing range and Accuracy.
+ Recommended citizenship at level 12
+ Kerning City is the best citizenship for a Thief. Citizenship opens at level 12. Sign up in Kerning City Civic Center so your contribution starts building early.
+ At level 22 and Helpful Stranger, Max sells Wolbi Throwing-Stars with +17 W.ATK for 1,000 mesos. Helpful Stranger is the third citizenship grade and asks for 3,500 contribution, after 1,500 for Visitor. Later citizenship grades add Overall Armor LUK Scroll: Lesser and Gloves Attack Scroll: Lesser. Citizenship discounts apply to eligible prices in your active town.
+ Compare citizenship towns and ranks
+ Level 30 Thief skill target
+ Skill | Target | Result | 
+ Nimble Body | 15 / 15 | +15 Accuracy and +15 Evasion. | 
+ Keen Eyes | 15 / 15 | +200 throwing range; 400 px total. | 
+ Disorder | 3 / 20 | Opens Dark Sight; enemy Attack Power -7 and WDEF -1 for 12 sec. | 
+ Dark Sight | 8 / 20 | Travel utility; 43 MP and -13 Speed while active. | 
+ Double Stab | 0 / 20 | Skipped on the Lucky Seven / Sindit build. | 
+ Lucky Seven | 20 / 20 | Two 140% lines for 16 MP and two stars. | 
+Thief SP allocation: levels 10-30
+Following an older build? Check the current skill changes before choosing your SP order.
+ Running result: L7 = Lucky Seven, NB = Nimble Body, KE = Keen Eyes, DIS = Disorder, DS = Dark Sight.
+ Level | Spend | Running result | Reason | 
+ 10 | Lucky Seven +1 | L7 1 | Starts ranged training. | 
+ 11 | Nimble Body +3 | L7 1, NB 3 | Opens Keen Eyes. | 
+ 12 | Keen Eyes +1, Lucky Seven +2 | L7 3, NB 3, KE 1 | +50 range is immediate QoL. | 
+ 13-17 | Lucky Seven +15 | L7 18, NB 3, KE 1 | Raises one-target damage. | 
+ 18 | Lucky Seven +2, Keen Eyes +1 | L7 20, NB 3, KE 2 | Finishes Lucky Seven. | 
+ 19-22 | Keen Eyes +12 | L7 20, NB 3, KE 14 | Extends throwing range. | 
+ 23 | Keen Eyes +1, Nimble Body +2 | L7 20, NB 5, KE 15 | Finishes range. | 
+ 24-26 | Nimble Body +9 | L7 20, NB 14, KE 15 | Raises Accuracy and Evasion. | 
+ 27 | Nimble Body +1, Disorder +2 | L7 20, NB 15, KE 15, DIS 2 | Finishes the passive. | 
+ 28 | Disorder +1, Dark Sight +2 | L7 20, NB 15, KE 15, DIS 3, DS 2 | Opens Dark Sight. | 
+ 29-30 | Dark Sight +6 | L7 20, NB 15, KE 15, DIS 3, DS 8 | Uses the remaining SP on travel utility. | 
+ Second-job SP cannot be spent on first-job skills, so finish the first-job plan by level 30. Character Builder flags any build that breaks it.
+ The table above is the Lucky Seven order used by Assassins and Sindits. True dagger Bandits can max Dark Sight and Double Stab instead, with the F2P no-reset plan below.
+ F2P no-reset Bandit SP allocation: levels 10-30
+ Planning a Bandit without an SP Reset Scroll? Level with Double Stab from level 10 instead of Lucky Seven. The Beginner's Triangular Zamadar you get free at job advancement is your first dagger. First job ends at Double Stab 20, Nimble Body 15, Disorder 6, and Dark Sight 20. That is where the Bandit guide's F2P no-reset plan starts, so nothing needs to move at level 30. Max Double Stab stays your main attack into second job.
+ Level | Spend | Running result | Reason | 
+ 10 | Double Stab +1 | Double Stab 1 | Starts dagger training. | 
+ 11-16 | Double Stab +18 | Double Stab 19 | Raises your only attack. | 
+ 17 | Double Stab +1, Nimble Body +2 | Double Stab 20, Nimble Body 2 | Finishes Double Stab. | 
+ 18-21 | Nimble Body +12 | Double Stab 20, Nimble Body 14 | Raises Accuracy and Evasion. | 
+ 22 | Nimble Body +1, Disorder +2 | Double Stab 20, Nimble Body 15, Disorder 2 | Finishes the passive. | 
+ 23 | Disorder +1, Dark Sight +2 | Double Stab 20, Nimble Body 15, Disorder 3, Dark Sight 2 | Opens Dark Sight. | 
+ 24-28 | Dark Sight +15 | Double Stab 20, Nimble Body 15, Disorder 3, Dark Sight 17 | Lowers its MP cost and Speed penalty. | 
+ 29 | Dark Sight +3 | Double Stab 20, Nimble Body 15, Disorder 3, Dark Sight 20 | Max Dark Sight costs 30 MP and has no Speed penalty. | 
+ 30 | Disorder +3 | Double Stab 20, Nimble Body 15, Disorder 6, Dark Sight 20 | Uses the last 3 SP. | 
+ Max Double Stab deals two 160% stabs for 16 MP. Your AP plan depends on your dagger. A DEX dagger needs total DEX equal to its level minus 5: 10 for Field Dagger at level 15, up to 25 for Reef Claw at level 30. Raise DEX only to the next dagger's requirement and put every other AP into LUK. You end level 30 with 5 more LUK than the claw AP plan below. For STR daggers, use the STR Bandit AP plan. With it you equip Triple-Tipped Zamadar at level 17, the same level Double Stab reaches 20.
+ The tradeoff is slower training before second job: you train faster with Lucky Seven than with a Reef Claw until then.
+The dad
+Random Dad Joke
+I have a whole net of fishing puns. This one is a keeper.
+Thief AP allocation: levels 10-30
+ Every claw needs a minimum total DEX and LUK. Your total DEX is base DEX plus DEX from equipment. Raise DEX only until your total reaches the next claw you will equip, then put every other AP into LUK.
+ An item's own stats cannot satisfy its requirement. You must meet a claw's DEX and LUK requirements before the claw is equipped.
+ The first table shows the AP to put in at every level; the second is what each claw needs.
+ Levels | AP each level | Base STR / DEX / LUK at the end | 
+10 | All AP in LUK through level 10 | 4 / 5 / 57 | 
+11-13 | LUK +5 | 4 / 5 / 72 | 
+14-15 | DEX +5 | 4 / 15 / 72 | 
+16-19 | LUK +5 | 4 / 15 / 92 | 
+20 | DEX +5 | 4 / 20 / 92 | 
+21-24 | LUK +5 | 4 / 20 / 112 | 
+25 | DEX +5 | 4 / 25 / 112 | 
+26-29 | LUK +5 | 4 / 25 / 132 | 
+30 | DEX +5 | 4 / 30 / 132 | 
+ Level | Weapon | Total DEX needed | Total LUK needed | 
+ 15 | Steel Titans | 15 | 35 | 
+ 20 | Steel Igor | 20 | 45 | 
+ 25 | Meba | 25 | 55 | 
+ 30 | Steel Guards | 30 | 65 | 
+ The clean sample uses 15 base DEX for Steel Titans, 20 for Steel Igor, 25 for Meba, and 30 for Steel Guards, so it can equip each claw without DEX from equipment.
+ STR Bandit AP allocation: levels 10-30
+ A Double Stab Bandit can skip DEX and use STR daggers. DEX stays at the 5 you start with. Add STR as late as you can and still reach each dagger's STR on the level you equip it. Every other AP goes into LUK. One level's 5 AP can't cover either jump, so STR starts a level early: level 16 for Triple-Tipped Zamadar and level 21 for Stinger.
+ Every claw from level 15 on needs DEX equal to its level, so this plan cannot level with Lucky Seven. Pair it with the F2P no-reset SP plan, which maxes Double Stab at level 17.
+ The first table shows the AP to put in at every level; the second is what each dagger needs. The plan counts no STR from equipment.
+ Levels | AP each level | Base STR / DEX / LUK at the end | 
+10 | All AP in LUK through level 10 | 4 / 5 / 57 | 
+11-15 | LUK +5 | 4 / 5 / 82 | 
+16 | STR +2, LUK +3 | 6 / 5 / 85 | 
+17 | STR +5 | 11 / 5 / 85 | 
+18-20 | LUK +5 | 11 / 5 / 100 | 
+21 | STR +1, LUK +4 | 12 / 5 / 104 | 
+22 | STR +5 | 17 / 5 / 104 | 
+23-30 | LUK +5 | 17 / 5 / 144 | 
+ Level | Weapon | Total STR needed | Total LUK needed | 
+ 10 | Triangular Zamadar | 0 | 20 | 
+ 17 | Triple-Tipped Zamadar | 11 | 31 | 
+ 22 | Stinger | 17 | 44 | 
+ Cutthroat Manny sells all three daggers in Kerning City. From base stats alone, this plan has 53 Base Accuracy at level 30, 5 less than the claw plan's 58.
+ From level 20, Thief armor needs DEX: 10 less than its level. Keep the level 15 Thief set and add gear with no DEX requirement: Yellow Baseball Cap at 22 from Sam in Henesys, Old Raggedy Cape at 25 from Jane Doe's level 23 quest, and Squishy Shoes at 28 from King Slime in KPQ.
+ Cass needs 25 STR and 60 LUK at level 30. No launch shop sells it, but Zombie Lupins drop it. If you have one, put STR +3, LUK +2 at level 29 and STR +5 at level 30 instead, for 25 / 5 / 136.
+ The STR Bandit plan is adapted from Allog's community guide, Path of the Ruffian: Guide to Strength Bandit. Item requirements use current MapleStory Classic World data.
+ Why most Thieves level with Lucky Seven
+ Max Lucky Seven deals two 140% lines for 16 MP and two stars. Max Keen Eyes raises throwing range to 400 px. The extra distance keeps you safer and lets you farm Stirges efficiently. For most future Assassins and Bandits, Lucky Seven is the stronger level 10-30 skill.
+ Future Bandit? Level as a Sindit. Keep Lucky Seven through first job, put your first Bandit SP into Haste, and use Lucky Seven while Savage Blow grows. An SP Reset Scroll costs 7,000 NX in the Cash Shop.
+ Lucky Seven: the recommended ranged leveling skill for Assassins and Sindits.
+ Double Stab: the melee option for a true dagger Bandit build.
+ How Thief stats affect damage
+ LUK is the primary damage stat. DEX and STR share the smaller secondary damage term. "Secondary" means the stat helps damage less than LUK and may be required to equip a weapon.
+ Claws: later upgrades require LUK and DEX. STR adds secondary damage but is not a claw requirement.
+ DEX daggers: require LUK and DEX.
+ STR daggers: require LUK and STR. STR exists to meet the weapon requirement; it does not beat LUK for damage per AP.
+ Physical damage before defense
+ MAX = (1.0 + (LUK x W + STR + DEX) / 100 + Attack Power / 50) x Total W.ATK x Skill %
+MIN = (0.8 + (LUK x W x Mastery + STR + DEX) / 100 + Attack Power / 50) x Total W.ATK x Skill %
+ Lucky Seven forces W = 3.0 and Mastery = 0.5. Double Stab uses the dagger stab multiplier, W = 2.0. Total W.ATK includes the claw and throwing star for Lucky Seven.
+ For Lucky Seven, one LUK adds 125% more average raw stat damage than one STR or DEX before defense. For Double Stab without Dagger Mastery, one LUK adds about 7% more average raw stat damage than one STR or DEX. Max Dagger Mastery widens that advantage to about 77%.
+ Recommended equipment: levels 10-30
+Upgrade your weapon first. Lucky Seven uses claw W.ATK plus throwing-star W.ATK, so both matter. Armor is mainly for useful stats and surviving contact damage.
+ Levels | Claw and stars | Useful gear | Where to get it | 
+ 10-14 | Beginner's Garnier10 W.ATK
+Subi+15 W.ATK
+ | Black Ghetto Beanie +1 LUK | You receive a Beginner's Garnier for free when you become a Thief. Job advancement also gives a free Beginner's Triangular Zamadar, the first dagger for Double Stab. Buy Subis from Dr. Faymus and armor from Don Hwang. | 
+ 15-19 | Steel Titans13 W.ATK
+Subi+15 W.ATK
+ | Brown Duo +1 STR, +1% Crit | Cutthroat Manny sells Steel Titans for 7,000 mesos. Blue and Red Snails drop Brown Duo. You can also craft Black Duo (+1 LUK, +1% Crit) with Leatherworking 3, which needs character level 15. | 
+ 20-24 | Steel Igor17 W.ATK, +1% Crit
+Subi+15 W.ATK
+ | Black Loosecap +2 LUK | Manny sells Steel Igor. Don Hwang sells Black Loosecap. | 
+ 25-29 | Meba19 W.ATK, Speed 3
+Wolbi+17 W.ATK
+ | Black Duo +1 LUK, +1% Crit | Manny sells Meba. Max sells Wolbi after Helpful Stranger. Craft Black Duo with Leatherworking 3. You can also craft Dark Wolfskin (+2 LUK, +1% Crit) with Leatherworking 5, which needs character level 25. | 
+ 30 | Steel Guards22 W.ATK
+Wolbi+17 W.ATK
+ | Dark Guise+3 LUK
+Dark Wolfskin+2 LUK, +1% Crit
+ | Iron Hogs drop Steel Guards. Craft Dark Wolfskin with Leatherworking 5. You can also craft Adamantium Guards (23 W.ATK, +1% Crit DMG) with Weaponcrafting 6 and Steel Sylvia (+3 LUK, +2% Crit) with Leatherworking 6, which need character level 30. | 
+ How good is Meba?
+ Meba is the only Speed 3 claw from levels 10-30. Steel Guards has 3 more W.ATK, but its Speed 4 attack animation gives Meba room to compete.
+ Meba is much better than its 19 W.ATK suggests. Its faster attack speed keeps its DPS close to Steel Guards, clean or scrolled. Steel Guards still wins damage per cast and damage per MP, so it is better when each hit matters more than attack speed.
+ Do not scroll both unless the scrolls are cheap. Meba is strong enough to keep at level 30, while Steel Guards saves more MP and becomes the better base for heavier scrolling.
+ El Moth in The Tree That Grew III sells Claw Attack Scroll: Lesser and Dagger Attack Scroll: Lesser.
+ Daggers and shields
+ Daggers are one-handed, so a dagger Thief can equip a shield. Claws cannot. Guard fully blocks eligible physical hits, and its chance is based on the shield's own WDEF.
+ Pan Lid
+44 WDEF and 8.1% Guard before scrolling. No stat requirement.
+ Nimble Wristguard
+54 WDEF and 9.7% Guard before scrolling.
+ Jurgen Wristguard
+54 WDEF, +1 DEX, and 9.7% Guard before scrolling.
+ Shield WDEF scrolls raise both defense and Guard chance. The Wristguards require 12 DEX and 34 LUK.
+ Green Mushrooms drop the Pan Lid. Silver in Lith Harbor sells the Stolen Fence, a level 5 shield with 40 WDEF, 7.4% Guard before scrolling and no stat requirement.
+ Nimble Wristguard and Jurgen Wristguard have no known source yet: neither has a recipe, no NPC sells them, no quest gives them, and no drop has been confirmed.
+The dad
+Random Dad Joke
+I have a whole net of fishing puns. This one is a keeper.
+W.ATK or Critical Rate on gloves?
+ Both options use the same five glove slots.
+ 5x Gloves Attack Scroll: Lesser
++5 W.ATK
+ 5x Gloves Crit. Rate Scroll: Lesser
++5% Critical Rate
+ Pick W.ATK. Five Attack scrolls add more expected damage and more importantly, your MIN damage, than five Critical Rate scrolls. W.ATK also improves your weakest hit, which helps guarantee one- and two-cast kills.
+ Gender and Thief overalls
+ From level 32, male characters can earn Blue Sauna Robe and female characters can earn Red Sauna Robe from Mr. Wetbottom's quest chain in Sleepywood. Both give +1 STR, DEX, INT, and LUK with 10 scroll slots.
+ Blue Sauna Robe
+ Red Sauna Robe
+ Overall Armor LUK Scroll: Lesser
+ Lesser Overall LUK scrolls add +1 LUK at 100%. Intermediate scrolls add +2 LUK at 60%. Tops and bottoms do not have STR, DEX, INT, or LUK scrolls, so a 10-slot overall is much easier to build for damage.
+ Female Thieves get a stronger class overall at level 35. Dark Avenger starts with +6 LUK and 10 slots. A Sauna Robe starts with +1 LUK. Male Thieves do not get an equivalent Thief overall at that level. Dark Avenger drops from Duskmander (Lv 50) in Forgotten Hollow; it has no recipe, no NPC sells it, and no quest gives it.
+ Training maps: levels 10-30
+Good maps for each level range, in no particular order. The Training Advisor recommends the best map based on your level, equipment, and expected EXP efficiency. A map's Training loop tab shows the lap of spawn points your build walks there and its EXP per hour: try Transfer Area.
+Levels | Good maps | 
+10-19 | The Rain-Forest East of Henesys
+Tree Dungeon, Forest Up North IV
+Dungeon, Southern Forest III | 
+20-30 | Transfer Area
+Damp Forest
+Dangerous Steam | 
+Find your best map in Training Advisor
+Expect heavy traffic at Kerning subway Stirges. Stirge maps were by far the most popular Lucky Seven training spots in the second closed test, so crowding and KS can erase their EXP advantage.
+Refill time changes the best map. Transfer Area is next to Kerning City for potions and star recharges. The Ellinia tree dungeons are a longer walk from Ellinia. Damp Forest is close to Sleepywood, while Dangerous Steam is farther inside the dungeon. A small EXP lead can disappear if every refill needs a long walk.
+ From level 21, a party can run the Kerning City Party Quest. The KPQ guide covers who can join, the stages and the King Slime fight.
+ Open Character Builder Training Advisor
+ Level 30 Thief example build
+ 4 base STR / 30 base DEX / 4 base INT / 132 base LUK
+5 STR / 34 DEX / 5 INT / 138 LUK / 39 total W.ATK / 76 ACC with gear
+ Skills: Nimble Body 15, Keen Eyes 15, Disorder 3, Dark Sight 8, Lucky Seven 20.
+ After second job advancement: 1,134 base HP and 953 base MP before equipment. Lucky Seven deals 354-602 per cast against an equal-level target with 0 WDEF, averaging about 486 after the sample's 6% Critical Rate and 20% Critical Damage.
+ Steel Guards
+ Wolbi
+ Dark Guise
+ Dark Wolfskin
+ Sauna Robe
+ Bronze Chain Boots
+ Old Raggedy Cape
+ The Sauna Robe quest chain starts at level 32, so this level 30 sample wears the robe two levels before you can earn it.
+ In Forgotten Hollow, Torin's Cave Fairy Store sells level 30 Thief tops for 12,000 mesos and pants for 9,600. Male Thieves get Dark Silver Stealer (+3 DEX) and Silver / Black Stealer Pants (+3 LUK). Female Thieves get Black Steal and Black Steal Pants (+3 LUK each). Both ways into the Hollow cross maps with monsters from level 39 up.
+ Weapon Reach (Hitbox)
+ Your hitbox is the box in front of your character where a melee hit lands. How far forward it goes depends on your dagger. Every dagger has five basic attacks, three swings and two thrusts, and the game picks one at random each time. The numbers below are the average reach of one basic attack.
+Razor, Swing 1. Any monster whose body touches the blue box gets hit: 11-85 px in front of you, from 11 to 51 px above your feet.
+ The Zamadar daggers (from level 10), Forked Dagger (27), and Cass (30) average 86 px per basic attack. The rest of the daggers through level 30, from Razor to Reef Claw, average 74 px. Reach has a direct effect on DPS in practice. Longer reach makes mobs easier to hit from a distance and keeps them from getting close enough to hit you. Compare every weapon family in the weapon reach guide.
+ 86 px avg reach
+ Triangular Zamadar (Lv 10)
+ Triple-Tipped Zamadar (Lv 17)
+ Forked Dagger (Lv 27)
+ Cass (Lv 30)
+ 74 px avg reach
+ Razor (Lv 5)
+ Fruit Knife (Lv 8)
+ Field Dagger (Lv 15)
+ Coconut Knife (Lv 20)
+ Stinger (Lv 22)
+ Iron Dagger (Lv 25)
+ Reef Claw (Lv 30)
+ Which Thief skills use weapon reach?
+Skill | Uses weapon reach? | Hitbox | 
+Basic attack | Yes | One of your weapon's five attacks, picked at random. | 
+Double Stab | Yes, thrusts only | Double Stab always uses Thrust 1 or Thrust 2. They reach 84 and 83 px with the Zamadar daggers, Forked Dagger, and Cass, and 74 and 70 px with every other dagger through level 30. | 
+Disorder | Yes | The same five attacks and boxes as your basic attack. | 
+Lucky Seven | No | Stars fly up to 200 px, or 400 px with max Keen Eyes. Inside 65 px your claw punches instead of throwing stars. | 
+ Potions and throwing-star refills
+Running short on mesos? Compare potion recovery per meso, read Grummash's community meso-management guide, or record your own wallet change and potion purchases in the Grind Tracker.
+Lucky Seven is fast, but it burns MP and stars. Buy the most cost-efficient potions.
+ BEST TO BUYBest shop recovery per meso
+ Red Potion100 HP for 50 mesos0.5 meso per HP
+ Fried Chicken120 HP for 60 mesos0.5 meso per HP
+ Meat160 HP for 80 mesos0.5 meso per HP
+ Orange50 MP for 50 mesos1 meso per MP
+ Lemon150 MP for 150 mesos1 meso per MP
+ SITUATIONALBuy for a breakpoint or longer buff
+ Sniper Potion+5 Accuracy for 10 minFixes a small hit-rate gap
+ Supreme Sniper Potion+7 Accuracy for 15 minSold by Raymond in Henesys
+ Warrior Potion+10 Attack Power for 10 minPhysical damage buff
+ DON'T BUY FOR VALUEMore recovery per use, worse recovery per meso
+ White Potion500 HP for 350 mesos0.7 meso per HP
+ Blue Potion200 MP for 220 mesos1.1 mesos per MP
+ A Subi or Wolbi stack holds 500 stars, enough for 250 Lucky Seven casts. At skill Lv20, those casts also consume 4,000 MP. Carry several stacks and use a nearest-town scroll before you run dry.
+ Common Thief mistakes
+ Adding DEX for first-job advancement. MapleStory Classic World removed the stat requirement for job advancements. Add DEX only when your next claw or armor needs it.
+ Building Double Stab without committing to true dagger leveling. Lucky Seven is the easier level 10-30 build for future Bandits. Double Stab belongs to the no-reset, max-Dark-Sight alternative.
+ Adding DEX without checking equipment. Meet the weapon requirement using total stats from other equipped gear, then put the rest into LUK.
+ Buying rare stars before basic upgrades. Buy a current claw and enough MP food first. Carry several rechargeable stacks before you spend on expensive throwing stars.
+ Forgetting refill time. A recommended training map can be less ideal if the map is far from potions and star recharge shops.
+ Standing inside claw punch range. Inside 65 px your claw punches instead of throwing stars. Step back before you throw.
+ And last but not least: picking Male instead of Female. Only female Thieves get the Lv 35 Dark Avenger overall with +6 LUK and 10 upgrade slots.
+ Choose your second job at level 30
+Return to the Dark Lord in Kerning City, complete the advancement test, and choose Assassin or Bandit. Your first-job AP and SP stay with you.
+ Assassin
+Keep Lucky Seven, then add Claw Mastery and Critical Throw. Build Haste, Critical Recovery, and Claw Booster after that. Assassin is the direct ranged continuation.
+Continue with the Assassin level 30-70 guide
+ Bandit
+Most Bandits put the first Bandit SP into Haste. A Sindit keeps Lucky Seven while Savage Blow grows. Once Savage Blow is ready, reset Lucky Seven and Keen Eyes into Double Stab and max Dark Sight. Without a reset, follow the Bandit guide's F2P no-reset plan, which covers both a Double Stab Bandit and a Sindit.
+Continue with the Bandit level 30-70 guide
+Spot a Thief value that does not match MapleStory Classic World? Tell us what is wrong and what you see in game. We will trace it and correct the guide.

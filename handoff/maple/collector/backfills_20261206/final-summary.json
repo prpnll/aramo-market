@@ -1,0 +1,392 @@
+{
+  "at": "2026-12-06 07:41:28 CET",
+  "calls5": 462,
+  "calls40": 2302,
+  "rows5": 30490,
+  "rows40": 267416,
+  "remaining": 13145,
+  "after5": {
+    "1102008": {
+      "name": "Black Napoleon",
+      "TOTAL": {
+        "n": 17069,
+        "oldest": "2026-10-30 01:58:09 CET",
+        "newest": "2026-12-06 06:36:56 CET"
+      },
+      "luk>=2, 5 slots (loose)": {
+        "n": 11291,
+        "oldest": "2026-10-30 01:58:09 CET",
+        "newest": "2026-12-06 06:36:56 CET"
+      },
+      "exact luk3 wdef22 acc4 5sl": {
+        "n": 4283,
+        "oldest": "2026-10-30 02:00:24 CET",
+        "newest": "2026-12-06 06:36:33 CET"
+      },
+      "exact luk3 wdef22 acc4 4sl": {
+        "n": 1279,
+        "oldest": "2026-10-30 04:44:24 CET",
+        "newest": "2026-12-06 06:00:18 CET"
+      }
+    },
+    "1002156": {
+      "name": "Dark Pilfer",
+      "TOTAL": {
+        "n": 21640,
+        "oldest": "2026-10-30 02:00:33 CET",
+        "newest": "2026-12-06 07:33:37 CET"
+      },
+      "clean luk5 wdef33 7sl": {
+        "n": 404,
+        "oldest": "2026-10-30 18:27:27 CET",
+        "newest": "2026-12-06 06:19:30 CET"
+      },
+      "clean luk5 wdef30 7sl": {
+        "n": 66,
+        "oldest": "2026-10-30 16:17:33 CET",
+        "newest": "2026-12-04 19:27:31 CET"
+      },
+      "luk5 wdef>=33 7sl (loose)": {
+        "n": 801,
+        "oldest": "2026-10-30 04:37:06 CET",
+        "newest": "2026-12-06 06:53:35 CET"
+      }
+    },
+    "1082058": {
+      "name": "Aqua Brace",
+      "TOTAL": {
+        "n": 6707,
+        "oldest": "2026-10-30 01:58:10 CET",
+        "newest": "2026-12-06 06:40:02 CET"
+      },
+      "clean 5sl crit2 dex4 wdef18": {
+        "n": 4687,
+        "oldest": "2026-11-01 00:24:57 CET",
+        "newest": "2026-12-06 06:40:02 CET"
+      },
+      "clean 5sl dex4 wdef18 (no crit)": {
+        "n": 494,
+        "oldest": "2026-10-30 01:58:10 CET",
+        "newest": "2026-11-04 01:40:54 CET"
+      },
+      "all 5-slot": {
+        "n": 6057,
+        "oldest": "2026-10-30 01:58:10 CET",
+        "newest": "2026-12-06 06:40:02 CET"
+      }
+    },
+    "1452006": {
+      "name": "Vaulter 2000",
+      "TOTAL": {
+        "n": 6815,
+        "oldest": "2026-10-30 01:58:48 CET",
+        "newest": "2026-12-06 07:38:29 CET"
+      },
+      "clean 7-slot (all WATK)": {
+        "n": 4041,
+        "oldest": "2026-10-30 01:58:48 CET",
+        "newest": "2026-12-06 07:19:20 CET"
+      },
+      "clean 7sl watk=60": {
+        "n": 2575,
+        "oldest": "2026-10-30 01:58:48 CET",
+        "newest": "2026-12-06 06:21:09 CET"
+      },
+      "clean 7sl watk=62": {
+        "n": 391,
+        "oldest": "2026-10-30 02:06:11 CET",
+        "newest": "2026-12-06 06:52:33 CET"
+      },
+      "clean 7sl watk=61": {
+        "n": 357,
+        "oldest": "2026-10-30 02:36:07 CET",
+        "newest": "2026-12-06 06:39:58 CET"
+      },
+      "clean 7sl watk=63": {
+        "n": 320,
+        "oldest": "2026-11-01 16:03:04 CET",
+        "newest": "2026-12-06 07:19:20 CET"
+      }
+    },
+    "1092002": {
+      "name": "Pan Lid",
+      "TOTAL": {
+        "n": 16780,
+        "oldest": "2026-10-30 01:58:12 CET",
+        "newest": "2026-12-06 07:33:03 CET"
+      },
+      "clean 7sl wdef=39": {
+        "n": 67,
+        "oldest": "2026-10-30 02:35:57 CET",
+        "newest": "2026-12-03 16:56:41 CET"
+      },
+      "clean 7sl wdef=40": {
+        "n": 556,
+        "oldest": "2026-10-30 02:03:48 CET",
+        "newest": "2026-12-06 06:33:26 CET"
+      },
+      "clean 7sl wdef=41": {
+        "n": 1318,
+        "oldest": "2026-10-30 02:24:16 CET",
+        "newest": "2026-12-06 07:04:50 CET"
+      },
+      "clean 7sl wdef=42": {
+        "n": 2141,
+        "oldest": "2026-10-30 02:02:31 CET",
+        "newest": "2026-12-06 07:33:03 CET"
+      },
+      "clean 7sl wdef 42+ (slots+wdef only)": {
+        "n": 12819,
+        "oldest": "2026-10-30 01:58:12 CET",
+        "newest": "2026-12-06 07:33:03 CET"
+      },
+      "clean 7sl wdef=43": {
+        "n": 2131,
+        "oldest": "2026-10-30 02:03:43 CET",
+        "newest": "2026-12-06 07:09:26 CET"
+      },
+      "clean 7sl wdef=44": {
+        "n": 3202,
+        "oldest": "2026-10-30 02:41:49 CET",
+        "newest": "2026-12-06 07:23:49 CET"
+      },
+      "clean 7sl wdef=45": {
+        "n": 1888,
+        "oldest": "2026-10-30 02:00:47 CET",
+        "newest": "2026-12-06 07:09:18 CET"
+      },
+      "clean 7sl wdef=46": {
+        "n": 1830,
+        "oldest": "2026-10-30 02:02:31 CET",
+        "newest": "2026-12-06 06:55:04 CET"
+      },
+      "clean 7sl wdef=47": {
+        "n": 1161,
+        "oldest": "2026-10-30 02:02:31 CET",
+        "newest": "2026-12-06 03:03:09 CET"
+      },
+      "clean 7sl wdef=48": {
+        "n": 391,
+        "oldest": "2026-10-30 01:58:12 CET",
+        "newest": "2026-12-06 06:05:53 CET"
+      },
+      "clean 7sl wdef=49": {
+        "n": 75,
+        "oldest": "2026-10-30 05:52:46 CET",
+        "newest": "2026-12-06 06:44:07 CET"
+      }
+    }
+  },
+  "after35": {
+    "1082056": {
+      "name": "Blue Arten",
+      "n": 26819,
+      "oldest": "2026-10-30 01:49:50 CET",
+      "newest": "2026-12-06 06:50:15 CET"
+    },
+    "1332016": {
+      "name": "Sai",
+      "n": 3950,
+      "oldest": "2026-11-19 05:15:18 CET",
+      "newest": "2026-12-06 06:52:43 CET"
+    },
+    "1472016": {
+      "name": "Adamantium Avarice",
+      "n": 3730,
+      "oldest": "2026-11-19 05:11:29 CET",
+      "newest": "2026-12-06 06:46:01 CET"
+    },
+    "1332014": {
+      "name": "Bazlud",
+      "n": 9035,
+      "oldest": "2026-10-30 02:00:07 CET",
+      "newest": "2026-12-06 06:55:30 CET"
+    },
+    "1332015": {
+      "name": "Shinkita",
+      "n": 5377,
+      "oldest": "2026-10-30 03:04:23 CET",
+      "newest": "2026-12-06 06:38:39 CET"
+    },
+    "1050025": {
+      "name": "Blue Starlight",
+      "n": 18515,
+      "oldest": "2026-10-30 02:01:11 CET",
+      "newest": "2026-12-06 06:50:44 CET"
+    },
+    "1051012": {
+      "name": "Silver Fitted Mail",
+      "n": 1919,
+      "oldest": "2026-10-30 02:00:17 CET",
+      "newest": "2026-12-06 05:20:21 CET"
+    },
+    "1032008": {
+      "name": "Star Earrings",
+      "n": 16388,
+      "oldest": "2026-10-30 02:01:05 CET",
+      "newest": "2026-12-06 06:46:59 CET"
+    },
+    "1051023": {
+      "name": "Blue Calaf",
+      "n": 5548,
+      "oldest": "2026-10-30 01:58:29 CET",
+      "newest": "2026-12-06 06:54:38 CET"
+    },
+    "1050020": {
+      "name": "Blue Chaos Robe",
+      "n": 7533,
+      "oldest": "2026-10-30 01:59:11 CET",
+      "newest": "2026-12-06 06:59:13 CET"
+    },
+    "1032005": {
+      "name": "Red Cross Earrings",
+      "n": 13583,
+      "oldest": "2026-10-30 02:01:17 CET",
+      "newest": "2026-12-06 06:58:19 CET"
+    },
+    "1051009": {
+      "name": "Blood Fitted Mail",
+      "n": 4814,
+      "oldest": "2026-10-30 02:00:43 CET",
+      "newest": "2026-12-06 06:43:42 CET"
+    },
+    "1032009": {
+      "name": "Sapphire Earrings",
+      "n": 12363,
+      "oldest": "2026-10-30 02:03:42 CET",
+      "newest": "2026-12-06 07:03:43 CET"
+    },
+    "1050029": {
+      "name": "Blue Calas",
+      "n": 4643,
+      "oldest": "2026-11-19 05:09:09 CET",
+      "newest": "2026-12-06 07:13:22 CET"
+    },
+    "1050022": {
+      "name": "White Chaos Robe",
+      "n": 1989,
+      "oldest": "2026-10-30 02:03:41 CET",
+      "newest": "2026-12-06 06:17:38 CET"
+    },
+    "1051016": {
+      "name": "Dark Avenger",
+      "n": 6941,
+      "oldest": "2026-11-19 05:14:14 CET",
+      "newest": "2026-12-06 07:02:18 CET"
+    },
+    "1050023": {
+      "name": "Brown Starlight",
+      "n": 2144,
+      "oldest": "2026-10-30 02:00:17 CET",
+      "newest": "2026-12-06 07:04:01 CET"
+    },
+    "1051019": {
+      "name": "Blue Moonlight",
+      "n": 9040,
+      "oldest": "2026-10-30 02:03:46 CET",
+      "newest": "2026-12-06 07:13:40 CET"
+    },
+    "1050019": {
+      "name": "Blood Chaos Robe",
+      "n": 514,
+      "oldest": "2026-11-19 12:46:58 CET",
+      "newest": "2026-12-06 06:59:16 CET"
+    },
+    "1032003": {
+      "name": "Yellow Square",
+      "n": 17434,
+      "oldest": "2026-10-30 02:01:04 CET",
+      "newest": "2026-12-06 06:51:25 CET"
+    },
+    "1032004": {
+      "name": "Gold Earrings",
+      "n": 8288,
+      "oldest": "2026-10-30 01:59:57 CET",
+      "newest": "2026-12-06 07:15:25 CET"
+    },
+    "1051014": {
+      "name": "Blue Avenger",
+      "n": 6235,
+      "oldest": "2026-10-30 02:04:23 CET",
+      "newest": "2026-12-06 07:07:09 CET"
+    },
+    "1051020": {
+      "name": "Purple Moonlight",
+      "n": 2068,
+      "oldest": "2026-10-30 02:13:46 CET",
+      "newest": "2026-12-06 07:21:09 CET"
+    },
+    "1032023": {
+      "name": "Faded Maple Leaf Earrings",
+      "n": 2802,
+      "oldest": "2026-10-30 02:39:44 CET",
+      "newest": "2026-12-06 07:11:36 CET"
+    },
+    "1051010": {
+      "name": "Sapphire Fitted Mail",
+      "n": 565,
+      "oldest": "2026-11-19 05:58:25 CET",
+      "newest": "2026-12-06 06:45:42 CET"
+    },
+    "1002159": {
+      "name": "Blue Duke",
+      "n": 496,
+      "oldest": "2026-11-19 05:11:29 CET",
+      "newest": "2026-12-06 07:07:01 CET"
+    },
+    "1040058": {
+      "name": "Black Knucklevest",
+      "n": 15128,
+      "oldest": "2026-10-30 01:58:10 CET",
+      "newest": "2026-12-06 07:22:18 CET"
+    },
+    "1050011": {
+      "name": "Black Dragon Robe",
+      "n": 7926,
+      "oldest": "2026-10-30 02:00:06 CET",
+      "newest": "2026-12-06 07:25:40 CET"
+    },
+    "1032012": {
+      "name": "Pansy Earrings",
+      "n": 14658,
+      "oldest": "2026-11-19 05:11:29 CET",
+      "newest": "2026-12-06 07:27:27 CET"
+    },
+    "1032010": {
+      "name": "Cat's Eye",
+      "n": 14432,
+      "oldest": "2026-10-30 02:03:01 CET",
+      "newest": "2026-12-06 07:16:36 CET"
+    },
+    "1002120": {
+      "name": "Great Brown Helmet",
+      "n": 8146,
+      "oldest": "2026-10-30 02:02:16 CET",
+      "newest": "2026-12-06 07:20:37 CET"
+    },
+    "1002081": {
+      "name": "Brown Bamboo Hat",
+      "n": 6619,
+      "oldest": "2026-10-30 01:58:15 CET",
+      "newest": "2026-12-06 07:06:05 CET"
+    },
+    "1050033": {
+      "name": "Red-Lined Kismet",
+      "n": 3007,
+      "oldest": "2026-10-30 02:03:09 CET",
+      "newest": "2026-12-06 07:28:44 CET"
+    },
+    "1051001": {
+      "name": "Brown Doroness Robe",
+      "n": 4110,
+      "oldest": "2026-10-30 01:03:57 CET",
+      "newest": "2026-12-06 06:34:08 CET"
+    },
+    "1051013": {
+      "name": "Red Avenger",
+      "n": 6598,
+      "oldest": "2026-10-30 02:07:03 CET",
+      "newest": "2026-12-06 07:38:39 CET"
+    }
+  }
+}

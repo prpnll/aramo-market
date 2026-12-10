@@ -1,0 +1,31 @@
+vs the old p75 ceiling on the 134 sales where both priced: trend +582,396 vs old +288,486 (both relative to what Ryan got)
+sales 140, scored 137, thin 3, extra net mesos +545,536
+  cleared  n=104 delta +1,171,431
+  miss     n=  1 delta -80,000
+  lower    n= 32 delta -545,895
+  THIN     n=  3 delta +0
+worst:
+   {'item': 'Gloves Attack Scroll: Intermediate', 'iid': 2040801, 'sold': '11-25 00:33', 'decided': '11-24 12:33', 'dflag': 'decision time guessed (sold-12h)', 'qty': 1, 'actual': 1599999, 'old_p75': 1499999, 'rec': 1449999, 'action': 'SELL', 'verdict': 'lower', 'delta': -145500, 'delta_old_p75': -97000, 'n7': 3206, 'slope': 0.0, 'max48': 1899999, 'n48': 1059}
+   {'item': 'Ink-and-Wash Thought Bubble Ring', 'iid': 1112227, 'sold': '12-07 05:55', 'decided': '12-06 21:27', 'dflag': '', 'qty': 1, 'actual': 3499999, 'old_p75': 3299999, 'rec': 3387999, 'action': 'SELL', 'verdict': 'lower', 'delta': -108640, 'delta_old_p75': -194000, 'n7': 308, 'slope': 0.02, 'max48': 4300111, 'n48': 56}
+   {'item': 'Work Gloves', 'iid': 1082000, 'sold': '11-29 06:04', 'decided': '11-28 18:04', 'dflag': 'decision time guessed (sold-12h)', 'qty': 1, 'actual': 589999, 'old_p75': None, 'rec': 499999, 'action': 'SELL', 'verdict': 'lower', 'delta': -87300, 'delta_old_p75': 0, 'n7': 6, 'slope': -0.0029, 'max48': 590000, 'n48': 5}
+   {'item': 'Steel Pow', 'iid': 1082086, 'sold': '12-01 07:04', 'decided': '12-01 02:58', 'dflag': '', 'qty': 1, 'actual': 43999, 'old_p75': 69999, 'rec': 69999, 'action': 'SELL', 'verdict': 'miss', 'delta': -80000, 'delta_old_p75': -80000, 'n7': 27, 'slope': 0.0, 'max48': 65000, 'n48': 3}
+   {'item': 'Tania Sword', 'iid': 1702146, 'sold': '11-22 14:25', 'decided': '11-22 02:25', 'dflag': 'decision time guessed (sold-12h)', 'qty': 1, 'actual': 1039999, 'old_p75': 1009999, 'rec': 973999, 'action': 'CUT', 'verdict': 'lower', 'delta': -64020, 'delta_old_p75': -29100, 'n7': 751, 'slope': -0.0205, 'max48': 1444444, 'n48': 426}
+   {'item': 'Moon and Sun Cape', 'iid': 1107026, 'sold': '11-22 14:25', 'decided': '11-22 02:25', 'dflag': 'decision time guessed (sold-12h)', 'qty': 1, 'actual': 299999, 'old_p75': 299999, 'rec': 274999, 'action': 'CUT', 'verdict': 'lower', 'delta': -24250, 'delta_old_p75': 0, 'n7': 693, 'slope': -0.1, 'max48': 750000, 'n48': 492}
+best:
+   {'item': 'Blue Arten', 'iid': 1082056, 'sold': '12-01 03:29', 'decided': '12-01 02:58', 'dflag': '', 'qty': 1, 'actual': 1149999, 'old_p75': 1189999, 'rec': 1249999, 'action': 'SELL', 'verdict': 'cleared', 'delta': 97000, 'delta_old_p75': 38800, 'n7': 188, 'slope': 0.0, 'max48': 1500000, 'n48': 60}
+   {'item': 'Gloves Attack Scroll: Intermediate', 'iid': 2040801, 'sold': '11-29 18:35', 'decided': '11-29 06:35', 'dflag': 'decision time guessed (sold-12h)', 'qty': 1, 'actual': 1799999, 'old_p75': 1799999, 'rec': 1881999, 'action': 'SELL', 'verdict': 'cleared', 'delta': 79540, 'delta_old_p75': 0, 'n7': 4015, 'slope': 0.0297, 'max48': 2200000, 'n48': 1216}
+   {'item': 'Dark Shadow Pants', 'iid': 1060059, 'sold': '11-28 04:15', 'decided': '11-28 03:40', 'dflag': '', 'qty': 1, 'actual': 69999, 'old_p75': None, 'rec': 121999, 'action': 'SELL', 'verdict': 'cleared', 'delta': 50440, 'delta_old_p75': 0, 'n7': 25, 'slope': -0.0133, 'max48': 149999, 'n48': 7}
+   {'item': 'Tania Cloak', 'iid': 1107063, 'sold': '11-29 01:15', 'decided': '11-29 00:36', 'dflag': '', 'qty': 1, 'actual': 649999, 'old_p75': 684999, 'rec': 699999, 'action': 'SELL', 'verdict': 'cleared', 'delta': 48500, 'delta_old_p75': 33950, 'n7': 1248, 'slope': 0.0, 'max48': 860000, 'n48': 491}
+   {'item': 'Blue Arten', 'iid': 1082056, 'sold': '11-29 20:50', 'decided': '11-29 18:37', 'dflag': '', 'qty': 1, 'actual': 1149999, 'old_p75': 1099999, 'rec': 1199999, 'action': 'SELL', 'verdict': 'cleared', 'delta': 48500, 'delta_old_p75': -48500, 'n7': 180, 'slope': -0.0074, 'max48': 1500000, 'n48': 72}
+   {'item': "Man's Shirts", 'iid': 1057437, 'sold': '11-26 21:29', 'decided': '11-26 09:29', 'dflag': 'decision time guessed (sold-12h)', 'qty': 1, 'actual': 279999, 'old_p75': 299999, 'rec': 314999, 'action': 'SELL', 'verdict': 'cleared', 'delta': 33950, 'delta_old_p75': 19400, 'n7': 3579, 'slope': 0.0, 'max48': 350000, 'n48': 767}
+signal test (log error of the next-48h median; lower MAE / higher hit = better):
+   f_naive {'mae': 0.0685, 'direction_hit': None, 'n_calls': 0}
+   f_momentum {'mae': 0.0801, 'direction_hit': 0.667, 'n_calls': 1151}
+   f_momentum_half {'mae': 0.0712, 'direction_hit': 0.663, 'n_calls': 1117}
+   f_reversion {'mae': 0.0818, 'direction_hit': 0.292, 'n_calls': 555}
+   f_blend {'mae': 0.0813, 'direction_hit': 0.583, 'n_calls': 1241}
+   spikes_over_30d_+20pct {'n': 760, 'fell_next_48h': 0.387}
+   dips_under_30d_-20pct {'n': 120, 'rose_next_48h': 0.208}
+   n_points 2834
+   n_items 150
+exit 0

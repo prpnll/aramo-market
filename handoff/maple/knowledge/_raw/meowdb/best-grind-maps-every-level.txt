@@ -1,0 +1,350 @@
+← All guides
+Mechanics10 min read·By Nia Meow·Updated 2026-11-22
+Best Grind Maps for Every Level 1-70
+ContentsRanking method1/15
+Ant Tunnel through your 20s, the Kerning Subway from the 30s, Sleepy Dungeon in the late 50s, then the Camp and Remains maps past the Excavation Site in the 60s. The tables list up to four picks per level bracket with the EXP per hour players log there, plus one Forgotten Hollow map per bracket from level 36. Through level 60, each map's main EXP mob sits within two levels of the bracket.
+Contents
+Ranking method
+Level 1-10
+Level 11-15
+Level 16-20
+Level 21-25
+Level 26-30
+Level 31-35
+Level 36-40
+Level 41-45
+Level 46-50
+Level 51-55
+Level 56-60
+Level 61-70
+Party and loot picks
+Honorable mention: PQs and party bonus
+Ranking method
+EXP/hr is the range players log on that map, with the level they usually play it at. It comes from timed grinding sessions, on our Grind Tracker and other community trackers, plus community estimates for a typical character. Most players run a map a few levels above its monsters, so expect less if you arrive at the bracket's first level. A row marked est. has estimates only. Each table is sorted by the middle of its range. A map's Training loop tab shows the lap your own build walks there: try Excavation Site III.
+The Training Advisor recommends the best map based on your level, equipment, and expected EXP efficiency. Expected EXP is one factor. A drop you need can matter more than extra EXP, and a crowded channel slows any map. The party and loot picks near the end are maps worth a visit for a party or a drop.
+Portals to pots counts the portals on the shortest walk from the map to the nearest NPC selling potions. Return Scrolls skip the walk entirely.
+Parties change these numbers. A party splits each kill's EXP, then adds the party bonus. Six Maplers at the same level need about four to five times as many kills as one solo player before each of them matches the solo rate. Each member earns more than solo only on maps with more monsters than you can clear alone.
+Level 1-10
+Starter quests can cover much of this bracket. If you need a map for the last levels, use the ranked options below.
+L Forest I
+Street Victoria RoadEXP/hr 9.0K-9.1K est.Dominant mob Ribbon Pig (lv10)Portals to pots 3 (Kerning City Pharmacy)
+Broad mix from Snails up through Ribbon Pigs at lv 10. The mob levels climb with you, so there is no map-hop at lv 5 or lv 8.
+Construction Site North of Kerning City
+Street Victoria RoadEXP/hr 6.0K-6.3K est.Dominant mob Dark Stump (lv11)Portals to pots 3 (Kerning City Pharmacy)
+Broad lv 4-19 spread with Red Snails for early kills and Dark Stumps for late.
+The Tree That Grew II
+Street Victoria RoadEXP/hr 5.1K-5.4K est.Dominant mob Slime (lv6)Portals to pots 4 (Ellinia Department Store)
+Slimes and Stumps with a few Dark Stumps at the top end. Cleanest pure lv 5-11 grind in this bracket, no outleveled stragglers eating clear time.
+Map | Street | EXP/hr | Dominant mob | Portals to pots | Why | 
+L Forest I | Victoria Road | 9.0K-9.1K est. | Ribbon Pig (lv10) | 3 (Kerning City Pharmacy) | Broad mix from Snails up through Ribbon Pigs at lv 10. The mob levels climb with you, so there is no map-hop at lv 5 or lv 8. | 
+Construction Site North of Kerning City | Victoria Road | 6.0K-6.3K est. | Dark Stump (lv11) | 3 (Kerning City Pharmacy) | Broad lv 4-19 spread with Red Snails for early kills and Dark Stumps for late. | 
+The Tree That Grew II | Victoria Road | 5.1K-5.4K est. | Slime (lv6) | 4 (Ellinia Department Store) | Slimes and Stumps with a few Dark Stumps at the top end. Cleanest pure lv 5-11 grind in this bracket, no outleveled stragglers eating clear time. | 
+Level 11-15
+These maps move you out of the starter zones and into Victoria Island's dedicated hunting grounds. Use matching quests alongside them when you have any left.
+Tree Dungeon, Forest Up North IV
+Street Victoria RoadEXP/hr 22K-29K (Lv 23)Dominant mob Green Mushroom (lv14)Portals to pots 5 (Ellinia Department Store)
+Green Mushroom farm with a few low-level Slimes mixed in.
+Line 1 <Area 1>
+Street Kerning City SubwayEXP/hr 19K-32K (Lv 27)Dominant mob Bubbling (lv15)Portals to pots 3 (Kerning City Pharmacy)
+Single-mob map at exactly lv 15, one of the cleanest grinds in the bracket.
+West Rocky Mountain III
+Street Victoria RoadEXP/hr 18K (Lv 20)Dominant mob Green Mushroom (lv14)Portals to pots 5 (Perion Department Store)
+Green Mushroom-heavy with a few Axe Stumps and Dark Axe Stumps mixed in.
+Map | Street | EXP/hr | Dominant mob | Portals to pots | Why | 
+Tree Dungeon, Forest Up North IV | Victoria Road | 22K-29K (Lv 23) | Green Mushroom (lv14) | 5 (Ellinia Department Store) | Green Mushroom farm with a few low-level Slimes mixed in. | 
+Line 1 <Area 1> | Kerning City Subway | 19K-32K (Lv 27) | Bubbling (lv15) | 3 (Kerning City Pharmacy) | Single-mob map at exactly lv 15, one of the cleanest grinds in the bracket. | 
+West Rocky Mountain III | Victoria Road | 18K (Lv 20) | Green Mushroom (lv14) | 5 (Perion Department Store) | Green Mushroom-heavy with a few Axe Stumps and Dark Axe Stumps mixed in. | 
+Level 16-20
+Stirges carry this bracket. Dangerous Steam mixes them with Horny and Zombie Mushrooms, and Forest Up North III is the mushroom backup when both Kerning maps are crowded.
+Dangerous Steam
+Street DungeonEXP/hr 55K-67K (Lv 34)Dominant mob Stirge (lv20)Portals to pots 3 (Ant Tunnel Park)
+Stirge + Horny Mushroom + Zombie Mushroom combo for lv 20-24 players, bit more variety.
+Transfer Area
+Street Kerning City SubwayEXP/hr 31K-50K (Lv 30)Dominant mob Stirge (lv20)Portals to pots 4 (Kerning City Pharmacy)
+Single-mob Stirge map with a very tight layout, an easy pick for mages and bowmen.
+Tree Dungeon, Forest Up North III
+Street Victoria RoadEXP/hr 25K-42K (Lv 26)Dominant mob Horny Mushroom (lv22)Portals to pots 5 (Ellinia Department Store)
+Horny and Green Mushrooms with a few Slimes. The pick when both Kerning maps are crowded.
+Map | Street | EXP/hr | Dominant mob | Portals to pots | Why | 
+Dangerous Steam | Dungeon | 55K-67K (Lv 34) | Stirge (lv20) | 3 (Ant Tunnel Park) | Stirge + Horny Mushroom + Zombie Mushroom combo for lv 20-24 players, bit more variety. | 
+Transfer Area | Kerning City Subway | 31K-50K (Lv 30) | Stirge (lv20) | 4 (Kerning City Pharmacy) | Single-mob Stirge map with a very tight layout, an easy pick for mages and bowmen. | 
+Tree Dungeon, Forest Up North III | Victoria Road | 25K-42K (Lv 26) | Horny Mushroom (lv22) | 5 (Ellinia Department Store) | Horny and Green Mushrooms with a few Slimes. The pick when both Kerning maps are crowded. | 
+Kerning Party Quest unlocks at level 21. Run it for Squishy Shoes or the bonus room; the KPQ guide covers every stage.
+Level 21-25
+Almost everything worth grinding in this bracket sits inside the Ant Tunnel. Multiple maps with Horny Mushroom, Zombie Mushroom, and Evil Eye in overlapping level ranges.
+Deep Ant Tunnel I
+Street DungeonEXP/hr 51K-81K (Lv 38)Dominant mob Zombie Mushroom (lv24)Portals to pots 2 (Ant Tunnel Park)
+Deepest Ant Tunnel map, broader spread up to Jr. Boogie. Stepping stone to the Evil Eye caves.
+Ant Tunnel I
+Street DungeonEXP/hr 51K-72K (Lv 33)Dominant mob Horny Mushroom (lv22)Portals to pots 3 (Regular Sauna)
+Horny and Zombie Mushrooms on 26 spawn points, nothing else. Zombie Mushrooms drop the Claw Attack Scroll: Intermediate.
+Ant Tunnel Park
+Street DungeonEXP/hr 51K-61K (Lv 35)Dominant mob Evil Eye (lv27)Portals to pots 0 (Ant Tunnel Park)
+Perfect for lv 23-27 players. Adds Evil Eye to the Ant Tunnel mix.
+Ant Tunnel III
+Street DungeonEXP/hr 34K-64K (Lv 32)Dominant mob Zombie Mushroom (lv24)Portals to pots 6 (Ant Tunnel Park)
+Horny + Zombie Mushroom and nothing else. Ideal for lv 22-25.
+Map | Street | EXP/hr | Dominant mob | Portals to pots | Why | 
+Deep Ant Tunnel I | Dungeon | 51K-81K (Lv 38) | Zombie Mushroom (lv24) | 2 (Ant Tunnel Park) | Deepest Ant Tunnel map, broader spread up to Jr. Boogie. Stepping stone to the Evil Eye caves. | 
+Ant Tunnel I | Dungeon | 51K-72K (Lv 33) | Horny Mushroom (lv22) | 3 (Regular Sauna) | Horny and Zombie Mushrooms on 26 spawn points, nothing else. Zombie Mushrooms drop the Claw Attack Scroll: Intermediate. | 
+Ant Tunnel Park | Dungeon | 51K-61K (Lv 35) | Evil Eye (lv27) | 0 (Ant Tunnel Park) | Perfect for lv 23-27 players. Adds Evil Eye to the Ant Tunnel mix. | 
+Ant Tunnel III | Dungeon | 34K-64K (Lv 32) | Zombie Mushroom (lv24) | 6 (Ant Tunnel Park) | Horny + Zombie Mushroom and nothing else. Ideal for lv 22-25. | 
+Ad blocked? Fair. NiaDB pays for catnip with ads. No hard feelings.Tip jar →
+Level 26-30
+Evil Eye is the bracket's main draw. Clear your Sleepywood quests too, the level ranges line up.
+The Cave of Evil Eye III
+Street DungeonEXP/hr 68K-85K (Lv 41)Dominant mob Evil Eye (lv27)Portals to pots 3 (Ant Tunnel Park)
+Near-pure Evil Eye at lv 27 with only a rare lv 35 Jr. Boogie 2 on a timed spawn. If you want an almost single-mob grind with no off-spawns to dodge, this is the cave.
+Deep Ant Tunnel I
+Street DungeonEXP/hr 51K-81K (Lv 38)Dominant mob Zombie Mushroom (lv24)Portals to pots 2 (Ant Tunnel Park)
+Broadest spread in the cluster: Horny + Zombie Mushroom + Evil Eye + a handful of Jr. Boogies at lv 35. Best if you plan to stay on the same map through 30.
+Ant Tunnel Park
+Street DungeonEXP/hr 51K-61K (Lv 35)Dominant mob Evil Eye (lv27)Portals to pots 0 (Ant Tunnel Park)
+Evil Eye dominant with Horny Mushroom and Zombie Mushroom carrying the lower end.
+Map | Street | EXP/hr | Dominant mob | Portals to pots | Why | 
+The Cave of Evil Eye III | Dungeon | 68K-85K (Lv 41) | Evil Eye (lv27) | 3 (Ant Tunnel Park) | Near-pure Evil Eye at lv 27 with only a rare lv 35 Jr. Boogie 2 on a timed spawn. If you want an almost single-mob grind with no off-spawns to dodge, this is the cave. | 
+Deep Ant Tunnel I | Dungeon | 51K-81K (Lv 38) | Zombie Mushroom (lv24) | 2 (Ant Tunnel Park) | Broadest spread in the cluster: Horny + Zombie Mushroom + Evil Eye + a handful of Jr. Boogies at lv 35. Best if you plan to stay on the same map through 30. | 
+Ant Tunnel Park | Dungeon | 51K-61K (Lv 35) | Evil Eye (lv27) | 0 (Ant Tunnel Park) | Evil Eye dominant with Horny Mushroom and Zombie Mushroom carrying the lower end. | 
+Level 31-35
+The Kerning Subway Jr. Wraith maps start paying off here. The Burnt Land V is the Fire Boar option, at lv 32. Curse Eyes (lv 33) fill Tree Dungeon, Forest Up North VIII, the bracket's Curse Eye pick. VII and IX hold them too.
+Tree Dungeon, Forest Up North VIII
+Street Victoria RoadEXP/hr 94K-123K (Lv 45)Dominant mob Curse Eye (lv33)Portals to pots 5 (Ellinia Department Store)
+17 Curse Eye spawn points and no other mob. Curse Eyes drop the Bow Attack Scroll: Greater.
+The Burnt Land V
+Street Warning StreetEXP/hr 63K-104K (Lv 43)Dominant mob Fire Boar (lv32)Portals to pots 8 (Perion Department Store)
+Fire Boar grind with a few Lupins and Dark Axe Stumps for variety. The quests out here pay EXP too.
+Line 2 <Area 1>
+Street Kerning City SubwayEXP/hr 65K-75K (Lv 40)Dominant mob Jr. Wraith (lv34)Portals to pots 5 (Kerning City Pharmacy)
+Jr. Wraith grind kicks in. Subway density plus perfect lv match for 32-34 players.
+Line 1 <Area 2>
+Street Kerning City SubwayEXP/hr 56K-69K (Lv 38)Dominant mob Jr. Wraith (lv34)Portals to pots 5 (Kerning City Pharmacy)
+Alternate subway map for Jr. Wraith. Less popular than Line 2, so it may be quieter.
+Map | Street | EXP/hr | Dominant mob | Portals to pots | Why | 
+Tree Dungeon, Forest Up North VIII | Victoria Road | 94K-123K (Lv 45) | Curse Eye (lv33) | 5 (Ellinia Department Store) | 17 Curse Eye spawn points and no other mob. Curse Eyes drop the Bow Attack Scroll: Greater. | 
+The Burnt Land V | Warning Street | 63K-104K (Lv 43) | Fire Boar (lv32) | 8 (Perion Department Store) | Fire Boar grind with a few Lupins and Dark Axe Stumps for variety. The quests out here pay EXP too. | 
+Line 2 <Area 1> | Kerning City Subway | 65K-75K (Lv 40) | Jr. Wraith (lv34) | 5 (Kerning City Pharmacy) | Jr. Wraith grind kicks in. Subway density plus perfect lv match for 32-34 players. | 
+Line 1 <Area 2> | Kerning City Subway | 56K-69K (Lv 38) | Jr. Wraith (lv34) | 5 (Kerning City Pharmacy) | Alternate subway map for Jr. Wraith. Less popular than Line 2, so it may be quieter. | 
+Level 36-40
+The Florina Beach crab maps are the late-30s standout. Low PDEF, high density, no knockback issues. Monkey Forest is the jungle alternative for anyone grinding Lupin + Zombie Lupin.
+Monkey Forest I
+Street Hidden StreetEXP/hr 112K-129K (Lv 45)Dominant mob Lupin (lv37)Portals to pots 4 (Ellinia Department Store)
+Lupins hold 14 of the 23 spawn points and give most of the EXP. They drop Kumbi Throwing Stars, and the Green Mushrooms drop Pan Lid.
+Monkey Forest II
+Street Victoria RoadEXP/hr 109K-131K (Lv 48)Dominant mob Zombie Lupin (lv41)Portals to pots 5 (Ellinia Department Store)
+Mixed Lupin + Zombie Lupin, lets you stretch into lv 40+ territory as you level up.
+Lorang Lorang
+Street Florina RoadEXP/hr 101K-121K (Lv 45)Dominant mob Lorang (lv38)Portals to pots 2 (Florina Beach)
+Alternate Lorang map, slightly smaller. Can be quieter when the main Lorang spot is packed.
+Forgotten Entrance III
+Street Shallow PassageEXP/hr 100K (Lv 45)Dominant mob Glowshroom (lv39)Portals to pots 6 (Ellinia Department Store)
+Glowshrooms and Raffles hold 33 of the 44 spawn points, with Curse Eyes on the rest. Its east portal leads back to the Tree Tunnel north of Ellinia.
+A Look-Out Shed Around the Beach
+Street Florina RoadEXP/hr 75K-95K (Lv 43)Dominant mob Lorang (lv38)Portals to pots 1 (Florina Beach)
+Lorang density with Lupin support. One of the highest EXP/hr maps in the game for this level.
+Map | Street | EXP/hr | Dominant mob | Portals to pots | Why | 
+Monkey Forest I | Hidden Street | 112K-129K (Lv 45) | Lupin (lv37) | 4 (Ellinia Department Store) | Lupins hold 14 of the 23 spawn points and give most of the EXP. They drop Kumbi Throwing Stars, and the Green Mushrooms drop Pan Lid. | 
+Monkey Forest II | Victoria Road | 109K-131K (Lv 48) | Zombie Lupin (lv41) | 5 (Ellinia Department Store) | Mixed Lupin + Zombie Lupin, lets you stretch into lv 40+ territory as you level up. | 
+Lorang Lorang | Florina Road | 101K-121K (Lv 45) | Lorang (lv38) | 2 (Florina Beach) | Alternate Lorang map, slightly smaller. Can be quieter when the main Lorang spot is packed. | 
+Forgotten Entrance III | Shallow Passage | 100K (Lv 45) | Glowshroom (lv39) | 6 (Ellinia Department Store) | Glowshrooms and Raffles hold 33 of the 44 spawn points, with Curse Eyes on the rest. Its east portal leads back to the Tree Tunnel north of Ellinia. | 
+A Look-Out Shed Around the Beach | Florina Road | 75K-95K (Lv 43) | Lorang (lv38) | 1 (Florina Beach) | Lorang density with Lupin support. One of the highest EXP/hr maps in the game for this level. | 
+For a steady solo spot, look below your level. The Murky Swamp II has 12 Jr. Necki (lv 21) and 14 Ligator (lv 31) spawns, and Excavation Site III has Wooden Masks and Rocky Masks (lv 23-24). Both loops are shorter than either beach map's, and neither needs a party. Excavation Site III is often crowded. Neither map is in the table, because their monsters sit well below the bracket. Best Money Making Grind Maps ranks both for mesos, with their drops and prices.
+Level 41-45
+This is the hardest bracket to grind; gear starts to decide your clear speed. The Monkey Swamp maps are the forgiving option: Zombie Lupin's low defense keeps your damage respectable even if your gear is behind. Hanging Gardens of Rot in the Forgotten Hollow packs 29 Aqumanders at lv 43.
+Tree Dungeon, Monkey Forest II
+Street Hidden StreetEXP/hr 107K-140K (Lv 52)Dominant mob Zombie Lupin (lv41)Portals to pots 6 (Ellinia Department Store)
+Hidden Street alternative that fewer players know about.
+Dangerous Valley
+Street Hidden StreetEXP/hr 105K-125K (Lv 50)Dominant mob Copper Drake (lv45)Portals to pots 3 (Perion Department Store)
+Fire Boar and Copper Drake on one map.
+Another Path
+Street DungeonEXP/hr 89K-111K (Lv 48)Dominant mob Cold Eye (lv40)Portals to pots 9 (Ant Tunnel Park)
+23 Cold Eye spawn points and no other mob. Cold Eyes drop Icicles. They resist ice and take extra damage from fire.
+Monkey Swamp II
+Street Hidden StreetEXP/hr 87K-106K (Lv 45)Dominant mob Zombie Lupin (lv41)Portals to pots 8 (Kerning City Pharmacy)
+Zombie Lupins and Lupins hold 23 of the 26 spawn points. The other 3 are Jr. Neckis.
+Hanging Gardens of Rot
+Street Hidden StreetEXP/hr 91K (Lv 46) est.Dominant mob Aqumander (lv43)Portals to pots 4 (Cave Fairy Store)
+29 Aqumander spawns plus Glowshrooms and Rafflesias. Tree Dungeon, Monkey Forest II earns more mesos.
+Map | Street | EXP/hr | Dominant mob | Portals to pots | Why | 
+Tree Dungeon, Monkey Forest II | Hidden Street | 107K-140K (Lv 52) | Zombie Lupin (lv41) | 6 (Ellinia Department Store) | Hidden Street alternative that fewer players know about. | 
+Dangerous Valley | Hidden Street | 105K-125K (Lv 50) | Copper Drake (lv45) | 3 (Perion Department Store) | Fire Boar and Copper Drake on one map. | 
+Another Path | Dungeon | 89K-111K (Lv 48) | Cold Eye (lv40) | 9 (Ant Tunnel Park) | 23 Cold Eye spawn points and no other mob. Cold Eyes drop Icicles. They resist ice and take extra damage from fire. | 
+Monkey Swamp II | Hidden Street | 87K-106K (Lv 45) | Zombie Lupin (lv41) | 8 (Kerning City Pharmacy) | Zombie Lupins and Lupins hold 23 of the 26 spawn points. The other 3 are Jr. Neckis. | 
+Hanging Gardens of Rot | Hidden Street | 91K (Lv 46) est. | Aqumander (lv43) | 4 (Cave Fairy Store) | 29 Aqumander spawns plus Glowshrooms and Rafflesias. Tree Dungeon, Monkey Forest II earns more mesos. | 
+Level 46-50
+The Kerning Subway Wraith maps fill this bracket, and Forbidden Entrance is the Forgotten Hollow pick. Hot Sand on Florina Road is the Tortie + Clang alternative. Lightning mages get an elemental bonus on the Clangs; the more numerous Torties have no weakness.
+Forbidden Entrance
+Street Shallow PassageEXP/hr 133K (Lv 52)Dominant mob Duskmander (lv50)Portals to pots 3 (Cave Fairy Store)
+Duskmanders and Rafflesias hold 25 of the 32 spawn points. Luma's shop is 3 portals away, the shortest walk to pots in this bracket.
+Line 1 <Area 4>
+Street Kerning City SubwayEXP/hr 95K-146K (Lv 51)Dominant mob Wraith (lv48)Portals to pots 7 (Kerning City Pharmacy)
+The other pure Wraith subway. A bit smaller than Line 2 Area 3 (59 vs 68 spawn points), but plays identically. Pick whichever is less crowded.
+Line 2 <Area 3>
+Street Kerning City SubwayEXP/hr 96K-142K (Lv 51)Dominant mob Wraith (lv48)Portals to pots 7 (Kerning City Pharmacy)
+Pure Wraith at lv 48, nothing else spawns. Lightning mages will love the layout. Every kill is on-level.
+Line 2 <Area 2>
+Street Kerning City SubwayEXP/hr 81K-114K (Lv 50)Dominant mob Wraith (lv48)Portals to pots 6 (Kerning City Pharmacy)
+Mixed Jr. Wraith and Wraith pool with a few Jr. Necki spawns you can ignore. Best pick once you are lv 47-48 and can two-shot Wraiths.
+Map | Street | EXP/hr | Dominant mob | Portals to pots | Why | 
+Forbidden Entrance | Shallow Passage | 133K (Lv 52) | Duskmander (lv50) | 3 (Cave Fairy Store) | Duskmanders and Rafflesias hold 25 of the 32 spawn points. Luma's shop is 3 portals away, the shortest walk to pots in this bracket. | 
+Line 1 <Area 4> | Kerning City Subway | 95K-146K (Lv 51) | Wraith (lv48) | 7 (Kerning City Pharmacy) | The other pure Wraith subway. A bit smaller than Line 2 Area 3 (59 vs 68 spawn points), but plays identically. Pick whichever is less crowded. | 
+Line 2 <Area 3> | Kerning City Subway | 96K-142K (Lv 51) | Wraith (lv48) | 7 (Kerning City Pharmacy) | Pure Wraith at lv 48, nothing else spawns. Lightning mages will love the layout. Every kill is on-level. | 
+Line 2 <Area 2> | Kerning City Subway | 81K-114K (Lv 50) | Wraith (lv48) | 6 (Kerning City Pharmacy) | Mixed Jr. Wraith and Wraith pool with a few Jr. Necki spawns you can ignore. Best pick once you are lv 47-48 and can two-shot Wraiths. | 
+Level 51-55
+Staying on the Wraith subway maps is a fine choice here. For on-level mobs, try the Clang beach map or the Croco swamp.
+Precipice of Darkness
+Street Deep PassageEXP/hr 116K-137K (Lv 59)Dominant mob Rotten Mushroom (lv56)Portals to pots 2 (Bygone Days)
+15 Rotten Mushroom spawns give over half the EXP. Duskmanders, Zombie Lupins and Zombie Mushrooms fill the rest.
+Lorang and Clang
+Street Florina RoadEXP/hr 94K-108K (Lv 51)Dominant mob Clang (lv49)Portals to pots 3 (Florina Beach)
+Clangs carry about 70% of the EXP, with Lorangs mixed in. Same beach as the lv 36-40 crab maps.
+Dangerous Croko II
+Street Warning StreetEXP/hr 83K (Lv 51)Dominant mob Croco (lv52)Portals to pots 6 (Kerning City Pharmacy)
+Crocos carry four-fifths of the EXP. The Jr. Neckis and Slimes are filler you clear on the way.
+Map | Street | EXP/hr | Dominant mob | Portals to pots | Why | 
+Precipice of Darkness | Deep Passage | 116K-137K (Lv 59) | Rotten Mushroom (lv56) | 2 (Bygone Days) | 15 Rotten Mushroom spawns give over half the EXP. Duskmanders, Zombie Lupins and Zombie Mushrooms fill the rest. | 
+Lorang and Clang | Florina Road | 94K-108K (Lv 51) | Clang (lv49) | 3 (Florina Beach) | Clangs carry about 70% of the EXP, with Lorangs mixed in. Same beach as the lv 36-40 crab maps. | 
+Dangerous Croko II | Warning Street | 83K (Lv 51) | Croco (lv52) | 6 (Kerning City Pharmacy) | Crocos carry four-fifths of the EXP. The Jr. Neckis and Slimes are filler you clear on the way. | 
+Level 56-60
+Another Sanctuary in the Forgotten Hollow and the three Sleepy Dungeon maps carry the late 50s.
+Sleepy Dungeon IV
+Street DungeonEXP/hr 185K (Lv 64)Dominant mob Dark Stone Golem (lv58)Portals to pots 6 (Cave Fairy Store)
+7 Dark Stone Golem spawns give over half the EXP. Curse Eyes hold 14 of the other 23 spawn points. The Golems drop Tobi Throwing Stars.
+Sleepy Dungeon III
+Street DungeonEXP/hr 145K-168K (Lv 60)Dominant mob Dark Stone Golem (lv58)Portals to pots 5 (Regular Sauna)
+A similar mix at half the size, 45 spawn points. Go here when V is crowded.
+Another Sanctuary
+Street Deep PassageEXP/hr 116K-158K (Lv 65)Dominant mob Rotten Mushroom (lv56)Portals to pots 4 (Bygone Days)
+Rotten Mushrooms and Sporewoods give 91% of the EXP. Fewer spawn points than Sleepy Dungeon V, but every main mob is in this bracket.
+Sleepy Dungeon V
+Street DungeonEXP/hr 98K (Lv 57)Dominant mob Dark Stone Golem (lv58)Portals to pots 5 (Cave Fairy Store)
+88 spawn points, the most in this bracket: Dark Stone Golems plus a lot of Lupins and Curse Eyes.
+Map | Street | EXP/hr | Dominant mob | Portals to pots | Why | 
+Sleepy Dungeon IV | Dungeon | 185K (Lv 64) | Dark Stone Golem (lv58) | 6 (Cave Fairy Store) | 7 Dark Stone Golem spawns give over half the EXP. Curse Eyes hold 14 of the other 23 spawn points. The Golems drop Tobi Throwing Stars. | 
+Sleepy Dungeon III | Dungeon | 145K-168K (Lv 60) | Dark Stone Golem (lv58) | 5 (Regular Sauna) | A similar mix at half the size, 45 spawn points. Go here when V is crowded. | 
+Another Sanctuary | Deep Passage | 116K-158K (Lv 65) | Rotten Mushroom (lv56) | 4 (Bygone Days) | Rotten Mushrooms and Sporewoods give 91% of the EXP. Fewer spawn points than Sleepy Dungeon V, but every main mob is in this bracket. | 
+Sleepy Dungeon V | Dungeon | 98K (Lv 57) | Dark Stone Golem (lv58) | 5 (Cave Fairy Store) | 88 spawn points, the most in this bracket: Dark Stone Golems plus a lot of Lupins and Curse Eyes. | 
+Level 61-70
+Past the Excavation Site, Camp 3 and Remains <Tomb> IV carry the 60s on Victoria Island. Their Officer Skeletons (lv 63) and Commander Skeletons (lv 73) refill with every wave. So do the Wild Kargos (lv 62) in The Tunnel That Lost Light II, mixed in with Cold Eyes and Drakes. Tauromacis (lv 70) and Taurospear (lv 75) stay on timed respawns. Both picks sit 14 to 15 portals from pots. Best Money Making Grind Maps ranks the Camp and Remains <Tomb> maps near the top for mesos. Another Sanctuary in the Forgotten Hollow is still a pick, though its Rotten Mushrooms (lv 56) and Sporewoods (lv 59) sit below the bracket.
+Camp 3
+Street Victoria RoadEXP/hr 138K-195K (Lv 70)Dominant mob Officer Skeleton (lv63)Portals to pots 15 (Perion Department Store)
+Officer Skeletons hold 14 of the 20 spawn points, with Skeleton Soldiers (lv 57) on the rest. Its one portal leads to Remains <Tomb> IV.
+Dangerous Valley II
+Street Hidden StreetEXP/hr 155K (Lv 66)Dominant mob Red Drake (lv60)Portals to pots 4 (Perion Department Store)
+Red Drakes drop Steely Throwing Knives. Fire Boars and Copper Drakes fill the rest of the map.
+Remains <Tomb> IV
+Street Victoria RoadEXP/hr 140K-149K (Lv 70)Dominant mob Officer Skeleton (lv63)Portals to pots 14 (Perion Department Store)
+Officer Skeletons and Commander Skeletons (lv 73) share its 14 spawn points. Camp 3 and Remains <Cliff> open off this map.
+Another Sanctuary
+Street Deep PassageEXP/hr 116K-158K (Lv 65)Dominant mob Rotten Mushroom (lv56)Portals to pots 4 (Bygone Days)
+Its Rotten Mushrooms (lv 56) and Sporewoods (lv 59) sit below this bracket.
+Map | Street | EXP/hr | Dominant mob | Portals to pots | Why | 
+Camp 3 | Victoria Road | 138K-195K (Lv 70) | Officer Skeleton (lv63) | 15 (Perion Department Store) | Officer Skeletons hold 14 of the 20 spawn points, with Skeleton Soldiers (lv 57) on the rest. Its one portal leads to Remains <Tomb> IV. | 
+Dangerous Valley II | Hidden Street | 155K (Lv 66) | Red Drake (lv60) | 4 (Perion Department Store) | Red Drakes drop Steely Throwing Knives. Fire Boars and Copper Drakes fill the rest of the map. | 
+Remains <Tomb> IV | Victoria Road | 140K-149K (Lv 70) | Officer Skeleton (lv63) | 14 (Perion Department Store) | Officer Skeletons and Commander Skeletons (lv 73) share its 14 spawn points. Camp 3 and Remains <Cliff> open off this map. | 
+Another Sanctuary | Deep Passage | 116K-158K (Lv 65) | Rotten Mushroom (lv56) | 4 (Bygone Days) | Its Rotten Mushrooms (lv 56) and Sporewoods (lv 59) sit below this bracket. | 
+Party and loot picks
+Pick these for a drop you need or room for a bigger party.
+Henesys Hunting Ground I
+Mob levels 2-14EXP/hr 12K (Lv 17)Portals to pots 2 (Henesys Town Hall)
+Seven mob types, from Blue Snails up to Green Mushrooms, in one map. You can stay here from your first Victoria level to about 15.
+Dungeon, Southern Forest I
+Mob levels 6EXP/hr 3.8K est.Portals to pots 5 (Ellinia Department Store)
+21 Slime spawns and nothing else, so every kill takes the same hits. Slimes drop Slime Bubbles.
+The Pig Beach
+Mob levels 2-28EXP/hr 15K-23K (Lv 21)Portals to pots 6 (Lith Harbor)
+Pigs and Ribbon Pigs drop Leather, Stiff Feathers, and Pig's Heads. The single Iron Hog respawns once an hour.
+Damp Forest
+Mob levels 6-21EXP/hr 27K-65K (Lv 31)Portals to pots 7 (Henesys Town Hall)
+11 Jr. Necki spawns mixed with Octopuses. Farm Jr. Necki Skins here.
+Land of Wild Boar
+Mob levels 23-35EXP/hr 67K-82K (Lv 37)Portals to pots 3 (Perion Department Store)
+Wild Boars drop Leather and Animal Fur Bundles. Dark Axe Stumps drop Wooden Tops and Sap of Ancient Tree. The Jr. Boogies respawn every 5 to 10 minutes.
+The Burnt Land II
+Mob levels 23-32EXP/hr 81K-99K (Lv 40)Portals to pots 5 (Perion Department Store)
+Fire Boars drop Arwen's Glass Shoe, Diamond Ore, and Wolbi Throwing Stars. Dark Axe Stumps add Wooden Tops.
+Dangerous Valley
+Mob levels 32-45EXP/hr 105K-125K (Lv 50)Portals to pots 3 (Perion Department Store)
+Fire Boars and Copper Drakes, both weak to ice. A strong I/L Wizard map in the early 40s.
+Drake Hunting Ground
+Mob levels 22-50EXP/hr 133K-154K (Lv 53)Portals to pots 5 (Ant Tunnel Park)
+Drakes drop Dragon Skin and Drake's Blood. Dragon Skin goes into 23 crafting recipes, mostly shoes and gloves.
+Line 2 <Area 3>
+Mob levels 48EXP/hr 96K-142K (Lv 51)Portals to pots 7 (Kerning City Pharmacy)
+Wraiths drop the Red Whip, a Lv 35 one-handed sword with 15 Speed.
+The Entrance of Golem's Temple
+Mob levels 19-56EXP/hr 109K (Lv 56)Portals to pots 5 (Henesys Town Hall)
+Stone Golems drop Steel Slain. Tobi Throwing Stars come from the Dark Stone Golems in Sleepy Dungeon.
+Map | Mob levels | EXP/hr | Portals to pots | Pick it for | 
+Henesys Hunting Ground I | 2-14 | 12K (Lv 17) | 2 (Henesys Town Hall) | Seven mob types, from Blue Snails up to Green Mushrooms, in one map. You can stay here from your first Victoria level to about 15. | 
+Dungeon, Southern Forest I | 6 | 3.8K est. | 5 (Ellinia Department Store) | 21 Slime spawns and nothing else, so every kill takes the same hits. Slimes drop Slime Bubbles. | 
+The Pig Beach | 2-28 | 15K-23K (Lv 21) | 6 (Lith Harbor) | Pigs and Ribbon Pigs drop Leather, Stiff Feathers, and Pig's Heads. The single Iron Hog respawns once an hour. | 
+Damp Forest | 6-21 | 27K-65K (Lv 31) | 7 (Henesys Town Hall) | 11 Jr. Necki spawns mixed with Octopuses. Farm Jr. Necki Skins here. | 
+Land of Wild Boar | 23-35 | 67K-82K (Lv 37) | 3 (Perion Department Store) | Wild Boars drop Leather and Animal Fur Bundles. Dark Axe Stumps drop Wooden Tops and Sap of Ancient Tree. The Jr. Boogies respawn every 5 to 10 minutes. | 
+The Burnt Land II | 23-32 | 81K-99K (Lv 40) | 5 (Perion Department Store) | Fire Boars drop Arwen's Glass Shoe, Diamond Ore, and Wolbi Throwing Stars. Dark Axe Stumps add Wooden Tops. | 
+Dangerous Valley | 32-45 | 105K-125K (Lv 50) | 3 (Perion Department Store) | Fire Boars and Copper Drakes, both weak to ice. A strong I/L Wizard map in the early 40s. | 
+Drake Hunting Ground | 22-50 | 133K-154K (Lv 53) | 5 (Ant Tunnel Park) | Drakes drop Dragon Skin and Drake's Blood. Dragon Skin goes into 23 crafting recipes, mostly shoes and gloves. | 
+Line 2 <Area 3> | 48 | 96K-142K (Lv 51) | 7 (Kerning City Pharmacy) | Wraiths drop the Red Whip, a Lv 35 one-handed sword with 15 Speed. | 
+The Entrance of Golem's Temple | 19-56 | 109K (Lv 56) | 5 (Henesys Town Hall) | Stone Golems drop Steel Slain. Tobi Throwing Stars come from the Dark Stone Golems in Sleepy Dungeon. | 
+Four maps are reached through a hidden portal on another map: Mushroom Garden from A Hill West of Henesys, The Pig Beach from 3-Way Road-Split, Caution Falling Down from Kerning City Construction Site, and The Swamp of Despair I from Kerning City.
+Honorable mention: PQs and party bonus
+Kerning Party Quest unlocks at level 21. Map capacity stays the same for a party of up to six. The bonus room after King Slime, 1st Accompaniment <Bonus>, holds 24 Horny Mushrooms and 12 Green Mushrooms. Players log 50K-57K EXP/hr there, usually at Lv 33. Its Green Mushrooms drop Pan Lid.
+Once the rest of the party leaves, you can stay in the bonus room for about 20 to 25 minutes before the game sends you out. The mobs are easy to clear in your mid 30s, making it a strong solo or even duo farming session. A fast party clears about ten runs an hour. Stage-clear EXP grows with your level from 21 to 30, so below 30 the bonus room is usually worth staying for.
+Your class, gear, mastery, party size, movement between platforms, and time between groups all change the real result. Timed a better loop? Tell us in the MeowDB Discord.
+Classes11 min read
+Beginner's Guide: MapleStory Classic World
+Your first hours in MapleStory Classic World: Maple Island, first job, AP, potions that stretch your mesos, and quests worth doing to level 55.
+Classes20 min read
+MapleStory Classic Warrior Build and Leveling Guide: Lv 1-30
+MapleStory Classic Warrior guide for levels 1-30 with AP, Accuracy, skills, equipment, Training Advisor maps, and second-job choices.
+Classes29 min read
+MapleStory Classic Magician Build and Leveling Guide: Lv 1-30
+Magician guide for levels 1-30 with AP and SP allocation, Energy Bolt vs Magic Claw, equipment, shields, potions, and Training Advisor maps.
+Classes19 min read
+MapleStory Classic Bowman Build and Leveling Guide: Lv 1-30
+Bowman guide for levels 1-30 with AP and SP allocation, Arrow Blow vs Double Shot, bows, crossbows, arrows, gear, and Training Advisor maps.
+Classes24 min read
+MapleStory Classic Thief Build and Leveling Guide: Lv 1-30
+MapleStory Classic Thief guide for levels 1-30 with Lucky Seven SP, AP, Accuracy, equipment, Sindit advice, and Training Advisor maps.
+Mechanics16 min read
+MapleStory Classic Damage Formula
+Physical and magic damage formulas for MapleStory Classic, with a compact cheat sheet. Expand the exact combat rules when you need them.
+Mechanics5 min read
+EXP Table Lv 1-100
+EXP requirements for levels 1-100 in MapleStory Classic World, with cumulative totals, job advancement milestones and the formula behind every row.
+Mechanics6 min read
+MapleStory Classic World Glossary
+Every acronym, slang term, and game mechanic you need to know for MapleStory Classic World, grouped by category from leveling to economy.
+See also
+Map database (every map with Base Rates) →
+Monster database (full stats, EXP, drops) →
+EXP Table Lv 1-100 (cumulative milestones) →
+Class tier list (pick the best grinder for your bracket) →
+Quest tracker (best EXP comes from quests pre-30) →
+Contents15
+1Ranking method
+2Level 1-10
+3Level 11-15
+4Level 16-20
+5Level 21-25
+6Level 26-30
+7Level 31-35
+8Level 36-40
+9Level 41-45
+10Level 46-50
+11Level 51-55
+12Level 56-60
+13Level 61-70
+14Party and loot picks
+15Honorable mention: PQs and party bonus
+Random Dad Joke
+What did the cat say after reading the whole guide? Ameowzing.
+More guides
+World
+What is MapleStory Classic World?
+World
+Forgotten Hollow Guide: Quests, Monsters and Maps (Lv 39-60)
+Classes
+Beginner's Guide: MapleStory Classic World
+Comments
+Loading comments...

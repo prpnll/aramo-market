@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+# Check the collector: restart if the process is gone or the heartbeat is stale.
+# A live process whose newest-listings feed has not been polled for 30+ min is also
+# unhealthy: log/set the stale_feed flag. Do NOT restart while the feed is quota-paused
+# (remaining <= feed_hard_stop_calls). start.sh loads the token via token_loader.
+# Never prints the token.
+set -euo pipefail
+HERE="$(cd "$(dirname "$0")" && pwd)"
+cd "$HERE"
+LOG="$HERE/logs/watchdog.log"
+mkdir -p logs
+ts() { date '+%F %T %Z'; }
+
+line=$(python3 "$HERE/watchdog_check.py")
+echo "$(ts) $line" >> "$LOG"
+action=$(echo "$line" | sed -n 's/.*action=\([^ ]*\).*/\1/p')
+if [ "$action" = "restart" ]; then
+  echo "$(ts) restarting ($line)" >> "$LOG"
+  "$HERE/start.sh" >> "$LOG" 2>&1 || echo "$(ts) start.sh failed rc=$?" >> "$LOG"
+elif [ "$action" = "flag_only" ]; then
+  echo "$(ts) stale feed while quota-paused; flag set, no restart" >> "$LOG"
+fi
+exit 0

@@ -1,0 +1,58 @@
+{
+ "listings_from": "2026-11-25 23:51 CET",
+ "listings_to": "2026-12-07 19:08 CET",
+ "hours_observed": 180,
+ "occ_mean": 6.78,
+ "occ_max": 23,
+ "occ_mean_frac": 0.2824,
+ "hours_at_24": 0,
+ "hours_ge_18": 6,
+ "hours_ge_20": 4,
+ "shop_slots": 24,
+ "flat_per_day": 40000,
+ "assumption": "Occupancy from Aramo listings_clean, hourly, stack-aware (stack items share a slot). Never observed a full shop (max 23/24). full_only therefore charges 0 unless a hold day had an hour at 24. scaled uses 40k \u00d7 observed occupancy/24 (mean fraction 28.2%; holds with no observed hours, including the pre-listing sales-proxy period, use that global mean). Ledger unit-counts overstate slots (no stacking, HOLD vs listed unclear) and were not used for charges."
+}
+
+== BUY_TO_HOLD
+  1 night (n=45, listings 5, proxy 40)
+    full_only n=45 wins=39 hit=0.867 net=+2,867,565 per=63723 PASS | worst Icicle 12-02 21:00 net -382,999
+    scaled    n=45 wins=39 hit=0.867 net=+2,365,207 per=52560 PASS | worst Icicle 12-02 21:00 net -394,295
+    zero      n=45 wins=39 hit=0.867 net=+2,867,565 per=63723 PASS | worst Icicle 12-02 21:00 net -382,999
+    flat40k   n=45 wins=38 hit=0.844 net=+1,067,565 per=23723 PASS | worst Icicle 12-02 21:00 net -422,999
+  2 nights (n=45, listings 5, proxy 40)
+    full_only n=45 wins=38 hit=0.844 net=+4,015,280 per=89228 PASS | worst Icicle 12-02 21:00 net -305,399
+    scaled    n=45 wins=38 hit=0.844 net=+3,034,120 per=67424 PASS | worst Icicle 12-02 21:00 net -321,787
+    zero      n=45 wins=38 hit=0.844 net=+4,015,280 per=89228 PASS | worst Icicle 12-02 21:00 net -305,399
+    flat40k   n=45 wins=37 hit=0.822 net=+415,280 per=9228 PASS | worst Icicle 12-02 21:00 net -385,399
+  3 nights (n=45, listings 5, proxy 40)
+    full_only n=45 wins=39 hit=0.867 net=+5,196,728 per=115482 PASS | worst Gloves Crit. Rate Scroll: Intermediate 11-05 21:00 net -334,222
+    scaled    n=45 wins=38 hit=0.844 net=+3,692,471 per=82054 PASS | worst Gloves Crit. Rate Scroll: Intermediate 11-05 21:00 net -368,110
+    zero      n=45 wins=39 hit=0.867 net=+5,196,728 per=115482 PASS | worst Gloves Crit. Rate Scroll: Intermediate 11-05 21:00 net -334,222
+    flat40k   n=45 wins=24 hit=0.533 net=-203,272 per=-4517 fail | worst Gloves Crit. Rate Scroll: Intermediate 11-05 21:00 net -454,222
+  rule (n=45, listings 5, proxy 40)
+    full_only n=45 wins=37 hit=0.822 net=+8,537,095 per=189713 PASS | worst Gloves Crit. Rate Scroll: Intermediate 11-05 21:00 net -334,223
+    scaled    n=45 wins=37 hit=0.822 net=+6,612,575 per=146946 PASS | worst Gloves Crit. Rate Scroll: Intermediate 11-05 21:00 net -413,297
+    zero      n=45 wins=37 hit=0.822 net=+8,537,095 per=189713 PASS | worst Gloves Crit. Rate Scroll: Intermediate 11-05 21:00 net -334,223
+    flat40k   n=45 wins=36 hit=0.8 net=+1,457,095 per=32379 PASS | worst Gloves Crit. Rate Scroll: Intermediate 11-05 21:00 net -614,223
+
+== DIP_BUY
+  1 night (n=62, listings 7, proxy 55)
+    full_only n=62 wins=60 hit=0.968 net=+9,070,744 per=146302 PASS | worst Gloves Crit. Rate Scroll: Intermediate 11-06 09:00 net -68,200
+    scaled    n=62 wins=60 hit=0.968 net=+8,368,359 per=134973 PASS | worst Gloves Crit. Rate Scroll: Intermediate 11-06 09:00 net -79,496
+    zero      n=62 wins=60 hit=0.968 net=+9,070,744 per=146302 PASS | worst Gloves Crit. Rate Scroll: Intermediate 11-06 09:00 net -68,200
+    flat40k   n=62 wins=60 hit=0.968 net=+6,590,744 per=106302 PASS | worst Gloves Crit. Rate Scroll: Intermediate 11-06 09:00 net -108,200
+  2 nights (n=62, listings 7, proxy 55)
+    full_only n=62 wins=60 hit=0.968 net=+8,993,144 per=145050 PASS | worst Overall Armor DEX Scroll: Intermediate 11-06 09:00 net -98,000
+    scaled    n=62 wins=60 hit=0.968 net=+7,635,241 per=123149 PASS | worst Overall Armor DEX Scroll: Intermediate 11-06 09:00 net -120,592
+    zero      n=62 wins=60 hit=0.968 net=+8,993,144 per=145050 PASS | worst Overall Armor DEX Scroll: Intermediate 11-06 09:00 net -98,000
+    flat40k   n=62 wins=60 hit=0.968 net=+4,033,144 per=65050 PASS | worst Overall Armor DEX Scroll: Intermediate 11-06 09:00 net -178,000
+  3 nights (n=62, listings 7, proxy 55)
+    full_only n=62 wins=60 hit=0.968 net=+8,981,504 per=144862 PASS | worst Gloves Crit. Rate Scroll: Intermediate 11-06 09:00 net -108,940
+    scaled    n=62 wins=60 hit=0.968 net=+6,930,838 per=111787 PASS | worst Gloves Crit. Rate Scroll: Intermediate 11-06 09:00 net -142,828
+    zero      n=62 wins=60 hit=0.968 net=+8,981,504 per=144862 PASS | worst Gloves Crit. Rate Scroll: Intermediate 11-06 09:00 net -108,940
+    flat40k   n=62 wins=28 hit=0.452 net=+1,541,504 per=24862 PASS | worst Gloves Crit. Rate Scroll: Intermediate 11-06 09:00 net -228,940
+  rule (n=62, listings 7, proxy 55)
+    full_only n=62 wins=60 hit=0.968 net=+8,993,144 per=145050 PASS | worst Overall Armor DEX Scroll: Intermediate 11-06 09:00 net -98,000
+    scaled    n=62 wins=60 hit=0.968 net=+7,635,241 per=123149 PASS | worst Overall Armor DEX Scroll: Intermediate 11-06 09:00 net -120,592
+    zero      n=62 wins=60 hit=0.968 net=+8,993,144 per=145050 PASS | worst Overall Armor DEX Scroll: Intermediate 11-06 09:00 net -98,000
+    flat40k   n=62 wins=60 hit=0.968 net=+4,033,144 per=65050 PASS | worst Overall Armor DEX Scroll: Intermediate 11-06 09:00 net -178,000

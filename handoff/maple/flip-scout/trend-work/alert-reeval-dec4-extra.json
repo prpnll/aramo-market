@@ -1,0 +1,62 @@
+[
+ {
+  "name": "Overall Armor INT Scroll: Greater",
+  "item_id": 2040514,
+  "cap": 43089,
+  "call_at_cap": "SKIP",
+  "ev": -74589,
+  "spd": 871,
+  "rate_wk": 0.059,
+  "new": null
+ },
+ {
+  "name": "Overall Armor STR Scroll: Greater",
+  "item_id": 2040506,
+  "cap": 28049,
+  "call_at_cap": "SKIP",
+  "ev": -78949,
+  "spd": 991,
+  "rate_wk": 0.045,
+  "new": null
+ },
+ {
+  "name": "Overall Armor DEX Scroll: Greater",
+  "item_id": 2040510,
+  "cap": 25499,
+  "call_at_cap": "SKIP",
+  "ev": -77369,
+  "spd": 927,
+  "rate_wk": 0.061,
+  "new": null
+ },
+ {
+  "name": "Dagger Attack Scroll: Greater",
+  "item_id": 2043302,
+  "cap": 58650,
+  "call_at_cap": "SKIP",
+  "ev": -80450,
+  "spd": 358,
+  "rate_wk": 0,
+  "new": null
+ },
+ {
+  "name": "Claw Attack Scroll: Greater",
+  "item_id": 2044702,
+  "cap": 89250,
+  "call_at_cap": "SKIP_FALLING",
+  "ev": -83890,
+  "spd": 514,
+  "rate_wk": -0.076,
+  "new": null
+ },
+ {
+  "name": "Overall Armor LUK Scroll: Greater",
+  "item_id": 2040518,
+  "cap": 50999,
+  "call_at_cap": "SKIP",
+  "ev": -72799,
+  "spd": 911,
+  "rate_wk": 0.099,
+  "new": null
+ }
+]

@@ -1,0 +1,912 @@
+ | Keep exploring NiaDB
+ | Item Database
+ | 5,679 items with stats, requirements, sources
+ | Monster Database
+ | 211 monsters with stats, drops, spawn maps
+ | NPC Database
+ | 311 NPCs with shop and quest lookups
+ | Character Builder
+ | Plan AP, skills, and equipment before launch
+ | Map Database | Quest Tracker | Classes | Skill Database | Best Grind Maps | Damage Simulator | Skill Rotation | All DPS Skills | Class Tier List | Crafting Recipes | Accuracy Simulator | Avoidability Simulator | Mob Hit Simulator | Scroll Simulator | Fashion Crate Simulator | Breakables | Training Advisor | Gear Optimizer | EXP Calculator | Pathfinder | Mob Path Finder | 
+ | A cozy fan database kept by a little cat family: the dad, the mom, and baby Nia. Say hi on | our Discord | . | 
+ | Browse all | MapleStory Classic | · | Items | · | Monsters | · | NPCs | · | Quests | · | Events | · | Maps | · | Classes | · | Crafting | · | Shops | · | Tier List | · | News | · | Guides | · | Builds | 
+ | Privacy | · | Ad preferences | · | Terms | · | Reuse | · | Security | · | Business | · | Credits | · | Report content | · | Report bug | · | Do Not Sell or Share My Personal Information | English | EN | 
+ | Meet at the town square | Forum | → | Community Polls | → | Browse builds | → | 
+ | members archive | Show Orbis / Ossyria / El Nath content | 
+ | Mercantile | 
+ | NPC Shop Database
+ | Every recorded NPC shop in MapleStory Classic with item-by-item Classic prices. Click an item name to jump to its detail page, or the map link to see where the shop lives on the world map. Special thanks to Dreamt for their NPC shop videos.
+ | ! | Prices: | Shops tagged Launch prices were read in game at launch. Shops tagged COT2 prices were last read during the second test.
+ | Meso Efficiency Guide
+ | Best NPC-shop items per meso, ranked by class. HP/MP recovery, weapon attack, armor DEF, all with class-aware stat scoring.
+ | All | 34 | Grocer | 12 | Armor Seller | 7 | Weapon Seller | 6 | Scroll Seller | 4 | Other | 5 | 
+ | Prices from | Any | 34 | Launch | 34 | 
+ | 34 | shops | 739 | item rows | 739 | with Classic price | ( | 100 | %) | 
+ | Maple Road (Beginner Zone)
+ | Lucy | Grocer
+ | Launch prices | 
+ | Map: | Rainbow Street: Amherst Department Store | 
+ | 6 | / | 6 | 
+ | Red Potion | 50 | mesos | 
+ | Orange Potion | 150 | mesos | 
+ | Apple | 20 | mesos | 
+ | Egg | 30 | mesos | 
+ | Orange | 50 | mesos | 
+ | Pet Food | 35 | mesos | 
+ | Pan | Armor Seller
+ | Launch prices | 
+ | Map: | Maple Road: Southperry Armor Store | 
+ | 13 | / | 13 | 
+ | White Undershirt | 50 | mesos | 
+ | Grey T-Shirt | 50 | mesos | 
+ | Undershirt | 50 | mesos | 
+ | White Tube Top | 50 | mesos | 
+ | Yellow T-Shirt | 50 | mesos | 
+ | Green T-Shirt | 50 | mesos | 
+ | Red-Striped top | 50 | mesos | 
+ | Blue Jeans Shorts | 50 | mesos | 
+ | Brown Cotton Shorts | 50 | mesos | 
+ | Red Miniskirt | 50 | mesos | 
+ | Indigo Miniskirt | 50 | mesos | 
+ | Leather Sandals | 50 | mesos | 
+ | Red Rubber Boots | 50 | mesos | 
+ | Sid | Weapon Seller
+ | Launch prices | 
+ | Map: | Rainbow Street: Amherst Weapon Store | 
+ | 4 | / | 4 | 
+ | Sword | 50 | mesos | 
+ | Hand Axe | 50 | mesos | 
+ | Wooden Club | 50 | mesos | 
+ | Razor | 500 | mesos | 
+ | Lith Harbor
+ | Mina | Grocer
+ | Launch prices | 
+ | Map: | Victoria Road: Lith Harbor Department Store | 
+ | 18 | / | 18 | 
+ | Sky-blue Wooden Chair | 1,000 | mesos | 
+ | Red Potion | 50 | mesos | 
+ | Orange Potion | 150 | mesos | 
+ | White Potion | 350 | mesos | 
+ | Blue Potion | 220 | mesos | 
+ | Warrior Potion | 500 | mesos | 
+ | Speed Potion | 500 | mesos | 
+ | Apple | 20 | mesos | 
+ | Meat | 80 | mesos | 
+ | Orange | 50 | mesos | 
+ | Lemon | 150 | mesos | 
+ | Pet Food | 35 | mesos | 
+ | Return Scroll - Nearest Town | 400 | mesos | 
+ | Return Scroll to Lith Harbor | 500 | mesos | 
+ | Arrow for Bow | 1 | mesos | 
+ | Arrow for Crossbow | 1 | mesos | 
+ | Subi Throwing-Stars | 500 | mesos | 
+ | Egg | 30 | mesos | 
+ | Natasha | Armor Seller
+ | Launch prices | 
+ | Map: | Victoria Road: Lith Harbor Armor Shop | 
+ | 27 | / | 27 | 
+ | Brown Skullcap | 600 | mesos | 
+ | Red Headband | 600 | mesos | 
+ | Black Headband | 600 | mesos | 
+ | Green Headband | 600 | mesos | 
+ | Yellow Headband | 600 | mesos | 
+ | Blue Headband | 600 | mesos | 
+ | Black Swimming Cap | 900 | mesos | 
+ | Blue Swimming Cap | 900 | mesos | 
+ | Red Swimming Cap | 900 | mesos | 
+ | White Bandana | 1,200 | mesos | 
+ | Metal Gear | 1,800 | mesos | 
+ | Blue One-lined T-Shirt (M) | 2,400 | mesos | 
+ | Orange Sporty T-Shirt (M) | 2,400 | mesos | 
+ | Pink Starry Shirt (F) | 2,400 | mesos | 
+ | Red-Striped T-Shirt (F) | 2,400 | mesos | 
+ | Jean Capris | 800 | mesos | 
+ | Grey Thick Sweat Pants (M) | 1,920 | mesos | 
+ | Red Rubber Boots | 50 | mesos | 
+ | Yellow Rubber Boots | 50 | mesos | 
+ | Blue Rubber Boots | 50 | mesos | 
+ | Leather Sandals | 50 | mesos | 
+ | Bronze Aroa Boots | 1,920 | mesos | 
+ | Brown Aroa Boots | 1,920 | mesos | 
+ | Green Aroa Boots | 1,920 | mesos | 
+ | Blue Ankle-strap Sandals | 3,780 | mesos | 
+ | Red Ankle-strap Sandals | 3,780 | mesos | 
+ | Brown Ankle-strap Sandals | 3,780 | mesos | 
+ | Silver | Weapon Seller
+ | Launch prices | 
+ | Map: | Victoria Road: Lith Harbor Weapon Shop | 
+ | 9 | / | 9 | 
+ | Stolen Fence | 2,000 | mesos | 
+ | Wooden Buckler | 4,000 | mesos | 
+ | Sword | 50 | mesos | 
+ | Long Sword | 3,000 | mesos | 
+ | Hand Axe | 50 | mesos | 
+ | Double Axe | 3,000 | mesos | 
+ | Wooden Club | 50 | mesos | 
+ | Steel Pipe | 3,000 | mesos | 
+ | Fruit Knife | 1,500 | mesos | 
+ | Henesys
+ | Doofus | Pet Food Merchant
+ | Launch prices | 
+ | Map: | Victoria Road: Henesys Market | 
+ | 1 | / | 1 | 
+ | Pet Food | 30 | mesos | 
+ | Flint | Town Scroll Shop
+ | Launch prices | 
+ | Map: | Victoria Road: Henesys Town Hall | 
+ | 7 | / | 7 | 
+ | Topwear DEF Scroll: Lesser | Town Resident | + | 20,000 | mesos | 
+ | Bottomwear DEF Scroll: Lesser | Town Resident | + | 20,000 | mesos | 
+ | Overall Armor DEX Scroll: Lesser | Distinguished Citizen | + | 40,000 | mesos | 
+ | Overall Armor STR Scroll: Lesser | Distinguished Citizen | + | 40,000 | mesos | 
+ | Earring Crit. Damage Scroll: Lesser | Helpful Stranger | + | 40,000 | mesos | 
+ | Gloves Attack Scroll: Lesser | Guardian of the Village | + | 40,000 | mesos | 
+ | Gloves Magic Attack Scroll: Lesser | Guardian of the Village | + | 40,000 | mesos | 
+ | Karl | Weapon Seller
+ | Launch prices | 
+ | Map: | Victoria Road: Henesys Weapon Store | 
+ | 13 | / | 13 | 
+ | War Bow | 5,000 | mesos | 
+ | Composite Bow | 7,000 | mesos | 
+ | Hunter's Bow | 13,500 | mesos | 
+ | Battle Bow | 16,500 | mesos | 
+ | Crossbow | 5,000 | mesos | 
+ | Battle Crossbow | 7,000 | mesos | 
+ | Balanche | 13,500 | mesos | 
+ | Mountain Crossbow | 16,500 | mesos | 
+ | Sword | 50 | mesos | 
+ | Leather Purse | 3,800 | mesos | 
+ | Red Brick | 5,000 | mesos | 
+ | Hard Briefcase | 10,500 | mesos | 
+ | Plunger | 13,500 | mesos | 
+ | Luna | Grocer
+ | Launch prices | 
+ | Map: | Victoria Road: Henesys Department Store | 
+ | 23 | / | 23 | 
+ | Red Potion | 50 | mesos | 
+ | Orange Potion | 150 | mesos | 
+ | White Potion | 350 | mesos | 
+ | Blue Potion | 220 | mesos | 
+ | Sniper Potion | 500 | mesos | 
+ | Dexterity Potion | 500 | mesos | 
+ | Speed Potion | 500 | mesos | 
+ | Apple | 20 | mesos | 
+ | Meat | 80 | mesos | 
+ | Orange | 50 | mesos | 
+ | Lemon | 150 | mesos | 
+ | Pet Food | 35 | mesos | 
+ | Black Dye | 1,000 | mesos | 
+ | White Dye | 1,000 | mesos | 
+ | Red Dye | 1,000 | mesos | 
+ | Yellow Dye | 1,000 | mesos | 
+ | Blue Dye | 1,000 | mesos | 
+ | Return Scroll - Nearest Town | 400 | mesos | 
+ | Arrow for Bow | 1 | mesos | 
+ | Return Scroll to Henesys | 500 | mesos | 
+ | Arrow for Crossbow | 1 | mesos | 
+ | Subi Throwing-Star | 500 | mesos | 
+ | Egg | 30 | mesos | 
+ | Oak | Town Furnishings
+ | Launch prices | 
+ | Map: | Victoria Road: Henesys Town Hall | 
+ | 25 | / | 25 | 
+ | Worn Wooden Chest | Visitor | + | 10,000 | mesos | 
+ | Oak Window | Visitor | + | 500 | mesos | 
+ | Cherry Lattice Window | Visitor | + | 500 | mesos | 
+ | Cherry Bookshelf | Visitor | + | 500 | mesos | 
+ | Oak Bench | Visitor | + | 500 | mesos | 
+ | Potted Sunflower | Visitor | + | 500 | mesos | 
+ | Steel Milk Can | Visitor | + | 500 | mesos | 
+ | Wooden Scrub Brush | Visitor | + | 500 | mesos | 
+ | Rope-Wrapped Jug | Visitor | + | 500 | mesos | 
+ | Corked Storage Jar | Visitor | + | 500 | mesos | 
+ | Assorted Pottery Set | Visitor | + | 500 | mesos | 
+ | Oak Barrel | Visitor | + | 500 | mesos | 
+ | Wheat Sheaves | Visitor | + | 500 | mesos | 
+ | Tomato Tree | Visitor | + | 500 | mesos | 
+ | Strawberry Patch | Visitor | + | 500 | mesos | 
+ | Tall Sunflower | Visitor | + | 500 | mesos | 
+ | Little Sunflower | Visitor | + | 500 | mesos | 
+ | Small Garden Plot | Visitor | + | 500 | mesos | 
+ | Cherry Bench | Helpful Stranger | + | 5,000 | mesos | 
+ | Yellow Butterfly | Helpful Stranger | + | 10,000 | mesos | 
+ | Straw Training Dummy | Recognized Guest | + | 300,000 | mesos | 
+ | Henesys Table | Town Resident | + | 100,000 | mesos | 
+ | Henesys Resident's Chair | Distinguished Citizen | + | 500,000 | mesos | 
+ | Henesys Flag | Guardian of the Village | + | 500,000 | mesos | 
+ | Portrait of Helena | Citizen of Honor | + | 1,000,000 | mesos | 
+ | Raymond | Town General Store
+ | Launch prices | 
+ | Map: | Victoria Road: Henesys Town Hall | 
+ | 16 | / | 16 | 
+ | Bronze Arrows for Bows | Helpful Stranger | + | 2 | mesos | 
+ | Bronze Arrows for Crossbows | Helpful Stranger | + | 2 | mesos | 
+ | Fried Chicken | 60 | mesos | 
+ | Hot Dog | 180 | mesos | 
+ | Salad | Visitor | + | 220 | mesos | 
+ | Pizza | Recognized Guest | + | 252 | mesos | 
+ | Hamburger | Town Resident | + | 350 | mesos | 
+ | Mrs. Ming Ming's Stew | Trusted Neighbor | + | 480 | mesos | 
+ | Orange Mushroom Daydream | Citizen of Honor | + | 500 | mesos | 
+ | Orange Juice | Trusted Neighbor | + | 540 | mesos | 
+ | Supreme Sniper Potion | 600 | mesos | 
+ | Sharpness Potion | Helpful Stranger | + | 750 | mesos | 
+ | Fat Sausage | Distinguished Citizen | + | 800 | mesos | 
+ | Unagi | Town Patron | + | 1,000 | mesos | 
+ | Grape Juice | Guardian of the Village | + | 1,260 | mesos | 
+ | Elixir | Citizen of Honor | + | 3,000 | mesos | 
+ | Sam | Armor Seller
+ | Launch prices | 
+ | Map: | Victoria Road: Henesys Weapon Store | 
+ | 71 | / | 71 | 
+ | Single Earring | 4,500 | mesos | 
+ | Amethyst Earrings | 4,500 | mesos | 
+ | Brown Skullcap | 600 | mesos | 
+ | Old Wisconsin | 2,000 | mesos | 
+ | Red Baseball Cap | 3,900 | mesos | 
+ | Black Baseball Cap | 3,900 | mesos | 
+ | Yellow Baseball Cap | 3,900 | mesos | 
+ | Brown Baseball Cap | 3,900 | mesos | 
+ | Blue Baseball Cap | 3,900 | mesos | 
+ | Brown Winter Hat | 1,200 | mesos | 
+ | Green Winter Hat | 1,200 | mesos | 
+ | Green Feather Hat | 1,800 | mesos | 
+ | Brown Feather Hat | 1,800 | mesos | 
+ | Blue Feather Hat | 1,800 | mesos | 
+ | Red Feather Hat | 1,800 | mesos | 
+ | Black Feather Hat | 1,800 | mesos | 
+ | Green Robin Hat | 3,600 | mesos | 
+ | Brown Robin Hat | 3,600 | mesos | 
+ | Red Robin Hat | 3,600 | mesos | 
+ | Blue Robin Hat | 3,600 | mesos | 
+ | Black Robin Hat | 3,600 | mesos | 
+ | Green Hunter | 4,500 | mesos | 
+ | Brown Hunter | 4,500 | mesos | 
+ | Red Hunter | 4,500 | mesos | 
+ | Blue Hunter | 4,500 | mesos | 
+ | Black Hunter | 4,500 | mesos | 
+ | Green Archer Top (M) | 2,000 | mesos | 
+ | Brown Archer Top (M) | 2,000 | mesos | 
+ | Green Leather Hoodwear (M) | 3,000 | mesos | 
+ | Silver Leather Hoodwear (M) | 3,000 | mesos | 
+ | Brown Hard Leather Top (M) | 6,000 | mesos | 
+ | Green Bennis Chainmail (M) | 7,500 | mesos | 
+ | Blue Bennis Chainmail (M) | 7,500 | mesos | 
+ | Red Bennis Chainmail (M) | 7,500 | mesos | 
+ | Black Bennis Chainmail (M) | 7,500 | mesos | 
+ | Green Avelin (F) | 2,000 | mesos | 
+ | Yellow Avelin (F) | 2,000 | mesos | 
+ | Green Able Armor (F) | 3,000 | mesos | 
+ | Yellow Able Armor (F) | 3,000 | mesos | 
+ | Grey Able Armor (F) | 3,000 | mesos | 
+ | Green Shivermail (F) | 6,000 | mesos | 
+ | Red Shivermail (F) | 6,000 | mesos | 
+ | Purple Shivermail (F) | 6,000 | mesos | 
+ | Yellow Bennis Chainmail (F) | 7,500 | mesos | 
+ | Archer Pants (M) | 1,600 | mesos | 
+ | Brown Hard Leather Pants | 4,800 | mesos | 
+ | Bennis Chain Pants | 6,000 | mesos | 
+ | Green Avelin Skirt (F) | 1,600 | mesos | 
+ | Yellow Avelin Skirt (F) | 1,600 | mesos | 
+ | Green Able Armor Skirt (F) | 2,400 | mesos | 
+ | Brown Able Skirt (F) | 2,400 | mesos | 
+ | Grey Able Skirt (F) | 2,400 | mesos | 
+ | Green Shivermail Skirt (F) | 4,800 | mesos | 
+ | Red Shivermail Skirt (F) | 4,800 | mesos | 
+ | Purple Shivermail Skirt (F) | 4,800 | mesos | 
+ | Green Hard Leather Boots | 1,200 | mesos | 
+ | Brown Hard Leather Boots | 1,200 | mesos | 
+ | Green Woodsman Boots | 1,800 | mesos | 
+ | Brown Woodsman Boots | 1,800 | mesos | 
+ | Blue Woodsman Boots | 1,800 | mesos | 
+ | Deer Huntertop | 3,600 | mesos | 
+ | Rabbit Huntertop | 3,600 | mesos | 
+ | Bear Huntertop | 3,600 | mesos | 
+ | Lion Huntertop | 3,600 | mesos | 
+ | Red Whitebottom Boots | 4,680 | mesos | 
+ | Orange Whitebottom Boots | 4,680 | mesos | 
+ | Pink Whitebottom Boots | 4,680 | mesos | 
+ | Blue Whitebottom Boots | 4,680 | mesos | 
+ | Green Bennis Chainmail (F) | 7,500 | mesos | 
+ | Blue Bennis Chainmail (F) | 7,500 | mesos | 
+ | Red Bennis Chainmail (F) | 7,500 | mesos | 
+ | Ellinia
+ | Flora the Fairy | Weapon Seller
+ | Launch prices | 
+ | Map: | Victoria Road: Ellinia Weapon Store | 
+ | 13 | / | 13 | 
+ | Wooden Wand | 3,000 | mesos | 
+ | Hardwood Wand | 5,000 | mesos | 
+ | Metal Wand | 10,500 | mesos | 
+ | Ice Wand | 13,500 | mesos | 
+ | Sapphire Staff | 5,000 | mesos | 
+ | Wooden Staff | 3,000 | mesos | 
+ | Emerald Staff | 5,000 | mesos | 
+ | Old Wooden Staff | 10,500 | mesos | 
+ | Wizard Staff | 13,500 | mesos | 
+ | Mace | 5,000 | mesos | 
+ | Iron Mace | 10,500 | mesos | 
+ | Fusion Mace | 13,500 | mesos | 
+ | Sky Blue Umbrella | 14,700 | mesos | 
+ | Len the Fairy | Grocer
+ | Launch prices | 
+ | Map: | Victoria Road: Ellinia Department Store | 
+ | 22 | / | 22 | 
+ | Red Potion | 50 | mesos | 
+ | Orange Potion | 150 | mesos | 
+ | White Potion | 350 | mesos | 
+ | Magic Potion | 500 | mesos | 
+ | Speed Potion | 500 | mesos | 
+ | Blue Potion | 220 | mesos | 
+ | Apple | 20 | mesos | 
+ | Meat | 80 | mesos | 
+ | Orange | 50 | mesos | 
+ | Lemon | 150 | mesos | 
+ | Pet Food | 35 | mesos | 
+ | Black Dye | 1,000 | mesos | 
+ | White Dye | 1,000 | mesos | 
+ | Red Dye | 1,000 | mesos | 
+ | Yellow Dye | 1,000 | mesos | 
+ | Blue Dye | 1,000 | mesos | 
+ | Return Scroll - Nearest Town | 400 | mesos | 
+ | Return Scroll to Ellinia | 500 | mesos | 
+ | Arrow for Bow | 1 | mesos | 
+ | Arrow for Crossbow | 1 | mesos | 
+ | Subi Throwing-Star | 500 | mesos | 
+ | Egg | 30 | mesos | 
+ | Serabi the Fairy | Armor Seller
+ | Launch prices | 
+ | Map: | Victoria Road: Ellinia Weapon Store | 
+ | 61 | / | 61 | 
+ | Weighted Earrings | 9,000 | mesos | 
+ | Yellow Square | 9,000 | mesos | 
+ | Gold Earrings | 11,250 | mesos | 
+ | Brown Apprentice Hat | 1,200 | mesos | 
+ | Red Apprentice Hat | 1,200 | mesos | 
+ | Blue Apprentice Hat | 1,200 | mesos | 
+ | Blue Moon Conehat | 1,800 | mesos | 
+ | Pink Moon Conehat | 1,800 | mesos | 
+ | Green Moon Conehat | 1,800 | mesos | 
+ | Dark Moon Conehat | 1,800 | mesos | 
+ | Brown Moon Conehat | 1,800 | mesos | 
+ | Blue Wizardry Hat | 3,600 | mesos | 
+ | Red Wizardry Hat | 3,600 | mesos | 
+ | Green Wizardry Hat | 3,600 | mesos | 
+ | Blue Training Shirt | 2,000 | mesos | 
+ | Brown Training Shirt | 2,000 | mesos | 
+ | Blue Split Piece | 6,000 | mesos | 
+ | Orange Split Piece | 6,000 | mesos | 
+ | Black Split Piece | 6,000 | mesos | 
+ | Black Armine | 2,000 | mesos | 
+ | Green Armine | 2,000 | mesos | 
+ | Purple Arianne | 3,000 | mesos | 
+ | Green Arianne | 3,000 | mesos | 
+ | Pink Arianne | 3,000 | mesos | 
+ | Yellow Arianne | 3,000 | mesos | 
+ | Purple Split | 6,000 | mesos | 
+ | Red Split | 6,000 | mesos | 
+ | Black Split | 6,000 | mesos | 
+ | Beige Plain Robe | 5,400 | mesos | 
+ | Blue Plain Robe | 5,400 | mesos | 
+ | Green Plain Robe | 5,400 | mesos | 
+ | Brown Doros Robe | 13,500 | mesos | 
+ | Blue Doros Robe | 13,500 | mesos | 
+ | Yellow Doros Robe | 13,500 | mesos | 
+ | White Doros Robe | 13,500 | mesos | 
+ | Brown Doroness Robe | 13,500 | mesos | 
+ | Purple Doroness Robe | 13,500 | mesos | 
+ | Red Doroness Robe | 13,500 | mesos | 
+ | Blue Training Pants | 1,600 | mesos | 
+ | Brown Training Pants | 1,600 | mesos | 
+ | White Split Pants | 4,800 | mesos | 
+ | Black Split Pants | 4,800 | mesos | 
+ | Black Armine Skirt | 1,600 | mesos | 
+ | Green Armine Skirt | 1,600 | mesos | 
+ | Purple Arianne Skirt | 2,400 | mesos | 
+ | Green Arianne Skirt | 2,400 | mesos | 
+ | Pink Arianne Skirt | 2,400 | mesos | 
+ | White Split Skirt | 4,800 | mesos | 
+ | Yellow Arianne Skirt | 2,400 | mesos | 
+ | Black Split Skirt | 4,800 | mesos | 
+ | Brown Basic Boots | 1,200 | mesos | 
+ | Yellow Basic Boots | 1,200 | mesos | 
+ | Blue Basic Boots | 1,200 | mesos | 
+ | Beige Nitty | 1,800 | mesos | 
+ | Black Nitty | 1,800 | mesos | 
+ | Blue Jewelry Boots | 3,600 | mesos | 
+ | Purple Jewelry Boots | 3,600 | mesos | 
+ | Red Jewelry Boots | 3,600 | mesos | 
+ | Silver Wind Shoes | 4,500 | mesos | 
+ | Yellow Wind Shoes | 4,500 | mesos | 
+ | Black Wind Shoes | 4,500 | mesos | 
+ | Perion
+ | Arturo | Grocer
+ | Launch prices | 
+ | Map: | Victoria Road: Perion Department Store | 
+ | 23 | / | 23 | 
+ | Red Potion | 50 | mesos | 
+ | Orange Potion | 150 | mesos | 
+ | White Potion | 350 | mesos | 
+ | Blue Potion | 220 | mesos | 
+ | Warrior Potion | 500 | mesos | 
+ | Sniper Potion | 500 | mesos | 
+ | Speed Potion | 500 | mesos | 
+ | Apple | 20 | mesos | 
+ | Meat | 80 | mesos | 
+ | Orange | 50 | mesos | 
+ | Lemon | 150 | mesos | 
+ | Pet Food | 35 | mesos | 
+ | Black Dye | 1,000 | mesos | 
+ | White Dye | 1,000 | mesos | 
+ | Red Dye | 1,000 | mesos | 
+ | Yellow Dye | 1,000 | mesos | 
+ | Blue Dye | 1,000 | mesos | 
+ | Return Scroll - Nearest Town | 400 | mesos | 
+ | Return Scroll to Perion | 500 | mesos | 
+ | Arrow for Bow | 1 | mesos | 
+ | Arrow for Crossbow | 1 | mesos | 
+ | Subi Throwing-Star | 500 | mesos | 
+ | Egg | 30 | mesos | 
+ | Harry | Armor Seller
+ | Launch prices | 
+ | Map: | Victoria Road: Perion Weapon Store | 
+ | 50 | / | 50 | 
+ | Bronze Koif | 1,200 | mesos | 
+ | Bronze Helmet | 1,400 | mesos | 
+ | Bronze Full Helm | 1,800 | mesos | 
+ | Bronze Football Helmet | 3,600 | mesos | 
+ | Bronze Viking Helm | 3,600 | mesos | 
+ | Steel Sharp Helm | 3,900 | mesos | 
+ | Iron Burgonet Helm | 4,500 | mesos | 
+ | Brown Lolico Armor (M) | 2,000 | mesos | 
+ | Blue Lolico Armor (M) | 2,000 | mesos | 
+ | Brown Corporal (M) | 3,000 | mesos | 
+ | Steel Corporal (M) | 3,000 | mesos | 
+ | Blue Sergeant (M) | 6,000 | mesos | 
+ | Red Sergeant (M) | 6,000 | mesos | 
+ | Silver Master Sergeant (M) | 7,500 | mesos | 
+ | Orihalcon Master Sergeant (M) | 7,500 | mesos | 
+ | Dark Master Sergeant (M) | 7,500 | mesos | 
+ | Orange Lolica Armor (F) | 2,000 | mesos | 
+ | Blueberry Lolica Armor (F) | 2,000 | mesos | 
+ | Red Lamelle (F) | 6,000 | mesos | 
+ | Green Lamelle (F) | 6,000 | mesos | 
+ | Brown Lamelle (F) | 6,000 | mesos | 
+ | Blue Shark (F) | 7,500 | mesos | 
+ | Sky Shark (F) | 7,500 | mesos | 
+ | Red Shark (F) | 7,500 | mesos | 
+ | Blue Kendo Robe (M) | 10,800 | mesos | 
+ | Red Kendo Robe (M) | 10,800 | mesos | 
+ | White Kendo Robe (M) | 10,800 | mesos | 
+ | Steel Fitted Mail (F) | 5,400 | mesos | 
+ | Brown Lolico Pants (M) | 1,600 | mesos | 
+ | Blue Lolico Pants (M) | 1,600 | mesos | 
+ | Brown Corporal Pants (M) | 2,400 | mesos | 
+ | Steel Corporal Pants (M) | 2,400 | mesos | 
+ | Steel Sergeant Kilt (M) | 4,800 | mesos | 
+ | Red Sergeant Kilt (M) | 4,800 | mesos | 
+ | Silver Master Sergeant Kilt (M) | 6,000 | mesos | 
+ | Dark Master Sergeant Kilt (M) | 6,000 | mesos | 
+ | Rookie Pants (F) | 1,600 | mesos | 
+ | Sophia Pants (F) | 1,600 | mesos | 
+ | Red Ramel Skirt (F) | 4,800 | mesos | 
+ | Green Ramel Skirt (F) | 4,800 | mesos | 
+ | Brown Ramel Skirt (F) | 4,800 | mesos | 
+ | Blue Shark Skirt (F) | 6,000 | mesos | 
+ | Sky Shark Skirt (F) | 6,000 | mesos | 
+ | Red Shark Skirt (F) | 6,000 | mesos | 
+ | Bronze Grieves | 1,800 | mesos | 
+ | Steel Grieves | 1,800 | mesos | 
+ | Brown High Boots | 3,600 | mesos | 
+ | Orange High Boots | 3,600 | mesos | 
+ | Blue High Boots | 3,600 | mesos | 
+ | Orihalcon Master Sergeant Kilt (M) | 6,000 | mesos | 
+ | River | Weapon Seller
+ | Launch prices | 
+ | Map: | Victoria Road: Perion Weapon Store | 
+ | 31 | / | 31 | 
+ | Long Sword | 3,000 | mesos | 
+ | Sabre | 5,000 | mesos | 
+ | Viking Sword | 10,500 | mesos | 
+ | Machete | 10,500 | mesos | 
+ | Eloon | 13,500 | mesos | 
+ | Field Dagger | 5,000 | mesos | 
+ | Coconut Knife | 10,500 | mesos | 
+ | Iron Dagger | 13,500 | mesos | 
+ | Battle Axe | 5,000 | mesos | 
+ | Mithril Axe | 13,500 | mesos | 
+ | Mace | 5,000 | mesos | 
+ | Iron Mace | 10,500 | mesos | 
+ | Fusion Mace | 13,500 | mesos | 
+ | Wooden Sword | 5,000 | mesos | 
+ | Two-Handed Sword | 13,500 | mesos | 
+ | Broadsword | 16,500 | mesos | 
+ | Metal Axe | 5,000 | mesos | 
+ | Iron Axe | 13,500 | mesos | 
+ | Two-Handed Axe | 16,500 | mesos | 
+ | Wooden Mallet | 5,000 | mesos | 
+ | Heavy Mace | 16,500 | mesos | 
+ | Square Hammer | 13,500 | mesos | 
+ | Spear | 5,000 | mesos | 
+ | Fork on a Stick | 7,000 | mesos | 
+ | Pole Arm | 5,000 | mesos | 
+ | Iron Ball | 7,000 | mesos | 
+ | Studded Polearm | 13,500 | mesos | 
+ | Wooden Buckler | 4,000 | mesos | 
+ | Mithril Buckler | 12,000 | mesos | 
+ | Steel Shield | 6,000 | mesos | 
+ | Red Triangular Shield | 15,000 | mesos | 
+ | Kerning City
+ | Ben | City Scroll Shop
+ | Launch prices | 
+ | Map: | Victoria Road: Kerning City Civic Center | 
+ | 7 | / | 7 | 
+ | Earring Evasion Scroll: Lesser | Helpful Stranger | + | 40,000 | mesos | 
+ | Topwear DEF Scroll: Lesser | Town Resident | + | 20,000 | mesos | 
+ | Bottomwear DEF Scroll: Lesser | Town Resident | + | 20,000 | mesos | 
+ | Overall Armor LUK Scroll: Lesser | Distinguished Citizen | + | 40,000 | mesos | 
+ | Overall Armor INT Scroll: Lesser | Distinguished Citizen | + | 40,000 | mesos | 
+ | Gloves Attack Scroll: Lesser | Guardian of the Village | + | 40,000 | mesos | 
+ | Gloves Magic Attack Scroll: Lesser | Guardian of the Village | + | 40,000 | mesos | 
+ | Cutthroat Manny | Weapon Seller
+ | Launch prices | 
+ | Map: | Victoria Road: Kerning City Self-Defence Item Store | 
+ | 20 | / | 20 | 
+ | Long Sword | 3,000 | mesos | 
+ | Square Shovel | 6,200 | mesos | 
+ | Triangular Zamadar | 3,000 | mesos | 
+ | Field Dagger | 5,000 | mesos | 
+ | Triple-Tipped Zamadar | 5,800 | mesos | 
+ | Pointed Shovel | 11,700 | mesos | 
+ | Coconut Knife | 10,500 | mesos | 
+ | Stinger | 11,700 | mesos | 
+ | Iron Dagger | 13,500 | mesos | 
+ | Forked Dagger | 14,700 | mesos | 
+ | Wooden Sword | 5,000 | mesos | 
+ | Metal Axe | 5,000 | mesos | 
+ | Wooden Mallet | 5,000 | mesos | 
+ | Spear | 5,000 | mesos | 
+ | Fork on a Stick | 7,000 | mesos | 
+ | Pole Arm | 5,000 | mesos | 
+ | Garnier | 5,000 | mesos | 
+ | Steel Titans | 7,000 | mesos | 
+ | Steel Igor | 14,100 | mesos | 
+ | Meba | 16,500 | mesos | 
+ | Don Hwang | Armor Seller
+ | Launch prices | 
+ | Map: | Victoria Road: Kerning City Self-Defence Item Store | 
+ | 88 | / | 88 | 
+ | Red Bandana | 1,200 | mesos | 
+ | Yellow Bandana | 1,200 | mesos | 
+ | Black Bandana | 1,200 | mesos | 
+ | Red Ghetto Beanie | 1,200 | mesos | 
+ | Blue Bandana | 1,200 | mesos | 
+ | White Bandana | 1,200 | mesos | 
+ | Blue Ghetto Beanie | 1,200 | mesos | 
+ | Brown Ghetto Beanie | 1,200 | mesos | 
+ | Black Ghetto Beanie | 1,200 | mesos | 
+ | Green Ghetto Beanie | 1,200 | mesos | 
+ | Yellow Metal Gear | 1,900 | mesos | 
+ | Red Thief Hood | 1,900 | mesos | 
+ | Green Thief Hood | 1,900 | mesos | 
+ | Blue Thief Hood | 1,900 | mesos | 
+ | Yellow Thief Hood | 1,900 | mesos | 
+ | Black Thief Hood | 1,900 | mesos | 
+ | Red Loosecap | 3,600 | mesos | 
+ | Black Loosecap | 3,600 | mesos | 
+ | Blue Loosecap | 3,600 | mesos | 
+ | Brown Loosecap | 3,600 | mesos | 
+ | Green Loosecap | 3,600 | mesos | 
+ | Red Tiberian | 4,500 | mesos | 
+ | Dark Tiberian | 4,500 | mesos | 
+ | Blue Tiberian | 4,500 | mesos | 
+ | Brown Tiberian | 4,500 | mesos | 
+ | Green Tiberian | 4,500 | mesos | 
+ | Red Cloth Vest | 2,000 | mesos | 
+ | Blue Cloth Vest | 2,000 | mesos | 
+ | Black Cloth Vest | 2,000 | mesos | 
+ | Blue Nightshift | 3,000 | mesos | 
+ | Dark Nightshift | 3,000 | mesos | 
+ | Red Pao | 6,000 | mesos | 
+ | Blue Pao | 6,000 | mesos | 
+ | Black Pao | 6,000 | mesos | 
+ | Brown Sneak | 7,500 | mesos | 
+ | Blue Sneak | 7,500 | mesos | 
+ | Black Sneak | 7,500 | mesos | 
+ | Red Nightshift | 3,000 | mesos | 
+ | Brown Nightshift | 3,000 | mesos | 
+ | Red Qi Pao | 6,000 | mesos | 
+ | Pink Qi Pao | 6,000 | mesos | 
+ | Blood Sneak | 7,500 | mesos | 
+ | Sky Sneak | 7,500 | mesos | 
+ | Gold Sneak | 7,500 | mesos | 
+ | Blue Qi Pao | 6,000 | mesos | 
+ | Dark Sneak | 7,500 | mesos | 
+ | Red Cloth Pants | 1,600 | mesos | 
+ | Blue Cloth Pants | 1,600 | mesos | 
+ | Black Cloth Pants | 1,600 | mesos | 
+ | Blue Nightshift Pants | 2,400 | mesos | 
+ | Dark Nightshift Pants | 2,400 | mesos | 
+ | Red Pao Bottom | 4,800 | mesos | 
+ | Blue Pao Bottom | 4,800 | mesos | 
+ | Black Pao Bottom | 4,800 | mesos | 
+ | Brown Sneak Pants | 6,000 | mesos | 
+ | Dark Brown Sneak Pants | 6,000 | mesos | 
+ | Black Sneak Pants | 6,000 | mesos | 
+ | Warfare Pants | 6,240 | mesos | 
+ | Red Nightshift Pants | 2,400 | mesos | 
+ | Brown Nightshift Pants | 2,400 | mesos | 
+ | Red Qi Pao Pants | 4,800 | mesos | 
+ | Blue Qi Pao Pants | 4,800 | mesos | 
+ | Purple Qi Pao Pants | 4,800 | mesos | 
+ | Red Qi Pao Skirt | 5,280 | mesos | 
+ | Blue Qi Pao Skirt | 5,280 | mesos | 
+ | Purple Qi Pao Skirt | 5,280 | mesos | 
+ | Blood Sneak Pants | 6,000 | mesos | 
+ | Sky Sneak Pants | 6,000 | mesos | 
+ | Gold Sneak Pants | 6,000 | mesos | 
+ | Dark Sneak Pants | 6,000 | mesos | 
+ | White Gomushin | 1,980 | mesos | 
+ | Black Gomushin | 1,980 | mesos | 
+ | Smelly Gomushin | 1,980 | mesos | 
+ | Blue Gidder Shoes | 1,200 | mesos | 
+ | Brown Gidder Shoes | 1,200 | mesos | 
+ | Red Ninja Sandals | 1,800 | mesos | 
+ | Yellow Ninja Sandals | 1,800 | mesos | 
+ | Blue Ninja Sandals | 1,800 | mesos | 
+ | White Ninja Sandals | 1,800 | mesos | 
+ | Red Enamel Boots | 3,600 | mesos | 
+ | Blue Enamel Boots | 3,600 | mesos | 
+ | Black Enamel Boots | 3,600 | mesos | 
+ | Red Cloth Vest | 2,000 | mesos | 
+ | Blue Cloth Vest | 2,000 | mesos | 
+ | Black Cloth Vest | 2,000 | mesos | 
+ | Red Cloth Pants | 1,600 | mesos | 
+ | Blue Cloth Pants | 1,600 | mesos | 
+ | Black Cloth Pants | 1,600 | mesos | 
+ | Dr. Faymus | Grocer
+ | Launch prices | 
+ | Map: | Victoria Road: Kerning City Pharmacy | 
+ | 23 | / | 23 | 
+ | Red Potion | 50 | mesos | 
+ | Orange Potion | 150 | mesos | 
+ | White Potion | 350 | mesos | 
+ | Warrior Potion | 500 | mesos | 
+ | Dexterity Potion | 500 | mesos | 
+ | Blue Potion | 220 | mesos | 
+ | Speed Potion | 500 | mesos | 
+ | Apple | 20 | mesos | 
+ | Meat | 80 | mesos | 
+ | Orange | 50 | mesos | 
+ | Lemon | 150 | mesos | 
+ | Pet Food | 35 | mesos | 
+ | Black Dye | 1,000 | mesos | 
+ | White Dye | 1,000 | mesos | 
+ | Red Dye | 1,000 | mesos | 
+ | Yellow Dye | 1,000 | mesos | 
+ | Blue Dye | 1,000 | mesos | 
+ | Return Scroll - Nearest Town | 400 | mesos | 
+ | Return Scroll to Kerning City | 500 | mesos | 
+ | Arrow for Bow | 1 | mesos | 
+ | Arrow for Crossbow | 1 | mesos | 
+ | Subi Throwing-Star | 500 | mesos | 
+ | Egg | 30 | mesos | 
+ | Max | City General Store
+ | Launch prices | 
+ | Map: | Victoria Road: Kerning City Civic Center | 
+ | 17 | / | 17 | 
+ | Fried Chicken | 60 | mesos | 
+ | Dried Squid | 180 | mesos | 
+ | Salad | Visitor | + | 220 | mesos | 
+ | Pizza | Recognized Guest | + | 252 | mesos | 
+ | Hamburger | Town Resident | + | 350 | mesos | 
+ | Andre's Seafood Soup | Trusted Neighbor | + | 480 | mesos | 
+ | Ribbon Pig Daydream | Citizen of Honor | + | 500 | mesos | 
+ | Orange Juice | Trusted Neighbor | + | 540 | mesos | 
+ | Supreme Dexterity Potion | 600 | mesos | 
+ | Destructive Potion | Helpful Stranger | + | 750 | mesos | 
+ | Fat Sausage | Distinguished Citizen | + | 800 | mesos | 
+ | Wolbi Throwing Stars | Helpful Stranger | + | 1,000 | mesos | 
+ | Unagi | Town Patron | + | 1,000 | mesos | 
+ | Grape Juice | Guardian of the Village | + | 1,260 | mesos | 
+ | Elixir | Citizen of Honor | + | 3,000 | mesos | 
+ | Return Scroll to My Home | Visitor | + | 300 | mesos | 
+ | Lie Detector Test (Alt 2) | Visitor | + | 1,000 | mesos | 
+ | Weston | City Furnishings
+ | Launch prices | 
+ | Map: | Victoria Road: Kerning City Civic Center | 
+ | 24 | / | 24 | 
+ | Rusty Safe | Visitor | + | 10,000 | mesos | 
+ | Metal Window with Curtains | Visitor | + | 500 | mesos | 
+ | Metal Window | Visitor | + | 500 | mesos | 
+ | Metal Bookshelf | Visitor | + | 500 | mesos | 
+ | Wooden Bench | Visitor | + | 500 | mesos | 
+ | Metal Scale | Visitor | + | 500 | mesos | 
+ | Small Potted Vine | Visitor | + | 500 | mesos | 
+ | Kerning City Street Sign | Visitor | + | 500 | mesos | 
+ | No Smoking Sign | Visitor | + | 500 | mesos | 
+ | Fire Extinguisher | Visitor | + | 500 | mesos | 
+ | Exit Sign | Visitor | + | 500 | mesos | 
+ | Fire Hydrant | Visitor | + | 500 | mesos | 
+ | Metal Trash Can | Visitor | + | 500 | mesos | 
+ | Steel Drum | Visitor | + | 500 | mesos | 
+ | Brick Pile | Visitor | + | 500 | mesos | 
+ | No Biking Sign | Visitor | + | 500 | mesos | 
+ | Small Barbed Wire Garden Plot | Visitor | + | 500 | mesos | 
+ | Purple Barstool | Helpful Stranger | + | 5,000 | mesos | 
+ | Little Bug | Helpful Stranger | + | 10,000 | mesos | 
+ | Straw Training Dummy | Recognized Guest | + | 300,000 | mesos | 
+ | Kerning City Table | Town Resident | + | 100,000 | mesos | 
+ | Kerning City Resident's Chair | Distinguished Citizen | + | 500,000 | mesos | 
+ | Kerning City Flag | Guardian of the Village | + | 500,000 | mesos | 
+ | Portrait of the Dark Lord | Citizen of Honor | + | 1,000,000 | mesos | 
+ | Florina Beach
+ | Valen | Grocer
+ | Launch prices | 
+ | Map: | Florina Road: Florina Beach | 
+ | 25 | / | 25 | 
+ | Red Potion | 50 | mesos | 
+ | Orange Potion | 150 | mesos | 
+ | White Potion | 350 | mesos | 
+ | Blue Potion | 220 | mesos | 
+ | Apple | 20 | mesos | 
+ | Egg | 30 | mesos | 
+ | Fried Chicken | 60 | mesos | 
+ | Meat | 80 | mesos | 
+ | Hot Dog | 180 | mesos | 
+ | Pizza | 252 | mesos | 
+ | Hamburger | 350 | mesos | 
+ | Hot Dog Supreme | 480 | mesos | 
+ | Unagi | 1,000 | mesos | 
+ | Ice Cream Pop | 1,500 | mesos | 
+ | Orange | 50 | mesos | 
+ | Lemon | 150 | mesos | 
+ | Salad | 220 | mesos | 
+ | Pure Water | 1,120 | mesos | 
+ | Red Bean Sundae | 2,250 | mesos | 
+ | Cake | 150 | mesos | 
+ | Watermelon | 1,920 | mesos | 
+ | Pet Food | 40 | mesos | 
+ | Arrow for Bow | 1 | mesos | 
+ | Arrow for Crossbow | 1 | mesos | 
+ | Subi Throwing-Stars | 500 | mesos | 
+ | Sleepywood
+ | Mr. Sweatbottom | Sauna Manager
+ | Launch prices | 
+ | Map: | Dungeon: Regular Sauna | 
+ | 16 | / | 16 | 
+ | Red Potion | 50 | mesos | 
+ | Orange Potion | 150 | mesos | 
+ | White Potion | 350 | mesos | 
+ | Blue Potion | 220 | mesos | 
+ | Apple | 20 | mesos | 
+ | Meat | 80 | mesos | 
+ | Orange | 50 | mesos | 
+ | Lemon | 150 | mesos | 
+ | Pure Water | 1,120 | mesos | 
+ | Unagi | 1,000 | mesos | 
+ | Return Scroll - Nearest Town | 400 | mesos | 
+ | Return Scroll to Sleepywood | 600 | mesos | 
+ | Arrow for Bow | 1 | mesos | 
+ | Arrow for Crossbow | 1 | mesos | 
+ | Subi Throwing-Stars | 500 | mesos | 
+ | Egg | 30 | mesos | 
+ | Sleepywood Dungeon
+ | 24 Hr Mobile Store | Mobile Store
+ | Launch prices | 
+ | Map: | Dungeon: Ant Tunnel Park | 
+ | 13 | / | 13 | 
+ | Fried Chicken | 60 | mesos | 
+ | Hot Dog | 180 | mesos | 
+ | Pizza | 252 | mesos | 
+ | Hamburger | 350 | mesos | 
+ | Hot Dog Supreme | 480 | mesos | 
+ | Unagi | 1,000 | mesos | 
+ | Salad | 220 | mesos | 
+ | Pure Water | 1,120 | mesos | 
+ | Return Scroll - Nearest Town | 400 | mesos | 
+ | Cake | 150 | mesos | 
+ | Arrow for Bow | 2 | mesos | 
+ | Arrow for Crossbow | 2 | mesos | 
+ | Subi Throwing Stars | 500 | mesos | 
+ | Forgotten Hollow
+ | Luma | Grocer
+ | Launch prices | 
+ | Map: | Shallow Passage: Cave Fairy Store | 
+ | 13 | / | 13 | 
+ | Red Potion | 50 | mesos | 
+ | Orange Potion | 150 | mesos | 
+ | White Potion | 350 | mesos | 
+ | Blue Potion | 220 | mesos | 
+ | Lemon | 150 | mesos | 
+ | Unagi | 1,000 | mesos | 
+ | Orange Juice | 540 | mesos | 
+ | Grape Juice | 1,260 | mesos | 
+ | Return Scroll - Nearest Town | 400 | mesos | 
+ | Return Scroll to Forgotten Hollow | 800 | mesos | 
+ | Arrow for Bow | 1 | mesos | 
+ | Arrow for Crossbow | 1 | mesos | 
+ | Subi Throwing-Stars | 500 | mesos | 
+ | Nyroth | Hollow Furnishings
+ | Launch prices | 
+ | Map: | Shallow Passage: Cave Fairy Sanctuary | 
+ | 1 | / | 1 | 
+ | Nyroth's Mystery Deco Box | 5,000 | mesos | 
+ | Sylka | Wandering Peddler
+ | Launch prices | 
+ | Map: | Deep Passage: Bygone Days | 
+ | 4 | / | 4 | 
+ | White Potion | 350 | mesos | 
+ | Blue Potion | 220 | mesos | 
+ | Hollow Extract | 560 | mesos | 
+ | Sylka's Brew | 1,000 | mesos | 
+ | Torin | Armor Seller
+ | Launch prices | 
+ | Map: | Shallow Passage: Cave Fairy Store | 
+ | 30 | / | 30 | 
+ | Red Hwarang Shirt | 12,000 | mesos | 
+ | Green Hwarang Shirt | 12,000 | mesos | 
+ | Black Dragon Robe | 21,600 | mesos | 
+ | Yellow Engrit | 21,600 | mesos | 
+ | Red Martial Arts Pants | 9,600 | mesos | 
+ | Brown Martial Arts Pants | 9,600 | mesos | 
+ | Black Martial Arts Pants | 9,600 | mesos | 
+ | White Martial Arts Pants | 9,600 | mesos | 
+ | Blue Fairy Top | 12,000 | mesos | 
+ | Green Fairy Top | 12,000 | mesos | 
+ | Blue Wizard Robe | 21,600 | mesos | 
+ | Green Wizard Robe | 21,600 | mesos | 
+ | Blue Fairy Skirt | 9,600 | mesos | 
+ | Green Fairy Skirt | 9,600 | mesos | 
+ | Green Hunter's Armor | 12,000 | mesos | 
+ | Dark Hunter's Armor | 12,000 | mesos | 
+ | Green Huntress Armor | 12,000 | mesos | 
+ | Black Huntress Armor | 12,000 | mesos | 
+ | Green Hunter's Pants | 9,600 | mesos | 
+ | Dark Hunter's Pants | 9,600 | mesos | 
+ | Green Huntress Pants | 9,600 | mesos | 
+ | Black Huntress Pants | 9,600 | mesos | 
+ | Dark Silver Stealer | 12,000 | mesos | 
+ | Red Gold Stealer | 12,000 | mesos | 
+ | Red Steal | 12,000 | mesos | 
+ | Black Steal | 12,000 | mesos | 
+ | Red / Gold Stealer Pants | 9,600 | mesos | 
+ | Silver / Black Stealer Pants | 9,600 | mesos | 
+ | Red Steal Pants | 9,600 | mesos | 
+ | Black Steal Pants | 9,600 | mesos | 
+ | Warning Street
+ | Tulcus | Scroll Seller
+ | Launch prices | 
+ | Map: | Warning Street: The Swamp of Despair II | 
+ | 11 | / | 11 | 
+ | Hat Accuracy Scroll: Lesser | 20,000 | mesos | 
+ | Hat HP Scroll: Lesser | 20,000 | mesos | 
+ | Hat MP Scroll: Lesser | 20,000 | mesos | 
+ | Topwear DEF Scroll: Lesser | 20,000 | mesos | 
+ | Overall Armor DEF Scroll: Lesser | 40,000 | mesos | 
+ | Bottomwear DEF Scroll: Lesser | 20,000 | mesos | 
+ | Shoes Evasion Scroll: Lesser | 40,000 | mesos | 
+ | Shield DEF Scroll: Lesser | 20,000 | mesos | 
+ | Cape Weapon Def. Scroll: Lesser | 40,000 | mesos | 
+ | Cape Magic Def. Scroll: Lesser | 40,000 | mesos | 
+ | Cape Accuracy Scroll: Lesser | 40,000 | mesos | 
+ | Victoria Road
+ | El Moth | Scroll Seller
+ | Launch prices | 
+ | Map: | Victoria Road: The Tree That Grew III | 
+ | 14 | / | 14 | 
+ | One-Handed Sword Attack Scroll: Lesser | 30,000 | mesos | 
+ | One-Handed Axe Attack Scroll: Lesser | 30,000 | mesos | 
+ | One-Handed Blunt Weapon Attack Scroll: Lesser | 30,000 | mesos | 
+ | Dagger Attack Scroll: Lesser | 30,000 | mesos | 
+ | Wand Magic Attack Scroll: Lesser | 60,000 | mesos | 
+ | Staff Magic Attack Scroll: Lesser | 60,000 | mesos | 
+ | Two-handed Sword Attack Scroll: Lesser | 60,000 | mesos | 
+ | Two-handed Axe Attack Scroll: Lesser | 60,000 | mesos | 
+ | Two-handed Blunt Weapon Attack Scroll: Lesser | 60,000 | mesos | 
+ | Spear Attack Scroll: Lesser | 60,000 | mesos | 
+ | Polearm Attack Scroll: Lesser | 60,000 | mesos | 
+ | Bow Attack Scroll: Lesser | 60,000 | mesos | 
+ | Crossbow Attack Scroll: Lesser | 60,000 | mesos | 
+ | Claw Attack Scroll: Lesser | 60,000 | mesos | 
+ | 

@@ -1,0 +1,153 @@
+NiaMeowDB | / | Formulas | / | Pets | Pets Formulas
+ | Pet levels, commands, feeding, looting, pet skills and movement.
+ | Stats & Accuracy | 
+ | Targeting | 
+ | Dealing Damage | 
+ | Damage Taken | 
+ | Atk Spd & Movement | 
+ | Leveling & Tables | 
+ | Spawns | 
+ | Pets | 
+ | On this page
+ | 1 | Levels and closeness | 
+ | 2 | Lifespan, feeding and hunger | 
+ | 3 | Looting and pet skills | 
+ | 4 | Movement and talk | 
+ | Step 1
+ | Levels and closeness
+ | Pet Levels
+ | Estimate | PetLevel = highest level whose closeness you have reached
+Max: level 30 at 30,000 closeness | 
+ | Level | Closeness | Level | Closeness | Level | Closeness | 
+ | 1 | 0 | 11 | 434 | 21 | 6,801 | 
+ | 2 | 1 | 12 | 632 | 22 | 8,263 | 
+ | 3 | 3 | 13 | 891 | 23 | 9,950 | 
+ | 4 | 6 | 14 | 1,224 | 24 | 11,882 | 
+ | 5 | 14 | 15 | 1,642 | 25 | 14,084 | 
+ | 6 | 31 | 16 | 2,161 | 26 | 16,578 | 
+ | 7 | 60 | 17 | 2,793 | 27 | 19,391 | 
+ | 8 | 108 | 18 | 3,557 | 28 | 22,547 | 
+ | 9 | 181 | 19 | 4,467 | 29 | 26,074 | 
+ | 10 | 287 | 20 | 5,542 | 30 | 30,000 | 
+ | These are the original MapleStory values. We have not checked them in Classic World yet.
+ | An older guide lists 4,464 for level 19 and 22,548 for level 28.
+ | Try values | + | Closeness | 
+ | Pet level by closeness | Closeness | 
+ | 30 | 0 | 0 | 30k | Pet level | Result | Value | 
+ | Pet level | 11 | 
+ | Closeness to next level | 132 | 
+ | Cash Shop items | → | Pet Commands
+ | Type: <pet name> <command>
+Obeys at the chance shown for its level band
+Obeying adds the closeness shown | 
+ | Pet | Brown Kitty | Brown Puppy | Pink Bunny | Mini Kargo | Black Kitty | White Bunny | Husky | Black Pig | Panda | Dino Boy | Dino Girl | Maple Snail | Snail (Alt) | Snail | 
+ | Command | Lv 1-9 | Lv 10-19 | Lv 20-29 | Lv 30 | 
+ | sit | 30% · +1 | 45% · +1 | 60% · +1 | 75% · +1 | 
+ | bad, no, badgirl, badboy | 30% · +1 | 45% · +1 | 60% · +1 | 75% · +1 | 
+ | stupid, ihateyou, dummy | 30% · +1 | 45% · +1 | 60% · +1 | 75% · +1 | 
+ | poop | 30% · +1 | 30% · +1 | 30% · +1 | 30% · +1 | 
+ | talk, chat, say | - | 50% · +2 | 65% · +2 | 80% · +2 | 
+ | cutie | - | 20% · +2 | 35% · +2 | 50% · +2 | 
+ | up, stand, rise | - | - | 30% · +3 | 40% · +3 | 
+ | iloveyou | 30% · +1 | 40% · +1 | 50% · +1 | 60% · +1 | 
+ | Each cell shows the chance to obey and the closeness gained. A dash means your pet does not know that command yet.
+ | Your pet needs to stand still for a moment before it listens, and it ignores commands while you are in combat stance.
+ | Cash Shop items | → | 
+ | Step 2
+ | Lifespan, feeding and hunger
+ | Lifespan and Hunger Rate
+ | Pet | Lifespan (days) | Hunger rate | 
+ | Brown Kitty | 30 | 2 | 
+ | Brown Puppy | 30 | 3 | 
+ | Pink Bunny | 30 | 2 | 
+ | Mini Kargo | 90 | 3 | 
+ | Black Kitty | 30 | 2 | 
+ | White Bunny | 30 | 2 | 
+ | Husky | 7 | 2 | 
+ | Black Pig | 30 | 5 | 
+ | Panda | 3 | 4 | 
+ | Dino Boy | 3 | 4 | 
+ | Dino Girl | 90 | 4 | 
+ | Maple Snail | 30 | 1 | 
+ | Monkey | 90 | 4 | 
+ | White Tiger | 90 | 2 | 
+ | Elephant | 90 | 5 | 
+ | Dasher | 90 | 2 | 
+ | Robot | 90 | 2 | 
+ | Mini Yeti | 90 | 3 | 
+ | Turkey | 30 | 2 | 
+ | Penguin | 90 | 2 | 
+ | Black Bunny | 30 | 2 | 
+ | Husky (Alt) | 30 | 2 | 
+ | Porcupine | 90 | 3 | 
+ | Jr. Reaper | 90 | 2 | 
+ | Snowman | 90 | 2 | 
+ | Orange Tiger | 90 | 2 | 
+ | Skunk | 90 | 2 | 
+ | Kino | 90 | 2 | 
+ | Gorilla Robo | 90 | 2 | 
+ | Crys.Rudolph | 90 | 3 | 
+ | Toucan | 90 | 3 | 
+ | White Duck | 90 | 3 | 
+ | Golden Pig | 90 | 5 | 
+ | Snail | 5 h | 1 | 
+ | Water of Life adds 30 days to a pet whose lifespan ran out.
+ | Snail lasts 5 hours and cannot be revived. It comes with Auto HP and Auto MP built in.
+ | Cash Shop items | → | Feeding and Fullness
+ | Estimate | Pet Food: fullness + 30 (max 100)
+Fed at 75 fullness or less: closeness + 1
+Fed at 100 fullness: closeness - 1
+Each hunger tick: fullness - HungerRate
+Fullness 5 or less: your pet goes home, fullness resets to 15 | 
+ | Pet Food feeds your hungriest pet first.
+ | We do not know how often the hunger tick runs in Classic World yet. A Hunger rate 5 pet empties five times faster than a rate 1 pet.
+ | Use items | → | 
+ | Step 3
+ | Looting and pet skills
+ | Pet Pickup Range
+ | Pickup box around your pet:
+x: 25 px left to 25 px right
+y: 50 px above to 10 px below | 
+ | Pets pick up mesos and items. Items that cannot be picked up are skipped.
+ | Pets follow your ownership rules. They take free drops and drops that belong to you or your party.
+ | If a grab fails, your pet waits 3 seconds before trying that same drop again.
+ | Your own pickup range | → | Auto Move and Expanded Auto Move
+ | Loot search box:
+x: 125 px each side (Expanded Auto Move: 275 px)
+y: 50 px above to 10 px below
+Your pet walks to the closest drop inside the box | 
+ | Without Auto Move, your pet only grabs what it walks past.
+ | Cash Shop items | → | Auto HP and Auto MP
+ | Drinks when: HP after the hit × 100 / MaxHP < Warning
+Warning = HP warning setting × 5 (%), 0 = off
+Auto MP uses the same rule with MP | 
+ | Set the threshold with the HP and MP warning in System Options. Your pet drinks the one potion you picked, from the first matching Use slot.
+ | You get a warning when fewer than 31 of that potion are left, and another when you run out.
+ | One summoned pet with the skill covers you. Potions go out at least 0.2 seconds apart.
+ | Pick the potion in the Equipment window: on the Deco tab, put it in the HP or MP slot at the bottom right.
+ | Try values | + | Max HP | HP warning % | 
+ | Drink point by Max HP | Max HP | 
+ | 9.0k | 0 | 0 | 30k | Drinks below | Result | Value | 
+ | Drinks below | 360 HP | 
+ | Cash Shop items | → | 
+ | Step 4
+ | Movement and talk
+ | Pet Movement
+ | Estimate | Walk speed = 125 px/s
+Jump = a character jump with no Jump bonus, after a 0.2 s wind-up | 
+ | Your own Speed and Jump do not change your pet.
+ | Character movement speed | → | Pet Teleport
+ | Estimate | Teleports to you when you are more than:
+800 px away sideways, or
+200 px above or below
+Lands on the ground under you, 10 px up | 
+ | This distance still needs an in-game test.
+ | Speed, Jump and Movement guide | → | Pet Talk
+ | Chance to talk, checked every second:
+Walking or standing: 5%
+Jumping: 20%
+Resting: 0%
+Right after it changes action: 5x the chance | 
+ | Pets learn slang at pet level 15.
+ | Cash Shop items | → | 
+ | 

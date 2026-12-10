@@ -1,0 +1,286 @@
+
+Level 30 to 70 class guide
+MapleStory Classic I/L Wizard Build and Leveling Guide: Lv 30-70
+Ice/Lightning Wizards train on Cold Beam, which hits one mob hard and can hit through terrain. Thunder Bolt hits up to six nearby mobs. Most maps spread their mobs too thin for it, so it stays at one point until level 55.
+By Nia Meow · Updated 2026-11-22 · I/L Wizard class page · 
+This guide is based off of a realistic lv 70 I/L Wizard build by Grummash.
+Ad blocked? Fair. NiaDB pays for catnip with ads. No hard feelings.
+Buy us a coffee →
+ProsThunder Bolt hits up to six mobs.
+Cold Beam deals 25% more damage to ice-weak mobs and slows them.
+Meditation gives nearby party members 25 Magic Attack.
+Teleport keeps you moving between platforms.
+ConsMax Thunder Bolt costs 40 MP per cast.
+Ice- or lightning-resistant mobs cut the matching spell damage.
+Low HP makes bosses dangerous without Magic Guard.
+Contents
+Starting at level 30Recommended citizenship
+Accuracy after level 30
+Levels 30-70: I/L Wizard skill build and levelingLevel 30 I/L Wizard job advancement
+Level 70 skill target
+I/L Wizard SP allocation: levels 30-70
+Cold Beam or Thunder Bolt first?
+Possible changes to the default order
+I/L Wizard AP allocation: levels 30-70
+Recommended equipmentArmor checkpoints
+M.ATK or Critical Rate on gloves?
+Example builds and Training Advisor mapsJimmy's budget build
+Important I/L Wizard skill mechanicsThunder Bolt
+Cold Beam
+Meditation
+Ice and lightning on Victoria Island
+Find your build's best training map with Training Advisor
+Recommended potions
+Common I/L Wizard mistakes
+Sample level 70 I/L Wizard build by Grummash
+At level 70: become an I/L Mage
+Starting at level 30
+This guide picks up from our Magician level 1 to 30 guide, which compares these first-job builds by meso cost. Any of them works for an I/L Wizard.
+First-job skill | Energy Bolt plan | Safety plan | Grummash's level 70 | 
+Energy Bolt | 20 | 20 | 1 | 
+Magic Claw | 0 | 0 | 20 | 
+Improved MP Recovery | 15 | 15 | 15 | 
+Max MP Increase | 3 | 3 | 2 | 
+Magic Guard | 3 | 15 | 3 | 
+Magic Armor | 20 | 8 | 20 | 
+The Safety plan moves 12 SP from Magic Armor to Magic Guard. Grummash's level 70 column is where the Magician guide's Magic Claw plan ends, so following that plan from level 10 never needs a reset. From the Energy Bolt or Safety plan, switching takes an SP Reset Scroll, which costs 7,000 NX in the Cash Shop.
+The Energy Bolt and Safety plans end with Max MP Increase 3 and Improved MP Recovery 15. On Grummash's level 70 gear, that is 2,388 Max MP; his split (Max MP Increase 2) has 2,367. All three get +25% MP from items. The Safety plan also keeps Magic Guard 15 (80% of a hit moves to MP) and Magic Armor 8 (+68 WDEF). Grummash runs Magic Guard 3 (36%) and Magic Armor 20 (+120 WDEF).
+Recommended citizenship
+Keep the Kerning City citizenship chosen in first job. Its later robe-scroll rewards add LUK or INT, both useful when preparing the level-70 Angel Wings setup.
+Compare citizenship rewards
+Accuracy after level 30
+A training map only works when your attacks connect. Every miss spends MP, wastes the attack animation, and lowers EXP per minute.
+Magician Base AccuracyLevel, INT, LUK, and direct Accuracy all add to total ACC.
++0.39ACC per level
++0.24ACC per INT
++0.12ACC per LUK
++1.00ACC per direct ACC
+Every mob has Avoidability. Fighting above your level raises the ACC needed to hit, while gaining levels closes that penalty. This is why a lower-level map with clean one- or two-attack kills can beat a higher-level map with misses.
+Read the full Magician Accuracy explanationOpen Accuracy Simulator
+Levels 30-70: I/L Wizard skill build and leveling
+Level 30 I/L Wizard job advancement
+Start the second-job advancement by speaking with Grendel the Really Old in Ellinia.
+Take his letter north to the Magician Job Instructor at The Forest North of Ellinia.
+Defeat the trial mobs, collect 30 Dark Marbles, and claim The Proof of a Hero.
+Return the proof to Grendel and choose I/L Wizard.
+Grendel the Really OldStarts and finishes the I/L Wizard advancement in Ellinia.
+Magician Job InstructorRuns the Dark Marble test north of Ellinia.
+First I/L Wizard SP: Teleport 1. The first point gives immediate platform movement for 55 MP. Use it carefully until later skill levels lower the cost.
+Level 70 skill target
+Skill | SP | Result at the saved skill level | 
+MP Eater | 20 / 20 | For every attack, 50% success rate, absorb 50% of the enemy's Max MP | 
+Meditation | 20 / 20 | MP -25; Party's Magic Attack +25 for 300 sec | 
+Teleport | 20 / 20 | MP -15; Teleport, with 150 in distance | 
+Slow | 1 / 20 | MP -15; Enemy Speed -10, Evasion -1 for 10 sec | 
+Cold Beam | 30 / 30 | MP -22; Basic Attack 170, Mastery level 10; Slowed for 3 sec | 
+Thunder Bolt | 30 / 30 | MP -40; Basic Attack 80, Mastery level 10; 25% chance to be electrocuted | 
+I/L Wizard SP allocation: levels 30-70
+MASSIVE shoutout to xBucc on YouTube. This SP order is his I/L build without an SP reset. He covers it in his Lv 1-70 build guide video, starting at the Ice/Lightning Mage chapter. His one-page class guides cover the other classes too.
+Thunder Bolt stays at one point until level 55, after Meditation and Teleport are maxed.
+Following an older build? Check the current skill changes before choosing your SP order.
+Levels | Spend | Running total | Reason | 
+30 | Teleport +1 | Teleport 1 | Immediate map movement. | 
+31 | MP Eater +1, Cold Beam +1, Thunder Bolt +1 | Eater 1 / Cold Beam 1 / Thunder Bolt 1 | Thunder Bolt 1 hits up to six mobs for 20 MP. | 
+32-40 | Cold Beam +27 | Cold Beam 28 | Build the single-target ice spell. It works on every map. | 
+41 | Cold Beam +2, MP Eater +1 | Cold Beam 30 / Eater 2 | Max its damage and Mastery. | 
+42 | MP Eater +1, Meditation +2 | Eater 3 / Meditation 2 | Meditation needs MP Eater 3. | 
+43-48 | Meditation +18 | Meditation 20 | +25 Magic Attack on Cold Beam and every other spell. | 
+49-54 | Teleport +18 | Teleport 19 | Lower MP cost and raise distance. | 
+55 | Teleport +1, Thunder Bolt +2 | Teleport 20 / Thunder Bolt 3 | Teleport 20 costs 15 MP a cast. | 
+56-64 | Thunder Bolt +27 | Thunder Bolt 30 | Add the six-target spell for packed maps. | 
+65-70 | MP Eater +17, Slow +1 | Eater 20 / Slow 1 | Max the potion-saving passive. This is Grummash's endpoint. | 
+Second-job SP cannot be spent on first-job skills, so finish the first-job plan by level 30. Character Builder flags any build that breaks it.
+Cold Beam or Thunder Bolt first?
+Cold Beam hits one mob hard. Thunder Bolt hits up to six mobs, but deals far less damage to each one. Which to max first depends on how many mobs each Thunder Bolt actually hits.
+Thunder Bolt is ahead from 3 mobs per cast. Two is not enough: 80 Basic Attack twice is still under one Cold Beam's 170, and it costs 40 MP against 22. We max Cold Beam first because most casts do not hit 3+ mobs when they are spread out, while Cold Beam works on every map.
+Meditation and Teleport come before the rest of Thunder Bolt. Meditation 20 adds 25 Magic Attack to every spell for 300 seconds. Teleport costs 55 MP a cast at skill Lv1 and 15 MP at Lv20.
+Against elemental-neutral mobs, keep using Energy Bolt or Magic Claw as your main attack until Cold Beam reaches skill Lv22 at level 38. Against mobs weak to Ice, Cold Beam is the better skill from skill Lv15 at level 36. Ice-resistant mobs such as Ligator and Cold Eye take about as much from max Cold Beam as from Energy Bolt 20, and Cold Beam costs 22 MP against 16. Use Energy Bolt or Magic Claw on them.
+The dad
+Random Dad Joke
+I have a whole net of fishing puns. This one is a keeper.
+Possible changes to the default order
+Thunder Bolt first
+If you consistently hit 3 or more mobs per cast, swap the two spells: Thunder Bolt takes Cold Beam's points at levels 32-41, and Cold Beam takes Thunder Bolt's at levels 55-64. At skill Lv16, Thunder Bolt's area grows from 300 by 100 pixels to 340 by 140.
+Thunder Bolt before Teleport
+Hitting 2 or more mobs per cast by level 49? Max Thunder Bolt at levels 49-58, then Teleport at levels 58-64.
+xBucc's I/L Wizard build
+Our SP table above is xBucc's build without a reset. His other build spends levels 30-37 on Teleport, MP Eater and Meditation, then resets at level 37 into Cold Beam. Cold Beam is maxed at level 41 either way. AP: LUK equal to your level minus 5 with a staff or minus 10 with a wand, the rest in INT.
+With an SP reset at level 37
+Level | Skill levels reached | 
+30-37 | Teleport 1, MP Eater 3, Meditation 18 | 
+37 (reset) | Energy Bolt 1, Magic Claw 1, Improved MP Recovery 15, Max MP Increase 15, Magic Armor 20, Magic Guard 9; Teleport 1, MP Eater 1, Thunder Bolt 1, Cold Beam 19 | 
+38-41 | Cold Beam 30, MP Eater 2 | 
+42-48 | MP Eater 3, Meditation 20 | 
+49-64 | Teleport 20, Thunder Bolt 30 | 
+65-70 | MP Eater 20, Slow 1 | 
+From xBucc's Lv 1-70 build guide video (Ice/Lightning Mage chapter, October 29) and his one-page class guides.
+I/L Wizard AP allocation: levels 30-70
+Every wand, staff and mage shield needs a minimum total INT and LUK. INT is your main stat, so the INT side is always covered. Your total LUK is base LUK plus LUK from equipment. Raise LUK only until your total reaches the next one you will equip, then put every other AP into INT for more damage, MP and Accuracy.
+The first table shows the AP to put in at every level; the second is what each wand, staff and shield needs. Base LUK alone covers each item through level 55. The level 70 row is Grummash's build, which gets 2 LUK from equipment.
+Levels | AP each level | Base INT / LUK at the end | 
+30 | From the Magician 1-30 guide | 142 / 20 | 
+31-34 | INT +5 | 162 / 20 | 
+35 | LUK +5 | 162 / 25 | 
+36-39 | INT +5 | 182 / 25 | 
+40 | LUK +5 | 182 / 30 | 
+41-48 | INT +5 | 222 / 30 | 
+49-50 | LUK +5 | 222 / 40 | 
+51-53 | INT +5 | 237 / 40 | 
+54-55 | LUK +5 | 237 / 50 | 
+56-67 | INT +5 | 297 / 50 | 
+68 | INT +2, LUK +3 | 299 / 53 | 
+69-70 | LUK +5 | 299 / 63 | 
+Level | Equipment | Total LUK needed | Total INT needed | 
+30 | Mithril Wand | 20 | 60 | 
+35 | Wizard Wand | 25 | 70 | 
+40 | Fairy Wand | 30 | 80 | 
+50 | Cromi | 40 | 100 | 
+55 | Thorns | 50 | 110 | 
+70 | Angel Wings | 65 | 140 | 
+Grummash reaches Angel Wings' 65 with 63 base LUK and 2 LUK from equipment. Skip Arc Staff: it needs 40 LUK at level 45 and adds only 4 M.ATK over Fairy Wand, so stay on Fairy Wand until Cromi at 50.
+The LUK at levels 54-55 and 68-70 is only for Thorns and Angel Wings. Keep those points in INT unless you already hold the weapon that needs them.
+You can also craft Fairy Wand with Arcforge 8. Arcforge 8 needs character level 40, so you can only craft it at 40 if your Arcforge kept up with your level. The recipe takes one Fairy Wing. Arwen the Fairy in Ellinia gives a Fairy Wing or a Piece of Ice for each Arwen's Glass Shoe you bring her, and Fire Boars drop the shoe.
+Recommended equipment
+Level | Item | Why it matters | 
+10 | Pan Lid | Any class. 44 WDEF gives an 8.09% Guard chance, the best block rate for a mage. | 
+30 | Mithril Wand | 55 M.ATK. Requires 60 INT and 20 LUK. | 
+35 | Wizard Wand | 62 M.ATK. Requires 70 INT and 25 LUK. | 
+40 | Fairy Wand | 69 M.ATK. Requires 80 INT and 30 LUK. | 
+45 | Arc Staff | 73 M.ATK. Requires 90 INT and 40 LUK. Skip it on this AP plan. | 
+50 | Cromi | 83 M.ATK before scrolling. Requires 100 INT and 40 LUK. | 
+55 | Thorns | 87 M.ATK. Requires 110 INT and 50 LUK. | 
+Keep the level 50 gear until level 70. Most level 60 and 70 gear will not be available until Ossyria opens.
+I/L Wizards can hold a shield with either a wand or a staff. Spell cast time does not change with weapon speed, so take the highest M.ATK you can equip. Pan Lid blocks more often than Esther Shield (8.09% against 5.30% Guard chance), while Esther Shield adds 55 MDEF against magic attacks. Every WDEF scroll on the shield raises Guard chance further.
+Armor checkpoints
+Brown JesterBlue Doros RobeWhite GuiltianBrown StarlightFlame Golden CircletRed Calas
+These are clean level 30, 40 and 50 hat-and-robe checkpoints from the current item database. A cheaper robe with useful INT or LUK can be better than forcing every tier.
+Stat rolls stay close to the clean item: at most 1 point above or below on a stat under 10, 2 from 10, 3 from 20, 4 from 30 and 5 from 40 up. The +5 INT Blue Doros Robe rolls between +4 and +6 INT.
+The robes in this strip are male-only. Female Magicians wear the Brown Doroness Robe at level 30, Brown Moonlight at 40 and Red Calaf at 50. The three overalls have the same stats and requirements as the robes they replace. At level 30, the Blue Wizard Robe has +6 INT, one more than the Blue Doros Robe. It is male-only; female Magicians get the same +6 INT from the Blue Fairy Top and Blue Fairy Skirt (+3 each).
+M.ATK or Critical Rate on gloves?
+Both options use the same five glove slots.
+5x Gloves Magic Attack Scroll: Lesser
++10 M.ATK
+5x Gloves Crit. Rate Scroll: Lesser
++5% Critical Rate
+Pick Magic Attack. Five Magic Attack scrolls add more expected damage than five Critical Rate scrolls.
+W.ATK does not increase spell damage. The matching Magic Attack scroll gives twice as much M.ATK as the Critical Rate scroll gives Critical Rate.
+The ratio is the same at every grade. Lesser gives +1 W.ATK or +1% Critical Rate (+2 M.ATK), Intermediate +2/+2% (+4 M.ATK), Greater +3/+3% (+6 M.ATK), and Chaos +4/+4% (+8 M.ATK). Matching grades have the same success and destruction rates.
+Example builds and Training Advisor maps
+Good maps for each level range, in no particular order. The Training Advisor recommends the best map based on your level, equipment, and expected EXP efficiency. A map's Training loop tab shows the lap of spawn points your build walks there and its EXP per hour: try Ant Tunnel III.
+Levels | Good maps | 
+30-39 | Line 1 <Area 1>
+Transfer Area
+Dark Cave (from level 33)
+Forgotten Entrance III (from level 36; Raffles resist ice) | 
+40-49 | Ant Tunnel II
+Ant Tunnel III
+Hanging Gardens of Rot (Aqumanders are lightning-weak and resist ice)
+Forbidden Entrance (from level 46; Duskmanders are ice-weak) | 
+50-59 | Tree Dungeon, Forest Up North IX
+Line 1 <Area 2>
+The Burnt Land III
+Precipice of Darkness (Duskmanders are ice-weak)
+Another Sanctuary (from level 56) | 
+60-70 | Ant Tunnel IV
+Ant Tunnel III
+Tree Dungeon, Forest Up North IX
+Line 2 <Area 3>
+Another Sanctuary | 
+Find your best map in Training Advisor
+The dad
+Random Dad Joke
+I have a whole net of fishing puns. This one is a keeper.
+Jimmy's budget build: Energy Bolt first, then Cold Beam
+Cheap, clean gear: a White Bandana, a Blue Plain Robe and a clean Metal Wand, with every AP in INT.
+Levels 30-31: keep Energy Bolt 20 and put the new SP into MP Eater 3, then Meditation.
+Level 32: switch to a Metal Wand.
+With a reset: before level 40, reset your SP into Cold Beam.
+Without a reset, this budget order keeps MP Eater 3 and Meditation 4, then puts every point from level 33 into Cold Beam. Cold Beam reaches 30 at level 42.
+Important I/L Wizard skill mechanics
+Thunder Bolt
+Max Thunder Bolt has 80 Basic Attack with Mastery 10. It can hit six mobs for 40 MP. The skill data lists a 25% electrocute chance and a 2-second stun duration. Lightning-resistant mobs can't be stunned.
+Cold Beam
+Max Cold Beam has 170 Basic Attack and Mastery 10 for 22 MP. It slows for 3 seconds, can hit through terrain, and deals 25% more damage to ice-weak mobs. Ice-resistant mobs are not slowed.
+Meditation
+Max Meditation gives 25 Magic Attack to nearby party members for 300 seconds. It boosts magical attacks and has no effect on physical Attack Power.
+Ice and lightning on Victoria Island
+Cold Beam has six ice-weak mobs on Victoria Island and nine that resist it. Thunder Bolt has five lightning-weak mobs and six that resist it.
+Weak mobs take 25% more damage. Resistant mobs take 25% less and ignore that spell's slow or stun. The table covers regular spawns from level 20 up.
+Element | Weak | Resistant | 
+Ice | Fire Boar (Lv 32)
+Copper Drake (Lv 45)
+Duskmander (Lv 50)
+Red Drake (Lv 60)
+Tauromacis (Lv 70)
+Taurospear (Lv 75)
+ | Ligator (Lv 31)
+Cold Eye (Lv 40)
+Raffle (Lv 40)
+Aqumander (Lv 43)
+Rafflesia (Lv 47)
+Drake (Lv 50)
+Croco (Lv 52)
+Malady (Lv 55)
+Commander Skeleton (Lv 73)
+ | 
+Lightning | Iron Hog (Lv 28)
+Lorang (Lv 38)
+Aqumander (Lv 43)
+Echopus (Lv 45)
+Clang (Lv 49)
+ | Fairy 2 (Lv 29)
+Fairy 3 (Lv 29)
+Fairy 4 (Lv 29)
+Myewood (Lv 54)
+Tauromacis (Lv 70)
+Taurospear (Lv 75)
+ | 
+Dangerous Valley, reached from Deep Valley I, spawns only ice-weak mobs: 21 Fire Boars and 13 Copper Drakes.
+MP Eater drains at most once every 5 seconds, and it gets nothing from mobs with 0 MP. On Victoria Island that means Pig, Ribbon Pig, Wild Boar, Ligator, Fire Boar, Rocky Mask, Skeledog, Mummydog, Skeleton Soldier, Officer Skeleton, and Commander Skeleton. Bring extra MP potions for the ice-weak Fire Boars in The Burnt Land.
+Find Your Build's Best Training Map with Training Advisor
+Danger measures how hard a mob hits you for: under 10% of your HP is Safe, 10-24% is Caution, 25-49% is Danger, and 50%+ is Lethal.
+Thunder Bolt usually wins raw EXP on crowded maps. Cold Beam can be cleaner against one ice-weak target. It also works better when a platform prevents six-mob coverage.
+Enter the I/L Wizard's real AP and Magic Attack. Add the equipment, shield, current skills, and active buffs.
+Check Thunder Bolt at 100% reliability for grouped mobs, then rerun with Cold Beam for single targets.
+Read each mob's ice and lightning modifier.
+Leave Factor Danger into recommendations enabled. A slightly faster raw map can fall behind when its incoming damage is unsafe. Press Turn Magic Guard off, since you train without it.
+Choose the one- or two-cast map whose platforms let the selected spell reach its normal target count.
+Compare the refill loop. A nearest-town scroll gets you back to town, but you still have to walk back to the map. When EXP/min is close, prefer the map with the shorter walk to potion shops.
+The saved I/L Wizard build in Training Advisor: current hit rate, danger, damage, and EXP per hour for the equipped character.Open this I/L Wizard in Training AdvisorOpen this I/L Wizard in Damage Simulator
+Recommended potions
+Max Thunder Bolt costs 40 MP, so Lemons disappear quickly on six-mob maps. Full Magic Guard adds another large MP expense when mobs touch you: at the basic shop rates, every 100 incoming damage costs about 90 mesos to refill through MG 15, compared with 50 mesos when it stays on HP. Keep Magic Guard off while you train and turn it on only for bosses and field bosses. Buy efficient recovery. Save Magic Potions for a cast breakpoint.
+BEST TO BUYBest HP or MP recovered per meso
+Red Potion50 mesos · 100 HP2 HP per meso
+Fried Chicken60 mesos · 120 HP2 HP per meso
+Meat80 mesos · 160 HP2 HP per meso
+Orange50 mesos · 50 MP1 MP per meso
+Lemon150 mesos · 150 MP1 MP per meso
+SituationalBuy only when the buff reaches a useful breakpoint
+Magic Potion500 mesos · +10 M.ATK for 10 minUse for a damage breakpoint
+Sniper Potion500 mesos · +5 ACC for 10 minUse to remove misses
+Supreme Sniper Potion600 mesos · +7 ACC for 15 minBest shop ACC buff
+DON'T BUYWorse recovery per meso than the choices above
+White Potion350 mesos · 500 HP1.43 HP per meso
+Blue Potion220 mesos · 200 MP0.91 MP per meso
+Mana Elixir restores 50% of your max MP and has a 30-second cooldown. No NPC sells it. Shumi's B3 jump quest (level 35) gives 30; for drops, check the item page.
+Compare shop potion efficiency
+Common I/L Wizard mistakes
+Casting Thunder Bolt on one mob. Cold Beam gives much better single-target damage and MP use.
+Ignoring elements. Check ice and lightning resistance before choosing the spell and map.
+Spamming Teleport 1. Skill Lv1 costs 55 MP.
+Adding LUK after your Total LUK already meets the next weapon requirement. Extra INT raises damage and contributes more magician Accuracy.
+Sample level 70 I/L Wizard build by Grummash
+The saved gear has successful Lesser scrolls in every available slot. This is the same gear as Grummash's level 70 Cleric, and he notes most of it won't be available until Ossyria opens. Expect lower numbers until then.
+Angel Wings
+Blue Infinium Circlet
+Blue Requiem
+Blue Lorin
+Brown Lapiz Sandals
+Blue Gaia Cape
+Metal Silver Earrings
+Esther Shield
+Open Grummash's level 70 build
+At level 70: become an I/L Mage
+RobeiraHandles the I/L Mage advancement in El Nath.
+I/L Wizards become I/L Mages through Robeira in El Nath. Third job and El Nath are not in the game yet. Nexon has no date for them and plans a 3rd job test server in early 2027.
+See I/L Mage skills from the second closed test

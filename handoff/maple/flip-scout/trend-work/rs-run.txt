@@ -1,0 +1,2 @@
+relist_sheet: 4 holdings groups, 4 units; wrote trend-work/relist-sheet-trend-check.md
+rs 0

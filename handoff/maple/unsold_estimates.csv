@@ -1,0 +1,38 @@
+line,item,qty,cost,category,label,est_list_price,est_net,source,as_of
+111,Doros Robe,1,0,own_pull,"COST-ONLY (own pull, cost 0)",,,"own drop, no estimate",2026-12-09 23:18
+115,Steel Avarice,1,800000,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+117,Kumbi Throwing-Stars,1,850000,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+120,Mokbi Throwing-Stars,1,280000,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+122,Mokbi Throwing-Stars,1,280000,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+124,Mokbi Throwing-Stars,1,285000,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+126,Mokbi Throwing-Stars,10,0,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+129,Work Gloves,1,0,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+166,Storage deposit fee,8,800,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+181,Iron Hog's Metal Hoof,771,33924,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+185,Amethyst Ore,8,1760,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+187,Amethyst Ore,2,468,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+189,Diamond Ore,24,6000,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+191,Diamond Ore,106,26500,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+195,Dark Pilfer,1,12222,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+200,Scroll for Helmet for Accuracy 10%,1,3000,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+204,Hat Accuracy Scroll: Greater,1,2999,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+231,Leather,231,15708,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+233,Leather,40,3000,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+235,Leather,43,3010,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+237,Jr. Necki Skin,400,8000,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+239,Jr. Necki Skin,200,5000,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+241,Jr. Necki Skin,5,125,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+243,Jr. Necki Skin,483,13041,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+245,Spool of Thread,411,3288,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+247,Gold Ingot,6,2394,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+249,Gold Ingot,46,18354,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+251,Iron Ore,62,12400,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+253,Iron Ore,38,7600,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+256,Storage fee,20,2000,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+367,Shoes Speed Scroll: Lesser,1,17000,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+400,Fairy Wand,1,62388,flip,ESTIMATE,79999,77600,shop_feed.json model list price (as of 2026-12-09T23:18:49+0100),2026-12-09 23:18
+509,Overall Armor LUK Scroll: Greater,1,56000,flip,ESTIMATE,57999,56260,shop_feed.json model list price (as of 2026-12-09T23:18:49+0100),2026-12-09 23:18
+513,Pan Lid,1,219000,flip,ESTIMATE,227433,220611,shop_feed.json model list price (as of 2026-12-09T23:18:49+0100),2026-12-09 23:18
+521,Mokbi Throwing Stars,1,269999,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18
+537,Pan Lid,1,222222,flip,ESTIMATE,227433,220611,shop_feed.json model list price (as of 2026-12-09T23:18:49+0100),2026-12-09 23:18
+539,Mokbi Throwing Stars,4,1079996,personal,COST-ONLY (personal),,,"personal item, not for sale",2026-12-09 23:18

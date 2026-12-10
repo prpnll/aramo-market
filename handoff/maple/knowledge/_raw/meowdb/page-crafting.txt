@@ -1,0 +1,263 @@
+ | Getting started | Unlocking each discipline
+ | There is one quest per discipline, unlocked at level 10. | Each of the six NPCs gives you a short test: kill a few monsters near town and bring back raw material. Finish that and the discipline opens at crafting Lv 1. At character level 15 the NPC asks for a small delivery and gives you the discipline's Kit. At character level 25 the NPC asks you to craft one specific item and rewards the discipline's first Catalyst.
+ | Weaponcrafting is the odd one out. | Mr. Thunder only takes you under his wing after Silas Irons has. His test is a Bronze Ingot and an Iron Ingot you smith yourself. Chrishrama is the only master outside the four job towns, so Arcforge is unlocked once you reach Sleepywood.
+ | Discipline | NPC | Lv 10 starter test | Lv 15 helper quest | Lv 25 mastery quest | 
+ | Smithing | Silas Irons | Perion
+ | Defeat 20 Stump | + | Defeat 20 Dark Stump | , | bring 5 Bronze Ore | Defeat 25 Bubbling | , | craft 1 Mithril Ingot | Smithing Kit | 
+ | Defeat 30 Dark Axe Stump | + | Defeat 30 Zombie Mushroom | , | craft 1 Orihalcon Ingot | , | craft 1 Gold Ingot | Armor Crafting Catalyst | 
+ | Weaponcrafting | Mr. Thunder | Perion
+ | craft 1 Bronze Ingot | , | craft 1 Iron Ingot | ( | needs Silas Irons in Need of an Apprentice done first | ) | Defeat 25 Axe Stump | , | craft 10 Screw | Weaponcrafting Kit | 
+ | Defeat 30 Iron Hog | , | craft 1 Monkey Wrench | One-Handed Weapon Crafting Catalyst | 
+ | Tailoring | Francois | Ellinia
+ | Defeat 30 Dark Stump | , | bring 20 Leaf | Defeat 25 Green Mushroom | , | craft 10 Spool of Thread | Tailoring Kit | 
+ | Defeat 30 Wild Boar | , | craft 1 Red Starry Bandana | Armor Crafting Catalyst | 
+ | Woodcrafting | Vicious | Henesys Market
+ | Defeat 30 Stump | , | bring 20 Tree Branch | Defeat 25 Axe Stump | , | craft 1 Processed Wood | Woodcrafting Kit | 
+ | Defeat 30 Dark Axe Stump | , | craft 1 The Red Relaxer | Two-Handed Weapon Crafting Catalyst | 
+ | Leatherworking | JM From tha Streetz | Kerning City
+ | Defeat 30 Pig | , | bring 5 Leather | Defeat 25 Jr. Necki | , | bring 10 Jr. Necki Skin | Leatherworking Kit | 
+ | Defeat 30 Wild Boar | , | craft 1 Red Chair | Armor Crafting Catalyst | 
+ | Arcforge | Chrishrama | Sleepywood
+ | Defeat 30 Dark Stump | , | bring 1 Garnet Ore | Defeat 25 Green Mushroom | , | bring 10 Fragment of Magic | Arcforging Kit | 
+ | Defeat 30 Horny Mushroom | , | craft 1 Topaz | Scroll Crafting Catalyst | 
+ | Crafting Lv 2 through 8 each need a character level of | 5 x the crafting level | . Your crafting EXP parks at 100% until your character level catches up. Crafts made at the cap are wasted. Numbers per level are on the | Crafting EXP Table | .
+ | The Lv 15 helper quests repeat weekly. | All six share one weekly limit: turning in one makes the other five wait for the weekly reset, so pick the discipline you want a Kit for first. Each Kit's description says it raises that discipline's crafting EXP by 10% for 15 minutes, and the boost also counts for crafts in the other disciplines. The shared limit and the boost in other disciplines come from player reports.
+ | First conversions at Lv 1
+ | Smithing | Five ore, one ingot, 100 mesos. All seven ingots are open by Smithing Lv 5. Orihalcon is the last.
+ | Weaponcrafting | One Bronze Ingot and one Iron Ingot make 10 Screws for free. At Lv 5, 10 Iron Hog's Metal Hooves make 3.
+ | Tailoring | One Processed Cloth costs 10 Pig's Ribbon, 10 Leaf, or 5 Animal Fur Bundle, plus 100 mesos. One Animal Fur Bundle also makes 10 Spool of Thread.
+ | Woodcrafting | 10 Tree Branch make one Processed Wood for 100 mesos. At Lv 2, 5 Firewood do the same for 200 mesos and twice the EXP. One Processed Wood and one Stiff Feather make 500 arrows, bow or crossbow. Swapping 10 arrows of one kind for 5 of the other gives no EXP.
+ | Leatherworking | Five Leather make one Processed Leather for 100 mesos. Skins work too, 10 at a time: Jr. Necki at Lv 4, Ligator at Lv 6.
+ | Arcforge | One ore, one gem. Garnet opens at Lv 1 for 200 mesos. Diamond is the last, at Lv 6. Lv 2 adds Processed Parchment, 3 Leather each, and every scroll recipe starts there.
+ | Catalysts | Bonus stats and better scrolls
+ | A catalyst is optional. | A recipe that takes one shows it as the Additive in the craft window. Each craft uses one catalyst, and the recipe works the same without it.
+ | One-Handed Weapon Crafting Catalyst | Use it while crafting a one-handed weapon for a chance that the item's bonus stats change.
+ | Two-Handed Weapon Crafting Catalyst | Use it while crafting a two-handed weapon for a chance that the item's bonus stats change.
+ | Armor Crafting Catalyst | Use it while crafting armor for a chance that the item's bonus stats change.
+ | Scroll Crafting Catalyst | Scroll recipes make the Lesser scroll. With this catalyst there is a chance of an Intermediate, Greater or Chaos scroll of the same category.
+ | Player report: | when a catalyst changes a bonus stat, the stat moves by up to about 5 either way.
+ | All four catalysts drop from these bosses:
+ | Mano | 
+ | King Slime | 
+ | Stumpy | 
+ | Mushmom | 
+ | Shade | 
+ | Zombie Mushmom | 
+ | Rotten Mushmom | 
+ | Jr. Balrog | 
+ | Random Dad Joke
+ | I tried to craft a joke about crafting. Still a work in progress.
+ | Keep exploring NiaDB
+ | Item Database
+ | 5,679 items with stats, requirements, sources
+ | NPC Shops
+ | 43 shops with inventories
+ | Monster Database
+ | 211 monsters with stats, drops, spawn maps
+ | Character Builder
+ | Plan AP, skills, and equipment before launch
+ | Map Database | Quest Tracker | NPC Database | Classes | Skill Database | Best Grind Maps | Damage Simulator | Skill Rotation | All DPS Skills | Class Tier List | Accuracy Simulator | Avoidability Simulator | Mob Hit Simulator | Scroll Simulator | Fashion Crate Simulator | Breakables | Training Advisor | Gear Optimizer | EXP Calculator | Pathfinder | Mob Path Finder | 
+ | A cozy fan database kept by a little cat family: the dad, the mom, and baby Nia. Say hi on | our Discord | . | 
+ | Browse all | MapleStory Classic | · | Items | · | Monsters | · | NPCs | · | Quests | · | Events | · | Maps | · | Classes | · | Crafting | · | Shops | · | Tier List | · | News | · | Guides | · | Builds | 
+ | Privacy | · | Ad preferences | · | Terms | · | Reuse | · | Security | · | Business | · | Credits | · | Report content | · | Report bug | · | Do Not Sell or Share My Personal Information | English | EN | 
+ | Meet at the town square | Forum | → | Community Polls | → | Browse builds | → | 
+ | members archive | 
+ | Workshop | 
+ | Crafting Recipes
+ | 376 / 376 recipes across Smithing, Weaponcrafting, Tailoring, Woodcrafting, Leatherworking, and Arcforge. The November 18 update raised the crafting cap to Lv 9. Lv 10 recipes are not available yet. | No station at home? Visit a player's house to craft there. | Full list on forum. | 
+ | Bag Import
+ | New | 
+ | Screenshot your ETC inventory and see what you can craft.
+ | Import your bag | 
+ | Gear Plan
+ | New | 
+ | Pick gear and get a shopping list, a craft order and the cost next to buying it.
+ | Plan your gear | 
+ | Crafting EXP Table
+ | EXP required for each crafting level (1-9) and the char-level cap.
+ | Efficiency Guide
+ | Best EXP per meso at market prices.
+ | Cost to reach a crafting level | Pick your current and target levels, then how we suggest recipes. Change any recipe or price to compare. Add one equipment craft to compare the full cost with buying it.
+ | Discipline | Smithing | Weaponcrafting | Tailoring | Woodcrafting | Leatherworking | Arcforge | 
+ | ⚒️ | Smithing | 67 | recipes | · Lv 1- | 9 | Equipment | 54 | Materials | 7 | Other | 6 | 
+ | Level 9 signatures
+ | Emerald Dome | Lv | 9 | 
+ | Dark Dome | Lv | 9 | 
+ | Mithril Nordic Helm | Lv | 8 | 
+ | Browse 76 recipes → | 
+ | ⚔️ | Weaponcrafting | 40 | recipes | · Lv 1- | 9 | Equipment | 37 | Materials | 2 | Other | 1 | 
+ | Level 9 signatures
+ | Blood Avarice | Lv | 9 | 
+ | Adamantium Avarice | Lv | 9 | 
+ | Dark Avarice | Lv | 9 | 
+ | Browse 48 recipes → | 
+ | 🧵 | Tailoring | 55 | recipes | · Lv 1- | 9 | Equipment | 48 | Materials | 5 | Other | 2 | 
+ | Level 9 signatures
+ | Processed Cloth | Lv | 9 | 
+ | Beige Umbrella | Lv | 9 | 
+ | Fairy Tapestry | Lv | 9 | 
+ | Browse 62 recipes → | 
+ | 🪵 | Woodcrafting | 43 | recipes | · Lv 1- | 9 | Equipment | 21 | Consumables | 12 | Other | 6 | Materials | 4 | 
+ | Level 9 signatures
+ | Silver Crow | Lv | 9 | 
+ | Vaulter 2000 | Lv | 8 | 
+ | Heckler | Lv | 8 | 
+ | Browse 49 recipes → | 
+ | 🧴 | Leatherworking | 78 | recipes | · Lv 1- | 9 | Equipment | 71 | Materials | 4 | Other | 3 | 
+ | Level 9 signatures
+ | Processed Leather | Lv | 9 | 
+ | Red Flowery Tube | Lv | 9 | 
+ | Fairy Study Books | Lv | 9 | 
+ | Browse 92 recipes → | 
+ | ✨ | Arcforge | 44 | recipes | · Lv 1- | 9 | Consumables | 20 | Materials | 10 | Equipment | 9 | Other | 5 | 
+ | Level 9 signatures
+ | Arc Staff | Lv | 9 | 
+ | Gloves Accuracy Scroll: Lesser | Lv | 9 | 
+ | Gloves Crit. Rate Scroll: Lesser | Lv | 9 | 
+ | Browse 49 recipes → | 
+ | or browse all 376 recipes | 
+ | ⚒️ | Smithing
+ | Expand all | 76 recipes | 
+ | Materials | 
+ | Level 1 | ( | 2 recipes | ) | 
+ | Level 2 | ( | 1 recipe | ) | 
+ | Level 3 | ( | 2 recipes | ) | 
+ | Level 4 | ( | 1 recipe | ) | 
+ | Level 5 | ( | 1 recipe | ) | 
+ | Equipment | 
+ | Level 1 | ( | 1 recipe | ) | 
+ | Level 2 | ( | 4 recipes | ) | 
+ | Level 3 | ( | 5 recipes | ) | 
+ | Level 4 | ( | 5 recipes | ) | 
+ | Level 5 | ( | 9 recipes | ) | 
+ | Level 6 | ( | 10 recipes | ) | 
+ | Level 7 | ( | 8 recipes | ) | 
+ | Level 8 | ( | 10 recipes | ) | 
+ | Level 9 | ( | 2 recipes | ) | 
+ | Level 10 | ( | 9 recipes | ) | Not available yet | 
+ | Other | 
+ | Level 3 | ( | 2 recipes | ) | 
+ | Level 4 | ( | 2 recipes | ) | 
+ | Level 5 | ( | 1 recipe | ) | 
+ | Level 6 | ( | 1 recipe | ) | 
+ | ⚔️ | Weaponcrafting
+ | Expand all | 48 recipes | 
+ | Materials | 
+ | Level 1 | ( | 1 recipe | ) | 
+ | Level 5 | ( | 1 recipe | ) | 
+ | Equipment | 
+ | Level 1 | ( | 1 recipe | ) | 
+ | Level 2 | ( | 2 recipes | ) | 
+ | Level 3 | ( | 5 recipes | ) | 
+ | Level 4 | ( | 5 recipes | ) | 
+ | Level 5 | ( | 3 recipes | ) | 
+ | Level 6 | ( | 4 recipes | ) | 
+ | Level 7 | ( | 7 recipes | ) | 
+ | Level 8 | ( | 5 recipes | ) | 
+ | Level 9 | ( | 5 recipes | ) | 
+ | Level 10 | ( | 8 recipes | ) | Not available yet | 
+ | Other | 
+ | Level 3 | ( | 1 recipe | ) | 
+ | 🧵 | Tailoring
+ | Expand all | 62 recipes | 
+ | Materials | 
+ | Level 1 | ( | 4 recipes | ) | 
+ | Level 9 | ( | 1 recipe | ) | 
+ | Equipment | 
+ | Level 1 | ( | 2 recipes | ) | 
+ | Level 2 | ( | 6 recipes | ) | 
+ | Level 3 | ( | 1 recipe | ) | 
+ | Level 4 | ( | 5 recipes | ) | 
+ | Level 5 | ( | 9 recipes | ) | 
+ | Level 6 | ( | 7 recipes | ) | 
+ | Level 7 | ( | 10 recipes | ) | 
+ | Level 8 | ( | 7 recipes | ) | 
+ | Level 9 | ( | 1 recipe | ) | 
+ | Level 10 | ( | 7 recipes | ) | Not available yet | 
+ | Other | 
+ | Level 3 | ( | 1 recipe | ) | 
+ | Level 9 | ( | 1 recipe | ) | 
+ | 🪵 | Woodcrafting
+ | Expand all | 49 recipes | 
+ | Consumables | 
+ | Level 1 | ( | 4 recipes | ) | 
+ | Level 4 | ( | 4 recipes | ) | 
+ | Level 7 | ( | 4 recipes | ) | 
+ | Level 10 | ( | 4 recipes | ) | Not available yet | 
+ | Materials | 
+ | Level 1 | ( | 1 recipe | ) | 
+ | Level 2 | ( | 1 recipe | ) | 
+ | Level 3 | ( | 1 recipe | ) | 
+ | Level 5 | ( | 1 recipe | ) | 
+ | Equipment | 
+ | Level 2 | ( | 5 recipes | ) | 
+ | Level 3 | ( | 4 recipes | ) | 
+ | Level 4 | ( | 3 recipes | ) | 
+ | Level 5 | ( | 3 recipes | ) | 
+ | Level 6 | ( | 2 recipes | ) | 
+ | Level 7 | ( | 1 recipe | ) | 
+ | Level 8 | ( | 2 recipes | ) | 
+ | Level 9 | ( | 1 recipe | ) | 
+ | Level 10 | ( | 2 recipes | ) | Not available yet | 
+ | Other | 
+ | Level 2 | ( | 1 recipe | ) | 
+ | Level 3 | ( | 1 recipe | ) | 
+ | Level 4 | ( | 1 recipe | ) | 
+ | Level 5 | ( | 2 recipes | ) | 
+ | Level 6 | ( | 1 recipe | ) | 
+ | 🧴 | Leatherworking
+ | Expand all | 92 recipes | 
+ | Materials | 
+ | Level 1 | ( | 1 recipe | ) | 
+ | Level 4 | ( | 1 recipe | ) | 
+ | Level 6 | ( | 1 recipe | ) | 
+ | Level 9 | ( | 1 recipe | ) | 
+ | Equipment | 
+ | Level 1 | ( | 3 recipes | ) | 
+ | Level 2 | ( | 3 recipes | ) | 
+ | Level 3 | ( | 4 recipes | ) | 
+ | Level 4 | ( | 6 recipes | ) | 
+ | Level 5 | ( | 13 recipes | ) | 
+ | Level 6 | ( | 15 recipes | ) | 
+ | Level 7 | ( | 12 recipes | ) | 
+ | Level 8 | ( | 14 recipes | ) | 
+ | Level 9 | ( | 1 recipe | ) | 
+ | Level 10 | ( | 14 recipes | ) | Not available yet | 
+ | Other | 
+ | Level 3 | ( | 1 recipe | ) | 
+ | Level 5 | ( | 1 recipe | ) | 
+ | Level 9 | ( | 1 recipe | ) | 
+ | ✨ | Arcforge
+ | Expand all | 49 recipes | 
+ | Materials | 
+ | Level 1 | ( | 2 recipes | ) | 
+ | Level 2 | ( | 3 recipes | ) | 
+ | Level 3 | ( | 1 recipe | ) | 
+ | Level 4 | ( | 1 recipe | ) | 
+ | Level 5 | ( | 1 recipe | ) | 
+ | Level 6 | ( | 2 recipes | ) | 
+ | Equipment | 
+ | Level 3 | ( | 2 recipes | ) | 
+ | Level 4 | ( | 1 recipe | ) | 
+ | Level 5 | ( | 2 recipes | ) | 
+ | Level 6 | ( | 1 recipe | ) | 
+ | Level 7 | ( | 1 recipe | ) | 
+ | Level 8 | ( | 1 recipe | ) | 
+ | Level 9 | ( | 1 recipe | ) | 
+ | Level 10 | ( | 1 recipe | ) | Not available yet | 
+ | Consumables | 
+ | Level 2 | ( | 3 recipes | ) | 
+ | Level 3 | ( | 2 recipes | ) | 
+ | Level 4 | ( | 2 recipes | ) | 
+ | Level 5 | ( | 3 recipes | ) | 
+ | Level 6 | ( | 2 recipes | ) | 
+ | Level 7 | ( | 2 recipes | ) | 
+ | Level 8 | ( | 4 recipes | ) | 
+ | Level 9 | ( | 2 recipes | ) | 
+ | Level 10 | ( | 4 recipes | ) | Not available yet | 
+ | Other | 
+ | Level 3 | ( | 2 recipes | ) | 
+ | Level 4 | ( | 1 recipe | ) | 
+ | Level 7 | ( | 1 recipe | ) | 
+ | Level 8 | ( | 1 recipe | ) | 
+ | 

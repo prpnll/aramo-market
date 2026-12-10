@@ -1,0 +1,58 @@
+
+[
+Updated October 15 at 10:50 AM PDT
+] The maintenance has been completed and we have extended Cash Shop items in your inventory for 3 hours. Please restart your Nexon Launcher or Steam to ensure you receive the latest client update.
+We will be performing a scheduled maintenance starting on 
+Thursday, October 15, 2026
+ at 8:00 AM PDT (11:00 AM EDT / 5:00 PM CEST / 2:00 AM AEDT October 16). 
+We anticipate the maintenance to last approximately 
+3
+hours, concluding around 
+11:00
+ AM
+ PDT (2:00 PM EDT / 8:00 PM CEST / 5:00 AM AEDT October 16)
+.
+Times:
+Thursday, October 15, 2026
+PDT (UTC -7): 8:00 AM - 11:00 AM
+EDT (UTC -4): 11:00 AM - 2:00 PM
+CEST (UTC +2): 5:00 PM - 8:00 PM 
+AEDT (UTC +11): 2:00 AM October 16 - 5:00 AM October 16
+What will be unavailable:
+All MapleStory Classic World game servers.
+Changes and Updates:
+Korean (Beta) has been added as a display language option, available alongside English and Spanish (Beta) in the login and game settings.
+Chat now only allows text characters supported by English, Spanish, and Korean. Text from unsupported languages can no longer be used in chat.
+[Updated 10/15/2026] 
+Megaphones and similar items will continue to support English text only.
+The Shield Guard sound effect has been changed.
+The Kerning City map has been adjusted to make the Kerning City Civic Center easier to reach.
+The Maple Administrator NPC has been added to Kerning City.
+The Beauty Album confirmation message has been added to make it clearer that your current look will be saved to the selected slot when applying a saved look.
+The Store Permit listing UI has been improved to clearly show the number of items registered when listing items for sale.
+Bug Fixes:
+Resolved an issue where players could use a Store Permit while Dark Sight was active, causing the opened shop to be invisible to other players.
+Resolved an issue where unsold items would not immediately return to the player’s inventory after closing a Store Permit shop.
+Resolved an issue where the game client would sometimes disconnect when attacking a monster with Arrow Bomb or Poison Breath.
+Resolved an issue where the game client would sometimes disconnect when picking up an item that a pet was attempting to loot before being dismissed.
+Resolved an issue where the game client would sometimes disconnect when clicking 'OK' on a trade confirmation after the other player had canceled the trade.
+Resolved an issue where the game client would sometimes disconnect when removing a 0 stack throwing star from storage.
+Resolved an issue where, upon a new character’s first login, the game client would sometimes disconnect when clicking 'OK' on the popup.
+Resolved an issue where the game client would sometimes disconnect when using Heal on party members near Zombie Mushrooms in the Ant Tunnel.
+Resolved an issue where launcher login failures would close the game client without displaying the reason for the failure.
+Resolved an issue where players would sometimes be unable to exit the Cash Shop.
+Resolved an issue where the Bandit skill Steal could trigger meso and item drops, steal an item, and grant its buff even when the attack missed.
+Resolved an issue where monsters defeated by damage over time (DoT) effects, such as burn or bleed, would grant double EXP and item drops.
+Resolved an issue where boss monsters could incorrectly be knocked back by certain skills.
+Resolved an issue where 100% Enhancement scrolls could not be used on items due to the "Lucky Day effect".
+Resolved an issue where Woodcrafting certain items that should not give crafting EXP would give EXP when using a Woodcrafting Kit. 
+Resolved an issue where pets would not pick up stackable Etc. items when all inventory slots were full, even if there was still room in an existing stack.
+Resolved an issue where the Detective Glass and Soft Chocolate Fondue Scepter would sometimes appear invisible when equipped over certain two-handed weapons.
+Resolved an issue where the Iron Body and Magic Armor afterimage would appear to drift away from the character.
+Resolved an issue where certain character names would incorrectly display on two lines when the White Label Ring was equipped.
+Resolved an issue where a rope in The Murky Swamp could not be climbed.
+Resolved an issue where some platforms in Perion: West Rocky Mountain IV were invisible.
+Resolved an issue where the Dark Sight skill description incorrectly displayed Level 1 Disorder as a requirement instead of Level 3 Disorder.
+Resolved a text issue where the Event NPC Paul’s dialogue incorrectly displayed a reference to the Closed Online Test when selecting “What kind of an event is it?”
+Resolved a text issue where the 'Dr. Betty’s Research on Plant Fossils' quest incorrectly stated that 20 samples were required instead of 8.
+Resolved a text issue where the Pet Booster Essentials Pack incorrectly displayed a message stating that the included pet skills could not be learned by the player’s current pet.

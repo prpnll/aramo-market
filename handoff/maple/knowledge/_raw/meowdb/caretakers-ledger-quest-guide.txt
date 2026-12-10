@@ -1,0 +1,106 @@
+← All guides
+World4 min read·By Nia Meow·Updated 2026-10-31
+Caretaker's Ledger Quest Guide: All Six Steps
+ContentsEvery step1/8
+Lyn the Librarian starts the Caretaker's Ledger at level 28, from a hidden room above the Magic Library in Ellinia. Six quests later you're rewarded with a Faded Maple Leaf Earrings, 24,540 EXP and 2 fame.
+Contents
+Every step
+Lyn the Librarian's hidden room
+25 Torn Ledger Pages
+Chief Stan and Manji
+Sleepywood
+Kerning City
+Grendel and Lyn
+The reward
+Every step
+1. The Filing Error
+Bring 25 Torn Ledger PagesReward Blue Potion x10, Orange Potion x10
+Lyn the Librarian (The Circulation Desk) to Chief Stan (Henesys)
+2. Chief Stan's Signature
+Bring Incomplete LedgerReward Elixir x10
+Chief Stan (Henesys) to Manji (Perion)
+3. Repairing the Book
+Bring NothingReward Blue Potion x20
+Manji (Perion) to Chrishrama (Sleepywood)
+4. The Faded Ink
+Bring Bound LedgerReward Mana Elixir x10
+Chrishrama (Sleepywood) to Hotel Receptionist (Sleepywood Hotel)
+5. The Dark Lord's Signature
+Bring Stamped LedgerReward Blue Potion x20
+Dark Lord (Thieves' Hideout) to Alex (Kerning City)
+6. We Hold Your Place
+Bring Amended LedgerReward Faded Maple Leaf Earrings, 2 fame
+Grendel the Really Old (Magic Library) to Lyn the Librarian (The Circulation Desk)
+Quest | NPCs | Bring | Reward | 
+1. The Filing Error | Lyn the Librarian (The Circulation Desk) to Chief Stan (Henesys) | 25 Torn Ledger Pages | Blue Potion x10, Orange Potion x10 | 
+2. Chief Stan's Signature | Chief Stan (Henesys) to Manji (Perion) | Incomplete Ledger | Elixir x10 | 
+3. Repairing the Book | Manji (Perion) to Chrishrama (Sleepywood) | Nothing | Blue Potion x20 | 
+4. The Faded Ink | Chrishrama (Sleepywood) to Hotel Receptionist (Sleepywood Hotel) | Bound Ledger | Mana Elixir x10 | 
+5. The Dark Lord's Signature | Dark Lord (Thieves' Hideout) to Alex (Kerning City) | Stamped Ledger | Blue Potion x20 | 
+6. We Hold Your Place | Grendel the Really Old (Magic Library) to Lyn the Librarian (The Circulation Desk) | Amended Ledger | Faded Maple Leaf Earrings, 2 fame | 
+Every quest also gives 4,090 EXP and 892 mesos. Each ledger comes from the NPC who starts that quest.
+Lyn the Librarian's hidden room
+Lyn the Librarian · The Circulation Desk
+Lyn isn't in the Magic Library itself. She's in The Circulation Desk, a hidden room above it. The quest log only calls it a rumor.
+The Magic Library is at the top of Ellinia. Inside, the way up is a touch portal high in the top left corner, at the top of the big bookshelf. Walk into it.
+Magic Library, with the portal up to Lyn circled.Lyn stands on the bottom floor. Sabrina the Scribe and Jon the Justicar are up top. Neither has a quest. The room's only portal leads back down to the library.
+25 Torn Ledger Pages
+Torn Ledger Pages x25
+Fairy 3, Lv 29
+Fairy 2, Lv 29
+Farm the pages in the two Tree Dungeon maps north of Ellinia. Fairies drop them, and there aren't many: 2 per map, respawn every 3-6 minutes.
+Map | Fairies | Also on the map | 
+Tree Dungeon, Forest Up North VI | 2 Fairy 3 | 15 Curse Eye (Lv 33) | 
+Tree Dungeon, Forest Up North VII | 2 Fairy 3 | 13 Curse Eye (Lv 33), 4 Cold Eye (Lv 40) | 
+Someone Else's House | 2 Fairy 2 | 13 Iron Hog (Lv 28), 1 Mushmom (Lv 40 boss, 1 hour respawn) | 
+Both Tree Dungeon maps open off The Forest North of Ellinia. Clear one, hop to the other, come back.
+Forest Up North VI · 2 Fairy 3
+Forest Up North VII · 2 Fairy 3
+Someone Else's House, behind Pig Park II, has 2 fairies too, plus Mushmom and a pack of Iron Hogs.
+Someone Else's House, with the two Fairy 2 spawn points circled.Fairies are Lv 29 with 593 HP, 0 physical defense and 500 magic defense. Magic barely scratches them. Magicians, bring a friend who hits with a weapon.
+Ad blocked? Fair. NiaDB pays for catnip with ads. No hard feelings.Tip jar →
+Chief Stan and Manji
+Chief Stan · Henesys
+Manji · Perion
+Turn the 25 Torn Ledger Pages in to Chief Stan in Henesys. He stamps the ledger cover. Lyn can wait.
+Henesys, with Chief Stan circled.Talk to Stan again for step 2. He hands you the Incomplete Ledger for Manji in Perion. Manji wants a second chat too. Step 3 has nothing to carry: just get to Sleepywood.
+Perion, with Manji circled.Sleepywood
+Chrishrama · Sleepywood
+Hotel Receptionist · Sleepywood Hotel
+Chrishrama stands in Sleepywood, just left of the Sleepywood Hotel door. Turn in step 3. Talk to him again and he rebinds the book into the Bound Ledger.
+Sleepywood, with Chrishrama and the hotel door circled.The Hotel Receptionist is inside the hotel. She can't read the long entry either. She sends the ledger ahead to Kerning City.
+Sleepywood Hotel, with the Hotel Receptionist circled.Kerning City
+Dark Lord · Thieves' Hideout
+Alex · Kerning City
+Step 5 starts with the Dark Lord in the Thieves' Hideout. Its door is in Kerning City, right of the Pharmacy. He finds his own name in the ledger. He's not thrilled.
+Thieves' Hideout, with the Dark Lord circled.He gives you the Stamped Ledger for Alex. Alex is up on the rooftops, straight above the Pharmacy door.
+Kerning City, with Alex (top) and the Thieves' Hideout door (bottom) circled.Grendel and Lyn
+Grendel the Really Old · Magic Library
+Lyn the Librarian · The Circulation Desk
+Alex sends the ledger ahead to Grendel the Really Old in the Magic Library. Grendel starts step 6 and gives you the Amended Ledger.
+Magic Library, with Grendel circled.Take it back up the top left portal to Lyn. She explains the long entry and writes you into the registry. The Faded Maple Leaf Earrings come with it.
+The reward
+24,540EXP5,352Mesos+2Fame
+Faded Maple Leaf Earringsx1Blue Potionx50Orange Potionx10Elixirx10Mana Elixirx10
+24,540 EXP is about a third of the 73,080 you need at level 28.
+The Faded Maple Leaf Earrings are Lv 28 with 26 M.DEF, +8 MP, +1 Crit Damage and 5 upgrade slots. Any job can wear them. They sell to NPC shops for 4,200 mesos.
+Contents8
+1Every step
+2Lyn the Librarian's hidden room
+325 Torn Ledger Pages
+4Chief Stan and Manji
+5Sleepywood
+6Kerning City
+7Grendel and Lyn
+8The reward
+Random Dad Joke
+Orange you glad you read to the end? The Orange Mushroom is.
+More guides
+World
+What is MapleStory Classic World?
+World
+Forgotten Hollow Guide: Quests, Monsters and Maps (Lv 39-60)
+Classes
+Beginner's Guide: MapleStory Classic World
+Comments
+Loading comments...

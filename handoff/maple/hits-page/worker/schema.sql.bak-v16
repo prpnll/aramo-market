@@ -1,0 +1,16 @@
+CREATE TABLE IF NOT EXISTS hits (id TEXT PRIMARY KEY, at INTEGER NOT NULL, alert_id INTEGER, item_id INTEGER, name TEXT, label TEXT, alert_label TEXT, cap INTEGER, unit_price INTEGER NOT NULL, channel INTEGER, room INTEGER, owner TEXT, status TEXT, fixture INTEGER DEFAULT 0, created INTEGER);
+CREATE INDEX IF NOT EXISTS hits_at ON hits(at DESC);
+CREATE TABLE IF NOT EXISTS taps (id INTEGER PRIMARY KEY AUTOINCREMENT, hit_id TEXT NOT NULL UNIQUE, action TEXT NOT NULL, price INTEGER, qty INTEGER, ts INTEGER, result_ok INTEGER, result_text TEXT);
+ALTER TABLE hits ADD COLUMN shop_price INTEGER;
+ALTER TABLE hits ADD COLUMN shop_qty INTEGER;
+ALTER TABLE hits ADD COLUMN shop_listing_ids TEXT;
+ALTER TABLE hits ADD COLUMN shop_scan_at INTEGER;
+ALTER TABLE hits ADD COLUMN raw TEXT;
+ALTER TABLE hits ADD COLUMN src TEXT;
+ALTER TABLE hits ADD COLUMN pushed INTEGER;
+CREATE TABLE IF NOT EXISTS push_subs (endpoint TEXT PRIMARY KEY, p256dh TEXT NOT NULL, auth TEXT NOT NULL, ua TEXT, created INTEGER);
+CREATE TABLE IF NOT EXISTS kv (k TEXT PRIMARY KEY, v TEXT);
+INSERT OR IGNORE INTO kv (k, v) VALUES ('switch', '{"state":"off","pressed_at":0,"nonce":"init"}');
+CREATE TABLE IF NOT EXISTS manual_entries (id INTEGER PRIMARY KEY AUTOINCREMENT, client_id TEXT NOT NULL UNIQUE, kind TEXT NOT NULL, item TEXT, ledger_line INTEGER, qty INTEGER, price INTEGER, tag TEXT, status TEXT, fee INTEGER, note TEXT, amount INTEGER, list_price INTEGER, entry_time TEXT, created INTEGER NOT NULL, apply_after INTEGER NOT NULL, state TEXT NOT NULL DEFAULT 'pending', claimed_at INTEGER, result_ok INTEGER, result_text TEXT, done_at INTEGER);
+CREATE INDEX IF NOT EXISTS manual_entries_state ON manual_entries(state, apply_after);
+CREATE TABLE IF NOT EXISTS shop_feed (id INTEGER PRIMARY KEY CHECK (id = 1), as_of TEXT, received INTEGER NOT NULL, json TEXT NOT NULL);

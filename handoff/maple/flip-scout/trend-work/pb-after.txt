@@ -1,0 +1,4 @@
+paper DIP_BUY calls logged: 0 (thin filter on; 1 dip calls dropped as thin)
+wrote trend-work/plan-after-thin.md and trend-work/relist-after-thin.md in 96s
+plan ready, 27 buys, 4 relists; THIN_FILTER on: 1005 cheap-flip candidates under 20/day dropped
+exit 0

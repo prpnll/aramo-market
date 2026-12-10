@@ -1,0 +1,239 @@
+
+Level 30 to 70 class guide
+MapleStory Classic Hunter Build and Leveling Guide: Lv 30-70
+Hunters are the faster bow specialist built around crowd control. Arrow Bomb clears groups of mobs and can stun them, Amazon's Judgement can slow mobs that survive a critical hit, and Bow Booster keeps those arrows flying.
+By Nia Meow · Updated 2026-11-22 · Hunter class page · 
+This guide is based off of a realistic lv 70 Hunter build by Grummash.
+Ad blocked? Fair. NiaDB pays for catnip with ads. No hard feelings.
+Buy us a coffee →
+ProsStrong long-range AoE damage.
+Arrow Bomb hits up to six mobs and can stun for 2 seconds.
+Shoots faster than Crossbowman. Pew pew.
+Almost never has any Accuracy problems.
+Soul Arrow lets you shoot without using up arrows. Your arrows add no W.ATK while it is on, so turn it off to get their attack back.
+ConsInside 65 px your bow whacks a mob. It is a weak melee swing.
+Arrow Bomb costs 28 MP at max and burns through Lemons on dense maps.
+Final Attack is chance-based and can interfere with your skill rotations.
+Probably the squishiest class in MapleStory Classic.
+No movement skill in second job. You walk and jump to every platform.
+Contents
+Starting at level 30Recommended citizenship
+Accuracy after level 30
+Levels 30-70: Hunter skill build and levelingLevel 30 Hunter job advancement
+Level 70 skill target
+Hunter SP allocation: levels 30-70
+Possible changes to the default order
+Hunter AP allocation: levels 30-70
+Recommended equipmentIron arrows
+Level 30 armor checkpoint
+W.ATK or Critical Rate on gloves?
+Example builds and Training Advisor maps
+Important Hunter skill mechanicsArrow Bomb
+Final Attack: Bow
+Amazon's Judgement
+Find your build's best training map with Training Advisor
+Recommended potions
+Common Hunter mistakes
+Sample level 70 Hunter build by Grummash
+At level 70: become a Ranger
+Starting at level 30
+This guide continues from the Bowman level 1 to 30 guide. Its no-reset endpoint is Arrow Blow 20, Critical Shot 15, The Eye of Amazon 15, Focus 10, and Power Knockback 1.
+Grummash's saved level 70 build uses Double Shot 20, Arrow Blow 1, and Focus 9. If you want that exact endpoint, move 19 SP from Arrow Blow and 1 from Focus into Double Shot. That takes an SP Reset Scroll, which costs 7,000 NX in the Cash Shop.
+Without the reset, keep Arrow Blow 20. On the same saved build, max Arrow Blow deals the same 2,627 expected damage to one mob as max Double Shot, for 14 MP instead of 16.
+Recommended citizenship
+Keep Henesys citizenship from the first-job guide. Its rewards cover arrows, Accuracy consumables, DEX options, and Gloves Attack scrolls.
+Compare citizenship rewards
+Accuracy after level 30
+A training map only works when your attacks connect. But who are we kidding? You're a Hunter. You have so much Accuracy that unless you're fighting mobs well above your level, you don't have Accuracy issues.
+Bowman Base Accuracyfloor((1.2 x Total DEX + 2 x Level + 0.6 x Total LUK) / 4.8 + 20)
++0.42ACC per level
++0.25ACC per DEX
++0.13ACC per LUK
++1.00ACC per direct ACC
+Every mob has Avoidability. Fighting above your level raises the ACC needed to hit, while gaining levels closes that penalty. This is why a lower-level map with clean one- or two-attack kills can beat a higher-level map with misses.
+Read the full Bowman Accuracy explanationOpen Accuracy Simulator
+Levels 30-70: Hunter skill build and leveling
+Level 30 Hunter job advancement
+Start the second-job advancement with Athena Pierce in Henesys.
+Take Athena's letter to the Bowman Job Instructor at The Road to the Dungeon.
+Kill the test mobs until you have 30 Dark Marbles, then exchange them for The Proof of a Hero.
+Return to Athena Pierce and choose Hunter.
+Athena PierceStarts and finishes the Hunter advancement in Henesys.
+Bowman Job InstructorRuns the Dark Marble test near Henesys.
+First Hunter SP: Arrow Bomb 1. One point unlocks the six-target explosion and a 30% stun chance. Keep using Arrow Blow on single mobs, or Double Shot after a reset, while Arrow Bomb is still weak.
+Level 70 skill target
+Skill | SP | Result at the saved skill level | 
+Bow Mastery | 20 / 20 | Bow Mastery level 10, Critical Rate +10%, Speed +10 | 
+Amazon's Judgement | 1 / 20 | Critical hits have a 60% chance to reduce Enemy Speed by 15 for 3 sec | 
+Final Attack: Bow | 30 / 30 | 25% trigger rate; MP -20; Final Attack with damage 120% to up to 3 enemies | 
+Bow Booster | 20 / 20 | HP -10, MP -10; Increases Bow Attack Speed by 2 stages for 300 sec | 
+Soul Arrow: Bow | 20 / 20 | MP -5; Attack without using up any arrows for 300 sec | 
+Arrow Bomb | 30 / 30 | MP -28; Stun chance 60% for 2 sec, damage 130% | 
+Hunter SP allocation: levels 30-70
+Following an older build? Check the current skill changes before choosing your SP order.
+Levels | Spend | Running total | Reason | 
+30 | Arrow Bomb +1 | Arrow Bomb 1 | Unlock the mobbing skill immediately. Keep Arrow Blow for single mobs. | 
+31 | Bow Mastery +3 | Bomb 1 / Mastery 3 | Start raising the weakest damage roll. | 
+32 | Bow Mastery +2, Bow Booster +1 | Bomb 1 / Mastery 5 / Booster 1 | Unlock the full two-stage speed boost. | 
+33 | Bow Booster +3 | Bomb 1 / Mastery 5 / Booster 4 | Make the early speed buff easier to maintain. | 
+34 | Bow Booster +1, Soul Arrow +1, Bow Mastery +1 | Bomb 1 / Mastery 6 / Booster 5 / Soul Arrow 1 | Unlock arrow-free attacks, then return to Mastery. | 
+35-38 | Bow Mastery +12 | Bomb 1 / Mastery 18 / Booster 5 / Soul Arrow 1 | Strengthen low rolls and add Critical Rate and Speed. | 
+39 | Bow Mastery +2, Final Attack +1 | Bomb 1 / Mastery 20 / Booster 5 / Soul Arrow 1 / FA 1 | Max Mastery and open Final Attack. | 
+40-48 | Arrow Bomb +27 | Bomb 28 / Mastery 20 / Booster 5 / Soul Arrow 1 / FA 1 | Build the main mobbing attack. | 
+49 | Arrow Bomb +2, Final Attack +1 | Bomb 30 / Mastery 20 / Booster 5 / Soul Arrow 1 / FA 2 | Max Arrow Bomb. | 
+50-58 | Final Attack +27 | Bomb 30 / Mastery 20 / Booster 5 / Soul Arrow 1 / FA 29 | Build the follow-up after the core setup. | 
+59 | Final Attack +1, Amazon's Judgement +1, Bow Booster +1 | FA 30 / Judgement 1 / Booster 6 | Max Final Attack and take one point of Judgement. | 
+60-64 | Bow Booster +14, Soul Arrow +1 | Booster 20 / Soul Arrow 2 | Reach 300-second Booster uptime. | 
+65-70 | Soul Arrow +18 | Soul Arrow 20 | Finish Grummash's level 70 endpoint. | 
+Second-job SP cannot be spent on first-job skills, so finish the first-job plan by level 30. Character Builder flags any build that breaks it.
+Mastery and Booster first: With these builds, Mastery and Booster before Arrow Bomb trains faster at both level 35 and level 40.
+The dad
+Random Dad Joke
+I have a whole net of fishing puns. This one is a keeper.
+Possible changes to the default order
+Arrow Bomb first
+Max Arrow Bomb immediately when grouped mobs already die cleanly. You give up early Mastery, Booster, and Soul Arrow.
+Want to slow mobs earlier?
+After maxing Arrow Bomb, you can max Amazon's Judgement before Final Attack. The slow can help keep mobs from reaching you. You give up the earlier chance of a follow-up attack though.
+Final Attack off for breakpoints
+Leave Final Attack off when Training Advisor already shows a guaranteed one-shot and the follow-up would waste time.
+xBucc's Hunter build
+xBucc's Hunter build adds 2 Bow Mastery and 1 Arrow Bomb every level from 34 to 39, maxes Arrow Bomb at 47, and maxes Soul Arrow before Final Attack. AP: STR equal to your level, the rest in DEX.
+Level | Skill levels reached | 
+30 | Arrow Bomb 1 | 
+31-32 | Bow Mastery 5, Bow Booster 1 | 
+33 | Bow Mastery 8 | 
+34-39 | Bow Mastery 20, Arrow Bomb 7 | 
+40-47 | Final Attack: Bow 1, Arrow Bomb 30 | 
+48-55 | Bow Booster 5, Soul Arrow: Bow 20 | 
+56-65 | Final Attack: Bow 30, Bow Booster 6 | 
+66-70 | Bow Booster 20, Amazon's Judgement 1 | 
+From xBucc's Lv 1-70 build guide video (Hunter chapter, October 29) and his one-page class guides.
+Hunter AP allocation: levels 30-70
+Every bow needs a minimum total STR and DEX. Your total STR is base STR plus STR from equipment. Raise STR only until your total reaches the next bow you will equip, then put every other AP into DEX.
+The first table shows the AP to put in at every level; the second is what each bow needs. The plan counts the 2 STR on Green Jack Boots. The level 70 row is Grummash's build; with the boots, Golden Hinkel needs 2 less base STR.
+Levels | AP each level | Base STR / DEX at the end | 
+30 | From the Bowman 1-30 guide | 28 / 134 | 
+31-34 | DEX +5 | 28 / 154 | 
+35 | STR +5 | 33 / 154 | 
+36-39 | DEX +5 | 33 / 174 | 
+40 | STR +5 | 38 / 174 | 
+41-48 | DEX +5 | 38 / 214 | 
+49-50 | STR +5 | 48 / 214 | 
+51-65 | DEX +5 | 48 / 289 | 
+66 | STR +2, DEX +3 | 50 / 292 | 
+67-70 | STR +5 | 70 / 292 | 
+Level | Weapon | Total STR needed | Total DEX needed | 
+30 | Ryden | 30 | 65 | 
+35 | Red Viper | 35 | 75 | 
+40 | Vaulter 2000 | 40 | 85 | 
+50 | Olympus | 50 | 105 | 
+70 | Golden Hinkel | 70 | 145 | 
+Bows need STR equal to their level, and Bowman armor needs 10 less, so the bow sets your STR.
+Recommended equipment
+Level | Item | Why it matters | 
+40 | Vaulter 2000 | 60 W.ATK, Average speed. You can also craft it with Woodcrafting 8, which needs character level 40, so you can only craft it at 40 if your Woodcrafting kept up with your level. | 
+50 | Olympus | 70 W.ATK, Average speed. | 
+Keep the level 50 gear until level 70. Most level 60 and 70 gear will not be available until Ossyria opens.
+Bows use both hands, so Hunters cannot equip a shield.
+Iron arrows
+Iron Arrows for Bows are a Woodcrafting 7 recipe: 500 arrows from 1 Processed Wood, 1 Iron Ingot, and 1 Stiff Feather. No shop sells them, so this is your best place to get them aside from the Free Market.
+Level 30 armor checkpoint
+Green HawkeyeGreen Bennis ChainmailGreen Hunter's PantsGreen Jack BootsBlue Savata
+You can also craft Black Hunter Boots (+1 DEX) and Green Marker (+3 DEX) with Leatherworking 6. Leatherworking 6 needs character level 30, so you can only craft them at 30 if your Leatherworking kept up with your level.
+This is the clean armor used for the level 30 handoff. Keep useful lower-level gear when the next armor tier does not improve a damage, Accuracy, or survival breakpoint.
+The level 30 Green Hunter's Armor adds +3 DEX, one more than the Green Bennis Chainmail; the female Green Huntress Armor and Green Huntress Pants have the same stats as the male pieces.
+Capes with Accuracy: the level 46 Green Icarus Cape (+2 DEX), Yellow Icarus Cape (+2 Speed) and Blue Icarus Cape (+2 INT) each add +3 Accuracy, and the level 50 Green Napoleon adds +3 DEX and +4 Accuracy.
+W.ATK or Critical Rate on gloves?
+Both options use the same five glove slots.
+5x Gloves Attack Scroll: Lesser
++5 W.ATK
+5x Gloves Crit. Rate Scroll: Lesser
++5% Critical Rate
+Pick Attack. Five Attack scrolls add more expected damage than five Critical Rate scrolls.
+Critical Shot gives Hunters more Critical Damage than a Warrior has, so Critical Rate is worth more here. W.ATK still wins at level 70.
+The ratio is the same at every grade. Lesser gives +1 W.ATK or +1% Critical Rate (+2 M.ATK), Intermediate +2/+2% (+4 M.ATK), Greater +3/+3% (+6 M.ATK), and Chaos +4/+4% (+8 M.ATK). Matching grades have the same success and destruction rates.
+W.ATK also helps guaranteed kills. It raises every physical hit, including your weakest normal roll and every critical hit. Critical Rate changes how often a critical occurs, so it cannot improve the weakest non-critical roll.
+The dad
+Random Dad Joke
+I have a whole net of fishing puns. This one is a keeper.
+Example builds and Training Advisor maps
+Good maps for each level range, in no particular order. The Training Advisor recommends the best map based on your level, equipment, and expected EXP efficiency. A map's Training loop tab shows the lap of spawn points your build walks there and its EXP per hour: try Ant Tunnel III.
+Levels | Good maps | 
+30-39 | Transfer Area
+Line 1 <Area 1>
+Forgotten Entrance III (from level 36) | 
+40-49 | Tree Dungeon, Monkey Forest I
+Line 1 <Area 1>
+Ant Tunnel IV
+Hanging Gardens of Rot
+Forbidden Entrance (from level 46) | 
+50-59 | Ant Tunnel III
+Ant Tunnel IV
+Tree Dungeon, Monkey Forest I
+Precipice of Darkness
+Another Sanctuary (from level 56) | 
+60-70 | Ant Tunnel III
+East Rocky Mountain VII
+Line 1 <Area 2>
+Another Sanctuary | 
+Find your best map in Training Advisor
+Important Hunter skill mechanics
+Arrow Bomb
+Arrow Bomb fires at one mob and the linked explosion hits up to six mobs total, including the first target. Max level deals 130% damage with a 60% chance to stun for 2 seconds.
+Arrow Bomb needs grouped mobs. Spread-out mobs reduce the damage you get per cast.
+Warning: Arrow Bomb with high ping may be very annoying to use.
+Final Attack: Bow
+You turn Final Attack on, and it stays on for 60 seconds. While it is on, each attack skill has a 25% chance to fire three 120% arrows at max. All three hit a lone mob, two and one split across two mobs, and three mobs take one each.
+Each FA proc plays its own attack animation, about 0.6 seconds with Booster. Hunter's Final Attack: Bow is always a damage boost if you're using Double Shot. It may be a damage boost when using Arrow Bomb, depending on the number of targets.
+The shot goes the way you face when it fires. Hold the opposite direction to send it at a mob behind you. With no mob in front, it doesn't fire.
+Keep it on with Double Shot. With Arrow Bomb it helps on two mobs and costs damage on four, so leave it off for big groups.
+Each proc uses up 3 arrows unless Soul Arrow is active.
+Amazon's Judgement
+Every critical hit applies the slow at max level. The target loses 35 Speed for 5 seconds. Bow Mastery also adds 10% Critical Rate and 10 Speed.
+Find Your Build's Best Training Map with Training Advisor
+Danger measures how hard a mob hits you for: under 10% of your HP is Safe, 10-24% is Caution, 25-49% is Danger, and 50%+ is Lethal.
+Arrow Bomb changes the answer as its damage and the number of mobs it reaches change. Check the saved character instead of copying one level-70 map.
+Load your Hunter in Character Builder with the bow, arrows, scrolls, skills, and buffs you actually use.
+Select Arrow Blow (Double Shot after a reset) for single targets or Arrow Bomb for grouped mobs, then set reliability to 100%.
+Leave Factor Danger into recommendations enabled. It still matters for a ranged class, though melee builds receive the larger penalty.
+Look for one- or two-attack kills, then check the map keeps mobs beyond 65 px.
+Check the nearest potion and arrow shops. A nearest-town scroll gets you back to town quickly. Count the walk back to the map before picking a distant grind spot. Arrow restocks matter less once Soul Arrow has comfortable uptime.
+The saved Hunter build in Training Advisor: current hit rate, danger, damage, and EXP per hour for the equipped character.Open this Hunter in Training AdvisorOpen this Hunter in Damage Simulator
+Recommended potions
+Arrow Bomb is the expensive part of Hunter grinding. Buy efficient HP and MP recovery, then use an Accuracy or Attack potion only when it changes a kill or hit-rate breakpoint.
+BEST TO BUYBest HP or MP recovered per meso
+Red Potion50 mesos · 100 HP2 HP per meso
+Fried Chicken60 mesos · 120 HP2 HP per meso
+Meat80 mesos · 160 HP2 HP per meso
+Orange50 mesos · 50 MP1 MP per meso
+Lemon150 mesos · 150 MP1 MP per meso
+SituationalBuy only when the buff reaches a useful breakpoint
+Sniper Potion500 mesos · +5 ACC for 10 minUse to remove misses
+Supreme Sniper Potion600 mesos · +7 ACC for 15 minBest shop ACC buff
+Warrior Potion500 mesos · +10 Attack Power for 10 minUse for a damage breakpoint
+DON'T BUYWorse recovery per meso than the choices above
+White Potion350 mesos · 500 HP1.43 HP per meso
+Blue Potion220 mesos · 200 MP0.91 MP per meso
+Compare shop potion efficiency
+Common Hunter mistakes
+Maxing Final Attack before Arrow Bomb. Arrow Bomb gives reliable mobbing damage and control every cast. Final Attack only procs 25% of the time, at every level.
+Bad positioning. Leave space between yourself and the mob. Your bow whacks at close range by design, and you'll likely have to spend MP using Power Knockback to push mobs away.
+Running out of arrows before Soul Arrow has comfortable uptime. Carry enough stacks to finish the training session.
+Picking maps by mob level. Lower-level mobs you always clear in one cast can beat a higher-level target that needs three.
+Sample level 70 Hunter build by Grummash
+Every available scroll slot has a successful Lesser scroll.
+The Adamantium Arrows add their W.ATK only while Soul Arrow is off.
+Golden Hinkel
+Green Patriot
+Beige Linnex
+Blue Eyes
+Green Elf Shoes
+White Gaia Cape
+Metal Silver Earrings
+Adamantium Arrows for Bows
+Open Grummash's level 70 build
+At level 70: become a Ranger
+ReneHandles the Ranger advancement in El Nath.
+Rene advances Hunters to Ranger in El Nath. Third job and El Nath are not in the game yet. Nexon has no date for them and plans a 3rd job test server in early 2027. The SP table above spends second-job points only. Check the Ranger book from the second closed test before choosing the first third-job skill.
+See Ranger skills from the second closed test

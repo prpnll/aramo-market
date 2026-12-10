@@ -1,0 +1,58 @@
+[Completed] Scheduled Maintenance - November 24, 2026
+2026-11-24T09:00:04Z
+
+[Updated 11/24 at 9:16 AM PST] The maintenance has been completed and we have extended Cash Shop items in your inventory for 3 hours. Please restart your Nexon Launcher or Steam to ensure you receive the latest client update.
+MapleStory Classic World will be performing a scheduled maintenance starting on Tuesday, November 24, 2026 at 7:00 AM PST (10:00 AM EST / 4:00 PM CET / 2:00 AM AEDT November 25). We anticipate the maintenance to last approximately 3 hours, concluding around 10:00 AM PST (1:00 PM EST / 7:00 PM CET / 5:00 AM AEDT November 25).
+Times:
+Tuesday, November 24, 2026
+PST (UTC -8): 7:00 AM - 10:00 AM
+EST (UTC -5): 10:00 AM - 1:00 PM
+CET (UTC +1): 4:00 PM - 7:00 PM 
+AEDT (UTC +11): 2:00 AM November 25 - 5:00 AM November 25
+What will be unavailable:
+All MapleStory Classic World game servers.
+Changes and Updates:
+MapleStory Classic World will be updated to v.2.1.0.
+Adjusted the Physical Defense of the following monsters:
+Lorang: 20 → 10
+Clang: 20 → 10
+Resolved an issue where monster spawn rates on the following maps were lower than intended:
+Ant Tunnel I
+Ant Tunnel II
+Ant Tunnel III
+Ant Tunnel IV
+Dangerous Steam
+Deep Ant Tunnel I
+Deep Ant Tunnel II
+Ant Tunnel Park
+The Tunnel That Lost Light I
+The Tunnel That Lost Light II
+Drake's Meal Table
+Another Path
+Portable Storage can no longer be used on Maple Island to keep the island accessible for new players.
+If used on Maple Island, a notice will appear and the 1-hour cooldown will not be applied.
+The temporary restriction on Black Sacks has been lifted.
+Black Sack: Mano and Black Sack: Stumpy can once again be obtained from the First Time Together party quest's Companion's Magic Box, at a decreased chance.
+Monsters summoned with a Black Sack now disappear after 5 minutes if not defeated.
+Field bosses that spawn naturally on their maps aren't affected.
+Quests and Events:
+Moon Bunny's Rice Cake, Moon Bunny's Flower Rice Cake, and Moon Bunny's Fullmoon Rice Cake now expire on January 6, 2027 at 12:00 AM UTC.
+Item tooltips now show when you mouse over items in Tory's reward exchange menu for the Moon Bunny's Rice Cake party quest.
+Turkeys in the Escaped Thanksgiving Turkey event now spawn randomly in towns every hour instead of being summoned from Turkey Eggs.
+Monsters no longer drop Turkey Eggs. Turkey Eggs you already have can still be used.
+Turkeys that spawn in towns or are summoned from Turkey Eggs now disappear after 3 minutes.
+Adjusted drop rates for Pumpkin Pie, Roasted Turkey, Gravy, Turkey Leg, and Cranberry Sauce from Turkeys.
+Adjusted Turkey's stats so that players level 10 and above can defeat them:
+Level: 20 → 10
+EXP: 64 → 33
+Max HP: 18,550 → 3,440
+Attack: 86 → 24
+Pumpkin Pie, Roasted Turkey, Gravy, Turkey Leg, and Cranberry Sauce from the Escaped Thanksgiving Turkey event now expire on January 6, 2027 at 12:00 AM UTC.
+Item tooltips now show when you mouse over items in the Escaped Thanksgiving Turkey event's reward exchange menu.
+Skills:
+Rush: Knockback is now more consistent under high latency and when other players are on the map, reducing unintended touch damage while using the skill.
+Bug Fixes:
+Resolved an issue where completed daily and weekly Citizenship quests would not reappear in the Quest UI's Available tab after they reset.
+Resolved an issue where the Tania Cloak would not display its fire wings effect when equipped.
+Resolved an issue where Zombie Mushrooms on some Forgotten Hollow maps would not drop items.
+Resolved an issue where the Level 2 and Level 5 crafting quests could not be accepted when the game language was set to Spanish or Korean.

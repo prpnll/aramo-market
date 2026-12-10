@@ -1,0 +1,5 @@
+BUY_TO_HOLD logged: 0 live, 0 paper
+DIP_BUY logged: 0 live, 0 paper (thin filter on; 2 dip calls dropped as thin)
+wrote trend-work/plan-nohold.md and trend-work/relist-nohold.md in 102s
+plan ready, 40 buys, 4 relists; THIN_FILTER on: 1042 cheap-flip candidates under 20/day dropped
+exit 0

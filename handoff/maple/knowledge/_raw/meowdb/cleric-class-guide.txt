@@ -1,0 +1,303 @@
+
+Level 30 to 70 class guide
+MapleStory Classic Cleric Build and Leveling Guide: Lv 30-70
+Clerics heal their party, reduce their damage taken with Bless, and fire Holy Arrow at mobs. Pick one of three builds: Party Support maxes Heal first, Meso Saver keeps Teleport at 1, and xBucc's build maxes Teleport.
+By Nia Meow and Grummash · Updated 2026-11-22 · Cleric class page · 
+Co-written with Grummash, who rebuilt the SP orders and gear picks for launch. Our level 70 damage numbers use the gear from his level 70 Cleric build.
+Ad blocked? Fair. NiaDB pays for catnip with ads. No hard feelings.
+Buy us a coffee →
+ProsYou're extremely tanky.
+Heal and Bless support nearby party members; Invincible reduces the damage you take when monsters touch you.
+Holy Arrow fires one arrow at one mob.
+Bless cuts all damage nearby party members take by up to 15%.
+Teleport keeps you moving between platforms.
+ConsLow single-target damage.
+Heal targeting can be confusing and frustrating.
+Heal is reduced by the number of enemy targets and party members.
+Contents
+Starting at level 30Recommended citizenship
+Accuracy after level 30
+Levels 30-70: Cleric skill build and levelingLevel 30 Cleric job advancement
+Level 70 skill target (Party Support build)
+Party Support Cleric SP allocation: levels 30-70
+Meso Saver Cleric SP allocation: levels 30-70
+Bless or Invincible first?
+Party Support build vs Meso Saver build at level 70
+Cleric AP allocation: levels 30-70
+Recommended equipmentArmor checkpoints
+M.ATK or Critical Rate on gloves?
+Example builds and Training Advisor maps
+Important Cleric skill mechanicsHoly Arrow
+Heal
+Invincible and Bless
+Holy and undead on Victoria Island
+Find your build's best training map with Training Advisor
+Recommended potions
+Common Cleric mistakes
+Sample level 70 Cleric build by Grummash
+At level 70: become a Priest
+Starting at level 30
+This guide picks up from our Magician level 1 to 30 guide, which compares first-job builds by meso cost. Any of these works for a Cleric.
+First-job skill | Energy Bolt plan / Meso saver | Safety plan | Claw plan | 
+Energy Bolt | 20 | 20 | 1 | 
+Magic Claw | 0 | 0 | 20 | 
+Improved MP Recovery | 15 | 15 | 15 | 
+Max MP Increase | 3 | 3 | 2 | 
+Magic Guard | 3 | 15 | 3 | 
+Magic Armor | 20 | 8 | 20 | 
+The Safety plan moves 12 SP from Magic Armor to Magic Guard. The Energy Bolt plan ends on Meso saver, the level 30 build from Grummash's Cleric Meso Management Guide, which goes with the Meso Saver order below. The Claw plan, from Grummash's level 70 build, is aimed at endgame bossing and uses Magic Claw for levels 10 to 40. Its first-job split is where the Magician guide's Magic Claw plan ends, so building it from level 10 needs no SP reset. Switching to it from the Energy Bolt or Safety plan takes an SP Reset Scroll, which costs 7,000 NX in the Cash Shop.
+Magic Armor More everyday value. Lv14 gives +92 Weapon and Magic Defense for 495 seconds; Lv16 gives +100 for 525 seconds.
+Magic Guard Lv3 is enough outside bossing. Lv3 moves 36% of a hit to MP and Lv15 moves 80%. Moving damage to MP costs more mesos to refill, so it buys safety.
+Recommended citizenship
+We recommend Kerning City Citizenship. Its robe scrolls can help you reach a LUK requirement or add more INT.
+Compare citizenship rewards
+Accuracy after level 30
+Accuracy is useful only when it changes a miss into a hit. Every miss still costs MP and an attack animation, so your EXP per minute drops quickly.
+Magician Base AccuracyYour level, Total INT, Total LUK, and direct Accuracy all add to total ACC.
++0.39ACC per level
++0.24ACC per INT
++0.12ACC per LUK
++1.00ACC per direct ACC
+Every mob has Avoidability. Fighting above your level raises the ACC needed to never miss; gaining levels lowers that penalty. A lower-level map can easily win when you get reliable one- or two-cast kills there.
+Read the full Magician Accuracy explanationOpen Accuracy Simulator
+Note about Heal: Recovery Rate is the listed skill value and does not map to a share of Max HP. See how Heal shares its targets.
+Levels 30-70: Cleric skill build and leveling
+Level 30 Cleric job advancement
+Have at least 3 free ETC slots.
+Start the second-job advancement with Grendel the Really Old in Ellinia.
+Bring his letter to the Magician Job Instructor at the very top of The Forest North of Ellinia.
+Finish the combat test and turn 30 Dark Marbles into The Proof of a Hero.
+Take the proof back to Grendel and choose Cleric.
+Grendel the Really OldStarts and finishes the Cleric advancement in Ellinia.
+Magician Job InstructorRuns the Dark Marble test north of Ellinia.
+Party Support build: start maxing Heal at level 31. The Meso Saver order keeps Energy Bolt (or Magic Claw) as its attack until Holy Arrow 21 at level 38, to save mesos.
+Holy Arrow 21 one-shots Horny Mushroom and Zombie Mushroom at level 38. Jr. Wraith needs Holy Arrow 30, which the Meso Saver order reaches at level 51. Holy Arrow costs more MP per cast: 22 at skill Lv21 and 28 at Lv30, against 16 for Energy Bolt 20. The Party Support build attacks with Energy Bolt or Magic Claw until it puts points into Holy Arrow at level 61.
+Level 70 skill target (Party Support build)
+Skill | SP | What you get | 
+MP Eater | 1 / 20 | For every attack, 30% success rate, absorb 30% of the enemy's Max MP | 
+Teleport | 20 / 20 | MP -15; Teleport, with 150 in distance | 
+Heal | 30 / 30 | MP -27; Recovery rate 100% | 
+Invincible | 20 / 20 | MP 36; Physical damage -20%, Basic Attack 30 non-elemental magic damage for 300 sec | 
+Bless | 20 / 20 | MP -30; All Damage taken is reduced by 15%, and HP recovery from the Heal skill is increased by 10% for 300 sec | 
+Holy Arrow | 30 / 30 | MP -28; Basic Attack 160, Mastery level 10 | 
+Party Support Cleric SP allocation: levels 30-70
+Following an older build? Check the current skill changes before choosing your SP order.
+For a Cleric who heals a party. Heal comes first and is maxed at level 41. Bless 20 follows at level 49, so everyone nearby takes 15% less damage and gets 10% more Heal recovery. Teleport 20 is next, to reach allies quickly. Then Invincible 20. Holy Arrow comes last, and MP Eater stays at 1.
+Levels | Spend | Running total | Reason | 
+30 | Heal +1 | Heal 1 | Cheap self-healing from the start. | 
+31 | Teleport +1, MP Eater +1, Heal +1 | Teleport 1 / MP Eater 1 / Heal 2 | Movement and MP recovery. Teleport 1 is optional. | 
+32-40 | Heal +27 | Heal 29 | 120% range from Heal 16. | 
+41 | Invincible +2, Heal +1 | Heal 30 / Invincible 2 | Max Heal. | 
+42 | Invincible +3 | Invincible 5 | Unlock Bless. | 
+43-48 | Bless +18 | Bless 18 | Build toward max Bless for party damage reduction. | 
+49 | Bless +2, Teleport +1 | Bless 20 / Teleport 2 | Max Bless. Start on Teleport. | 
+50-55 | Teleport +18 | Teleport 20 | Cheaper, longer teleports to reach allies quickly. | 
+56-60 | Invincible +15 | Invincible 20 | Max damage reduction. | 
+61-70 | Holy Arrow +30 | Holy Arrow 30 | Might as well have a stronger attack. | 
+Second-job SP cannot be spent on first-job skills, so finish the first-job plan by level 30. Character Builder flags any build that breaks it.
+Meso Saver Cleric SP allocation: levels 30-70
+The Meso Saver (Penny Pincher) order is for a Cleric who mostly grinds alone. It follows Grummash's Cleric Meso Management Guide without its SP reset and starts from the Meso saver first-job build.
+Teleport Stays at 1. One cast costs 55 MP; Heal 2 costs 12.
+Bless Gets 1 early for 5% damage reduction, then is maxed for 15% less damage from all sources and a stronger Heal.
+Heal Goes to 15 first, the biggest Heal before its range grows. Maxed last, for healing yourself.
+Levels | Spend | Running total | Reason | 
+30 | Heal +1 | Heal 1 | Cheap self-healing from the start. | 
+31 | Teleport +1, MP Eater +1, Heal +1 | Teleport 1 / MP Eater 1 / Heal 2 | Unlock movement and MP recovery. Teleport only to dodge big hits; Heal covers the rest. | 
+32-38 | Holy Arrow +21 | Holy Arrow 21 | Holy Arrow 21 one-shots Horny and Zombie Mushrooms. | 
+39 | Heal +3 | Heal 5 | Unlock Invincible. | 
+40-41 | Invincible +5, Bless +1 | Invincible 5 / Bless 1 | Unlock Bless. Skip juggling both buffs; just use Bless. | 
+42-47 | MP Eater +18 | MP Eater 19 | MP recovery. | 
+48 | MP Eater +1, Heal +2 | MP Eater 20 / Heal 7 | Max MP Eater. Start Heal toward 15. | 
+49-51 | Holy Arrow +9 | Holy Arrow 30 | Max Holy Arrow to one-shot Jr. Wraith. | 
+52-54 | Heal +8, Bless +1 | Heal 15 / Bless 2 | Biggest Heal at 100% range. | 
+55-60 | Bless +18 | Bless 20 | Max Bless. | 
+61-65 | Invincible +15 | Invincible 20 | Max Invincible. | 
+66-70 | Heal +15 | Heal 30 | Grummash's solo endpoint. | 
+The dad
+Random Dad Joke
+I have a whole net of fishing puns. This one is a keeper.
+Bless or Invincible first?
+Bless, on every build. Training Advisor gives the Cleric the same maps and EXP either way at levels 45, 50, and 55. Both lower the damage taken a little, but not enough to change the top maps. Invincible 20 cuts 5% more, but only from touch damage. Bless cuts all damage by 15% and makes Heal stronger.
+Party Support build vs Meso Saver build at level 70
+Both builds max Heal, Holy Arrow, Invincible, and Bless. The Party Support build moves 19 SP from MP Eater into Teleport.
+Level 70 build | MP Eater | Teleport | 
+Party Support | 1: 30% chance to absorb 30% of the mob's Max MP | 20: 15 MP | 
+Meso Saver | 20: 50% chance to absorb 50% of the mob's Max MP | 1: 55 MP | 
+Use your own skill levels in Training Advisor. The map picks below assume Holy Arrow as your attack.
+xBucc's Cleric build
+xBucc has two Cleric builds. With a reset, he spends levels 30-38 on Teleport, MP Eater and Heal, then resets at level 38 into Holy Arrow. Without one, Holy Arrow is maxed at level 41 and Heal follows Teleport. AP: LUK equal to your level minus 5 with a staff or minus 10 with a wand, the rest in INT. His build puts Teleport first so you zip around the map for more kills and EXP per hour, with enough MP Eater to keep your MP up.
+With an SP reset at level 38
+Level | Skill levels reached | 
+30-38 | Teleport 20, MP Eater 1, Heal 4 | 
+38 (reset) | Energy Bolt 1, Magic Claw 1, Improved MP Recovery 15, Max MP Increase 15, Magic Armor 20, Magic Guard 9; Teleport 1, Heal 1, MP Eater 1, Holy Arrow 22 | 
+39-47 | Holy Arrow 30, Teleport 20 | 
+48-57 | Heal 30, Invincible 1 | 
+58-65 | Invincible 5, Bless 20 | 
+66-70 | MP Eater 16 | 
+Without a reset
+Level | Skill levels reached | 
+30 | Heal 1 | 
+31 | Teleport 1, MP Eater 1, Holy Arrow 1 | 
+32-41 | Holy Arrow 30, Teleport 2 | 
+42-56 | Teleport 20, Heal 28 | 
+57-58 | Heal 30, Invincible 4 | 
+59-65 | Invincible 5, Bless 20 | 
+66-70 | MP Eater 16 | 
+From xBucc's Lv 1-70 build guide video (Cleric chapter, October 29) and his one-page class guides.
+Cleric AP allocation: levels 30-70
+Every wand and mage shield needs a minimum total INT and LUK. INT is your main stat, so the INT side is always covered. Raise LUK only until your total reaches the next one you will equip, then put every other AP into INT for more damage, MP and Accuracy.
+The first table shows the AP to put in at every level; the second is what each wand, staff and shield needs. Base LUK alone covers each item through level 55. The level 70 row is Grummash's build, which gets 2 LUK from equipment to reach the 65 LUK that Angel Wings needs.
+Levels | AP each level | Base INT / LUK at the end | 
+30 | From the Magician 1-30 guide | 142 / 20 | 
+31-34 | INT +5 | 162 / 20 | 
+35 | LUK +5 | 162 / 25 | 
+36-39 | INT +5 | 182 / 25 | 
+40 | LUK +5 | 182 / 30 | 
+41-48 | INT +5 | 222 / 30 | 
+49-50 | LUK +5 | 222 / 40 | 
+51-53 | INT +5 | 237 / 40 | 
+54-55 | LUK +5 | 237 / 50 | 
+56-67 | INT +5 | 297 / 50 | 
+68 | INT +2, LUK +3 | 299 / 53 | 
+69-70 | LUK +5 | 299 / 63 | 
+Level | Equipment | Total LUK needed | Total INT needed | 
+30 | Mithril Wand | 20 | 60 | 
+35 | Wizard Wand | 25 | 70 | 
+40 | Fairy Wand | 30 | 80 | 
+50 | Cromi | 40 | 100 | 
+55 | Thorns | 50 | 110 | 
+70 | Angel Wings | 65 | 140 | 
+Gold Moon Shoes add 4 LUK from level 40. You can also craft them with Tailoring 8, which needs character level 40. Skip Arc Staff: it needs 40 LUK at level 45, and stay on Fairy Wand until Cromi at 50.
+Beige Umbrella (Tailoring 9, which needs character level 45) has no stat or job requirements, so a Cleric who never put AP into LUK can carry it and keep every point in INT. At level 50 that build hits about 8% harder with Holy Arrow than a 40 LUK build with a clean Cromi. No Magic Attack scroll fits a one-handed sword, so a Cromi with 15 Magic Attack from scrolls catches up. Heal's undead damage also counts LUK, so Cromi stays a little ahead on Heal. Already have 40 LUK? Stay on Cromi.
+Levels 54-55 and 68-70 add LUK only for Thorns and Angel Wings. Don't own them yet? Keep those points in INT.
+You can also craft Fairy Wand with Arcforge 8. Arcforge 8 needs character level 40, so you can only craft it at 40 if your Arcforge kept up with your level. The recipe takes one Fairy Wing. Arwen the Fairy in Ellinia gives a Fairy Wing or a Piece of Ice for each Arwen's Glass Shoe you bring her, and Fire Boars drop the shoe.
+Recommended equipment
+Level | Item | Why it matters | 
+10 | Pan Lid | Any class. 44 WDEF gives an 8.09% Guard chance, the best block rate for a mage. | 
+30 | Mithril Wand | 55 M.ATK. Requires 60 INT and 20 LUK. | 
+35 | Wizard Wand | 62 M.ATK. Requires 70 INT and 25 LUK. | 
+40 | Fairy Wand | 69 M.ATK. Requires 80 INT and 30 LUK. | 
+40 | Gold Moon Shoes | +4 LUK. Requires 70 INT and 30 LUK. | 
+45 | Arc Staff | 73 M.ATK. Requires 90 INT and 40 LUK. Skip it on this AP plan. | 
+50 | Cromi | 83 M.ATK before scrolling. Requires 100 INT and 40 LUK. | 
+55 | Thorns | 87 M.ATK. Requires 110 INT and 50 LUK. | 
+Keep the level 50 gear until level 70. Most level 60 and 70 gear will not be available until Ossyria opens.
+Clerics can hold a shield with either a wand or a staff. Spell cast time does not change with weapon speed, so take the highest M.ATK you can equip. Pan Lid blocks more often than Esther Shield (8.09% against 5.30% Guard chance), while Esther Shield adds 55 MDEF against magic attacks. Every WDEF scroll on the shield raises Guard chance further.
+Armor checkpoints
+Blue Doros RobeBrown Doroness RobeBrown JesterBrown GuiltianBlue StarlightBlue MoonlightAqua Golden CircletBlue CalasBlue Calaf
+Skip a hat or robe upgrade when the cheaper piece already gives you the INT or LUK you need. These options cover levels 30, 40 and 50.
+A rolled copy differs from the clean item by at most 1 point per stat under 10, 2 from 10, 3 from 20, 4 from 30 and 5 from 40 up. For example, the +8 INT Blue Starlight rolls between +7 and +9 INT.
+Blue Doros Robe, Blue Starlight and Blue Calas are male-only. Female Magicians wear Brown Doroness Robe, Blue Moonlight and Blue Calaf, with the same stats and requirements. At level 30, the Blue Wizard Robe has +6 INT, one more than the Blue Doros Robe. It is male-only; female Magicians get the same +6 INT from the Blue Fairy Top and Blue Fairy Skirt (+3 each).
+M.ATK or Critical Rate on gloves?
+Pick Magic Attack. Five Magic Attack scrolls add more expected damage than five Critical Rate scrolls.
+It's all about the tradeoff. Both options use five glove slots. Critical Rate gives you more crits, but M.ATK wins on expected damage with this gear.
+5x Gloves Magic Attack Scroll: Lesser
++10 M.ATK
+5x Gloves Crit. Rate Scroll: Lesser
++5% Critical Rate
+W.ATK does not increase spell damage. A matching Magic Attack scroll gives twice as much M.ATK as the Critical Rate scroll gives Critical Rate.
+The ratio is the same at every grade. Lesser gives +1 W.ATK or +1% Critical Rate (+2 M.ATK), Intermediate +2/+2% (+4 M.ATK), Greater +3/+3% (+6 M.ATK), and Chaos +4/+4% (+8 M.ATK). Matching grades have the same success and destruction rates.
+The dad
+Random Dad Joke
+I have a whole net of fishing puns. This one is a keeper.
+Example builds and Training Advisor maps
+Good maps for each level range, in no particular order. The Training Advisor recommends the best map based on your level, equipment, and expected EXP efficiency. A map's Training loop tab shows the lap of spawn points your build walks there and its EXP per hour: try Ant Tunnel III.
+Levels | Good maps | 
+30-39 | Line 1 <Area 1>
+Transfer Area (from level 34)
+Ant Tunnel III (from level 37)
+Forgotten Entrance III (from level 36) | 
+40-49 | Excavation Site III
+Ant Tunnel III
+Line 1 <Area 2> (from level 47)
+Hanging Gardens of Rot
+Forbidden Entrance (from level 46) | 
+50-59 | Line 1 <Area 2>
+The Burnt Land III
+Line 2 <Area 1>
+Precipice of Darkness (Heal damages its Rotten Mushrooms, Zombie Lupins and Zombie Mushrooms)
+Another Sanctuary (from level 56; Heal damages its Rotten Mushrooms and Sporewoods) | 
+60-70 | Tree Dungeon, Forest Up North IX
+Tree Dungeon, Forest Up North VIII
+Line 2 <Area 3>
+Line 1 <Area 4>
+Another Sanctuary (Heal damages its Rotten Mushrooms and Sporewoods) | 
+Find your best map in Training Advisor
+Attack with Energy Bolt or Magic Claw until Holy Arrow takes over: level 38 on the Meso Saver order, 61 on the Party Support order. A crowded map or awkward platforms can cost you EXP. Pick the lower-EXP map if it has a drop you need. Party Support Clerics mostly heal.
+Important Cleric skill mechanics
+Holy Arrow
+At max level, Holy Arrow has 160 Basic Attack and Mastery 10 for 28 MP.
+Heal
+Heal gains a larger area at skill level 16. Its area grows from 500 by 180 pixels at levels 1-15 to 600 by 180 pixels at levels 16-30. All three builds reach Heal 30 and gain the larger area.
+Heal has six shared target slots. You and nearby party members take priority, leaving up to five for undead when solo. More targets means less damage per undead.
+Heal 30: 27 MP, 100% Recovery Rate.
+Grummash's tip: step away from Zombie Mushrooms before you heal. Healing next to undead hits them, pulls them to you, and leaves less recovery for you.
+See Party Support build vs Meso Saver build for the skill values.
+For undead training, enter your Heal level and the number of nearby party members and undead in Training Advisor.
+Invincible and Bless
+Max Invincible cuts the damage you take from monster touches by 20% for 300 seconds and damages mobs that touch you. Max Bless cuts all damage nearby party members take by 15% and gives 10% more HP recovery from the Heal skill.
+Holy and undead on Victoria Island
+Holy Arrow deals 25% more damage to holy-weak mobs. Heal only damages undead mobs. The two lists overlap, but they are different.
+Mob | Level | Holy Arrow | Heal | 
+Zombie Mushroom | 24 | Weak | Takes damage | 
+Fairy 2
+Fairy 3
+Fairy 4
+ | 29 | Resistant | No damage | 
+Jr. Wraith | 34 | Weak | Takes damage | 
+Zombie Lupin | 41 | Weak | Takes damage | 
+Skeledog | 44 | Weak | Takes damage | 
+Mummydog | 47 | Weak | Takes damage | 
+Wraith | 48 | Weak | Takes damage | 
+Malady | 55 | Weak | No damage | 
+Rotten Mushroom | 56 | Weak | Takes damage | 
+Skeleton Soldier | 57 | Weak | Takes damage | 
+Dark Stone Golem | 58 | Weak | No damage | 
+Sporewood | 59 | Weak | Takes damage | 
+Officer Skeleton | 63 | Weak | Takes damage | 
+Commander Skeleton | 73 | Weak | Takes damage | 
+Malady and Dark Stone Golem are holy-weak without being undead, so Heal leaves them alone. Fairy 2, 3, and 4 resist holy.
+MP Eater 1 has a 30% chance on every attack to absorb 30% of the mob's Max MP. From a Jr. Wraith (70 MP) that is 21 MP, more than one Energy Bolt 20 costs (16 MP). MP Eater drains at most once every 5 seconds, and it gets nothing from mobs with 0 MP. On Victoria Island that means Pig, Ribbon Pig, Wild Boar, Ligator, Fire Boar, Rocky Mask, Skeledog, Mummydog, Skeleton Soldier, Officer Skeleton, and Commander Skeleton. The last five are undead: Heal still damages them, but MP Eater gets nothing from them.
+Find your build's best training map with Training Advisor
+Danger measures how hard a mob hits you for: under 10% of your HP is Safe, 10-24% is Caution, 25-49% is Danger, and 50%+ is Lethal.
+Load your exact setup in Character Builder.
+Set 100% hit rate. Use Holy Arrow, or enter the party and undead target counts when you test Heal.
+Leave Factor Danger into recommendations enabled. Enter your actual Invincible skill level and press Turn Magic Guard off, since you train without it.
+Compare the best one- or two-cast maps. Check danger and distance from a potion shop before choosing.
+Grummash's saved Cleric in Training Advisor: compare hit rate and expected EXP. Check damage and danger against your refill distance.Open this Cleric in Training AdvisorOpen this Cleric in Damage Simulator
+Recommended potions
+Heal beats every HP potion. Grummash measured Heal 2 restoring about 110 HP for 12 MP at level 31, about 12 mesos. The same 110 HP costs about 55 mesos in potions. The HP potions below are therefore for emergencies.
+BEST TO BUYBest HP or MP recovered per meso
+Red Potion50 mesos · 100 HP2 HP per meso
+Fried Chicken60 mesos · 120 HP2 HP per meso
+Meat80 mesos · 160 HP2 HP per meso
+Orange50 mesos · 50 MP1 MP per meso
+Lemon150 mesos · 150 MP1 MP per meso
+SituationalBuy only when the buff reaches a useful breakpoint
+Magic Potion500 mesos · +10 M.ATK for 10 minUse for a damage breakpoint
+Sniper Potion500 mesos · +5 ACC for 10 minUse to remove misses
+Supreme Sniper Potion600 mesos · +7 ACC for 15 minBest shop ACC buff
+DON'T BUYWorse recovery per meso than the choices above
+White Potion350 mesos · 500 HP1.43 HP per meso
+Blue Potion220 mesos · 200 MP0.91 MP per meso
+Mana Elixir restores 50% of your max MP and has a 30-second cooldown. No NPC sells it. Shumi's B3 jump quest (level 35) gives 30; for drops, check the item page.
+Compare shop potion efficiency
+Common Cleric mistakes
+Picking the class and expecting to do lots of damage. You just don't. The launch changes to the magic damage formula have not been kind to mages.
+Using HP potions instead of Heal. Heal saves mesos.
+Sample level 70 Cleric build by Grummash
+Every available scroll slot has one successful Lesser scroll.
+Grummash's saved SP build: Improved MP Recovery 15, Max MP Increase 2, Magic Guard 3, Magic Armor 20, Energy Bolt 1, and Magic Claw 20 in first job. In second job: MP Eater 20, Teleport 1, Heal 30, Invincible 20, Bless 20, and Holy Arrow 30. The Meso Saver order above ends on this build.
+Angel Wings
+Blue Infinium Circlet
+Blue Requiem
+Blue Lorin
+Brown Lapiz Sandals
+Blue Gaia Cape
+Metal Silver Earrings
+Esther Shield
+Open Grummash's level 70 build
+At level 70: become a Priest
+RobeiraHandles the Priest advancement in El Nath.
+Robeira advances your Cleric to Priest in El Nath. Third job and El Nath are not in the game yet. Nexon has no date for them and plans a 3rd job test server in early 2027. This guide stops before third-job SP, so check the current Priest skills before you spend your level 70 point.
+See Priest skills from the second closed test

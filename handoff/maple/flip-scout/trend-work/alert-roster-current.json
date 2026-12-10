@@ -1,0 +1,2205 @@
+[
+ {
+  "id": 5963,
+  "kind": "item",
+  "item_id": 2044501,
+  "name": "Bow Attack Scroll: Intermediate",
+  "cap": 318749,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "re-capped 2026-12-01 00:10:25 CET (recap sweep); on/off per schedule_runner",
+  "created": null,
+  "note": "cap 246,000 -> 276,000 on 2026-11-29 (params-v2, Ryan 16:03); cap 276,000 -> 304,130 2026-12-01 00:10:25 CET (recap sweep, R 329,900)"
+ },
+ {
+  "id": 5967,
+  "kind": "item",
+  "item_id": 2040802,
+  "name": "Gloves Attack Scroll: Greater",
+  "cap": 722499,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "re-capped 2026-12-01 00:10:25 CET (recap sweep); on/off per schedule_runner",
+  "created": null,
+  "note": "max_price retuned 15:14 CET per audit; cap raised 451,000 -> 492,000 on 2026-11-29 (restock plan, Chief 12:48); cap 492,000 -> 567,000 on 2026-11-29 (params-v2, Ryan 16:03); cap 567,000 -> 620,350 202"
+ },
+ {
+  "id": 6436,
+  "kind": "item",
+  "item_id": 2044701,
+  "name": "Claw Attack Scroll: Intermediate",
+  "cap": 643685,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "re-capped 2026-12-01 00:19:01 CET (recap sweep); on/off per schedule_runner",
+  "created": null,
+  "note": "cap 664,000 -> 761,000 2026-12-01 00:10:25 CET (recap sweep, R 800,000); cap 761,000 -> 780,400 2026-12-01 00:19:01 CET (recap sweep, R 820,000)"
+ },
+ {
+  "id": 7211,
+  "kind": "item",
+  "item_id": 1372006,
+  "name": "Fairy Wand, matk 83, watk 48, 0 slots",
+  "cap": 424999,
+  "rules": {
+   "matk": {
+    "min": 83,
+    "max": 83
+   },
+   "watk": {
+    "min": 48,
+    "max": 48
+   },
+   "slots": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "active (Ryan shopping; params-v2 16:03)",
+  "created": "2026-11-29 15:09:37 CET",
+  "note": "cap 410,000 -> 470,000 on 2026-11-29 (params-v2, Ryan 16:03)"
+ },
+ {
+  "id": 7213,
+  "kind": "item",
+  "item_id": 1372006,
+  "name": "Fairy Wand, matk 69, watk 48, 7 slots",
+  "cap": 68000,
+  "rules": {
+   "matk": {
+    "min": 69,
+    "max": 69
+   },
+   "watk": {
+    "min": 48,
+    "max": 48
+   },
+   "slots": {
+    "min": 7,
+    "max": 7
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "re-capped 2026-12-01 00:10:25 CET (recap sweep); on/off per schedule_runner",
+  "created": "2026-11-29 15:09:37 CET",
+  "note": "cap 73,725 -> 73,270 2026-12-01 00:10:25 CET (recap sweep, R 91,899)"
+ },
+ {
+  "id": 7219,
+  "kind": "item",
+  "item_id": 2044001,
+  "name": "Two-handed Sword Attack Scroll: Intermediate",
+  "cap": 234221,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "re-capped 2026-12-01 00:10:25 CET (recap sweep); on/off per schedule_runner",
+  "created": "2026-11-29 15:15:59 CET",
+  "note": "slow_items.csv gate waived by Ryan 15:13 CET ('Yes, add the 4 fast-sniped plan items'); all other check_candidate rules applied; cap 172,200 -> 188,700 on 2026-11-29 (params-v2, Ryan 16:03); cap 188,7"
+ },
+ {
+  "id": 7220,
+  "kind": "item",
+  "item_id": 1082000,
+  "name": "Work Gloves, crit 2, 4 slots, wdef 6",
+  "cap": 48499,
+  "rules": {
+   "crit_rate": {
+    "min": 2,
+    "max": 2
+   },
+   "slots": {
+    "min": 4,
+    "max": 4
+   },
+   "wdef": {
+    "min": 6,
+    "max": 6
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "re-capped 2026-12-01 00:10:25 CET (recap sweep); on/off per schedule_runner",
+  "created": "2026-11-29 15:15:59 CET",
+  "note": "slow_items.csv gate waived by Ryan 15:13 CET ('Yes, add the 4 fast-sniped plan items'); all other check_candidate rules applied; cap 31,710 -> 24,770 on 2026-11-29 (params-v2, Ryan 16:03); cap 24,770 "
+ },
+ {
+  "id": 7231,
+  "kind": "item",
+  "item_id": 1082056,
+  "name": "Blue Arten, crit_rate 2, int 4, matk 12, mdef 10, wdef 8, 0 slots",
+  "cap": 1181499,
+  "rules": {
+   "crit_rate": {
+    "min": 2,
+    "max": 2
+   },
+   "int": {
+    "min": 4,
+    "max": 4
+   },
+   "matk": {
+    "min": 12,
+    "max": 12
+   },
+   "mdef": {
+    "min": 10,
+    "max": 10
+   },
+   "slots": {
+    "min": 0,
+    "max": 0
+   },
+   "wdef": {
+    "min": 8,
+    "max": 8
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "re-capped 2026-12-01 00:19:01 CET (recap sweep); on/off per schedule_runner",
+  "created": "2026-11-29 16:15:37 CET",
+  "note": "cap 1,097,590 -> 1,149,000 2026-12-01 00:10:25 CET (recap sweep, R 1,199,999); cap 1,149,000 -> 1,128,566 2026-12-01 00:19:01 CET (recap sweep, R 1,200,000)"
+ },
+ {
+  "id": 7232,
+  "kind": "item",
+  "item_id": 2041021,
+  "name": "Cape LUK Scroll: Intermediate",
+  "cap": 424999,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "re-capped 2026-12-01 00:10:25 CET (recap sweep); on/off per schedule_runner",
+  "created": "2026-11-29 16:15:37 CET",
+  "note": "cap 391,430 -> 420,530 2026-12-01 00:10:25 CET (recap sweep, R 449,000)"
+ },
+ {
+  "id": 7233,
+  "kind": "item",
+  "item_id": 2040505,
+  "name": "Overall Armor STR Scroll: Intermediate",
+  "cap": 416499,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "re-capped 2026-12-01 00:10:25 CET (recap sweep); on/off per schedule_runner",
+  "created": "2026-11-29 16:15:37 CET",
+  "note": "cap 373,000 -> 421,500 2026-12-01 00:10:25 CET (recap sweep, R 450,000)"
+ },
+ {
+  "id": 7234,
+  "kind": "item",
+  "item_id": 2043301,
+  "name": "Dagger Attack Scroll: Intermediate",
+  "cap": 595000,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "re-capped 2026-12-01 00:10:25 CET (recap sweep); on/off per schedule_runner",
+  "created": "2026-11-29 16:15:37 CET",
+  "note": "cap 555,360 -> 622,290 2026-12-01 00:10:25 CET (recap sweep, R 657,277)"
+ },
+ {
+  "id": 7236,
+  "kind": "item",
+  "item_id": 1472014,
+  "name": "Steel Avarice, watk 35, 0 slots",
+  "cap": 229499,
+  "rules": {
+   "slots": {
+    "min": 0,
+    "max": 0
+   },
+   "watk": {
+    "min": 35,
+    "max": 35
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "active (Ryan shopping; params-v2 16:03)",
+  "created": "2026-11-29 16:15:37 CET",
+  "note": ""
+ },
+ {
+  "id": 7238,
+  "kind": "item",
+  "item_id": 1082000,
+  "name": "Work Gloves, crit_rate 2, wdef 6, 5 slots",
+  "cap": 637499,
+  "rules": {
+   "crit_rate": {
+    "min": 2,
+    "max": 2
+   },
+   "slots": {
+    "min": 5,
+    "max": 5
+   },
+   "wdef": {
+    "min": 6,
+    "max": 6
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "re-capped 2026-12-01 00:10:25 CET (recap sweep); on/off per schedule_runner",
+  "created": "2026-11-29 16:15:37 CET",
+  "note": "cap 614,530 -> 634,900 2026-12-01 00:10:25 CET (recap sweep, R 669,999)"
+ },
+ {
+  "id": 7240,
+  "kind": "item",
+  "item_id": 2040509,
+  "name": "Overall Armor DEX Scroll: Intermediate",
+  "cap": 450500,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "re-capped 2026-12-01 00:10:25 CET (recap sweep); on/off per schedule_runner",
+  "created": "2026-11-29 16:15:37 CET",
+  "note": "cap 469,030 -> 489,400 2026-12-01 00:10:25 CET (recap sweep, R 519,999)"
+ },
+ {
+  "id": 7241,
+  "kind": "item",
+  "item_id": 2041017,
+  "name": "Cape INT Scroll: Intermediate",
+  "cap": 414610,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "active (Ryan shopping; params-v2 16:03)",
+  "created": "2026-11-29 16:15:37 CET",
+  "note": ""
+ },
+ {
+  "id": 7245,
+  "kind": "item",
+  "item_id": 2040313,
+  "name": "Earring LUK Scroll: Intermediate",
+  "cap": 127500,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "re-capped 2026-12-01 00:10:25 CET (recap sweep); on/off per schedule_runner",
+  "created": "2026-11-29 16:15:37 CET",
+  "note": "cap 111,100 -> 120,800 2026-12-01 00:10:25 CET (recap sweep, R 139,999)"
+ },
+ {
+  "id": 7577,
+  "kind": "item",
+  "item_id": 4003005,
+  "name": "Fairy Wing",
+  "cap": 45000,
+  "rules": null,
+  "label": "[personal]",
+  "program": null,
+  "min_qty": null,
+  "state": "active, follows shopping/off switch and bankroll rule",
+  "created": "2026-11-30 23:49:01 CET",
+  "note": "Ryan 23:48 via Chief: 'add the alert for 60k for fairy wings'; Fairy Wand craft input (Arcforge 8), not a flip alert; re-capped 60000->53000 2026-11-30 23:58:14 CET per Ryan 23:57 via Chief (Flip Scou"
+ },
+ {
+  "id": 7583,
+  "kind": "item",
+  "item_id": 1102008,
+  "name": "Black Napoleon, acc 4, luk 3, wdef 22, 5 slots",
+  "cap": 254574,
+  "rules": {
+   "acc": {
+    "min": 4,
+    "max": 4
+   },
+   "luk": {
+    "min": 3,
+    "max": 3
+   },
+   "slots": {
+    "min": 5,
+    "max": 5
+   },
+   "wdef": {
+    "min": 22,
+    "max": 22
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created by recap sweep; on/off per schedule_runner",
+  "created": "2026-12-01 00:10:25 CET",
+  "note": ""
+ },
+ {
+  "id": 7589,
+  "kind": "item",
+  "item_id": 1032007,
+  "name": "Emerald Earrings, crit_damage 3, mdef 27, 5 slots",
+  "cap": 121360,
+  "rules": {
+   "crit_damage": {
+    "min": 3,
+    "max": 3
+   },
+   "mdef": {
+    "min": 27,
+    "max": 27
+   },
+   "slots": {
+    "min": 5,
+    "max": 5
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created by recap sweep; on/off per schedule_runner",
+  "created": "2026-12-01 00:19:01 CET",
+  "note": ""
+ },
+ {
+  "id": 7635,
+  "kind": "item",
+  "item_id": 2048000,
+  "name": "Pet Equip Speed Scroll: Lesser",
+  "cap": 116157,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:40:33 CET",
+  "note": "85% of exact-roll 24h median 140,000 (n24 321); 7d deals 104, net/deal 60,540; trend 53%"
+ },
+ {
+  "id": 7637,
+  "kind": "item",
+  "item_id": 2040001,
+  "name": "Hat Accuracy Scroll: Intermediate",
+  "cap": 44999,
+  "rules": null,
+  "label": "[personal]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:40:36 CET",
+  "note": "resale cap 44,999 after Ryan bought 5 Int (10:14 'bought 5 hat accuracy int...') under 08:46 'alerts updated for current price and maximum profit'; via Chief 10:15"
+ },
+ {
+  "id": 7638,
+  "kind": "item",
+  "item_id": 1102004,
+  "name": "Green Napoleon, acc 4, dex 3, slots 5, wdef 22",
+  "cap": 80750,
+  "rules": {
+   "acc": {
+    "min": 4,
+    "max": 4
+   },
+   "dex": {
+    "min": 3,
+    "max": 3
+   },
+   "slots": {
+    "min": 5,
+    "max": 5
+   },
+   "wdef": {
+    "min": 22,
+    "max": 22
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:40:39 CET",
+  "note": "85% of exact-roll 24h median 100,000 (n24 97); 7d deals 76, net/deal 35,530; trend 49%"
+ },
+ {
+  "id": 7639,
+  "kind": "item",
+  "item_id": 1082063,
+  "name": "Dark Cleave, crit_rate 7, luk 4, slots 0, wdef 18",
+  "cap": 250750,
+  "rules": {
+   "crit_rate": {
+    "min": 7,
+    "max": 7
+   },
+   "luk": {
+    "min": 4,
+    "max": 4
+   },
+   "slots": {
+    "min": 0,
+    "max": 0
+   },
+   "wdef": {
+    "min": 18,
+    "max": 18
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:40:43 CET",
+  "note": "85% of exact-roll 24h median 339,999 (n24 22); 7d deals 21, net/deal 99,542; trend 1%"
+ },
+ {
+  "id": 7641,
+  "kind": "item",
+  "item_id": 2040518,
+  "name": "Overall Armor LUK Scroll: Greater",
+  "cap": 50999,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:40:49 CET",
+  "note": "85% of exact-roll 24h median 38,894 (n24 1098); 7d deals 242, net/deal 7,932; trend 17%"
+ },
+ {
+  "id": 7643,
+  "kind": "item",
+  "item_id": 2041008,
+  "name": "Cape STR Scroll: Lesser",
+  "cap": 59500,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:40:56 CET",
+  "note": "85% of exact-roll 24h median 65,200 (n24 411); 7d deals 100, net/deal 16,394; trend 20%"
+ },
+ {
+  "id": 7658,
+  "kind": "item",
+  "item_id": 2048001,
+  "name": "Pet Equip Speed Scroll: Intermediate",
+  "cap": 238000,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:41:49 CET",
+  "note": "85% of exact-roll 24h median 255,000 (n24 270); 7d deals 69, net/deal 105,536; trend 46%"
+ },
+ {
+  "id": 7659,
+  "kind": "item",
+  "item_id": 1102008,
+  "name": "Black Napoleon, acc 4, luk 3, slots 5, wdef 21",
+  "cap": 237999,
+  "rules": {
+   "acc": {
+    "min": 4,
+    "max": 4
+   },
+   "luk": {
+    "min": 3,
+    "max": 3
+   },
+   "slots": {
+    "min": 5,
+    "max": 5
+   },
+   "wdef": {
+    "min": 21,
+    "max": 21
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:41:52 CET",
+  "note": "85% of exact-roll 24h median 300,000 (n24 30); 7d deals 19, net/deal 144,881; trend 34%"
+ },
+ {
+  "id": 7660,
+  "kind": "item",
+  "item_id": 1102008,
+  "name": "Black Napoleon, acc 4, luk 3, slots 5, wdef 23",
+  "cap": 246499,
+  "rules": {
+   "acc": {
+    "min": 4,
+    "max": 4
+   },
+   "luk": {
+    "min": 3,
+    "max": 3
+   },
+   "slots": {
+    "min": 5,
+    "max": 5
+   },
+   "wdef": {
+    "min": 23,
+    "max": 23
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:41:56 CET",
+  "note": "85% of exact-roll 24h median 329,999 (n24 29); 7d deals 21, net/deal 128,379; trend 33%"
+ },
+ {
+  "id": 7661,
+  "kind": "item",
+  "item_id": 1102008,
+  "name": "Black Napoleon, acc 4, luk 3, slots 5, wdef 20",
+  "cap": 237999,
+  "rules": {
+   "acc": {
+    "min": 4,
+    "max": 4
+   },
+   "luk": {
+    "min": 3,
+    "max": 3
+   },
+   "slots": {
+    "min": 5,
+    "max": 5
+   },
+   "wdef": {
+    "min": 20,
+    "max": 20
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:42:00 CET",
+  "note": "85% of exact-roll 24h median 290,000 (n24 13); 7d deals 12, net/deal 154,961; trend 38%"
+ },
+ {
+  "id": 7662,
+  "kind": "item",
+  "item_id": 2041020,
+  "name": "Cape LUK Scroll: Lesser",
+  "cap": 142800,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:42:03 CET",
+  "note": "85% of exact-roll 24h median 147,999 (n24 249); 7d deals 38, net/deal 47,636; trend 41%"
+ },
+ {
+  "id": 7663,
+  "kind": "item",
+  "item_id": 2040301,
+  "name": "Earring STR Scroll: Intermediate",
+  "cap": 104956,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:42:06 CET",
+  "note": "85% of exact-roll 24h median 109,999 (n24 486); 7d deals 42, net/deal 38,379; trend 11%"
+ },
+ {
+  "id": 7664,
+  "kind": "item",
+  "item_id": 1102008,
+  "name": "Black Napoleon, acc 4, luk 3, slots 5, wdef 24",
+  "cap": 250749,
+  "rules": {
+   "acc": {
+    "min": 4,
+    "max": 4
+   },
+   "luk": {
+    "min": 3,
+    "max": 3
+   },
+   "slots": {
+    "min": 5,
+    "max": 5
+   },
+   "wdef": {
+    "min": 24,
+    "max": 24
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:42:10 CET",
+  "note": "85% of exact-roll 24h median 335,000 (n24 18); 7d deals 9, net/deal 141,685; trend 17%"
+ },
+ {
+  "id": 7665,
+  "kind": "item",
+  "item_id": 1102008,
+  "name": "Black Napoleon, acc 4, luk 3, slots 4, wdef 22",
+  "cap": 116399,
+  "rules": {
+   "acc": {
+    "min": 4,
+    "max": 4
+   },
+   "luk": {
+    "min": 3,
+    "max": 3
+   },
+   "slots": {
+    "min": 4,
+    "max": 4
+   },
+   "wdef": {
+    "min": 22,
+    "max": 22
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:42:13 CET",
+  "note": "85% of exact-roll 24h median 140,000 (n24 27); 7d deals 20, net/deal 40,893; trend 65% | AM-32 2026-12-06 16:29:09 CET: cap 117000 -> 116399 (24h bankroll plan 2026-12-06 safer cap; plan line A (7.5M "
+ },
+ {
+  "id": 7666,
+  "kind": "item",
+  "item_id": 1472014,
+  "name": "Steel Avarice, slots 7, watk 30",
+  "cap": 53975,
+  "rules": {
+   "slots": {
+    "min": 7,
+    "max": 7
+   },
+   "watk": {
+    "min": 30,
+    "max": 30
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:42:17 CET",
+  "note": "85% of exact-roll 24h median 109,999 (n24 19); 7d deals 12, net/deal 39,100; trend 2%"
+ },
+ {
+  "id": 7669,
+  "kind": "item",
+  "item_id": 2043701,
+  "name": "Wand Magic Attack Scroll: Intermediate",
+  "cap": 603499,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:42:29 CET",
+  "note": "85% of exact-roll 24h median 725,000 (n24 79); 7d deals 18, net/deal 317,944; trend 7%"
+ },
+ {
+  "id": 7670,
+  "kind": "item",
+  "item_id": 2040513,
+  "name": "Overall Armor INT Scroll: Intermediate",
+  "cap": 510000,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:42:32 CET",
+  "note": "85% of exact-roll 24h median 599,999 (n24 187); 7d deals 18, net/deal 186,420; trend 33%"
+ },
+ {
+  "id": 7671,
+  "kind": "item",
+  "item_id": 2070010,
+  "name": "Icicle",
+  "cap": 1062500,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:42:35 CET",
+  "note": "85% of exact-roll 24h median 1,440,000 (n24 169); 7d deals 4, net/deal 820,506; trend 41%"
+ },
+ {
+  "id": 7672,
+  "kind": "item",
+  "item_id": 2070003,
+  "name": "Kumbi Throwing Stars",
+  "cap": 764999,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:42:39 CET",
+  "note": "85% of exact-roll 24h median 1,049,999 (n24 295); 7d deals 5, net/deal 615,026; trend 28%"
+ },
+ {
+  "id": 7673,
+  "kind": "item",
+  "item_id": 1092002,
+  "name": "Pan Lid, slots 7, wdef 44",
+  "cap": 131749,
+  "rules": {
+   "slots": {
+    "min": 7,
+    "max": 7
+   },
+   "wdef": {
+    "min": 44,
+    "max": 44
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:42:42 CET",
+  "note": "85% of exact-roll 24h median 185,555 (n24 53); 7d deals 51, net/deal 51,705; trend 10%"
+ },
+ {
+  "id": 7674,
+  "kind": "item",
+  "item_id": 1082000,
+  "name": "Work Gloves, crit_rate 2, slots 5, wdef 5",
+  "cap": 616249,
+  "rules": {
+   "crit_rate": {
+    "min": 2,
+    "max": 2
+   },
+   "slots": {
+    "min": 5,
+    "max": 5
+   },
+   "wdef": {
+    "min": 5,
+    "max": 5
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:42:46 CET",
+  "note": "85% of exact-roll 24h median 649,999 (n24 8); 7d deals 6, net/deal 357,670; trend -2%"
+ },
+ {
+  "id": 7675,
+  "kind": "item",
+  "item_id": 1442007,
+  "name": "The Nine Dragons, slots 7, watk 73",
+  "cap": 263500,
+  "rules": {
+   "slots": {
+    "min": 7,
+    "max": 7
+   },
+   "watk": {
+    "min": 73,
+    "max": 73
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:42:49 CET",
+  "note": "85% of exact-roll 24h median 461,110 (n24 10); 7d deals 10, net/deal 209,645; trend 63%"
+ },
+ {
+  "id": 7676,
+  "kind": "item",
+  "item_id": 2040805,
+  "name": "Gloves Magic Attack Scroll: Intermediate",
+  "cap": 339999,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:42:52 CET",
+  "note": "85% of exact-roll 24h median 349,999 (n24 719); 7d deals 16, net/deal 125,208; trend 11%"
+ },
+ {
+  "id": 7677,
+  "kind": "item",
+  "item_id": 2070009,
+  "name": "Wooden Top",
+  "cap": 267750,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:42:56 CET",
+  "note": "85% of exact-roll 24h median 355,777 (n24 190); 7d deals 25, net/deal 79,210; trend 35%"
+ },
+ {
+  "id": 7678,
+  "kind": "item",
+  "item_id": 2040705,
+  "name": "Shoes Speed Scroll: Intermediate",
+  "cap": 170000,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:42:59 CET",
+  "note": "85% of exact-roll 24h median 164,999 (n24 288); 7d deals 29, net/deal 56,654; trend 22%"
+ },
+ {
+  "id": 7679,
+  "kind": "item",
+  "item_id": 2044401,
+  "name": "Polearm Attack Scroll: Intermediate",
+  "cap": 340000,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:43:03 CET",
+  "note": "85% of exact-roll 24h median 360,000 (n24 113); 7d deals 18, net/deal 87,213; trend 43%"
+ },
+ {
+  "id": 7680,
+  "kind": "item",
+  "item_id": 1032007,
+  "name": "Emerald Earrings, crit_damage 3, mdef 26, slots 5",
+  "cap": 113050,
+  "rules": {
+   "crit_damage": {
+    "min": 3,
+    "max": 3
+   },
+   "mdef": {
+    "min": 26,
+    "max": 26
+   },
+   "slots": {
+    "min": 5,
+    "max": 5
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:43:06 CET",
+  "note": "85% of exact-roll 24h median 138,444 (n24 20); 7d deals 18, net/deal 85,135; trend -1%"
+ },
+ {
+  "id": 7681,
+  "kind": "item",
+  "item_id": 1032018,
+  "name": "Pink-Flowered Earrings, crit_damage 5, mdef 42, slots 5",
+  "cap": 679999,
+  "rules": {
+   "crit_damage": {
+    "min": 5,
+    "max": 5
+   },
+   "mdef": {
+    "min": 42,
+    "max": 42
+   },
+   "slots": {
+    "min": 5,
+    "max": 5
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:43:10 CET",
+  "note": "85% of exact-roll 24h median 750,000 (n24 11); 7d deals 6, net/deal 246,391; trend 15%"
+ },
+ {
+  "id": 7682,
+  "kind": "item",
+  "item_id": 1332015,
+  "name": "Shinkita, slots 7, watk 68",
+  "cap": 272000,
+  "rules": {
+   "slots": {
+    "min": 7,
+    "max": 7
+   },
+   "watk": {
+    "min": 68,
+    "max": 68
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:43:13 CET",
+  "note": "85% of exact-roll 24h median 444,444 (n24 23); 7d deals 10, net/deal 145,859; trend -1%"
+ },
+ {
+  "id": 7683,
+  "kind": "item",
+  "item_id": 2040305,
+  "name": "Earring DEX Scroll: Intermediate",
+  "cap": 102000,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:43:16 CET",
+  "note": "85% of exact-roll 24h median 110,000 (n24 420); 7d deals 29, net/deal 49,825; trend 9%"
+ },
+ {
+  "id": 7684,
+  "kind": "item",
+  "item_id": 2070002,
+  "name": "Mokbi Throwing Stars",
+  "cap": 246500,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:43:20 CET",
+  "note": "85% of exact-roll 24h median 333,333 (n24 318); 7d deals 22, net/deal 65,406; trend 35%"
+ },
+ {
+  "id": 7685,
+  "kind": "item",
+  "item_id": 1442007,
+  "name": "The Nine Dragons, slots 7, watk 75",
+  "cap": 755554,
+  "rules": {
+   "slots": {
+    "min": 7,
+    "max": 7
+   },
+   "watk": {
+    "min": 75,
+    "max": 75
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:43:23 CET",
+  "note": "85% of exact-roll 24h median 1,394,999 (n24 10); 7d deals 4, net/deal 344,154; trend 16%"
+ },
+ {
+  "id": 7686,
+  "kind": "item",
+  "item_id": 2040806,
+  "name": "Gloves Magic Attack Scroll: Greater",
+  "cap": 126649,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:43:26 CET",
+  "note": "85% of exact-roll 24h median 123,672 (n24 396); 7d deals 45, net/deal 29,714; trend 32%"
+ },
+ {
+  "id": 7688,
+  "kind": "item",
+  "item_id": 2044301,
+  "name": "Spear Attack Scroll: Intermediate",
+  "cap": 266899,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:43:30 CET",
+  "note": "85% of exact-roll 24h median 249,999 (n24 143); 7d deals 15, net/deal 85,028; trend 34%"
+ },
+ {
+  "id": 7689,
+  "kind": "item",
+  "item_id": 2040815,
+  "name": "Gloves Crit. Rate Scroll: Chaos",
+  "cap": 84149,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:43:35 CET",
+  "note": "85% of exact-roll 24h median 75,000 (n24 516); 7d deals 80, net/deal 15,022; trend 27%"
+ },
+ {
+  "id": 7690,
+  "kind": "item",
+  "item_id": 2040504,
+  "name": "Overall Armor STR Scroll: Lesser",
+  "cap": 161499,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:43:38 CET",
+  "note": "85% of exact-roll 24h median 177,777 (n24 46); 7d deals 15, net/deal 79,897; trend -3%"
+ },
+ {
+  "id": 7691,
+  "kind": "item",
+  "item_id": 1092002,
+  "name": "Pan Lid, slots 7, wdef 43",
+  "cap": 93500,
+  "rules": {
+   "slots": {
+    "min": 7,
+    "max": 7
+   },
+   "wdef": {
+    "min": 43,
+    "max": 43
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:43:42 CET",
+  "note": "85% of exact-roll 24h median 142,222 (n24 34); 7d deals 37, net/deal 31,859; trend 17%"
+ },
+ {
+  "id": 7692,
+  "kind": "item",
+  "item_id": 1092002,
+  "name": "Pan Lid, slots 7, wdef 47",
+  "cap": 216513,
+  "rules": {
+   "slots": {
+    "min": 7,
+    "max": 7
+   },
+   "wdef": {
+    "min": 47,
+    "max": 47
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:43:45 CET",
+  "note": "85% of exact-roll 24h median 299,999 (n24 19); 7d deals 12, net/deal 96,986; trend 2%"
+ },
+ {
+  "id": 7693,
+  "kind": "item",
+  "item_id": 1082056,
+  "name": "Blue Arten, crit_rate 2, int 4, matk 8, mdef 10, slots 0, wdef 8",
+  "cap": 552500,
+  "rules": {
+   "crit_rate": {
+    "min": 2,
+    "max": 2
+   },
+   "int": {
+    "min": 4,
+    "max": 4
+   },
+   "matk": {
+    "min": 8,
+    "max": 8
+   },
+   "mdef": {
+    "min": 10,
+    "max": 10
+   },
+   "slots": {
+    "min": 0,
+    "max": 0
+   },
+   "wdef": {
+    "min": 8,
+    "max": 8
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:44:44 CET",
+  "note": "85% of exact-roll 24h median 475,000 (n24 20); 7d deals 10, net/deal 114,713; trend -3%"
+ },
+ {
+  "id": 7694,
+  "kind": "item",
+  "item_id": 2041012,
+  "name": "Cape DEX Scroll: Lesser",
+  "cap": 110499,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39: no alerts on tonight); on/off per sc",
+  "created": "2026-12-01 02:44:48 CET",
+  "note": "85% of exact-roll 24h median 114,999 (n24 209); 7d deals 28, net/deal 40,904; trend 49%"
+ },
+ {
+  "id": 7697,
+  "kind": "item",
+  "item_id": 1032018,
+  "name": "Pink-Flowered Earrings, crit_damage 5, mdef 43, slots 5",
+  "cap": 696265,
+  "rules": {
+   "crit_damage": {
+    "min": 5,
+    "max": 5
+   },
+   "mdef": {
+    "min": 43,
+    "max": 43
+   },
+   "slots": {
+    "min": 5,
+    "max": 5
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39); on/off per schedule_runner; caps re",
+  "created": "2026-12-01 02:53:46 CET",
+  "note": "85% of exact-roll 24h median 699,999 (n24 10); 7d deals 5, net/deal 227,107; replaces 5975 Cape DEX Scroll: Intermediate"
+ },
+ {
+  "id": 7699,
+  "kind": "item",
+  "item_id": 1032007,
+  "name": "Emerald Earrings, crit_damage 3, mdef 28, slots 5",
+  "cap": 127498,
+  "rules": {
+   "crit_damage": {
+    "min": 3,
+    "max": 3
+   },
+   "mdef": {
+    "min": 28,
+    "max": 28
+   },
+   "slots": {
+    "min": 5,
+    "max": 5
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39); on/off per schedule_runner; caps re",
+  "created": "2026-12-01 02:53:57 CET",
+  "note": "85% of exact-roll 24h median 148,500 (n24 14); 7d deals 15, net/deal 75,511; replaces 7215 Brown Guiltian"
+ },
+ {
+  "id": 7703,
+  "kind": "item",
+  "item_id": 2044101,
+  "name": "Two-handed Axe Attack Scroll: Intermediate",
+  "cap": 127500,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39); on/off per schedule_runner; caps re",
+  "created": "2026-12-01 02:54:18 CET",
+  "note": "85% of exact-roll 24h median 113,916 (n24 136); 7d deals 21, net/deal 44,902; replaces 7237 Sai"
+ },
+ {
+  "id": 7704,
+  "kind": "item",
+  "item_id": 1092002,
+  "name": "Pan Lid, slots 7, wdef 46",
+  "cap": 170000,
+  "rules": {
+   "slots": {
+    "min": 7,
+    "max": 7
+   },
+   "wdef": {
+    "min": 46,
+    "max": 46
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39); on/off per schedule_runner; caps re",
+  "created": "2026-12-01 02:54:23 CET",
+  "note": "85% of exact-roll 24h median 242,000 (n24 23); 7d deals 16, net/deal 58,437; replaces 7239 Dark Suit"
+ },
+ {
+  "id": 7705,
+  "kind": "item",
+  "item_id": 1082000,
+  "name": "Work Gloves, crit_rate 2, slots 5, wdef 7",
+  "cap": 679999,
+  "rules": {
+   "crit_rate": {
+    "min": 2,
+    "max": 2
+   },
+   "slots": {
+    "min": 5,
+    "max": 5
+   },
+   "wdef": {
+    "min": 7,
+    "max": 7
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39); on/off per schedule_runner; caps re",
+  "created": "2026-12-01 02:54:28 CET",
+  "note": "85% of exact-roll 24h median 700,000 (n24 14); 7d deals 4, net/deal 232,777; replaces 7243 Devil Horns"
+ },
+ {
+  "id": 7707,
+  "kind": "item",
+  "item_id": 2041016,
+  "name": "Cape INT Scroll: Lesser",
+  "cap": 102000,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39); on/off per schedule_runner; caps re",
+  "created": "2026-12-01 02:54:38 CET",
+  "note": "85% of exact-roll 24h median 99,999 (n24 260); 7d deals 32, net/deal 28,318; replaces 7246 Vaulter 2000"
+ },
+ {
+  "id": 7708,
+  "kind": "item",
+  "item_id": 2040309,
+  "name": "Earring INT Scroll: Intermediate",
+  "cap": 127499,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39); on/off per schedule_runner; caps re",
+  "created": "2026-12-01 02:54:44 CET",
+  "note": "85% of exact-roll 24h median 139,999 (n24 470); 7d deals 30, net/deal 30,141; replaces 7249 Dark Devil Hat"
+ },
+ {
+  "id": 7709,
+  "kind": "item",
+  "item_id": 1082000,
+  "name": "Work Gloves, crit_rate 2, slots 3, watk 2, wdef 6",
+  "cap": 807499,
+  "rules": {
+   "crit_rate": {
+    "min": 2,
+    "max": 2
+   },
+   "slots": {
+    "min": 3,
+    "max": 3
+   },
+   "watk": {
+    "min": 2,
+    "max": 2
+   },
+   "wdef": {
+    "min": 6,
+    "max": 6
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39); on/off per schedule_runner; caps re",
+  "created": "2026-12-01 02:54:49 CET",
+  "note": "85% of exact-roll 24h median 1,190,000 (n24 9); 7d deals 3, net/deal 301,100; replaces 7250 Bunny Earmuffs"
+ },
+ {
+  "id": 7710,
+  "kind": "item",
+  "item_id": 1082000,
+  "name": "Work Gloves, crit_rate 2, slots 2, watk 2, wdef 6",
+  "cap": 630499,
+  "rules": {
+   "crit_rate": {
+    "min": 2,
+    "max": 2
+   },
+   "slots": {
+    "min": 2,
+    "max": 2
+   },
+   "watk": {
+    "min": 2,
+    "max": 2
+   },
+   "wdef": {
+    "min": 6,
+    "max": 6
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39); on/off per schedule_runner; caps re",
+  "created": "2026-12-01 02:54:54 CET",
+  "note": "85% of exact-roll 24h median 650,000 (n24 8); 7d deals 5, net/deal 177,351; replaces 7252 Blue Watch | AM-32 2026-12-06 16:29:07 CET: cap 510000 -> 630499 (24h bankroll plan 2026-12-06 safer cap; plan"
+ },
+ {
+  "id": 7711,
+  "kind": "item",
+  "item_id": 5680001,
+  "name": "Selective 5-slot Coupon",
+  "cap": 131749,
+  "rules": null,
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39); on/off per schedule_runner; caps re",
+  "created": "2026-12-01 02:54:59 CET",
+  "note": "85% of exact-roll 24h median 130,000 (n24 718); 7d deals 22, net/deal 39,545; replaces 7253 Bunny Ears"
+ },
+ {
+  "id": 7712,
+  "kind": "item",
+  "item_id": 1092002,
+  "name": "Pan Lid, slots 7, wdef 42",
+  "cap": 84999,
+  "rules": {
+   "slots": {
+    "min": 7,
+    "max": 7
+   },
+   "wdef": {
+    "min": 42,
+    "max": 42
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39); on/off per schedule_runner; caps re",
+  "created": "2026-12-01 02:55:04 CET",
+  "note": "85% of exact-roll 24h median 115,278 (n24 30); 7d deals 31, net/deal 27,533; replaces 7581 Dollish Pink"
+ },
+ {
+  "id": 7713,
+  "kind": "item",
+  "item_id": 1040067,
+  "name": "Dark Shadow, luk 4, slots 7, wdef 49",
+  "cap": 42500,
+  "rules": {
+   "luk": {
+    "min": 4,
+    "max": 4
+   },
+   "slots": {
+    "min": 7,
+    "max": 7
+   },
+   "wdef": {
+    "min": 49,
+    "max": 49
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39); on/off per schedule_runner; caps re",
+  "created": "2026-12-01 02:55:10 CET",
+  "note": "85% of exact-roll 24h median 50,000 (n24 22); 7d deals 65, net/deal 12,869; replaces 7585 Sai"
+ },
+ {
+  "id": 7714,
+  "kind": "item",
+  "item_id": 1092002,
+  "name": "Pan Lid, slots 7, wdef 45",
+  "cap": 153000,
+  "rules": {
+   "slots": {
+    "min": 7,
+    "max": 7
+   },
+   "wdef": {
+    "min": 45,
+    "max": 45
+   }
+  },
+  "label": "[profit]",
+  "program": "one-rule-deal",
+  "min_qty": null,
+  "state": "created under global hold, OFF (Ryan 02:39); on/off per schedule_runner; caps re",
+  "created": "2026-12-01 02:55:15 CET",
+  "note": "85% of exact-roll 24h median 204,500 (n24 24); 7d deals 15, net/deal 53,963; replaces 7586 Pink Rabbit Puppet"
+ },
+ {
+  "id": 9509,
+  "kind": "item",
+  "item_id": 1002156,
+  "name": "Dark Pilfer",
+  "cap": 180000,
+  "rules": {
+   "luk": {
+    "min": 5,
+    "max": 5
+   },
+   "slots": {
+    "min": 7,
+    "max": 7
+   },
+   "wdef": {
+    "min": 33
+   }
+  },
+  "label": "[personal]",
+  "program": null,
+  "min_qty": null,
+  "state": "",
+  "created": null,
+  "note": "cap 200,000; Ryan 10:02 'for prices based on those profits in the Page' (scroll route: 1 Intermediate + 6 Lessers on clean LUK 5 Pilfer, ~+84k) via Chief; cap 215,000 per Ryan 10:47 'make as much mone"
+ },
+ {
+  "id": 9511,
+  "kind": "item",
+  "item_id": 1092002,
+  "name": "Pan Lid",
+  "cap": 140000,
+  "rules": {
+   "wdef": {
+    "min": 42
+   },
+   "acc": {
+    "max": 0
+   },
+   "slots": {
+    "min": 7,
+    "max": 7
+   }
+  },
+  "label": "[personal]",
+  "program": null,
+  "min_qty": null,
+  "state": "",
+  "created": null,
+  "note": "clean 7/7 ACC 0 for Shield Acc scroll route; Ryan 10:11-10:12 'same for the pan lid and scrolls based on this report' / 'add those alerts' via Chief"
+ },
+ {
+  "id": 9512,
+  "kind": "item",
+  "item_id": 2040904,
+  "name": "Shield Accuracy Scroll: Lesser",
+  "cap": 13500,
+  "rules": null,
+  "label": "[personal]",
+  "program": null,
+  "min_qty": null,
+  "state": "",
+  "created": null,
+  "note": "any qty; Ryan 10:11-10:12 via Chief; cap 13,999 per Ryan 10:19 'make sure im not overpaying for scrolls' via Chief | AUDIT-1903 2026-12-05 19:15:53 CET: Shield ACC Lesser: 13,999 -> 13,500 so resale i"
+ },
+ {
+  "id": 9515,
+  "kind": "item",
+  "item_id": 2040704,
+  "name": "Shoes Speed Scroll: Lesser",
+  "cap": 15000,
+  "rules": null,
+  "label": "[personal]",
+  "program": null,
+  "min_qty": null,
+  "state": "",
+  "created": null,
+  "note": "4 more needed (has 1 of 5); Ryan 10:24 'turn on an alert for the shoes speed scrolls' via Chief | AUDIT-1903 2026-12-05 19:15:55 CET: Shoes Speed Lesser 15,999 -> 15,000: input for Dark Moon/Blue Jang"
+ },
+ {
+  "id": 9661,
+  "kind": "item",
+  "item_id": 1472016,
+  "name": "Adamantium Avarice",
+  "cap": 55250,
+  "rules": {
+   "crit_rate": {
+    "min": 1,
+    "max": 1
+   },
+   "slots": {
+    "min": 7,
+    "max": 7
+   },
+   "watk": {
+    "min": 29,
+    "max": 29
+   }
+  },
+  "label": "[profit] play",
+  "program": null,
+  "min_qty": null,
+  "state": "created OFF (active=false); never enable without Ryan's word",
+  "created": "2026-12-05 19:17:19 CET",
+  "note": "85% of 24h median 65,000 (n=46); 72h median 63,999 n=156: net(63,999)=62,079 - 55,250 = +6,829"
+ },
+ {
+  "id": 10553,
+  "kind": "item",
+  "item_id": 1702325,
+  "name": "Evil Skull",
+  "cap": 2909999,
+  "rules": {
+   "slots": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "label": "[profit] plan",
+  "program": "bankroll-24h-2026-12-06",
+  "min_qty": null,
+  "state": "",
+  "created": "2026-12-07 05:57:36 CET",
+  "note": "24h bankroll plan 2026-12-06 (B tier); safer cap 2,909,999 = store_net(24h median)-1; p25 target 2,888,888; max buy 3,297,999; list 3,399,999; exp profit/day at p25 401,619"
+ },
+ {
+  "id": 10554,
+  "kind": "item",
+  "item_id": 1082000,
+  "name": "Work Gloves",
+  "cap": 2338776,
+  "rules": {
+   "watk": {
+    "min": 4,
+    "max": 4
+   },
+   "wdef": {
+    "min": 6,
+    "max": 6
+   },
+   "slots": {
+    "min": 1,
+    "max": 1
+   },
+   "crit_rate": {
+    "min": 2,
+    "max": 2
+   }
+  },
+  "label": "[profit] plan",
+  "program": "bankroll-24h-2026-12-06",
+  "min_qty": null,
+  "state": "",
+  "created": "2026-12-07 05:57:36 CET",
+  "note": "24h bankroll plan 2026-12-06 (A+B tier); safer cap 2,338,776 = store_net(24h median)-1; p25 target 2,100,000; max buy 2,521,999; list 2,599,999; exp profit/day at p25 400,990"
+ },
+ {
+  "id": 10555,
+  "kind": "item",
+  "item_id": 1047060,
+  "name": "Ragged Top",
+  "cap": 862221,
+  "rules": {
+   "slots": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "label": "[profit] plan",
+  "program": "bankroll-24h-2026-12-06",
+  "min_qty": null,
+  "state": "",
+  "created": "2026-12-07 05:57:36 CET",
+  "note": "24h bankroll plan 2026-12-06 (A+B tier); safer cap 862,221 = store_net(24h median)-1; p25 target 599,999; max buy 945,749; list 974,999; exp profit/day at p25 339,418"
+ },
+ {
+  "id": 10556,
+  "kind": "item",
+  "item_id": 1067047,
+  "name": "Torn-Up Jeans",
+  "cap": 1163999,
+  "rules": {
+   "slots": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "label": "[profit] plan",
+  "program": "bankroll-24h-2026-12-06",
+  "min_qty": null,
+  "state": "",
+  "created": "2026-12-07 05:57:36 CET",
+  "note": "24h bankroll plan 2026-12-06 (A+B tier); safer cap 1,163,999 = store_net(24h median)-1; p25 target 999,999; max buy 1,239,443; list 1,277,777; exp profit/day at p25 227,524"
+ },
+ {
+  "id": 10557,
+  "kind": "item",
+  "item_id": 1082056,
+  "name": "Blue Arten",
+  "cap": 208549,
+  "rules": {
+   "matk": {
+    "min": 4,
+    "max": 4
+   },
+   "int": {
+    "min": 4,
+    "max": 4
+   },
+   "wdef": {
+    "min": 8,
+    "max": 8
+   },
+   "mdef": {
+    "min": 10,
+    "max": 10
+   },
+   "slots": {
+    "min": 3,
+    "max": 3
+   },
+   "crit_rate": {
+    "min": 2,
+    "max": 2
+   }
+  },
+  "label": "[profit] plan",
+  "program": "bankroll-24h-2026-12-06",
+  "min_qty": null,
+  "state": "",
+  "created": "2026-12-07 05:57:36 CET",
+  "note": "24h bankroll plan 2026-12-06 (A+B tier); safer cap 208,549 = store_net(24h median)-1; p25 target 199,999; max buy 266,749; list 274,999; exp profit/day at p25 194,794"
+ },
+ {
+  "id": 10558,
+  "kind": "item",
+  "item_id": 1082086,
+  "name": "Steel Pow",
+  "cap": 144529,
+  "rules": {
+   "dex": {
+    "min": 6,
+    "max": 6
+   },
+   "wdef": {
+    "min": 26,
+    "max": 26
+   },
+   "slots": {
+    "min": 5,
+    "max": 5
+   },
+   "crit_rate": {
+    "min": 3,
+    "max": 3
+   }
+  },
+  "label": "[profit] plan",
+  "program": "bankroll-24h-2026-12-06",
+  "min_qty": null,
+  "state": "",
+  "created": "2026-12-07 05:57:36 CET",
+  "note": "24h bankroll plan 2026-12-06 (A+B tier); safer cap 144,529 = store_net(24h median)-1; p25 target 133,333; max buy 193,999; list 200,000; exp profit/day at p25 179,705"
+ },
+ {
+  "id": 10559,
+  "kind": "item",
+  "item_id": 1442006,
+  "name": "Crescent Polearm",
+  "cap": 266749,
+  "rules": {
+   "watk": {
+    "min": 69,
+    "max": 69
+   },
+   "slots": {
+    "min": 7,
+    "max": 7
+   }
+  },
+  "label": "[profit] plan",
+  "program": "bankroll-24h-2026-12-06",
+  "min_qty": null,
+  "state": "",
+  "created": "2026-12-07 05:57:36 CET",
+  "note": "24h bankroll plan 2026-12-06 (A+B tier); safer cap 266,749 = store_net(24h median)-1; p25 target 99,999; max buy 280,221; list 288,888; exp profit/day at p25 171,250"
+ },
+ {
+  "id": 10560,
+  "kind": "item",
+  "item_id": 1082000,
+  "name": "Work Gloves",
+  "cap": 614332,
+  "rules": {
+   "wdef": {
+    "min": 6,
+    "max": 6
+   },
+   "slots": {
+    "min": 4,
+    "max": 4
+   },
+   "crit_rate": {
+    "min": 5,
+    "max": 5
+   }
+  },
+  "label": "[profit] plan",
+  "program": "bankroll-24h-2026-12-06",
+  "min_qty": null,
+  "state": "",
+  "created": "2026-12-07 05:57:36 CET",
+  "note": "24h bankroll plan 2026-12-06 (A+B tier); safer cap 614,332 = store_net(24h median)-1; p25 target 500,000; max buy 674,149; list 695,000; exp profit/day at p25 165,480"
+ },
+ {
+  "id": 10561,
+  "kind": "item",
+  "item_id": 2040002,
+  "name": "Hat Accuracy Scroll: Greater",
+  "cap": 3879,
+  "rules": null,
+  "label": "[profit] plan",
+  "program": "bankroll-24h-2026-12-06",
+  "min_qty": null,
+  "state": "",
+  "created": "2026-12-07 05:57:36 CET",
+  "note": "24h bankroll plan 2026-12-06 (A+B tier); safer cap 3,879 = store_net(24h median)-1; p25 target 3,500; max buy 4,364; list 4,499; exp profit/day at p25 128,885"
+ },
+ {
+  "id": 10562,
+  "kind": "item",
+  "item_id": 1332015,
+  "name": "Shinkita",
+  "cap": 760469,
+  "rules": {
+   "watk": {
+    "min": 76,
+    "max": 76
+   },
+   "slots": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "label": "[profit] plan",
+  "program": "bankroll-24h-2026-12-06",
+  "min_qty": null,
+  "state": "",
+  "created": "2026-12-07 05:57:36 CET",
+  "note": "24h bankroll plan 2026-12-06 (B tier); safer cap 760,469 = store_net(24h median)-1; p25 target 649,999; max buy 774,921; list 798,888; exp profit/day at p25 118,703"
+ },
+ {
+  "id": 10563,
+  "kind": "item",
+  "item_id": 1002165,
+  "name": "Bronze Crusader Helm",
+  "cap": 324410,
+  "rules": {
+   "dex": {
+    "min": 6,
+    "max": 6
+   },
+   "wdef": {
+    "min": 56,
+    "max": 56
+   },
+   "acc": {
+    "min": 5,
+    "max": 5
+   },
+   "slots": {
+    "min": 7,
+    "max": 7
+   }
+  },
+  "label": "[profit] plan",
+  "program": "bankroll-24h-2026-12-06",
+  "min_qty": null,
+  "state": "",
+  "created": "2026-12-07 05:57:36 CET",
+  "note": "24h bankroll plan 2026-12-06 (A+B tier); safer cap 324,410 = store_net(24h median)-1; p25 target 233,333; max buy 357,821; list 368,888; exp profit/day at p25 118,291"
+ },
+ {
+  "id": 10564,
+  "kind": "item",
+  "item_id": 2048002,
+  "name": "Pet Equip Speed Scroll: Greater",
+  "cap": 16489,
+  "rules": null,
+  "label": "[profit] plan",
+  "program": "bankroll-24h-2026-12-06",
+  "min_qty": null,
+  "state": "",
+  "created": "2026-12-07 05:57:36 CET",
+  "note": "24h bankroll plan 2026-12-06 (A+B tier); safer cap 16,489 = store_net(24h median)-1; p25 target 15,000; max buy 19,399; list 19,999; exp profit/day at p25 110,000"
+ },
+ {
+  "id": 10565,
+  "kind": "item",
+  "item_id": 1442007,
+  "name": "The Nine Dragons",
+  "cap": 465599,
+  "rules": {
+   "watk": {
+    "min": 74,
+    "max": 74
+   },
+   "slots": {
+    "min": 7,
+    "max": 7
+   }
+  },
+  "label": "[profit] plan",
+  "program": "bankroll-24h-2026-12-06",
+  "min_qty": null,
+  "state": "",
+  "created": "2026-12-07 05:57:36 CET",
+  "note": "24h bankroll plan 2026-12-06 (A+B tier); safer cap 465,599 = store_net(24h median)-1; p25 target 365,000; max buy 475,299; list 490,000; exp profit/day at p25 104,808"
+ },
+ {
+  "id": 10566,
+  "kind": "item",
+  "item_id": 2040501,
+  "name": "Overall Armor DEF Scroll: Intermediate",
+  "cap": 16489,
+  "rules": null,
+  "label": "[profit] plan",
+  "program": "bankroll-24h-2026-12-06",
+  "min_qty": null,
+  "state": "",
+  "created": "2026-12-07 05:57:36 CET",
+  "note": "24h bankroll plan 2026-12-06 (B tier); safer cap 16,489 = store_net(24h median)-1; p25 target 15,000; max buy 18,429; list 18,999; exp profit/day at p25 99,470"
+ },
+ {
+  "id": 10567,
+  "kind": "item",
+  "item_id": 1092005,
+  "name": "Mystic Shield",
+  "cap": 315249,
+  "rules": {
+   "wdef": {
+    "min": 20,
+    "max": 20
+   },
+   "mdef": {
+    "min": 42,
+    "max": 42
+   },
+   "slots": {
+    "min": 7,
+    "max": 7
+   }
+  },
+  "label": "[profit] plan",
+  "program": "bankroll-24h-2026-12-06",
+  "min_qty": null,
+  "state": "",
+  "created": "2026-12-07 05:57:36 CET",
+  "note": "24h bankroll plan 2026-12-06 (B tier); safer cap 315,249 = store_net(24h median)-1; p25 target 288,888; max buy 363,749; list 375,000; exp profit/day at p25 73,491"
+ },
+ {
+  "id": 10568,
+  "kind": "item",
+  "item_id": 1072128,
+  "name": "Squishy Shoes",
+  "cap": 261899,
+  "rules": {
+   "dex": {
+    "min": 1,
+    "max": 1
+   },
+   "int": {
+    "min": 1,
+    "max": 1
+   },
+   "luk": {
+    "min": 2,
+    "max": 2
+   },
+   "mdef": {
+    "min": 7,
+    "max": 7
+   },
+   "slots": {
+    "min": 5,
+    "max": 5
+   },
+   "wdef": {
+    "min": 17,
+    "max": 17
+   }
+  },
+  "label": "[profit] plan",
+  "program": "bankroll-24h-2026-12-06",
+  "min_qty": null,
+  "state": "",
+  "created": "2026-12-07 05:57:41 CET",
+  "note": "dropped str 1 (API max 6 rules per alert; rule matches str 0-N copies, confirm str 1 in game) | 24h bankroll plan 2026-12-06 (A+B tier); safer cap 261,899 = store_net(24h median)-1; p25 target 204,999"
+ },
+ {
+  "id": 10569,
+  "kind": "item",
+  "item_id": 1072128,
+  "name": "Squishy Shoes",
+  "cap": 280760,
+  "rules": {
+   "dex": {
+    "min": 1,
+    "max": 1
+   },
+   "int": {
+    "min": 1,
+    "max": 1
+   },
+   "luk": {
+    "min": 2,
+    "max": 2
+   },
+   "mdef": {
+    "min": 7,
+    "max": 7
+   },
+   "slots": {
+    "min": 5,
+    "max": 5
+   },
+   "wdef": {
+    "min": 18,
+    "max": 18
+   }
+  },
+  "label": "[profit] plan",
+  "program": "bankroll-24h-2026-12-06",
+  "min_qty": null,
+  "state": "",
+  "created": "2026-12-07 05:57:46 CET",
+  "note": "dropped str 1 (API max 6 rules per alert; rule matches str 0-N copies, confirm str 1 in game) | 24h bankroll plan 2026-12-06 (B tier); safer cap 280,760 = store_net(24h median)-1; p25 target 249,999; "
+ },
+ {
+  "id": 10570,
+  "kind": "item",
+  "item_id": 1082078,
+  "name": "Dark Clench",
+  "cap": 129009,
+  "rules": {
+   "acc": {
+    "min": 6,
+    "max": 6
+   },
+   "crit_rate": {
+    "min": 3,
+    "max": 3
+   },
+   "slots": {
+    "min": 5,
+    "max": 5
+   },
+   "wdef": {
+    "min": 38,
+    "max": 38
+   }
+  },
+  "label": "[profit] plan",
+  "program": "bankroll-24h-2026-12-06",
+  "min_qty": null,
+  "state": "",
+  "created": "2026-12-07 05:57:51 CET",
+  "note": "24h bankroll plan 2026-12-06 (A+B tier); safer cap 129,009 = store_net(24h median)-1; p25 target 79,999; max buy 141,619; list 146,000; exp profit/day at p25 58,553"
+ },
+ {
+  "id": 10571,
+  "kind": "item",
+  "item_id": 1051016,
+  "name": "Dark Avenger",
+  "cap": 87299,
+  "rules": {
+   "hp": {
+    "min": 5,
+    "max": 5
+   },
+   "luk": {
+    "min": 7,
+    "max": 7
+   },
+   "slots": {
+    "min": 10,
+    "max": 10
+   },
+   "wdef": {
+    "min": 83,
+    "max": 83
+   }
+  },
+  "label": "[profit] plan",
+  "program": "bankroll-24h-2026-12-06",
+  "min_qty": null,
+  "state": "",
+  "created": "2026-12-07 05:57:56 CET",
+  "note": "24h bankroll plan 2026-12-06 (A+B tier); safer cap 87,299 = store_net(24h median)-1; p25 target 77,777; max buy 135,799; list 139,999; exp profit/day at p25 56,960"
+ },
+ {
+  "id": 10572,
+  "kind": "item",
+  "item_id": 1082058,
+  "name": "Aqua Brace",
+  "cap": 161989,
+  "rules": {
+   "crit_rate": {
+    "min": 2,
+    "max": 2
+   },
+   "dex": {
+    "min": 5,
+    "max": 5
+   },
+   "slots": {
+    "min": 5,
+    "max": 5
+   },
+   "wdef": {
+    "min": 18,
+    "max": 18
+   }
+  },
+  "label": "[profit] plan",
+  "program": "bankroll-24h-2026-12-06",
+  "min_qty": null,
+  "state": "",
+  "created": "2026-12-07 05:58:01 CET",
+  "note": "24h bankroll plan 2026-12-06 (A tier); safer cap 161,989 = store_net(24h median)-1; p25 target 140,000; max buy 193,999; list 199,999; exp profit/day at p25 53,011"
+ },
+ {
+  "id": 10573,
+  "kind": "item",
+  "item_id": 1102012,
+  "name": "Black Justice Cape",
+  "cap": 167055,
+  "rules": {
+   "acc": {
+    "min": 7,
+    "max": 7
+   },
+   "luk": {
+    "min": 1,
+    "max": 1
+   },
+   "mdef": {
+    "min": 7,
+    "max": 7
+   },
+   "slots": {
+    "min": 0,
+    "max": 0
+   },
+   "wdef": {
+    "min": 16,
+    "max": 16
+   }
+  },
+  "label": "[profit] plan",
+  "program": "bankroll-24h-2026-12-06",
+  "min_qty": null,
+  "state": "",
+  "created": "2026-12-07 05:58:05 CET",
+  "note": "24h bankroll plan 2026-12-06 (A tier); safer cap 167,055 = store_net(24h median)-1; p25 target 119,999; max buy 174,599; list 180,000; exp profit/day at p25 51,883"
+ },
+ {
+  "id": 10574,
+  "kind": "item",
+  "item_id": 1061068,
+  "name": "Dark Shadow Pants",
+  "cap": 116399,
+  "rules": {
+   "luk": {
+    "min": 5,
+    "max": 5
+   },
+   "slots": {
+    "min": 7,
+    "max": 7
+   },
+   "wdef": {
+    "min": 35,
+    "max": 35
+   }
+  },
+  "label": "[profit] plan",
+  "program": "bankroll-24h-2026-12-06",
+  "min_qty": null,
+  "state": "",
+  "created": "2026-12-07 05:58:10 CET",
+  "note": "24h bankroll plan 2026-12-06 (A tier); safer cap 116,399 = store_net(24h median)-1; p25 target 69,999; max buy 116,399; list 120,000; exp profit/day at p25 44,091"
+ },
+ {
+  "id": 10575,
+  "kind": "item",
+  "item_id": 1040067,
+  "name": "Dark Shadow",
+  "cap": 67899,
+  "rules": {
+   "luk": {
+    "min": 4,
+    "max": 4
+   },
+   "slots": {
+    "min": 7,
+    "max": 7
+   },
+   "wdef": {
+    "min": 52,
+    "max": 52
+   }
+  },
+  "label": "[profit] plan",
+  "program": "bankroll-24h-2026-12-06",
+  "min_qty": null,
+  "state": "",
+  "created": "2026-12-07 05:58:15 CET",
+  "note": "24h bankroll plan 2026-12-06 (A tier); safer cap 67,899 = store_net(24h median)-1; p25 target 52,222; max buy 96,999; list 100,000; exp profit/day at p25 42,549"
+ }
+]

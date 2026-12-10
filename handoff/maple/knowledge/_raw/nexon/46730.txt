@@ -1,0 +1,36 @@
+Changes to Megaphone Level Requirements Notice
+2026-10-16T14:00:00Z
+
+Starting on October 21, 2026 at 6:00 PM UTC (after Grand Launch), the level requirement to use all Megaphone items will increase from Lv. 10 to Lv. 15. Existing Megaphone items that you already have in your inventory will not be affected.
+Megaphone Level Requirements
+October 21, 2026
+(Before Grand Launch)
+October 21, 2026
+(After Grand Launch)
+Megaphone | 
+Lv. 10 | 
+Lv. 15 | 
+Super Megaphone | 
+Lv. 10 | 
+Lv. 15 | 
+Item Megaphone | 
+Lv. 10 | 
+Lv. 15 | 
+Double Item Megaphone | 
+Lv. 10 | 
+Lv. 15 | 
+How Existing Items & Coupons Will Be Handled
+Monthly Essentials
+Includes: 20 Megaphone Exchange Coupons (30-day duration) & 5 Double Item Megaphone Exchange Coupons (30-day duration).
+If the 20 Megaphone Exchange Coupons are used before Grand Launch, you will receive Megaphones with a Lv. 10 requirement.
+If the 20 Megaphone Exchange Coupons are used after Grand Launch, you will receive Megaphones with a Lv. 15 requirement.
+If the 5 Double Item Megaphone Exchange Coupons are used before Grand Launch, you will receive Double Item Megaphones with a Lv. 10 requirement.
+If the 5 Double Item Megaphone Exchange Coupons are used after Grand Launch, you will receive Double Item Megaphones with a Lv. 15 requirement.
+Convenience Essentials Pack
+Includes: 10 Super Megaphone Exchange Coupons (90-day duration)
+If the 10 Super Megaphone Exchange Coupons are used before Grand Launch, you will receive Super Megaphones with a Lv. 10 requirement.
+If the 10 Super Megaphone Exchange Coupons are used after Grand Launch, you will receive Super Megaphones with a Lv. 15 requirement.
+Megaphone Items Sold Individually or in Bundles
+All Megaphone items purchased from the Cash Shop before Grand Launch will have a Lv. 10 requirement.
+All Megaphone items purchased from the Cash Shop after Grand Launch will have a Lv. 15 requirement.
+All Megaphone item rewards given from events after Grand Launch will have a Lv. 15 requirement.

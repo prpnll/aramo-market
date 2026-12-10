@@ -1,0 +1,146 @@
+[
+ {
+  "item_id": 2070004,
+  "name": "Tobi Throwing Stars",
+  "net": 755668,
+  "n": 4
+ },
+ {
+  "item_id": 2040801,
+  "name": "Gloves Attack Scroll: Intermediate",
+  "net": 747731,
+  "n": 23
+ },
+ {
+  "item_id": 2044702,
+  "name": "Claw Attack Scroll: Greater",
+  "net": 223097,
+  "n": 45
+ },
+ {
+  "item_id": 2043801,
+  "name": "Staff Magic Attack Scroll: Intermediate",
+  "net": 181762,
+  "n": 31
+ },
+ {
+  "item_id": 2100011,
+  "name": "Black Sack: Stumpy",
+  "net": 157201,
+  "n": 23
+ },
+ {
+  "item_id": 2041015,
+  "name": "Cape DEX Scroll: Chaos",
+  "net": 121313,
+  "n": 6
+ },
+ {
+  "item_id": 2043302,
+  "name": "Dagger Attack Scroll: Greater",
+  "net": 120990,
+  "n": 41
+ },
+ {
+  "item_id": 2048005,
+  "name": "Pet Equip Jump Scroll: Intermediate",
+  "net": 115316,
+  "n": 44
+ },
+ {
+  "item_id": 2043802,
+  "name": "Staff Magic Attack Scroll: Greater",
+  "net": 114316,
+  "n": 52
+ },
+ {
+  "item_id": 2100010,
+  "name": "Black Sack: Mano",
+  "net": 110967,
+  "n": 14
+ },
+ {
+  "item_id": 5051001,
+  "name": "SP Reset Scroll",
+  "net": 92582,
+  "n": 35
+ },
+ {
+  "item_id": 2040514,
+  "name": "Overall Armor INT Scroll: Greater",
+  "net": 87139,
+  "n": 43
+ },
+ {
+  "item_id": 2040510,
+  "name": "Overall Armor DEX Scroll: Greater",
+  "net": 82137,
+  "n": 51
+ },
+ {
+  "item_id": 2044601,
+  "name": "Crossbow Attack Scroll: Intermediate",
+  "net": 80214,
+  "n": 30
+ },
+ {
+  "item_id": 5180000,
+  "name": "Water of Life",
+  "net": 74121,
+  "n": 34
+ },
+ {
+  "item_id": 2044502,
+  "name": "Bow Attack Scroll: Greater",
+  "net": 73616,
+  "n": 43
+ },
+ {
+  "item_id": 2040706,
+  "name": "Shoes Speed Scroll: Greater",
+  "net": 68717,
+  "n": 48
+ },
+ {
+  "item_id": 2041011,
+  "name": "Cape STR Scroll: Chaos",
+  "net": 64522,
+  "n": 9
+ },
+ {
+  "item_id": 2040506,
+  "name": "Overall Armor STR Scroll: Greater",
+  "net": 49888,
+  "n": 47
+ },
+ {
+  "item_id": 2041022,
+  "name": "Cape LUK Scroll: Greater",
+  "net": 46383,
+  "n": 33
+ },
+ {
+  "item_id": 2040700,
+  "name": "Shoes Jump Scroll: Lesser",
+  "net": 41770,
+  "n": 38
+ },
+ {
+  "item_id": 5190003,
+  "name": "Expanded Auto Move Skill",
+  "net": 31670,
+  "n": 30
+ },
+ {
+  "item_id": 5190001,
+  "name": "Auto MP Potion Skill",
+  "net": 31523,
+  "n": 32
+ },
+ {
+  "item_id": 2041019,
+  "name": "Cape INT Scroll: Chaos",
+  "net": 26702,
+  "n": 4
+ }
+]

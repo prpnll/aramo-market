@@ -1,0 +1,438 @@
+
+ Level 30 to 70 class guide
+ MapleStory Classic Bandit Build and Leveling Guide: Lv 30-70
+ Bandits hit hard up close with Savage Blow. This guide levels with Lucky Seven first, then resets into a dagger build around level 40. Check the attack comparisons before spending on the switch. Not buying an SP Reset Scroll? Follow the F2P no-reset plan.
+By Nia Meow · Updated 2026-11-19 · Bandit class page · 
+Ad blocked? Fair. NiaDB pays for catnip with ads. No hard feelings.
+Buy us a coffee →
+ Pros
+ Excellent single-target damage up close.
+ Haste gives the party Speed and Jump; Steal can stun and raise your Attack Power.
+ Dagger users can equip shields, and Guard can fully block eligible physical hits.
+ Cons
+ Very short reach and constant face tanking.
+ Max Savage Blow costs 28 MP per attack and is less MP efficient than Double Stab.
+ STR and DEX dagger requirements can waste AP if the weapon path is planned late.
+ Contents
+ Starting at level 30
+ Recommended citizenship: Kerning City
+ ACC is still a decisive factor in optimal training spots
+ Bandit skill build and SP allocation
+ Level 30 Bandit job advancement
+ Bandit (Sindit) SP allocation: levels 30-70 (with Reset)
+ Bandit SP allocation: levels 30-70 (F2P no-reset)
+ Level 70 sample skill target
+ Level 70 Bandit SP options and tradeoffs
+ Reset the Sindit around level 40
+ When Savage Blow beats Double Stab and Lucky Seven
+ Community Bandit build notes
+ Bandit AP allocation: levels 30-70
+ DEX daggers
+ STR daggers after Lucky Seven
+ STR daggers after Double Stab
+ DEX daggers or STR daggers?
+ What are STR daggers and are they any good?
+ Why LUK does more damage
+ Weapon Reach (Hitbox)
+ Which Bandit skills use weapon reach?
+ The female overall advantage
+ Shields and Guard
+ W.ATK or Critical Rate on gloves?
+ Example builds and Training Advisor maps by level
+ Bandit skill mechanics
+ Savage Blow hit breakpoints
+ Steal and the +35 Attack Power buff
+ Double Stab can still be useful
+ Dagger Mastery, Booster, and Nimble Recovery
+ Haste
+ Find your build's best training map with Training Advisor
+ Recommended potions
+ Common mistakes
+ Realistic level 70 Bandit buildAt level 70: become a Chief Bandit
+ Starting at level 30
+ New Thief? Finish the Thief level 1-30 guide first. The Accuracy formula, first-job SP allocation, early equipment, citizenship, and training maps are explained there.
+ Keep Lucky Seven and Keen Eyes. Hold onto the claw and throwing stars too. The Bandit job advancement should not force an immediate switch to a dagger and Savage Blow. Lucky Seven remains your better early attack.
+ Recommended citizenship: Kerning City
+ Keep Kerning City citizenship from the first-job guide. Max sells Wolbi Throwing Stars at Helpful Stranger, the third grade, which asks for 3,500 contribution, after 1,500 for Visitor. Wolbi matters more to Assassins. Bandits get more from two later grades: Distinguished Citizen unlocks the Lesser Overall LUK scroll, and Guardian of the Village unlocks the Lesser Glove Attack scroll.
+ ACC is still a decisive factor in optimal training spots
+ Bandit Accuracy comes from your character level and stats. Nimble Body adds to it. Check your hit rate before switching to a higher level mob.
+ Base ACC = floor((1.2 x DEX + 2 x Level + 0.6 x LUK) x 0.25 + 15)
+Total ACC = Base ACC + direct Accuracy + Nimble Body
+ +0.50Base ACC per level
+ +0.30Base ACC per DEX
+ +0.15Base ACC per LUK
+ +15ACC from Nimble Body
+ Character level contributes more Accuracy than one point of DEX. Level also closes the hit-rate penalty against higher-level mobs. The mob's Avoidability remains part of the requirement.
+ Bandit skill build and SP allocation
+Following an older build? Check the current skill changes, then compare the SP reset plan with the plan without a reset.
+ Level 30 Bandit job advancement
+ Talk to Dark Lord in Kerning City and accept The Thief's Next Journey.
+ Deliver his letter to the Thief Job Instructor at Construction Site North of Kerning City.
+ Enter the test area. Defeat its monsters until you collect 30 Dark Marbles.
+ Take The Proof of a Hero back to Dark Lord and choose Bandit.
+ Dark LordStarts and finishes the Bandit advancement in Kerning City.Thief Job InstructorRuns the Dark Marble test north of Kerning City.
+ First Bandit SP: Haste 1. Continue using max Lucky Seven. Haste reaches 20 at level 37, followed by Nimble Recovery 8 at level 39.
+ Bandit (Sindit) SP allocation: levels 30-70 (with Reset)
+ Levels | Spend SP on | Result | 
+ 30-36 | Haste +19 | Haste 19; keep using Lucky Seven | 
+ 37 | Haste +1, Nimble Recovery +2 | Haste 20 max, Recovery 2 | 
+ 38-39 | Nimble Recovery +6 | Nimble Recovery 8 | 
+ 40 reset | Dagger Mastery 20, Dagger Booster 1, Haste 5, Steal 5 | Mastery 20 max; Haste 5 opens Steal; reset first-job SP into max Double Stab, which replaces Lucky Seven | 
+ 41-48 | Steal +24 | Steal 29; attack with Double Stab | 
+ 49 | Steal +1, Haste +2 | Steal 30 max, Haste 7 | 
+ 50-59 | Savage Blow +30 | Savage Blow 30 max; six hits from level 56 | 
+ 60-63 | Haste +12 | Haste 19 | 
+ 64 | Haste +1, Nimble Recovery +2 | Haste 20 max, Recovery 2 | 
+ 65-67 | Nimble Recovery +9 | Nimble Recovery 11 | 
+ 68 | Nimble Recovery +1, Dagger Booster +2 | Recovery 12, Booster 3 | 
+ 69-70 | Dagger Booster +6 | Dagger Booster 9 | 
+ Second-job SP cannot be spent on first-job skills, so finish the first-job plan by level 30. Character Builder flags any build that breaks it.
+ Keep Steal's Attack Power buff up. It lasts 60 seconds, so recast Steal when it ends and again right away if it misses: about one Steal a minute.
+ With the reset, attack with Double Stab through level 55. Savage Blow takes over at level 56, when it reaches six hits. Double Stab still spends less MP.
+ With the buff up, this plan beats Savage Blow first from level 45 to 55, on EXP and on mesos after potions. At level 40 the two plans are about even. Without the buff, Steal first falls behind by level 50.
+ Savage Blow first
+ At the reset: Dagger Mastery 20 / Dagger Booster 1 / Savage Blow 10. Pick this plan if you would rather not keep Steal's buff up. Levels 30-39 match the table above.
+ Levels | Spend SP on | Result | 
+ 40 reset | Dagger Mastery 20, Dagger Booster 1, Savage Blow 10 | Mastery 20 max; max Double Stab replaces Lucky Seven | 
+ 41-43 | Savage Blow +9 | Savage Blow 19 | 
+ 44 | Savage Blow +2, Haste +1 | Six-hit Savage Blow 21, Haste 1 | 
+ 45-47 | Savage Blow +9 | Savage Blow 30 max | 
+ 48-53 | Haste +18 | Haste 19 | 
+ 54 | Haste +1, Nimble Recovery +2 | Haste 20 max, Recovery 2 | 
+ 55-57 | Nimble Recovery +9 | Nimble Recovery 11 | 
+ 58 | Nimble Recovery +1, Steal +2 | Recovery 12, Steal 2 | 
+ 59-67 | Steal +27 | Steal 29 | 
+ 68 | Steal +1, Dagger Booster +2 | Steal 30 max, Booster 3 | 
+ 69-70 | Dagger Booster +6 | Dagger Booster 9 | 
+ Attack with Double Stab through level 42. From 43 to 49 the two attacks stay close, and the lead changes hands as your dagger improves. Check both in Training Advisor with your own gear. Savage Blow pulls clearly ahead at level 50.
+ Bandit SP allocation: levels 30-70 (F2P no-reset)
+ For a dagger Bandit who never buys an SP Reset Scroll. Your first-job SP should already follow the Thief guide's F2P no-reset plan with max Double Stab, your main attack through level 42. From 43, when Savage Blow reaches skill Lv18, check both in Training Advisor; Savage Blow takes over for good at level 50. After one point of Haste, Mastery goes first because it raises Double Stab's min hit roll, which beats taking Savage Blow first in Training Advisor. Maxing Dagger Mastery is far more important than maxing Savage Blow for EXP farming efficiency.
+ Levels | Spend SP on | Result | 
+ 30 | Haste +1 | Haste 1; attack with max Double Stab | 
+ 31 | Dagger Mastery +3 | Mastery 3 | 
+ 32 | Dagger Mastery +2, Dagger Booster +1 | Mastery 5, Booster 1 | 
+ 33-37 | Dagger Mastery +15 | Mastery 20 max | 
+ 38-44 | Savage Blow +21 | Six-hit Savage Blow 21 | 
+ 45-47 | Savage Blow +9 | Savage Blow 30 max | 
+ 48-53 | Haste +18 | Haste 19 | 
+ 54 | Haste +1, Nimble Recovery +2 | Haste 20 max, Recovery 2 | 
+ 55-57 | Nimble Recovery +9 | Nimble Recovery 11 | 
+ 58 | Nimble Recovery +1, Steal +2 | Recovery 12, Steal 2 | 
+ 59-67 | Steal +27 | Steal 29 | 
+ 68 | Steal +1, Dagger Booster +2 | Steal 30 max, Booster 3 | 
+ 69-70 | Dagger Booster +6 | Dagger Booster 9 | 
+ No-reset Sindit. Leveled with Lucky Seven and never buying a reset? Skip the early Haste. From level 30, put Bandit SP into Savage Blow, Dagger Mastery and Dagger Booster while you keep throwing max Lucky Seven. Bandits have no Claw Booster, and Dagger Booster works only with a dagger. Your Lucky Seven fires at the claw's unboosted speed, slower than a boosted Double Stab. Dagger Booster needs Dagger Mastery 5. Level 36 gives you Savage Blow 12, Dagger Mastery 6 and Dagger Booster 1. That is the level 36 breakpoint: with a clean Halfmoon Zamadar, Savage Blow beats max Lucky Seven on damage per minute. Switch to the dagger there. The Thief guide's AP plan already covers its 30 DEX and 70 LUK. You give up Double Stab. Lucky Seven is your attack until 36, and your first-job SP stays where the Lucky Seven plan left it. From level 37, finish Dagger Mastery 20 and add Haste 1: at level 41 your Bandit SP matches the table above, so follow it from there.
+ Level 70 sample skill target
+ Skill | Level 70 target | What it does | 
+ Dagger Mastery | 20 / 20 | Mastery 10, Critical Rate +20%, and 20% chance to ignore knockback. | 
+ Nimble Recovery | 12 / 20 | An evade can recover 6% HP and MP, with a 64% proc chance and a 30-second lockout. | 
+ Dagger Booster | 9 / 20 | Attack Speed +2 stages for 180 seconds. Costs 22 HP and 22 MP. | 
+ Haste | 20 / 20 | Party Speed +30 and Jump +10 for 300 seconds. | 
+ Steal | 30 / 30 | Hits two mobs and attempts to steal. A successful proc stuns and gives Attack Power +35 for 60 seconds. | 
+ Savage Blow | 30 / 30 | Six hits at 75% each for 450% total damage and 28 MP. | 
+Level 70 Bandit SP options and tradeoffs
+ Maxing all six Bandit skills costs 140 SP, but levels 30-70 give 121. Keep Dagger Mastery 20 and Savage Blow 30. Haste also stays at 20. The remaining 51 SP goes into Dagger Booster, Nimble Recovery, and Steal.
+ Priority | Booster | Recovery | Steal | Tradeoff | 
+ Grummash sample | 9 | 12 | 30 | 180-second Booster with partial Recovery. | 
+ Recovery and Steal | 1 | 20 | 30 | Full recovery and Steal; recast Booster every 100 seconds. | 
+ Fewer rebuffs | 20 | 1 | 30 | Booster and Haste both last 300 seconds; Recovery barely heals. | 
+ Recovery and uptime | 20 | 20 | 11 | Max Recovery and Booster; Steal falls to 50% success and +15 Attack Power. | 
+ Ducky Duck Gaming's Bandit class breakdown also walks through these SP tradeoffs.
+ Reset the Sindit around level 40
+ The SP Reset Scroll resets every skill except Beginner skills. That includes first-job and Bandit SP. It costs 7,000 NX in the Cash Shop.
+ SP Reset Scroll
+ Random's Sindit build from the second closed test switched around level 40-41 with a level 40 dagger. A weaker level 35 dagger moved the useful breakpoint closer to level 43-44. Check your own minimum damage before spending the scroll.
+ You have three useful ways to spend the 61 first-job SP after the reset:
+ Max Double Stab
+ Nimble Body 15 / Disorder 20 / Dark Sight 6 / Double Stab 20. Double Stab remains the cheaper attack when it guarantees the same kill as Savage Blow.
+ Max Dark Sight
+ Nimble Body 15 / Disorder 20 / Dark Sight 20 / Double Stab 6. Max Dark Sight removes its Speed penalty and lowers the activation cost to 30 MP. Double Stab 6 is too weak to attack with, so pair this option with Savage Blow 21 / Dagger Mastery 9 at the reset.
+ You can max both. Nimble Body 15 / Disorder 6 / Dark Sight 20 / Double Stab 20 uses all 61 first-job SP. Pick this if max Disorder matters less than keeping both dagger damage and full-speed Dark Sight.
+ Level 40 Bandit SP: Dagger Mastery 20 / Dagger Booster 1 / Haste 5 / Steal 5.
+ Max Dagger Mastery raises the low roll of every dagger attack, and the low roll decides guaranteed kills. At level 40 it gives max Double Stab a higher low roll than Savage Blow 21 with Dagger Mastery 9, and better Training Advisor results.
+ When does Savage Blow beat Double Stab and Lucky Seven?
+ Savage Blow first beats max Double Stab's damage per attack at skill Lv11: 325% total damage against Double Stab's 320%. Savage Blow has the longer attack animation, so damage per minute does not pass Double Stab until skill Lv21 with a boosted Fast 4 dagger in the current calculator.
+ Level 36 is the first clean-gear DPS breakpoint against max Lucky Seven. Savage Blow 12 / Dagger Mastery 6 / Dagger Booster 1 with a clean Halfmoon Zamadar out-damages max Lucky Seven with clean Adamantium Guards and Wolbi.
+ Level 40 is the more practical reset point, because the stronger Gephart makes the reset a much larger upgrade. Your dagger and guaranteed kills in Training Advisor can move the best reset level earlier or later.
+ At level 40, Savage Blow 21 deals more damage per attack and slightly more per minute than Double Stab, and clearly more than Lucky Seven. Double Stab stays more MP efficient. Your dagger and guaranteed kill still decide whether the reset is worth it.
+The dad
+Random Dad Joke
+I have a whole net of fishing puns. This one is a keeper.
+Why level Haste first?
+ Haste improves mobility and party value while Lucky Seven already handles damage. The reset keeps Haste 5 for Steal and moves the rest into Dagger Mastery and Steal. You level Haste again after Savage Blow.
+ Community Bandit build notes: Random and Grummash
+ Random's Sindit guide from the second closed test leaves Booster at 1 and maxes Nimble Recovery. Grummash's realistic level 70 build uses Booster 9 and Nimble Recovery 12. Both get the full two-stage speed increase. Random gets stronger recovery but recasts Booster every 100 seconds. Grummash trades 8 Nimble Recovery levels for a 180-second Booster.
+ The delayed reset and early Haste plan come from Random. Skill values, damage comparisons, and sample map results use current MapleStory Classic World data.
+ xBucc's Bandit build
+xBucc has two Bandit builds. Without a reset, he stops Savage Blow at 11, where it hits 5 times, maxes Dagger Mastery, then finishes Savage Blow. His SinDit levels with Lucky Seven, spends levels 30-44 on Haste, Nimble Recovery and Steal, and resets at level 44. AP: DEX equal to your level on a claw or your level minus 5 on a dagger, the rest in LUK.
+Without a reset
+Level | Skill levels reached | 
+30 | Haste 1 | 
+31-32 | Dagger Mastery 5, Dagger Booster 1 | 
+33-40 | Savage Blow 11, Dagger Mastery 18 | 
+41-47 | Dagger Mastery 20, Savage Blow 30 | 
+48-54 | Haste 20, Steal 2 | 
+55-64 | Steal 30, Dagger Booster 3 | 
+65-70 | Dagger Booster 20, Nimble Recovery 1 | 
+SinDit (SP reset at level 44)
+Level | Skill levels reached | 
+30-44 | Haste 20, Nimble Recovery 20, Steal 3 | 
+44 (reset) | Double Stab 20, Nimble Body 15, Dark Sight 20, Disorder 6; Haste 1, Dagger Mastery 20, Dagger Booster 1, Savage Blow 21 | 
+45-47 | Savage Blow 30 | 
+48-54 | Haste 20, Steal 2 | 
+55-64 | Steal 30, Dagger Booster 3 | 
+65-70 | Dagger Booster 20, Nimble Recovery 1 | 
+From xBucc's Lv 1-70 build guide video (Bandit and SinDit chapter, October 29) and his one-page class guides.
+ Bandit AP allocation: levels 30-70
+ Every dagger needs a minimum total DEX or STR, plus LUK. Your total is base stat plus the stat from your equipment, so gear with DEX or STR lowers how much base AP you need. Raise the requirement stat only until your total reaches the next dagger you will equip, then put every other AP into LUK. A dagger's own DEX or STR does not count toward its own requirement.
+ The November 18 update added two level 55 daggers: Sworn Brother Dagger, which needs 50 DEX, and Honorbound, which needs 50 STR. Both need 110 LUK. Neither has a known source yet, so the plans below skip them.
+ DEX daggers
+ The first table shows the AP to put in at every level; the second is what each weapon needs. The plan counts the DEX on the sample gear: 5 at level 50 and 3 at level 70. It skips the level 60 Thief top, which needs 15 more DEX than the plan has.
+Levels | AP each level | Base DEX / LUK at the end | 
+30 | From the Thief 1-30 guide | 30 / 132 | 
+31-39 | LUK +5 | 30 / 177 | 
+40 | DEX +5 | 35 / 177 | 
+41-49 | LUK +5 | 35 / 222 | 
+50 | DEX +5 | 40 / 222 | 
+51-65 | LUK +5 | 40 / 297 | 
+66 | DEX +2, LUK +3 | 42 / 300 | 
+67-70 | DEX +5 | 62 / 300 | 
+ Level | Weapon | Total DEX needed | Total LUK needed | 
+ 30 | Steel Guards (claw, for Lucky Seven) | 30 | 65 | 
+ 35 | Halfmoon Zamadar | 30 | 70 | 
+ 40 | Gephart | 35 | 80 | 
+ 50 | Shinkita | 45 | 100 | 
+ 70 | Kandine | 65 | 140 | 
+ You can also craft Adamantium Guards (23 W.ATK, +1% Critical Damage) with Weaponcrafting 6. Weaponcrafting 6 needs character level 30, so you can only craft it at 30 if your Weaponcrafting kept up with your level.
+ Thief armor needs 5 less DEX than the dagger of the same level, so the dagger sets your DEX. The one exception is a level 60 Thief top that needs 60 DEX. The level 70 sample build reaches Kandine's 65 with 62 base DEX and 3 DEX from equipment, and ends at 300 base LUK. Keep the level 50 dagger until level 70. Most level 60 and 70 gear will not be available until Ossyria opens.
+ STR daggers after Lucky Seven
+ STR daggers swap the DEX requirement for STR. This plan is for a Bandit who leveled with Lucky Seven and starts second job at 4 STR / 30 DEX / 132 LUK. You still wear Thief armor, and Thief armor needs DEX: 10 less than its level. A STR Bandit therefore tracks two totals, STR for the dagger and DEX for the armor.
+ The first table shows the AP to put in at every level; the second is what each dagger and the Thief armor need. The plan skips Bazlud, for the reason below, and counts the same equipment DEX as the DEX build. It also skips the level 60 Thief top, which needs 10 more DEX than the plan has.
+Levels | AP each level | Base STR / DEX / LUK at the end | 
+30 | From the Thief 1-30 guide | 4 / 30 / 132 | 
+31-39 | LUK +5 | 4 / 30 / 177 | 
+40 | DEX +1, LUK +4 | 4 / 31 / 181 | 
+41-48 | STR +5 | 44 / 31 / 181 | 
+49 | STR +1, DEX +4 | 45 / 35 / 181 | 
+50 | DEX +5 | 45 / 40 / 181 | 
+51-57 | LUK +5 | 45 / 40 / 216 | 
+58-59 | STR +5 | 55 / 40 / 216 | 
+60 | DEX +5 | 55 / 45 / 216 | 
+61-65 | LUK +5 | 55 / 45 / 241 | 
+66 | STR +2, LUK +3 | 57 / 45 / 244 | 
+67 | STR +5 | 62 / 45 / 244 | 
+68 | STR +3, DEX +2 | 65 / 47 / 244 | 
+69-70 | DEX +5 | 65 / 57 / 244 | 
+ Level | Weapon | Total STR needed | Total DEX for Thief armor | Total LUK needed | 
+ 40 | Korean Fan | 0 | 30 | 70 | 
+ 45 | Bazlud | 40 | 30 | 90 | 
+ 50 | Sai | 45 | 40 | 100 | 
+ 60 | Serpent's Coil | 55 | 50 | 120 | 
+ 70 | Golden River | 65 | 60 | 140 | 
+ Through level 39 a STR Bandit levels on a claw with Lucky Seven, like the DEX build. From the first-job guide's 4 base STR and 30 base DEX, Korean Fan carries levels 40-49. It needs no STR or DEX, only 70 LUK. Sai at level 50 then needs 41 more STR. Bazlud's 40 STR at level 45 needs 36 more STR, and levels 41-45 give only 25 AP, so Bazlud fits only if you started STR in the 30s.
+ Sai is the level 50 STR dagger. Shinkita is the level 50 DEX dagger: it needs 45 DEX and 100 LUK instead of Sai's 45 STR.
+ With the same equipment as the level 70 sample, the STR build ends with 56 less base LUK (244 against 300).
+ There is no level 45 Thief armor, so the level 45 row keeps the level 40 armor's 30 DEX. One level 60 Thief top needs 60 DEX; the rest of the level 60 set needs 50.
+ STR daggers after Double Stab
+ A Bandit who followed the Thief guide's STR Bandit AP plan starts second job with a Stinger and 17 STR / 5 DEX / 144 LUK. Nothing this plan wears needs DEX, so DEX stays at 5. STR goes in as late as the AP allows and reaches each dagger's requirement on the level you equip it. The rest of your AP goes into LUK. Going from 17 to Sai's 45 STR takes six levels of AP, so STR starts at level 45. Serpent's Coil and Golden River take two levels each.
+ The first table shows the AP to put in at every level; the second is what each dagger needs. The plan skips Bazlud and counts no STR from equipment.
+ Levels | AP each level | Base STR / DEX / LUK at the end | 
+30 | From the Thief 1-30 STR plan | 17 / 5 / 144 | 
+31-44 | LUK +5 | 17 / 5 / 214 | 
+45 | STR +3, LUK +2 | 20 / 5 / 216 | 
+46-50 | STR +5 | 45 / 5 / 216 | 
+51-58 | LUK +5 | 45 / 5 / 256 | 
+59-60 | STR +5 | 55 / 5 / 256 | 
+61-68 | LUK +5 | 55 / 5 / 296 | 
+69-70 | STR +5 | 65 / 5 / 296 | 
+ Level | Weapon | Total STR needed | Total LUK needed | 
+ 30 | Stinger (from the Thief 1-30 guide) | 17 | 44 | 
+ 40 | Korean Fan | 0 | 70 | 
+ 50 | Sai | 45 | 100 | 
+ 60 | Serpent's Coil | 55 | 120 | 
+ 70 | Golden River | 65 | 140 | 
+ Stinger carries levels 30-39 and Korean Fan levels 40-49. Bazlud's 40 STR would cost LUK during levels Korean Fan already covers. At level 70, STR is exactly Golden River's 65. LUK ends at 296, 52 more than the Lucky Seven STR plan's 244. Base stats alone give the plan 95 Base ACC at level 70, 18 less than the DEX plan's 113.
+ Thief armor needs DEX from level 20, so this plan wears none above level 15. It keeps the gear from the Thief guide's STR plan: Yellow Baseball Cap, Old Raggedy Cape, Squishy Shoes, and the level 15 Black Duo gloves. Add a Blue Sauna Robe (male) or Red Sauna Robe (female) once Mr. Wetbottom's quest chain opens at level 32.
+ The STR Bandit plan is adapted from Allog's community guide, Path of the Ruffian: Guide to Strength Bandit. Item requirements use current MapleStory Classic World data.
+ DEX daggers or STR daggers?
+ Bandits have two main weapon lines. DEX daggers carry 1 more base W.ATK at the same level. STR daggers attack one stage faster, and they stay one stage faster with Booster. The weapon requirement changes, but every dagger still uses LUK as its main damage stat.
+ Level | DEX dagger | Requirement | W.ATK / speed | STR or fast dagger | Requirement | W.ATK / speed | 
+ 30 | Reef Claw | 25 DEX / 60 LUK | 48 / Fast 4 | Cass | 25 STR / 60 LUK | 47 / Very Fast 3 | 
+ 40 | Gephart | 35 DEX / 80 LUK | 58 / Fast 4 | Korean Fan | 70 LUK | 55 / Very Fast 3 | 
+ 50 | Shinkita | 45 DEX / 100 LUK | 68 / Fast 4 | Sai | 45 STR / 100 LUK | 67 / Very Fast 3 | 
+ 60 | Deadly Fin | 55 DEX / 120 LUK | 78 / Fast 4 | Serpent's Coil | 55 STR / 120 LUK | 77 / Very Fast 3 | 
+ 70 | Kandine | 65 DEX / 140 LUK | 88 / Fast 4 | Golden River | 65 STR / 140 LUK | 87 / Very Fast 3 | 
+ What are STR daggers and are they any good?
+ Players call Cass, Sai, Serpent's Coil, and Golden River STR daggers because STR replaces DEX in their equip requirements. They do not turn STR into a Bandit's main damage stat. Korean Fan belongs in the same Very Fast (3) weapon line, but it only requires 70 LUK.
+ At level 70, the DEX and STR dagger lines deal almost the same damage. The DEX dagger gets 10 more Accuracy.
+ Dagger Booster moves both lines two stages faster, so a Very Fast 3 STR dagger reaches speed 1 and a Fast 4 DEX dagger reaches speed 2.
+ With similar stats, Golden River (STR) gets more Savage Blow casts per minute than Kandine (DEX) and deals more damage. Once you spend 65 STR for Golden River, it still ends up slightly ahead.
+ The huge catch is AP. Level 70 Thief armor still requires 60 DEX, so Golden River's 65 STR needs to come from somewhere unless you plan to go armorless or use low-level common armor.
+ We no longer have a recommendation for bandits to go STR daggers or DEX daggers.
+ Why LUK does more damage
+ The dagger damage formulas are:
+ Maximum raw hit = (1 + (2 × LUK + STR + DEX) / 100 + Attack Power / 50) × W.ATK × Skill Damage
+Minimum raw hit = (0.8 + (2 × LUK × Mastery + STR + DEX) / 100 + Attack Power / 50) × W.ATK × Skill Damage
+ One LUK has twice the stat weight of one STR or DEX on the maximum roll. On the minimum roll, one LUK has 1.54 times their weight with max Dagger Mastery. DEX also helps Accuracy and equipment requirements.
+ STR also boosts your WDEF. Once your equipment and hit-rate requirements are covered, put the remaining AP into LUK.
+ Read the complete damage formula
+ Weapon Reach (Hitbox)
+ Every dagger attack lands inside a box in front of you, called the hitbox. Its length is your dagger's reach. A dagger has five basic attacks, three swings and two thrusts, each with its own box, and the game picks one at random each time. The numbers below are the average reach of one basic attack.
+Shinkita, Swing 3. Any monster whose body touches the blue box gets hit: 22-102 px in front of you, from 10 to 50 px above your feet.
+ Cass, Halfmoon Zamadar, and Shinkita reach farther. They average 86 px per basic attack, against 74 px for the other daggers in the rows below. At level 50, Shinkita reaches 86 px and Sai 74 px. The level 60 and 70 daggers all average 74 px. Reach has a direct effect on DPS in practice. Longer reach makes mobs easier to hit from a distance and keeps them from getting close enough to hit you. Compare every weapon family in the weapon reach guide.
+ 86 px avg reach
+ Cass (Lv 30)
+ Halfmoon Zamadar (Lv 35)
+ Shinkita (Lv 50)
+ 74 px avg reach
+ Reef Claw (Lv 30)
+ Gephart (Lv 40)
+ Korean Fan (Lv 40)
+ Bazlud (Lv 45)
+ Sai (Lv 50)
+ Deadly Fin (Lv 60)
+ Serpent's Coil (Lv 60)
+ Kandine (Lv 70)
+ Golden River (Lv 70)
+The dad
+Random Dad Joke
+I have a whole net of fishing puns. This one is a keeper.
+Which Bandit skills use weapon reach?
+Skill | Uses weapon reach? | Hitbox | 
+Basic attack | Yes | One of your weapon's five attacks, picked at random. | 
+Double Stab | Yes, thrusts only | Double Stab always uses Thrust 1 or Thrust 2. They reach 84 and 83 px with Cass, Halfmoon Zamadar, and Shinkita, and 74 and 70 px with every other level 30-70 dagger. | 
+Savage Blow | No | Savage Blow has its own box: 18-95 px in front of you and 6-62 px above your feet. Every dagger gives the same box. | 
+Steal | No | Steal has its own box: 180 px in front of you and 60 px above your feet. Every dagger gives the same box. | 
+Lucky Seven | No | Stars fly up to 200 px, or 400 px with max Keen Eyes. Inside 65 px your claw punches instead of throwing stars. | 
+ The female overall advantage
+ Every job can equip a level 30 Sauna Robe with +1 to every stat and 10 slots. Blue Sauna Robe is male-only, while Red Sauna Robe is female-only.
+ Blue Sauna Robe
+ Dark Avenger
+ Black Knucklevest
+ Black Knucklevest Pants
+ Female Bandits get the better damage option at level 35. Dark Avenger starts with +6 LUK and has 10 overall slots. Ten Lesser Overall LUK scrolls raise it to +16 LUK. Intermediate Overall LUK scrolls add +2 LUK at a 60% success rate. A male Bandit's Black Knucklevest and pants also start with +6 LUK combined, but tops and bottoms cannot take LUK scrolls. A male Blue Sauna Robe reaches +11 LUK with ten Lesser scrolls.
+ For damage, use Dark Avenger on a female Bandit. Male Bandits can keep a scrolled Blue Sauna Robe or use top and pants when the extra armor matters more.
+ Dark Avenger is one of four level 35 female Thief overalls. All four have 83 WDEF, 10 slots and a 25 DEX, 60 LUK requirement: Red Avenger has +6 STR, Blue Avenger +6 DEX, Purple Avenger +3 DEX and +3 LUK, and Dark Avenger +6 LUK.
+ Capes with Accuracy: the level 46 Green Icarus Cape (+2 DEX), Yellow Icarus Cape (+2 Speed) and Blue Icarus Cape (+2 INT) each add +3 Accuracy, and the level 50 Green Napoleon adds +3 DEX and +4 Accuracy.
+ Shields and Guard
+ Daggers let you equip a shield. Shield WDEF reduces eligible physical damage and raises the chance to Guard, which fully blocks an eligible physical hit. Shield WDEF scrolls raise both values.
+ Shield | Base WDEF | Base Guard | With 7 Lesser WDEF scrolls | Extra stat | 
+ Pan Lid | 44 | 8.1% | 58 WDEF / 10.4% Guard | Any class | 
+ Seclusion Wristguard | 54 | 9.7% | 68 WDEF / 12.0% Guard | 34 DEX requirement | 
+ Nimble Wristguard | 54 | 9.7% | 68 WDEF / 12.0% Guard | 34 LUK requirement | 
+ Jurgen Wristguard | 54 | 9.7% | 68 WDEF / 12.0% Guard | +1 DEX | 
+ The three Thief wristguards share the same WDEF and Guard chance.
+ The level 5 Stolen Fence has 40 WDEF and 7.4% Guard, with no stat requirement.
+ W.ATK or Critical Rate on gloves?
+ Both options use the same five glove slots.
+5x Gloves Attack Scroll: Lesser
++5 W.ATK
+5x Gloves Crit. Rate Scroll: Lesser
++5% Critical Rate
+Pick Attack. Five Attack scrolls add more expected damage than five Critical Rate scrolls.
+Dagger Mastery gives Bandits plenty of Critical Rate, but their Critical Damage is low. W.ATK wins by a wide margin.
+The ratio is the same at every grade. Lesser gives +1 W.ATK or +1% Critical Rate (+2 M.ATK), Intermediate +2/+2% (+4 M.ATK), Greater +3/+3% (+6 M.ATK), and Chaos +4/+4% (+8 M.ATK). Matching grades have the same success and destruction rates.
+ W.ATK also helps guaranteed kills. It raises every physical hit, including your weakest normal roll and every critical hit. Critical Rate changes how often a critical occurs, so it cannot improve the weakest non-critical roll.
+Example builds and Training Advisor maps by level
+Good maps for each level range, in no particular order. The Training Advisor recommends the best map based on your level, equipment, and expected EXP efficiency. A map's Training loop tab shows the lap of spawn points your build walks there and its EXP per hour: try Excavation Site III.
+Levels | Good maps | 
+30-39 | Transfer Area
+Dangerous Steam
+Ant Tunnel II
+Forgotten Entrance III (from level 36) | 
+40-49 | Excavation Site III
+The Burnt Land III
+Tree Dungeon, Forest Up North IX
+Hanging Gardens of Rot
+Forbidden Entrance (from level 46) | 
+50-59 | Tree Dungeon, Monkey Forest II
+Tree Dungeon, Monkey Forest I
+Remains <Tomb> I
+Precipice of Darkness
+Another Sanctuary (from level 56) | 
+60-70 | The Forest of Evil II
+Remains <Tomb> I
+Line 2 <Area 3>
+Another Sanctuary | 
+Find your best map in Training Advisor
+Before you settle in: After the level 40 reset, rerun the map comparison with your dagger equipped. The Lucky Seven setup from the 30s cannot tell you how Double Stab and Savage Blow will perform. Tick Steal under Active skill assumptions in Character Builder, so Training Advisor counts its Attack Power buff.
+ Bandit skill mechanics
+ Savage Blow hit breakpoints
+ Savage Blow skill Lv | Hits | Damage per hit | Total skill damage | MP | 
+ 1 | 4 | 65% | 260% | 14 | 
+ 10 | 4 | 75% | 300% | 16 | 
+ 11 | 5 | 65% | 325% | 19 | 
+ 20 | 5 | 75% | 375% | 21 | 
+ 21 | 6 | 65% | 390% | 24 | 
+ 30 | 6 | 75% | 450% | 28 | 
+ Savage Blow starts with four hits, reaches five hits at skill Lv11, and reaches six hits at skill Lv21. The sixth hit is the most important breakpoint.
+ Steal and the +35 Attack Power buff
+ Max Steal attacks up to two mobs at 180% damage for 24 MP and has a 90% steal chance. A successful steal can make the mob drop an item, stuns it for 1.5 seconds, and gives the Bandit +35 Attack Power for 60 seconds. A success does not always drop loot. You can try again after a failed steal, and after a success that drops nothing. Once loot drops, that mob is done. To find the monsters that give the most mesos per hour with Steal, use Bandit's Steal Meso Finder.
+ In the dagger damage formula, +35 Attack Power contributes the same raw damage term as +70 STR or +70 DEX. The buff is a flat add on weapon attack, so it counts for more on a level 40 dagger than on a level 70 one.
+ Steal unlocks at Haste 5. One point already gives +5 Attack Power for 60 seconds, with a 30% steal chance.
+ Double Stab can still be useful
+ Max Double Stab is more damage per MP than max Savage Blow. It also comes out faster on the same dagger. When both attacks need the same number of casts to kill a mob, Double Stab is the faster and cheaper choice. Use it there, especially when you are broke and starving for MP pots.
+ Dagger Mastery, Booster, and Nimble Recovery
+ Max Dagger Mastery gives mastery level 10, Critical Rate +20%, and a 20% chance to ignore knockback. Dagger Booster gives its full two-stage speed increase at skill Lv1; later SP extends the duration and lowers its cost. Skill Lv1 lasts 100 seconds and costs 30 HP and 30 MP. Skill Lv9 lasts 180 seconds and costs 22 of each.
+ Nimble Recovery has a 30-second lockout and can trigger only after an evade. Grummash's skill Lv12 restores 6% HP and MP with a 64% chance. Random's skill Lv20 restores 10% with a 100% chance. In Random's level 39 Ant Tunnel test, skill Lv8 recovered about 104 HP and 88 MP over 80 seconds. It is passive savings; do not take extra hits trying to trigger it.
+ Haste
+ Max Haste gives nearby party members Speed +30 and Jump +10 for 300 seconds. Bandits need to reach every target in melee, so faster platform changes and less walking between groups of mobs directly improve clear speed.
+ Haste's party area increases at skill Lv11. The first ten skill levels cover 500 x 300 px. Skill Lv11 through 20 cover 600 x 400 px.
+ Skill Lv1500 x 300 px
+ 250 px left and right, 150 px up and down.
+ Skill Lv20600 x 400 px
+ 300 px left and right, 200 px up and down. The dashed line shows the skill Lv1 area.
+ View every Haste skill level
+ Simple grinding loop: Keep Haste and Booster active, use Steal on a fresh target when its 60-second Attack Power buff is missing, then finish with Savage Blow. Use Double Stab instead when it guarantees the same kill for less MP; let Nimble Recovery happen on its own.
+ Find Your Build's Best Training Map with Training Advisor
+Danger measures how hard a mob hits you for: under 10% of your HP is Safe, 10-24% is Caution, 25-49% is Danger, and 50%+ is Lethal.
+ Open Character Builder and enter your real AP with current skills. Add the dagger, shield, and other equipment.
+ Scroll down, open Training Advisor, and set hit-rate reliability to 100%.
+ Before the reset, choose Lucky Seven and enter your claw and throwing star. After the reset, choose Double Stab, then Savage Blow once it reaches six hits at level 56.
+ Leave Factor Danger into recommendations enabled. Bandits fight in melee range, so dangerous maps receive the stronger EXP penalty.
+ Filter for one- or two-attack kills that still work on the weakest damage result. Compare EXP per minute, MP use, incoming touch damage, and map layout.
+ Compare the refill loop. A nearest-town scroll gets you back to town, but you still have to walk back to the training map.
+ The saved Bandit build in Training Advisor: current hit rate, danger, damage, and EXP per hour for the equipped character.Open this Bandit in Training AdvisorOpen this Bandit in Damage Simulator
+Recommended potions
+Bandits spend heavily on HP from face tanking and on MP once Savage Blow reaches 28 MP. Savage Blow spam burns MP faster than Double Stab or Lucky Seven. Buy the most cost-efficient potions.
+BEST TO BUYBest HP or MP recovered per meso
+Red Potion50 mesos · 100 HP2 HP per meso
+Fried Chicken60 mesos · 120 HP2 HP per meso
+Meat80 mesos · 160 HP2 HP per meso
+Orange50 mesos · 50 MP1 MP per meso
+Lemon150 mesos · 150 MP1 MP per meso
+SituationalBuy only when the buff reaches a useful breakpoint
+Sniper Potion500 mesos · +5 ACC for 10 minUse to remove misses
+Supreme Sniper Potion600 mesos · +7 ACC for 15 minBest shop ACC buff
+Warrior Potion500 mesos · +10 Attack Power for 10 minUse for a damage breakpoint
+DON'T BUYWorse recovery per meso than the choices above
+White Potion350 mesos · 500 HP1.43 HP per meso
+Blue Potion220 mesos · 200 MP0.91 MP per meso
+Dexterity Potion gives +5 Avoidability for 10 minutes. Dr. Faymus in Kerning City and Luna in Henesys sell it.
+Compare shop potion efficiency
+ Common mistakes
+ Resetting skills at level 30. Lucky Seven remains your best easy-to-use skill until around level 40, when the reset can max Dagger Mastery for Double Stab and Savage Blow.
+ Dropping Double Stab after Savage Blow is maxed. Double Stab remains useful when both attacks guarantee the same kill and MP costs matter.
+ Adding extra STR or DEX for damage. Meet the dagger and armor requirements. Add enough Accuracy to hit, then put the remaining AP into LUK. A STR dagger still uses LUK as its main damage stat.
+ Treating a shield as plain WDEF. A shield can Guard and fully block eligible physical hits. Scrolling shield WDEF raises the proc rate.
+ Picking maps by mob level near you. The best training maps can have much weaker mobs that always die to one Savage Blow.
+ Realistic level 70 Bandit build
+ This guide is based heavily on a realistic level 70 Bandit build by Grummash. Every equipment slot uses successful Lesser scrolls.
+ Kandine
+ White Nightfox
+ Dark Studded Top
+ Dark Studded Pants
+ Gold Rover
+ Blue Mystique Shoes
+ Black Gaia Cape
+ Metal Silver Earrings
+ Pan Lid
+ First-job skills | Second-job skills | 
+ Nimble Body 15, Disorder 20, Dark Sight 6, Double Stab 20 | Dagger Mastery 20, Nimble Recovery 12, Dagger Booster 9, Haste 20, Steal 30, Savage Blow 30 | 
+ This saved build uses the max Double Stab first-job option. Max Dark Sight or the reduced-Disorder option that maxes both skills are also valid after the reset.
+ Open the level 70 build
+ At level 70: become a Chief Bandit
+ArecHandles the Chief Bandit advancement in El Nath.
+ Bandit advances to Chief Bandit through Arec in El Nath. Third job and El Nath are not in the game yet. Nexon has no date for them and plans a 3rd job test server in early 2027. This guide stops before third-job SP. Finish the second-job build, then plan around the Chief Bandit skill book from the second closed test.
+ See Chief Bandit skills from the second closed test
+ The damage, Accuracy, skill, item, monster, spawn, and map examples use current MapleStory Classic World data. Training Advisor supplies the map estimates. Community feedback is welcome in forum suggestions.

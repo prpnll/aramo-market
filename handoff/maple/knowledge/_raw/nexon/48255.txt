@@ -1,0 +1,515 @@
+November Update: Forgotten Hollow Patch Notes
+2026-11-17T16:00:00Z
+
+Explore Forgotten Hollow and challenge the new boss, Rotten Mushmom, waiting inside! A new world, Zenith, has also arrived! Start your adventure with The New Journey Begins and complete daily check-ins to earn rewards along the way. Help Grandma Benson prepare some Thanksgiving Pumpkin Pie and gather your party for the Moon Bunny Rice Cake Party Quest!
+TABLE OF CONTENTS
+The v.2.0 update is coming soon on November 18, 2026!
+New Updates
+New World: Zenith
+New Area: Forgotten Hollow
+New Boss: Rotten Mushmom
+New Weapons
+New Quests
+Citizenship Changes
+Crafting Changes
+Party Changes
+UI Changes
+General Changes and Bug Fixes
+Seasonal Event: Thanksgiving
+Thanksgiving Pumpkin Pie
+Escaped Thanksgiving Turkey
+Other Events
+The New Journey Begins
+Moon Bunny Rice Cake Party Quest
+NEW UPDATES
+New World: Zenith
+A new world, Zenith, has been added!
+Zenith has 10 channels.
+Kerning City Party Quest is available in Channels 3 - 6.
+Back to Top
+New Area: Forgotten Hollow
+An ancient barrier has been torn open, leading to a mysterious area called Forgotten Hollow. Come explore this new area where fairies reside!
+Explore these newly added maps in Forgotten Hollow:
+Forgotten Entrance I, II, III
+Primeval Forest I, II, III
+The Valley of Death
+Hanging Gardens of Rot
+Cave Fairy Sanctuary
+Cave Fairy Store
+The Faded Threshold
+The End of Fleeting Light
+Forgotten Dungeon Tunnel
+The Faded Canopy
+Forbidden Entrance
+Perilous Descent I, II, III
+Decayed Tunnel I, II, III
+Someone Else's Grave
+Rotten House
+Lingering Regret
+Bygone Days
+Precipice of Darkness
+Dilapidated Tomb
+Another Sanctuary
+The following new quests are available in Forgotten Hollow (Quests names shown in brackets indicate quest chains):
+‘[Echoes of the Past]’
+‘A Step Toward Home’
+‘[Myra's Wish]’
+‘[Shadow of the World Tree]’
+‘[A Light In The Dark]’
+‘[Winter in the Hollow]’
+‘[The Hearthkeeper]’
+‘[The Lantern Rite]’
+‘[Light Fingers]’
+‘[A Thief's Choice]’
+‘[The Lonely Light]’
+The following NPCs have been added to Forgotten Hollow:
+Luma
+Zelya
+Myen
+Myra
+Nyroth
+Torin
+Jaime the Explorer
+Daniel the Scholar
+Tamya
+Sylka
+Glimmer
+Encounter the following monsters as you explore Forgotten Hollow:
+Glowshroom
+Raffle
+Golden Stirge
+Aqumander
+Echopus
+Rafflesia
+Duskmander
+Myewood
+Rotten Mushroom
+Sporewood
+New Forgotten Hollow furniture is available from Nyroth, through crafting, and as quest rewards.
+Glowspore Tree
+Wild Glowshroom
+Wild Plate Mushrooms
+Short Wild Vine
+Long Wild Vine
+Leaf Garland
+Fairy Kitchen Rack
+Mossy Display Shelf
+Fairy Study Books
+Glowspore Pendant Lights
+Fairy Crystal Ball
+Fairy Tapestry
+Standing Glowspore Lamp
+Hearthkeeper’s Lantern
+Back to Top
+New Boss: Rotten Mushmom
+A new boss, Rotten Mushmom, awaits you in Forgotten Hollow.
+Challenge Rotten Mushmom (Lv. 60) by entering the map, Someone Else’s Grave.
+Back to Top
+New Weapons
+New weapons have been added!
+ Bamboo Sword (One-handed Sword)
+Req Lv: 45
+Req Job: Warrior, Thief
+Req STR: 90
+Req DEX: 40
+Attack Speed: Fast
+Weapon Attack: +60
+Accuracy: +1
+ Newspaper Sword (One-handed Sword)
+Req Lv: 30
+Attack Speed: Fast
+Weapon Attack: +47
+ Beige Umbrella (One-handed Sword)
+Req Lv: 45
+Attack Speed: Fast
+Weapon Attack: +59
+Magic Attack: +61
+ Blue Flowery Tube (One-handed Mace)
+Req Lv: 35
+Req STR: 60
+Attack Speed: Fast
+Weapon Attack: +51
+Accuracy: +1
+ Red Flowery Tube (One-handed Mace)
+Req Lv: 45
+Req STR: 80
+Attack Speed: Fast
+Weapon Attack: +61
+Max HP: +45
+ Green Paint Brush (One-handed Axe)
+Req Lv: 45
+Req Job: Warrior, Thief
+Req STR: 90
+Req DEX: 40
+Attack Speed: Fast
+Weapon Attack: +62
+ Blade of Harmony (Two-handed Sword)
+Req Lv: 45
+Req Job: Warrior
+Req STR: 95
+Req DEX: 45
+Attack Speed: Average
+Weapon Attack: +68
+ Lion’s Fang (Two-handed Sword)
+Req Lv: 50
+Req Job: Warrior
+Req STR: 105
+Req DEX: 50
+Attack Speed: Average
+Weapon Attack: +73
+ Bamboo Spear (Spear)
+Req Lv: 45
+Req STR: 85
+Attack Speed: Average
+Weapon Attack: +64
+Accuracy: +1
+ Yellow Mop (Pole Arm)
+Req Lv: 45
+Req Job: Warrior, Bowman, Thief
+Req STR: 85
+Attack Speed: Slow
+Weapon Attack: +67
+Evasion: +1
+ White Mop (Pole Arm)
+Req Lv: 45
+Req Job: Warrior, Bowman, Thief
+Req STR: 85
+Attack Speed: Slow
+Weapon Attack: +67
+Accuracy: +1
+ Indigo Mop (Pole Arm)
+Req Lv: 45
+Req Job: Warrior, Bowman, Thief
+Req STR: 85
+Attack Speed: Slow
+Weapon Attack: +67
+Max MP: +20
+ Magical Destruction Bow (Bow)
+Req Lv: 45
+Req Job: Bowman
+Req STR: 45
+Req DEX: 95
+Attack Speed: Average
+Weapon Attack: +65
+Knockback Chance: 20%
+ Silver Crow (Crossbow)
+Req Lv: 45
+Req Job: Bowman
+Req STR: 35
+Req DEX: 95
+Attack Speed: Slow
+Weapon Attack: +67
+Knockback Chance: 30%
+ Sai (Dagger)
+Req Lv: 50
+Req Job: Warrior, Thief
+Req STR: 45
+Req LUK: 100
+Attack Speed: Very Fast
+Weapon Attack: +67
+Back to Top
+New Quests
+New quests are available in Perion, Sleepywood, and Ant Tunnel!
+Perion Quests:
+‘[Planting Trees]’
+‘[Shawn the Excavator's Request]’
+‘[Notice from the Excavation Team]’
+‘The Smell Below’
+‘The Settlers' Road’
+‘Where the Hero Fell’
+Sleepywood Quests:
+‘The Mushmom Who Woke’
+‘[Sleepless in Sleepywood]’
+‘[The Cold Spring]’
+Ant Tunnel Quests:
+‘Bad for Business’
+‘[Missing Explorers]’
+Note: Quests names shown in brackets indicate quest chains.
+Back to Top
+Citizenship Changes
+Citizenship Shop
+Changed so the following Citizenship Shop items are now tradable within account:
+Elixir
+Earring Crit. Damage Scroll: Lesser
+Earring Evasion Scroll: Lesser
+Topwear Weapon DEF Scroll: Lesser
+Bottomwear DEF Scroll: Lesser
+Overall Armor STR Scroll: Lesser
+Overall Armor DEX Scroll: Lesser
+Overall Armor INT Scroll: Lesser
+Overall Armor LUK Scroll: Lesser
+Gloves Attack Scroll: Lesser
+Gloves Magic Attack Scroll: Lesser
+Back to Top
+Crafting Changes
+Crafting professions can now be raised to Lv. 9! Reach Lv. 9 in a profession to craft the new items listed below.
+Smithing (Lv. 9)
+ Emerald Dome
+ Dark Dome
+Weapon Crafting (Lv. 9)
+ Blood Avarice
+ Adamantium Avarice
+ Dark Avarice
+ Yellow Mop
+ Indigo Mop
+Tailoring (Lv. 9)
+ Processed Cloth
+ Beige Umbrella
+ Fairy Tapestry
+Woodcrafting (Lv. 9)
+ Silver Crow
+Leatherwork (Lv. 9)
+ Processed Leather
+ Red Flowery Tube
+ Fairy Study Books
+Arcforge (Lv. 9)
+ Arc Staff
+ Gloves Accuracy Scroll: Lesser
+ Gloves Crit. Rate Scroll: Lesser
+Back to Top
+Party Changes
+Party Pick-Up Rights now determine who can pick up mesos and items dropped by monsters defeated by the party. The rules depend on whether Pick-Up Rights are set to Contribution, All, or Party Leader.
+Pick-Up Rights: Contribution
+The party member with pick-up priority can pick up the item for 1 minute. After 1 minute, any party member can pick it up.
+Boss drops follow the ‘All’ rules, so any party member can pick them up right away.
+Pick-Up Rights: All
+Any party member can pick up items dropped by monsters defeated by the party.
+Mesos picked up by a party member are automatically distributed to all party members on the same map.
+Pick-Up Rights: Party Leader
+Only the party leader can pick up items dropped by monsters defeated by the party.
+Select the Pick-Up Rights button to cycle through Contribution, All, and Party Leader.
+‘Contribution’ is the default Pick-Up Rights setting when creating a party.
+You can change Pick-Up Rights only when no party members on the same map are in combat. If a party member is in combat, the change is blocked and the message “Loot rules cannot be changed while party members are in combat.” appears.
+Back to Top
+UI Changes
+Chat Box
+The Chat Box now has ‘All’ and ‘Social’ tabs to help you filter messages:
+All: Displays all chat messages, including Megaphone messages.
+If you use a Megaphone while the Social tab is selected, the Chat Box automatically switches to the All tab.
+Social: Displays chat messages but hides Megaphone messages and notifications about items obtained from loot boxes.
+System messages appear in both ‘All’ and ‘Social’ tabs.
+Housing
+Your house name now appears in the Character Info UI after you purchase a house.
+Beauty Album
+Added a confirmation prompt when changing a hair or face style that is not saved in the Beauty Album.
+Character Info
+Added a Character Info button in the Shortcut UI.
+Cash Effect Toggle
+Added "Effects Settings" (located in the Deco. tab of the Equipment Inventory UI), where the following effects can be turned on or off:
+Weapon
+Default Effect
+Jump Effect
+Special Effect
+Hat
+Cape
+Back to Top
+General Changes and Bug Fixes
+General Changes
+Added the following new Skin colors:
+Alabaster
+Available at Character Creation
+Clay
+Available at Character Creation
+Green
+Signature Skin Color Coupon Option
+Improved the rewards obtainable from Kerning City Party Quest.
+Adjusted the Magic and Physical Defense values of the following monsters:
+Red Snail
+Slime
+Octopus
+Green Mushroom
+Blue Mushroom
+Stirge
+Jr. Necki
+Zombie Mushroom
+Wild Boar
+Curse Eye
+Lupin
+Lorang
+Cold Eye
+Zombie Lupin
+Clang
+Malady
+Stone Golem
+Dark Stone Golem
+General Bug Fixes
+Resolved an issue where the Coconut Harvest GM Event system message did not clarify who received the prize.
+Resolved an issue where untranslated text overlapped with the level requirements in the Character Info UI.
+Resolved an issue where message banners in Kerning City Party Quest did not display in the player’s selected language.
+Resolved an issue where monsters were delayed in spawning on certain maps.
+Resolved an issue where the client sometimes disconnected if the Windows installation path contained non-English text.
+Resolved an issue where players could not retrieve item stacks from their shop.
+Resolved an issue where monsters sometimes teleported back to their original position when Rush was used.
+Resolved an issue where Magicians could teleport through a wall in The Cave of Evil Eye IV.
+Resolved an issue where Cloy incorrectly stated that pets lasted up to 90 days instead of 30 days.
+Resolved an issue where the sound effect for Lupin’s banana attack did not play.
+Resolved an issue where parts of the Buddy List, Blacklist, and Party UIs disappeared when changing maps.
+Resolved an issue where the sidebar was missing from the Report UI.
+Resolved an issue where the Starlight Heart Scepter disappeared during certain Bow and Crossbow attack animations.
+Resolved an issue where the UI position did not adjust automatically when the game resolution was changed from 1366 × 768 to 800 × 600.
+Resolved an issue where players with a full Buddy List could not scroll down in the UI.
+Resolved an issue where the Buddy UI group order was not saved after closing and reopening the UI.
+Resolved an issue where pets did not ignore quest items that the character had enough of.
+Resolved an issue where clicking the scrollbar in a shop caused the page to skip to the middle.
+Resolved an issue where Elephant Slippers appeared behind Stocking Shorts.
+Resolved an issue where pets sometimes tried to pick up items on a platform they were not on.
+Back to Top
+SEASONAL EVENT: THANKSGIVING
+Thanksgiving Pumpkin Pie
+November 18, 2026 (after maintenance) - December 8, 2026 11:59 PM UTC
+Grandma Benson is preparing a Thanksgiving feast and needs your help! Gather ingredients and trade them in for rewards.
+Requirements
+Characters Lv. 10 and above.
+Can participate once per world.
+How to Participate
+Accept the ‘[Event] Thanksgiving Pumpkin Pie’ quest by talking to Grandma Benson in Henesys.
+Defeat monsters Lv. 10 or above for a chance to obtain the following ingredients:
+Pumpkin Piece: Tradable within world, expires December 8, 2026 at 11:59 PM UTC.
+Pie Flour: Tradable within world, expires December 8, 2026 at 11:59 PM UTC.
+Milk Jug: Tradable within world, expires December 8, 2026 at 11:59 PM UTC.
+Bring your ingredients to Grandma Benson to exchange them for rewards. Some rewards require additional materials.
+Pumpkin Pie
+Tradable within world, Permanent
+Roast Turkey Platter
+Tradable within world, Permanent
+Harvest Feast Table
+Tradable within world, Permanent
+Harvest Hay Bale
+Tradable within world, Permanent
+Pumpkin Harvest Wagon
+Tradable within world, Permanent
+Back to Top
+Escaped Thanksgiving Turkey
+November 18, 2026 (after maintenance) - December 8, 2026 11:59 PM UTC
+Who let the Turkeys out?! Find a Turkey Egg, summon it, and defeat the Turkey for a chance to earn some tasty treats and rewards.
+Requirements
+Characters Lv. 10 and above.
+Can participate once per world.
+How to Participate
+Accept the ‘[Event] Escaped Thanksgiving Turkey’ quest by talking to Grandma Benson in Henesys.
+Defeat monsters Lv. 10 or above for a chance to obtain a Turkey Egg.
+Use the Turkey Egg to summon a Turkey. Defeat it for a chance to obtain the following items:
+Pumpkin Piece
+Tradable within world, expires December 8, 2026 at 11:59 PM UTC
+Pie Flour
+Tradable within world, expires December 8, 2026 at 11:59 PM UTC
+Milk Jug
+Tradable within world, expires December 8, 2026 at 11:59 PM UTC
+Pumpkin Pie
+Tradable within world, Permanent
+Recovers 700 HP, 400 MP and Defense +50 for 10 minutes
+Roasted Turkey
+Tradable within world, Permanent
+Restores 35% HP
+Gravy
+Tradable within world, Permanent
+Restores 35% MP
+Turkey Leg
+Tradable within world, Permanent
+Increases Attack Power +30 for 5 minutes
+Cranberry Sauce
+Tradable within world, Permanent
+Increases Magic Power +30 for 5 minutes
+Autumn Leaf Wreath
+Tradable within world, Permanent
+Back to Top
+OTHER EVENTS
+The New Journey Begins
+November 18, 2026 (after maintenance) - December 16, 2026 11:59 PM UTC
+Complete daily check-ins with Maple Administrator and receive rewards for your adventures!
+Requirements
+Characters Lv. 10 and above.
+Can participate once per world.
+How to Participate
+Accept the ‘[Event] The New Journey Begins’ quest by talking to Maple Administrator.
+Defeat monsters Lv. 10 or above for a chance to obtain a Maple Leaf.
+Exchange 30 Maple Leaves with Maple Administrator to receive the daily reward!
+You can complete the daily quest once a day per world. Your reward is based on the number of times you’ve completed the quest. If you miss a day, your progress will remain the same.
+For example, if you claim the Day 1 reward on Monday and return on Wednesday, you’ll receive the Day 2 reward.
+Progress is tracked separately for each world. For example, you can claim the Day 2 reward in Zenith and the Day 1 reward in Windia on the same day.
+The daily quest resets at 12:00 AM UTC.
+Rewards can be claimed once per account for each check-in day.
+The New Journey Begins Rewards
+Day
+Reward
+1 | 
+Snail (Pet): Untradable, expires December 16, 2026 at 11:59 PM UTC.
+Cannot be revived.
+Pet Food (x30): Tradable within world, 30-day duration.
+Red Potion (x30): Tradable within world, Permanent.
+Blue Potion (x30): Tradable within world, Permanent.
+ | 
+2 | 
+Safety Charm (x3): Untradable, 7-day duration. | 
+3 | 
+Blue Potion (x20): Tradable within world, Permanent. | 
+4 | 
+Regular Store Permit: Untradable, 7-day duration. | 
+5 | 
+Return Scroll - Nearest Town (x5): Tradable within world, 7-day duration. | 
+6 | 
+Megaphone (x3): Untradable, 7-day duration. | 
+7 | 
+Cake (x20): Tradable within world, 7-day duration.
+HP/MP +100
+ | 
+8 | 
+Atmospheric Effect Box (x3): Untradable, 7-day duration.
+Open to randomly receive one of the following effects:
+Snowy Snow: Untradable, 7-day duration.
+Sprinkled Flowers: Untradable, 7-day duration.
+Soap Bubbles: Untradable, 7-day duration.
+Snowflakes: Untradable, 7-day duration.
+Sprinkled Presents: Untradable, 7-day duration.
+ | 
+9 | 
+Blue Potion (x20): Tradable within world, Permanent. | 
+10 | 
+Safety Charm (x3): Untradable, 7-day duration. | 
+11 | 
+Cake (x20): Tradable within world, 7-day duration.
+HP/MP +100
+ | 
+12 | 
+Regular Store Permit: Untradable, 7-day duration. | 
+13 | 
+Megaphone (x3): Untradable, 7-day duration. | 
+14 | 
+Item Megaphone (x2): Untradable, 7-day duration. | 
+Back to Top
+Moon Bunny Rice Cake Party Quest
+November 18, 2026 (after maintenance) - December 9, 2026 11:59 PM UTC
+Moon Bunny is ready to make rice cakes, but monsters are crashing the party! Team up with two other players to protect the bunny, collect rice cakes, and earn rewards!
+Requirements
+Characters Lv. 11 and above.
+Must be in a party of 3.
+Windia: Available on Channels 20 - 30.
+Zenith: Available on Channels 7 - 10.
+How to Participate
+Talk to Tory located in Henesys Park to enter the Moon Bunny Rice Cake Party Quest.
+The party quest has a 15-minute time limit and includes two stages:
+Stage 1: Collect Primrose Seeds and plant them to summon Moon Bunny.
+Stage 2: Protect Moon Bunny from monsters while it makes rice cakes, then collect the rice cakes.
+Collect all the rice cakes Moon Bunny makes to receive EXP, party points, and Primrose Seeds.
+Primrose Seed Exchange Rewards
+Talk to Tory to exchange the Primrose Seeds you earn from the party quest for rewards!
+Item
+Price
+(Primrose Seeds)
+Moon Bunny Statue: Tradable within world, Permanent. | 
+30 | 
+Moon Bunny Hat: Tradable within world, Permanent. | 
+10 | 
+Moon Bunny's Rice Cake (x5): Tradable within world, Permanent.
+Recovers about 300 MP
+ | 
+1 | 
+Moon Bunny's Flower Rice Cake (x3): Tradable within world, Permanent.
+Accuracy +5 for 10 minutes
+ | 
+2 | 
+Moon Bunny's Fullmoon Rice Cake (x3): Tradable within world, Permanent.
+Evasion +5 for 10 minutes
+ | 
+2 | 
+Back to Top

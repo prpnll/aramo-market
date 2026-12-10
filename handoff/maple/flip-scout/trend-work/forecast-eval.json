@@ -1,0 +1,1355 @@
+{
+ "items": 1280,
+ "points": 113287,
+ "split": "2026-11-19",
+ "first_half": 43931,
+ "second_half": 69356,
+ "horizons": {
+  "1": {
+   "winner_first_half": "mom_half",
+   "first_half_mdape": {
+    "naive": 0.0667,
+    "mom_full": 0.0715,
+    "mom_half": 0.063,
+    "rev7": 0.1818,
+    "rev14": 0.25,
+    "blend": 0.1157
+   },
+   "groups": {
+    "liquid": {
+     "second_half": {
+      "naive": {
+       "n": 12924,
+       "mdape": 0.05,
+       "dir_hit": null,
+       "dir_n": 0
+      },
+      "mom_full": {
+       "n": 12924,
+       "mdape": 0.0484,
+       "dir_hit": 0.662,
+       "dir_n": 5522
+      },
+      "mom_half": {
+       "n": 12924,
+       "mdape": 0.0471,
+       "dir_hit": 0.663,
+       "dir_n": 5197
+      },
+      "rev7": {
+       "n": 12924,
+       "mdape": 0.1002,
+       "dir_hit": 0.339,
+       "dir_n": 7744
+      },
+      "rev14": {
+       "n": 12924,
+       "mdape": 0.1428,
+       "dir_hit": 0.381,
+       "dir_n": 7967
+      },
+      "blend": {
+       "n": 12924,
+       "mdape": 0.0706,
+       "dir_hit": 0.339,
+       "dir_n": 7552
+      }
+     },
+     "winner_second": {
+      "n": 12924,
+      "mdape": 0.0471,
+      "dir_hit": 0.663,
+      "dir_n": 5197
+     },
+     "naive_second": {
+      "n": 12924,
+      "mdape": 0.05,
+      "dir_hit": null,
+      "dir_n": 0
+     },
+     "band80": [
+      0.912,
+      1.237
+     ],
+     "coverage80": 0.842,
+     "n_second": 12924,
+     "beats_naive": true,
+     "by_category": {
+      "cash_nx_5xxxxxx": {
+       "winner": {
+        "n": 348,
+        "mdape": 0.0315,
+        "dir_hit": 0.771,
+        "dir_n": 179
+       },
+       "naive": {
+        "n": 348,
+        "mdape": 0.0289,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.968,
+       "n_items": 19
+      },
+      "equips_1xxxxxx": {
+       "winner": {
+        "n": 9399,
+        "mdape": 0.0512,
+        "dir_hit": 0.664,
+        "dir_n": 4165
+       },
+       "naive": {
+        "n": 9399,
+        "mdape": 0.0556,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.826,
+       "n_items": 616
+      },
+      "scrolls_204x": {
+       "winner": {
+        "n": 1863,
+        "mdape": 0.0442,
+        "dir_hit": 0.657,
+        "dir_n": 551
+       },
+       "naive": {
+        "n": 1863,
+        "mdape": 0.0438,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.867,
+       "n_items": 118
+      },
+      "stars_207x": {
+       "winner": {
+        "n": 157,
+        "mdape": 0.0577,
+        "dir_hit": 0.756,
+        "dir_n": 82
+       },
+       "naive": {
+        "n": 157,
+        "mdape": 0.0717,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.879,
+       "n_items": 6
+      },
+      "use_other": {
+       "winner": {
+        "n": 1157,
+        "mdape": 0.0207,
+        "dir_hit": 0.555,
+        "dir_n": 220
+       },
+       "naive": {
+        "n": 1157,
+        "mdape": 0.0204,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.895,
+       "n_items": 153
+      }
+     }
+    },
+    "thin": {
+     "second_half": {
+      "naive": {
+       "n": 9389,
+       "mdape": 0.0638,
+       "dir_hit": null,
+       "dir_n": 0
+      },
+      "mom_full": {
+       "n": 9389,
+       "mdape": 0.0666,
+       "dir_hit": 0.464,
+       "dir_n": 4027
+      },
+      "mom_half": {
+       "n": 9389,
+       "mdape": 0.0638,
+       "dir_hit": 0.467,
+       "dir_n": 3666
+      },
+      "rev7": {
+       "n": 9389,
+       "mdape": 0.077,
+       "dir_hit": 0.54,
+       "dir_n": 4740
+      },
+      "rev14": {
+       "n": 9389,
+       "mdape": 0.0909,
+       "dir_hit": 0.556,
+       "dir_n": 4838
+      },
+      "blend": {
+       "n": 9389,
+       "mdape": 0.0698,
+       "dir_hit": 0.541,
+       "dir_n": 4663
+      }
+     },
+     "winner_second": {
+      "n": 9389,
+      "mdape": 0.0638,
+      "dir_hit": 0.467,
+      "dir_n": 3666
+     },
+     "naive_second": {
+      "n": 9389,
+      "mdape": 0.0638,
+      "dir_hit": null,
+      "dir_n": 0
+     },
+     "band80": [
+      0.873,
+      1.242
+     ],
+     "coverage80": 0.817,
+     "n_second": 9389,
+     "beats_naive": false,
+     "by_category": {
+      "cash_nx_5xxxxxx": {
+       "winner": {
+        "n": 161,
+        "mdape": 0.0577,
+        "dir_hit": 0.591,
+        "dir_n": 66
+       },
+       "naive": {
+        "n": 161,
+        "mdape": 0.0589,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.901,
+       "n_items": 21
+      },
+      "equips_1xxxxxx": {
+       "winner": {
+        "n": 7792,
+        "mdape": 0.0678,
+        "dir_hit": 0.471,
+        "dir_n": 3223
+       },
+       "naive": {
+        "n": 7792,
+        "mdape": 0.0668,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.818,
+       "n_items": 690
+      },
+      "scrolls_204x": {
+       "winner": {
+        "n": 607,
+        "mdape": 0.0492,
+        "dir_hit": 0.505,
+        "dir_n": 186
+       },
+       "naive": {
+        "n": 607,
+        "mdape": 0.05,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.809,
+       "n_items": 107
+      },
+      "stars_207x": {
+       "winner": {
+        "n": 29,
+        "mdape": 0.0579,
+        "dir_hit": 0.643,
+        "dir_n": 14
+       },
+       "naive": {
+        "n": 29,
+        "mdape": 0.0625,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 1.0,
+       "n_items": 6
+      },
+      "use_other": {
+       "winner": {
+        "n": 800,
+        "mdape": 0.0351,
+        "dir_hit": 0.294,
+        "dir_n": 177
+       },
+       "naive": {
+        "n": 800,
+        "mdape": 0.0333,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.792,
+       "n_items": 150
+      }
+     }
+    }
+   }
+  },
+  "2": {
+   "winner_first_half": "naive",
+   "first_half_mdape": {
+    "naive": 0.1001,
+    "mom_full": 0.1167,
+    "mom_half": 0.1034,
+    "rev7": 0.2286,
+    "rev14": 0.2857,
+    "blend": 0.1421
+   },
+   "groups": {
+    "liquid": {
+     "second_half": {
+      "naive": {
+       "n": 11419,
+       "mdape": 0.08,
+       "dir_hit": null,
+       "dir_n": 0
+      },
+      "mom_full": {
+       "n": 11419,
+       "mdape": 0.0811,
+       "dir_hit": 0.641,
+       "dir_n": 5623
+      },
+      "mom_half": {
+       "n": 11419,
+       "mdape": 0.0778,
+       "dir_hit": 0.642,
+       "dir_n": 5490
+      },
+      "rev7": {
+       "n": 11419,
+       "mdape": 0.1319,
+       "dir_hit": 0.359,
+       "dir_n": 7797
+      },
+      "rev14": {
+       "n": 11419,
+       "mdape": 0.1692,
+       "dir_hit": 0.401,
+       "dir_n": 8070
+      },
+      "blend": {
+       "n": 11419,
+       "mdape": 0.0951,
+       "dir_hit": 0.354,
+       "dir_n": 7588
+      }
+     },
+     "winner_second": {
+      "n": 11419,
+      "mdape": 0.08,
+      "dir_hit": null,
+      "dir_n": 0
+     },
+     "naive_second": {
+      "n": 11419,
+      "mdape": 0.08,
+      "dir_hit": null,
+      "dir_n": 0
+     },
+     "band80": [
+      0.906,
+      1.442
+     ],
+     "coverage80": 0.821,
+     "n_second": 11419,
+     "beats_naive": false,
+     "by_category": {
+      "cash_nx_5xxxxxx": {
+       "winner": {
+        "n": 318,
+        "mdape": 0.0449,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 318,
+        "mdape": 0.0449,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.991,
+       "n_items": 11
+      },
+      "equips_1xxxxxx": {
+       "winner": {
+        "n": 8397,
+        "mdape": 0.0857,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 8397,
+        "mdape": 0.0857,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.803,
+       "n_items": 369
+      },
+      "scrolls_204x": {
+       "winner": {
+        "n": 1685,
+        "mdape": 0.0769,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 1685,
+        "mdape": 0.0769,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.853,
+       "n_items": 57
+      },
+      "stars_207x": {
+       "winner": {
+        "n": 145,
+        "mdape": 0.129,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 145,
+        "mdape": 0.129,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.834,
+       "n_items": 6
+      },
+      "use_other": {
+       "winner": {
+        "n": 874,
+        "mdape": 0.0356,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 874,
+        "mdape": 0.0356,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.871,
+       "n_items": 79
+      }
+     }
+    },
+    "thin": {
+     "second_half": {
+      "naive": {
+       "n": 8342,
+       "mdape": 0.0799,
+       "dir_hit": null,
+       "dir_n": 0
+      },
+      "mom_full": {
+       "n": 8342,
+       "mdape": 0.0875,
+       "dir_hit": 0.492,
+       "dir_n": 3744
+      },
+      "mom_half": {
+       "n": 8342,
+       "mdape": 0.0803,
+       "dir_hit": 0.49,
+       "dir_n": 3606
+      },
+      "rev7": {
+       "n": 8342,
+       "mdape": 0.0909,
+       "dir_hit": 0.514,
+       "dir_n": 4306
+      },
+      "rev14": {
+       "n": 8342,
+       "mdape": 0.1035,
+       "dir_hit": 0.535,
+       "dir_n": 4405
+      },
+      "blend": {
+       "n": 8342,
+       "mdape": 0.0828,
+       "dir_hit": 0.526,
+       "dir_n": 4271
+      }
+     },
+     "winner_second": {
+      "n": 8342,
+      "mdape": 0.0799,
+      "dir_hit": null,
+      "dir_n": 0
+     },
+     "naive_second": {
+      "n": 8342,
+      "mdape": 0.0799,
+      "dir_hit": null,
+      "dir_n": 0
+     },
+     "band80": [
+      0.85,
+      1.474
+     ],
+     "coverage80": 0.871,
+     "n_second": 8342,
+     "beats_naive": false,
+     "by_category": {
+      "cash_nx_5xxxxxx": {
+       "winner": {
+        "n": 131,
+        "mdape": 0.0741,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 131,
+        "mdape": 0.0741,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.901,
+       "n_items": 21
+      },
+      "equips_1xxxxxx": {
+       "winner": {
+        "n": 7002,
+        "mdape": 0.0833,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 7002,
+        "mdape": 0.0833,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.879,
+       "n_items": 681
+      },
+      "scrolls_204x": {
+       "winner": {
+        "n": 471,
+        "mdape": 0.0769,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 471,
+        "mdape": 0.0769,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.817,
+       "n_items": 79
+      },
+      "stars_207x": {
+       "winner": {
+        "n": 27,
+        "mdape": 0.1,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 27,
+        "mdape": 0.1,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 1.0,
+       "n_items": 6
+      },
+      "use_other": {
+       "winner": {
+        "n": 711,
+        "mdape": 0.037,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 711,
+        "mdape": 0.037,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.814,
+       "n_items": 143
+      }
+     }
+    }
+   }
+  },
+  "3": {
+   "winner_first_half": "naive",
+   "first_half_mdape": {
+    "naive": 0.1349,
+    "mom_full": 0.1666,
+    "mom_half": 0.1428,
+    "rev7": 0.2576,
+    "rev14": 0.3182,
+    "blend": 0.1651
+   },
+   "groups": {
+    "liquid": {
+     "second_half": {
+      "naive": {
+       "n": 10480,
+       "mdape": 0.1075,
+       "dir_hit": null,
+       "dir_n": 0
+      },
+      "mom_full": {
+       "n": 10480,
+       "mdape": 0.1128,
+       "dir_hit": 0.613,
+       "dir_n": 5362
+      },
+      "mom_half": {
+       "n": 10480,
+       "mdape": 0.1084,
+       "dir_hit": 0.615,
+       "dir_n": 5304
+      },
+      "rev7": {
+       "n": 10480,
+       "mdape": 0.1512,
+       "dir_hit": 0.388,
+       "dir_n": 7484
+      },
+      "rev14": {
+       "n": 10480,
+       "mdape": 0.1919,
+       "dir_hit": 0.427,
+       "dir_n": 7813
+      },
+      "blend": {
+       "n": 10480,
+       "mdape": 0.1185,
+       "dir_hit": 0.369,
+       "dir_n": 7312
+      }
+     },
+     "winner_second": {
+      "n": 10480,
+      "mdape": 0.1075,
+      "dir_hit": null,
+      "dir_n": 0
+     },
+     "naive_second": {
+      "n": 10480,
+      "mdape": 0.1075,
+      "dir_hit": null,
+      "dir_n": 0
+     },
+     "band80": [
+      0.889,
+      1.591
+     ],
+     "coverage80": 0.829,
+     "n_second": 10480,
+     "beats_naive": false,
+     "by_category": {
+      "cash_nx_5xxxxxx": {
+       "winner": {
+        "n": 296,
+        "mdape": 0.0667,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 296,
+        "mdape": 0.0667,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.997,
+       "n_items": 11
+      },
+      "equips_1xxxxxx": {
+       "winner": {
+        "n": 7735,
+        "mdape": 0.1111,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 7735,
+        "mdape": 0.1111,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.813,
+       "n_items": 368
+      },
+      "scrolls_204x": {
+       "winner": {
+        "n": 1574,
+        "mdape": 0.1111,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 1574,
+        "mdape": 0.1111,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.858,
+       "n_items": 54
+      },
+      "stars_207x": {
+       "winner": {
+        "n": 133,
+        "mdape": 0.1807,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 133,
+        "mdape": 0.1807,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.774,
+       "n_items": 6
+      },
+      "use_other": {
+       "winner": {
+        "n": 742,
+        "mdape": 0.0417,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 742,
+        "mdape": 0.0417,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.869,
+       "n_items": 42
+      }
+     }
+    },
+    "thin": {
+     "second_half": {
+      "naive": {
+       "n": 6913,
+       "mdape": 0.0999,
+       "dir_hit": null,
+       "dir_n": 0
+      },
+      "mom_full": {
+       "n": 6913,
+       "mdape": 0.1085,
+       "dir_hit": 0.518,
+       "dir_n": 3119
+      },
+      "mom_half": {
+       "n": 6913,
+       "mdape": 0.1,
+       "dir_hit": 0.518,
+       "dir_n": 3052
+      },
+      "rev7": {
+       "n": 6913,
+       "mdape": 0.1056,
+       "dir_hit": 0.487,
+       "dir_n": 3652
+      },
+      "rev14": {
+       "n": 6913,
+       "mdape": 0.125,
+       "dir_hit": 0.506,
+       "dir_n": 3766
+      },
+      "blend": {
+       "n": 6913,
+       "mdape": 0.1001,
+       "dir_hit": 0.507,
+       "dir_n": 3553
+      }
+     },
+     "winner_second": {
+      "n": 6913,
+      "mdape": 0.0999,
+      "dir_hit": null,
+      "dir_n": 0
+     },
+     "naive_second": {
+      "n": 6913,
+      "mdape": 0.0999,
+      "dir_hit": null,
+      "dir_n": 0
+     },
+     "band80": [
+      0.84,
+      1.677
+     ],
+     "coverage80": 0.876,
+     "n_second": 6913,
+     "beats_naive": false,
+     "by_category": {
+      "cash_nx_5xxxxxx": {
+       "winner": {
+        "n": 98,
+        "mdape": 0.1,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 98,
+        "mdape": 0.1,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.918,
+       "n_items": 15
+      },
+      "equips_1xxxxxx": {
+       "winner": {
+        "n": 5902,
+        "mdape": 0.1,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 5902,
+        "mdape": 0.1,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.886,
+       "n_items": 634
+      },
+      "scrolls_204x": {
+       "winner": {
+        "n": 346,
+        "mdape": 0.1144,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 346,
+        "mdape": 0.1144,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.812,
+       "n_items": 53
+      },
+      "stars_207x": {
+       "winner": {
+        "n": 25,
+        "mdape": 0.1561,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 25,
+        "mdape": 0.1561,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 1.0,
+       "n_items": 6
+      },
+      "use_other": {
+       "winner": {
+        "n": 542,
+        "mdape": 0.0602,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 542,
+        "mdape": 0.0602,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.795,
+       "n_items": 96
+      }
+     }
+    }
+   }
+  },
+  "7": {
+   "winner_first_half": "naive",
+   "first_half_mdape": {
+    "naive": 0.2333,
+    "mom_full": 0.3021,
+    "mom_half": 0.2379,
+    "rev7": 0.3333,
+    "rev14": 0.3667,
+    "blend": 0.2466
+   },
+   "groups": {
+    "liquid": {
+     "second_half": {
+      "naive": {
+       "n": 7230,
+       "mdape": 0.2,
+       "dir_hit": null,
+       "dir_n": 0
+      },
+      "mom_full": {
+       "n": 7230,
+       "mdape": 0.2412,
+       "dir_hit": 0.521,
+       "dir_n": 3673
+      },
+      "mom_half": {
+       "n": 7230,
+       "mdape": 0.2253,
+       "dir_hit": 0.521,
+       "dir_n": 3659
+      },
+      "rev7": {
+       "n": 7230,
+       "mdape": 0.2039,
+       "dir_hit": 0.52,
+       "dir_n": 5263
+      },
+      "rev14": {
+       "n": 7230,
+       "mdape": 0.25,
+       "dir_hit": 0.509,
+       "dir_n": 5625
+      },
+      "blend": {
+       "n": 7230,
+       "mdape": 0.2026,
+       "dir_hit": 0.485,
+       "dir_n": 5074
+      }
+     },
+     "winner_second": {
+      "n": 7230,
+      "mdape": 0.2,
+      "dir_hit": null,
+      "dir_n": 0
+     },
+     "naive_second": {
+      "n": 7230,
+      "mdape": 0.2,
+      "dir_hit": null,
+      "dir_n": 0
+     },
+     "band80": [
+      0.828,
+      1.95
+     ],
+     "coverage80": 0.859,
+     "n_second": 7230,
+     "beats_naive": false,
+     "by_category": {
+      "cash_nx_5xxxxxx": {
+       "winner": {
+        "n": 208,
+        "mdape": 0.1558,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 208,
+        "mdape": 0.1558,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 1.0,
+       "n_items": 11
+      },
+      "equips_1xxxxxx": {
+       "winner": {
+        "n": 5313,
+        "mdape": 0.2105,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 5313,
+        "mdape": 0.2105,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.836,
+       "n_items": 317
+      },
+      "scrolls_204x": {
+       "winner": {
+        "n": 1142,
+        "mdape": 0.2372,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 1142,
+        "mdape": 0.2372,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.912,
+       "n_items": 54
+      },
+      "stars_207x": {
+       "winner": {
+        "n": 85,
+        "mdape": 0.1153,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 85,
+        "mdape": 0.1153,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 1.0,
+       "n_items": 6
+      },
+      "use_other": {
+       "winner": {
+        "n": 482,
+        "mdape": 0.077,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 482,
+        "mdape": 0.077,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.894,
+       "n_items": 28
+      }
+     }
+    },
+    "thin": {
+     "second_half": {
+      "naive": {
+       "n": 2659,
+       "mdape": 0.18,
+       "dir_hit": null,
+       "dir_n": 0
+      },
+      "mom_full": {
+       "n": 2659,
+       "mdape": 0.1973,
+       "dir_hit": 0.668,
+       "dir_n": 789
+      },
+      "mom_half": {
+       "n": 2659,
+       "mdape": 0.1902,
+       "dir_hit": 0.671,
+       "dir_n": 781
+      },
+      "rev7": {
+       "n": 2659,
+       "mdape": 0.1765,
+       "dir_hit": 0.548,
+       "dir_n": 1421
+      },
+      "rev14": {
+       "n": 2659,
+       "mdape": 0.2532,
+       "dir_hit": 0.394,
+       "dir_n": 1555
+      },
+      "blend": {
+       "n": 2659,
+       "mdape": 0.1741,
+       "dir_hit": 0.717,
+       "dir_n": 1289
+      }
+     },
+     "winner_second": {
+      "n": 2659,
+      "mdape": 0.18,
+      "dir_hit": null,
+      "dir_n": 0
+     },
+     "naive_second": {
+      "n": 2659,
+      "mdape": 0.18,
+      "dir_hit": null,
+      "dir_n": 0
+     },
+     "band80": [
+      0.8,
+      1.898
+     ],
+     "coverage80": 0.88,
+     "n_second": 2659,
+     "beats_naive": false,
+     "by_category": {
+      "cash_nx_5xxxxxx": {
+       "winner": {
+        "n": 32,
+        "mdape": 0.1407,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 32,
+        "mdape": 0.1407,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.875,
+       "n_items": 7
+      },
+      "equips_1xxxxxx": {
+       "winner": {
+        "n": 2382,
+        "mdape": 0.1838,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 2382,
+        "mdape": 0.1838,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.891,
+       "n_items": 427
+      },
+      "scrolls_204x": {
+       "winner": {
+        "n": 105,
+        "mdape": 0.2337,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 105,
+        "mdape": 0.2337,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.724,
+       "n_items": 24
+      },
+      "stars_207x": {
+       "winner": {
+        "n": 17,
+        "mdape": 0.2683,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 17,
+        "mdape": 0.2683,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 1.0,
+       "n_items": 6
+      },
+      "use_other": {
+       "winner": {
+        "n": 123,
+        "mdape": 0.0753,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "naive": {
+        "n": 123,
+        "mdape": 0.0753,
+        "dir_hit": null,
+        "dir_n": 0
+       },
+       "coverage80": 0.78,
+       "n_items": 48
+      }
+     }
+    }
+   }
+  }
+ },
+ "ring_walk_forward": {
+  "1": {
+   "winner": "mom_half",
+   "models": {
+    "naive": {
+     "n": 72,
+     "mdape": 0.1046,
+     "dir_hit": null,
+     "dir_n": 0
+    },
+    "mom_full": {
+     "n": 72,
+     "mdape": 0.1171,
+     "dir_hit": 0.628,
+     "dir_n": 43
+    },
+    "mom_half": {
+     "n": 72,
+     "mdape": 0.1057,
+     "dir_hit": 0.628,
+     "dir_n": 43
+    },
+    "rev7": {
+     "n": 72,
+     "mdape": 0.2069,
+     "dir_hit": 0.345,
+     "dir_n": 58
+    },
+    "rev14": {
+     "n": 72,
+     "mdape": 0.2294,
+     "dir_hit": 0.466,
+     "dir_n": 58
+    },
+    "blend": {
+     "n": 72,
+     "mdape": 0.1442,
+     "dir_hit": 0.357,
+     "dir_n": 56
+    }
+   }
+  },
+  "2": {
+   "winner": "naive",
+   "models": {
+    "naive": {
+     "n": 70,
+     "mdape": 0.1667,
+     "dir_hit": null,
+     "dir_n": 0
+    },
+    "mom_full": {
+     "n": 70,
+     "mdape": 0.1792,
+     "dir_hit": 0.585,
+     "dir_n": 41
+    },
+    "mom_half": {
+     "n": 70,
+     "mdape": 0.1884,
+     "dir_hit": 0.585,
+     "dir_n": 41
+    },
+    "rev7": {
+     "n": 70,
+     "mdape": 0.2593,
+     "dir_hit": 0.414,
+     "dir_n": 58
+    },
+    "rev14": {
+     "n": 70,
+     "mdape": 0.2686,
+     "dir_hit": 0.517,
+     "dir_n": 58
+    },
+    "blend": {
+     "n": 70,
+     "mdape": 0.1984,
+     "dir_hit": 0.415,
+     "dir_n": 53
+    }
+   }
+  },
+  "3": {
+   "winner": "naive",
+   "models": {
+    "naive": {
+     "n": 68,
+     "mdape": 0.2153,
+     "dir_hit": null,
+     "dir_n": 0
+    },
+    "mom_full": {
+     "n": 68,
+     "mdape": 0.25,
+     "dir_hit": 0.538,
+     "dir_n": 39
+    },
+    "mom_half": {
+     "n": 68,
+     "mdape": 0.2398,
+     "dir_hit": 0.538,
+     "dir_n": 39
+    },
+    "rev7": {
+     "n": 68,
+     "mdape": 0.3172,
+     "dir_hit": 0.466,
+     "dir_n": 58
+    },
+    "rev14": {
+     "n": 68,
+     "mdape": 0.2916,
+     "dir_hit": 0.534,
+     "dir_n": 58
+    },
+    "blend": {
+     "n": 68,
+     "mdape": 0.2259,
+     "dir_hit": 0.446,
+     "dir_n": 56
+    }
+   }
+  },
+  "7": {
+   "winner": "naive",
+   "models": {
+    "naive": {
+     "n": 60,
+     "mdape": 0.3474,
+     "dir_hit": null,
+     "dir_n": 0
+    },
+    "mom_full": {
+     "n": 60,
+     "mdape": 0.4215,
+     "dir_hit": 0.548,
+     "dir_n": 31
+    },
+    "mom_half": {
+     "n": 60,
+     "mdape": 0.3758,
+     "dir_hit": 0.548,
+     "dir_n": 31
+    },
+    "rev7": {
+     "n": 60,
+     "mdape": 0.3272,
+     "dir_hit": 0.566,
+     "dir_n": 53
+    },
+    "rev14": {
+     "n": 60,
+     "mdape": 0.3291,
+     "dir_hit": 0.509,
+     "dir_n": 53
+    },
+    "blend": {
+     "n": 60,
+     "mdape": 0.3299,
+     "dir_hit": 0.635,
+     "dir_n": 52
+    }
+   }
+  }
+ }
+}

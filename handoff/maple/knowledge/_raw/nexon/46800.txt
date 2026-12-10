@@ -1,0 +1,59 @@
+[Completed] Scheduled Grand Launch - October 21, 2026
+2026-10-21T10:59:23Z
+
+[Updated 10/21 at 11:00 AM PDT] The maintenance has been completed and we have extended Cash Shop items in your inventory for 5 hours. Please restart your Nexon Launcher or Steam to ensure you receive the latest client update.
+We will be performing a scheduled maintenance starting on Wednesday, October 21, 2026 at 6:00 AM PDT (9:00 AM EDT / 3:00 PM CEST / 12:00 AM AEDT October 22). We anticipate the maintenance to last approximately 5 hours, concluding around 11:00 AM PDT (2:00 PM EDT / 8:00 PM CEST / 5:00 AM AEDT October 22).
+Times:
+Wednesday, October 21, 2026
+PDT (UTC -7): 6:00 AM - 11:00 AM
+EDT (UTC -4): 9:00 AM - 2:00 PM
+CEST (UTC +2): 3:00 PM - 8:00 PM 
+AEDT (UTC +11): 12:00 AM October 22 - 5:00 AM October 22
+What will be unavailable:
+All MapleStory Classic World game servers.
+Changes and Updates:
+MapleStory Classic World will be updated to v.1.0.0.
+Monthly Windows Update.
+Read the Grand Launch Release Notes HERE!
+Expanded Windia to 40 channels.
+Added Kerning City Party Quest (KPQ) to Channels 8–12.
+Reduced the amount of Garnet Ore, Amethyst Ore, Aquamarine Ore, Emerald Ore, Opal Ore, Sapphire Ore, Topaz Ore, Diamond Ore, and Black Crystal Ore that can obtained from the Companion’s Magic Box from Kerning City Party Quest.
+The Companion's Magic Box from Kerning City Party Quest now has a chance to drop the Lakelis Statue housing decoration.
+Added The Murky Swamp II in the Kerning City area.
+Added new quests in Victoria Island.
+Added drop items for some monsters in Victoria Island.
+Added Free Market Rooms 12–20.
+Added a Rates Info button to probability-based items in the Cash Shop.
+Added equipment bonus stats to appear in the Character Stats window.
+Added an option in Settings to always display item names in English.
+Adjusted field boss respawn times to be more randomized.
+Increased the potion drop rate for monsters between Lv. 10 and 30.
+The minimum damage required to stagger the following monsters was unintentionally set too low and has been corrected:
+Copper Drake
+Tortie
+Drake
+Red Drake
+Wild Kargo
+The level requirement for Megaphone items has been increased from 10 to 15. 
+You can find the details of the Megaphone level requirements in the webpost HERE.
+The Beauty Album can now be expanded by using Beauty Album Hair/Face Slot Films.
+Skill changes:
+Swordsman
+HP Recovery from items: +5–20% → +20–50%
+Iron Body: Weapon DEF: +5–25% → +20–40%
+Magician
+MP Recovery from items: +5–20% → +10–25%
+Rogue
+Dark Sight: Adjusted so that characters using Dark Sight appear semi-transparent to all players, including those outside their party.
+Bug Fixes:
+Resolved an issue where the rope leading to the top-right platform in The Murky Swamp could not be climbed.
+Resolved an issue where players and monsters could move off-screen at the edges of Sleepy Dungeon II.
+Resolved an issue where Final Attack would only last 30 seconds instead of 60 seconds for certain jobs.
+Resolved an issue where Poison Breath would consume MP twice when hitting monsters.
+Resolved an issue where Poison Breath would deal more than 1 damage to monsters immune to poison.
+Resolved an issue where the Green Jester Hat was missing its +18 Magic Defense stat.
+Resolved an issue where the 2nd Job advancement would fail and remove the quest item if there were not enough empty slots in the Use inventory.
+Resolved an issue where pets using Auto Move and Expanded Auto Move would repeatedly try to pick up items on a different platform.
+Resolved an issue where the Report window would not become transparent during combat even when UI Fade was enabled.
+Resolved an issue where the game client would sometimes disconnect when editing a buddy’s memo after that buddy had logged out.
+Resolved a text issue where “Account Friend” was misspelled in the Buddy List right-click menu.

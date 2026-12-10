@@ -1,0 +1,38 @@
+snapshot_date,ledger_line,item,note,qty,unit_cost,ledger_status,tag,ledger_suggested_price,in_scan,listed_price,listed_qty,listed_at,seen_at,shop_id,scan_asof,override_price,price_source
+2026-12-09,111,Doros Robe,"average white drop from training 16:15 CET, own drop cost 0, stats unverified; n",1,0,HOLD,own_pull,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,115,Steel Avarice,"38 W.ATK 0 slots, PERSONAL use, not a flip",1,800000,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,117,Kumbi Throwing-Stars,"1 set, PERSONAL use, not a flip",1,850000,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,120,Mokbi Throwing-Stars,"1 set, PERSONAL use, not a flip",1,280000,HOLD,personal,,no,10000000,1,2026-12-09 12:37:22,2026-12-09 15:44:01,b0171f13-cda7-41b7-a4d1-b17882472a0e,2026-12-09 23:13:54,,stale pre-maintenance [name-only (ledger variant not verifiable); LIVE = seen_at >= 2026-12-09 21:04 CET cutoff and <= 30 min old]
+2026-12-09,122,Mokbi Throwing-Stars,"1 set, PERSONAL use, not a flip",1,280000,HOLD,personal,,no,10000000,1,2026-12-09 12:37:22,2026-12-09 15:44:01,b0171f13-cda7-41b7-a4d1-b17882472a0e,2026-12-09 23:13:54,,stale pre-maintenance [name-only (ledger variant not verifiable); LIVE = seen_at >= 2026-12-09 21:04 CET cutoff and <= 30 min old]
+2026-12-09,124,Mokbi Throwing-Stars,"1 set, PERSONAL use, not a flip",1,285000,HOLD,personal,,no,10000000,1,2026-12-09 12:37:22,2026-12-09 15:44:01,b0171f13-cda7-41b7-a4d1-b17882472a0e,2026-12-09 23:13:54,,stale pre-maintenance [name-only (ledger variant not verifiable); LIVE = seen_at >= 2026-12-09 21:04 CET cutoff and <= 30 min old]
+2026-12-09,126,Mokbi Throwing-Stars,"bought for 90 USD real money, PERSONAL, not a flip, no mesos cost",10,0,HOLD,usd,,no,10000000,1,2026-12-09 12:37:22,2026-12-09 15:44:01,b0171f13-cda7-41b7-a4d1-b17882472a0e,2026-12-09 23:13:54,,stale pre-maintenance [name-only (ledger variant not verifiable); LIVE = seen_at >= 2026-12-09 21:04 CET cutoff and <= 30 min old]
+2026-12-09,129,Work Gloves,"+6 ATK 2 crit; bought ~20:46 Nov 28 for 150 USD real money, PERSONAL gear (worn)",1,0,HOLD,usd,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,166,Storage deposit fee,8 items deposited at 100 each; bought ~13:27,8,100,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,181,Iron Hog's Metal Hoof,weaponcrafting Lv7 to Lv8 materials (Screws); bought ~15:53,771,44,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,185,Amethyst Ore,Arcforge 5 to 8 materials; bought ~16:37,8,220,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,187,Amethyst Ore,Arcforge 5 to 8 materials; bought ~16:39,2,234,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,189,Diamond Ore,Arcforge 5 to 8 materials; bought ~16:41,24,250,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,191,Diamond Ore,Arcforge 5 to 8 materials; bought ~16:42,106,250,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,195,Dark Pilfer,hat upgrade for Aramo; bought ~17:21,1,12222,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,200,Scroll for Helmet for Accuracy 10%,"used on Dark Pilfer, failed; bought ~17:35",1,3000,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,204,Hat Accuracy Scroll: Greater,"used on Dark Pilfer, failed; bought ~17:43",1,2999,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,231,Leather,"PERSONAL use, not a flip; bought ~21:04",231,68,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,233,Leather,"PERSONAL use, not a flip; bought ~21:05",40,75,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,235,Leather,"PERSONAL use, not a flip; bought ~21:07",43,70,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,237,Jr. Necki Skin,"PERSONAL use, not a flip; bought ~21:09",400,20,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,239,Jr. Necki Skin,"PERSONAL use, not a flip; bought ~21:10",200,25,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,241,Jr. Necki Skin,"PERSONAL use, not a flip; bought ~21:11",5,25,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,243,Jr. Necki Skin,"PERSONAL use, not a flip; bought ~21:15",483,27,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,245,Spool of Thread,"PERSONAL use, not a flip; bought ~21:17",411,8,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,247,Gold Ingot,"PERSONAL use, not a flip; bought ~21:19",6,399,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,249,Gold Ingot,"PERSONAL use, not a flip; bought ~21:19",46,399,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,251,Iron Ore,"PERSONAL use, not a flip; bought ~21:25",62,200,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,253,Iron Ore,"PERSONAL use, not a flip; bought ~21:41",38,200,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,256,Storage fee,"PERSONAL use, not a flip; bought ~23:06",20,100,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,367,Shoes Speed Scroll: Lesser,"PERSONAL use, not a flip; bought ~10:21",1,17000,HOLD,personal,,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,400,Fairy Wand,from Fairy Wing L333 (cost 52888) + fee 9500; crafted 2026-12-05 ~11:35,1,62388,OPEN,flip,89999,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,509,Overall Armor LUK Scroll: Greater,bought ~11:27,1,56000,OPEN,flip,60999,no,,,,,,2026-12-09 23:13:54,,not in scan
+2026-12-09,513,Pan Lid,wdef 46 · 7 slots; bought ~11:28,1,219000,OPEN,flip,227433,no,,,,,,2026-12-09 23:13:54,222222,override pin only (not seen in shop)
+2026-12-09,521,Mokbi Throwing Stars,"PERSONAL use: Ryan keeps these stars (2026-12-09 05:53), not for sale; was flip ",1,269999,OPEN,flip,279999,no,10000000,1,2026-12-09 12:37:22,2026-12-09 15:44:01,b0171f13-cda7-41b7-a4d1-b17882472a0e,2026-12-09 23:13:54,,stale pre-maintenance [name-only (ledger variant not verifiable); LIVE = seen_at >= 2026-12-09 21:04 CET cutoff and <= 30 min old]
+2026-12-09,537,Pan Lid,wdef 46 · 7 slots; bought ~11:33,1,222222,OPEN,flip,227433,no,,,,,,2026-12-09 23:13:54,222222,override pin only (not seen in shop)
+2026-12-09,539,Mokbi Throwing Stars,"PERSONAL use: Ryan keeps these stars (2026-12-09 05:53), not for sale; was flip ",4,269999,OPEN,flip,279999,no,10000000,1,2026-12-09 12:37:22,2026-12-09 15:44:01,b0171f13-cda7-41b7-a4d1-b17882472a0e,2026-12-09 23:13:54,,stale pre-maintenance [name-only (ledger variant not verifiable); LIVE = seen_at >= 2026-12-09 21:04 CET cutoff and <= 30 min old]

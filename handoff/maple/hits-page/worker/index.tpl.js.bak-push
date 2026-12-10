@@ -1,0 +1,87 @@
+// Private relay for Ryan's alert-hit page. Phone: /t/<link-token>/ ; box: /box/* with a bearer key.
+// Only SHA-256 hashes of the two secrets live here (bindings LINK_HASH, BOX_HASH).
+const PAGE = __PAGE__;
+const J = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { 'content-type': 'application/json', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
+const NF = () => new Response('not found', { status: 404, headers: { 'x-robots-tag': 'noindex' } });
+async function sha(s) { const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)); return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''); }
+function eq(a, b) { if (a.length !== b.length) return false; let r = 0; for (let i = 0; i < a.length; i++) r |= a.charCodeAt(i) ^ b.charCodeAt(i); return r === 0; }
+const now = () => Math.floor(Date.now() / 1000);
+
+export default {
+  async fetch(req, env) {
+    const u = new URL(req.url), p = u.pathname;
+    const m = p.match(/^\/t\/([A-Za-z0-9_-]{20,128})(\/.*)?$/);
+    if (m) {
+      if (!eq(await sha(m[1]), env.LINK_HASH)) return NF();
+      const sub = m[2] || '/';
+      if (req.method === 'GET' && sub === '/') return new Response(PAGE, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex', 'referrer-policy': 'no-referrer' } });
+      if (req.method === 'GET' && sub === '/api/hits') {
+        const rs = await env.DB.prepare(
+          `SELECT h.*, t.id AS tap_id, t.action, t.price AS tap_price, t.qty AS tap_qty, t.result_ok, t.result_text
+           FROM hits h LEFT JOIN taps t ON t.hit_id = h.id ORDER BY h.at DESC LIMIT 80`).all();
+        const hits = rs.results.map(r => ({
+          id: r.id, at: r.at, alert_id: r.alert_id, item_id: r.item_id, name: r.name, label: r.label, alert_label: r.alert_label,
+          cap: r.cap, unit_price: r.unit_price, shop_price: r.shop_price ?? null, shop_qty: r.shop_qty ?? null, channel: r.channel, room: r.room, owner: r.owner, status: r.status, fixture: !!r.fixture,
+          tap: r.tap_id ? { id: r.tap_id, action: r.action, price: r.tap_price, qty: r.tap_qty, result_ok: r.result_ok, result_text: r.result_text } : null }));
+        return J({ now: now(), hits });
+      }
+      if (req.method === 'POST' && sub === '/api/tap') {
+        let b; try { b = await req.json(); } catch { return J({ error: 'bad json' }, 400); }
+        const action = b.action, hit = String(b.hit_id || '');
+        if (!['bought', 'missed', 'ignored'].includes(action)) return J({ error: 'bad action' }, 400);
+        let price = null, qty = null;
+        if (action === 'bought') {
+          price = Number(b.price); qty = Number(b.qty);
+          if (!Number.isInteger(price) || price <= 0 || price > 2e9 || !Number.isInteger(qty) || qty < 1 || qty > 9999) return J({ error: 'bad price/qty' }, 400);
+        }
+        const h = await env.DB.prepare('SELECT id FROM hits WHERE id=?').bind(hit).first();
+        if (!h) return J({ error: 'unknown hit' }, 404);
+        const r = await env.DB.prepare('INSERT OR IGNORE INTO taps (hit_id, action, price, qty, ts) VALUES (?,?,?,?,?)').bind(hit, action, price, qty, now()).run();
+        if (!r.meta.changes) return J({ error: 'already decided' }, 409);
+        return J({ ok: true });
+      }
+      return NF();
+    }
+    if (p.startsWith('/box/')) {
+      const auth = (req.headers.get('authorization') || '').replace(/^Bearer /, '');
+      if (!auth || !eq(await sha(auth), env.BOX_HASH)) return NF();
+      if (req.method === 'POST' && p === '/box/push') {
+        const b = await req.json(); const rows = (b.hits || []).slice(0, 200); let added = 0;
+        for (const h of rows) {
+          const r = await env.DB.prepare(`INSERT OR IGNORE INTO hits (id, at, alert_id, item_id, name, label, alert_label, cap, unit_price, channel, room, owner, status, fixture, created, shop_price, shop_qty, shop_listing_ids, shop_scan_at)
+            VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`).bind(h.id, h.at, h.alert_id, h.item_id, h.name, h.label ?? null, h.alert_label ?? null, h.cap ?? null, h.unit_price, h.channel, h.room, h.owner, h.status, h.fixture ? 1 : 0, now(),
+              h.shop_price ?? null, h.shop_qty ?? null, h.listing_ids ?? null, h.scan_at ?? null).run();
+          added += r.meta.changes;
+        }
+        return J({ ok: true, added });
+      }
+      // Backfill the matched shop listing (exact shop price + units) onto hits already stored. Touches only shop_* columns.
+      if (req.method === 'POST' && p === '/box/shop') {
+        const b = await req.json(); const rows = (b.shops || []).slice(0, 200); let updated = 0;
+        for (const h of rows) {
+          const r = await env.DB.prepare(`UPDATE hits SET shop_price=COALESCE(?, shop_price), shop_qty=COALESCE(?, shop_qty), shop_listing_ids=COALESCE(?, shop_listing_ids), shop_scan_at=COALESCE(?, shop_scan_at) WHERE id=?`)
+            .bind(h.shop_price ?? null, h.shop_qty ?? null, h.listing_ids ?? null, h.scan_at ?? null, String(h.id)).run();
+          updated += r.meta.changes;
+        }
+        return J({ ok: true, updated });
+      }
+      if (req.method === 'GET' && p === '/box/taps') {
+        const after = parseInt(u.searchParams.get('after') || '0') || 0;
+        const rs = await env.DB.prepare(`SELECT t.id, t.hit_id, t.action, t.price, t.qty, t.ts, h.at, h.alert_id, h.item_id, h.name, h.label, h.cap, h.unit_price, h.channel, h.room, h.owner
+          FROM taps t JOIN hits h ON h.id = t.hit_id WHERE t.id > ? ORDER BY t.id LIMIT 50`).bind(after).all();
+        return J({ taps: rs.results });
+      }
+      if (req.method === 'POST' && p === '/box/result') {
+        const b = await req.json();
+        await env.DB.prepare('UPDATE taps SET result_ok=?, result_text=? WHERE id=?').bind(b.ok ? 1 : 0, String(b.text || '').slice(0, 400), b.tap_id).run();
+        return J({ ok: true });
+      }
+      if (req.method === 'POST' && p === '/box/purge-fixture') {
+        await env.DB.prepare('DELETE FROM taps WHERE hit_id IN (SELECT id FROM hits WHERE fixture=1)').run();
+        await env.DB.prepare('DELETE FROM hits WHERE fixture=1').run();
+        return J({ ok: true });
+      }
+    }
+    return NF();
+  },
+};

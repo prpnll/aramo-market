@@ -1,0 +1,2491 @@
+{
+ "now": 1796669595,
+ "alerts": [
+  {
+   "id": 5963,
+   "item_id": 2044501,
+   "name": "Bow Attack Scroll: Intermediate",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 318749,
+   "rules": null,
+   "spd": 175.0,
+   "med24": 349999,
+   "med7": 369000,
+   "n24": 196,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 258186,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 258,186 (a DIP_BUY entry, EV +1,314); 175/day, +0%/wk"
+  },
+  {
+   "id": 5967,
+   "item_id": 2040802,
+   "name": "Gloves Attack Scroll: Greater",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 722499,
+   "rules": null,
+   "spd": 402.9,
+   "med24": 838999,
+   "med7": 840499,
+   "n24": 396,
+   "rate_wk": 0.0,
+   "call_at_cap": "DIP_BUY",
+   "verdict": "KEEP",
+   "why": "cap sits inside a DIP_BUY zone (EV +11,331 after fee, 403/day, +0%/wk)"
+  },
+  {
+   "id": 6436,
+   "item_id": 2044701,
+   "name": "Claw Attack Scroll: Intermediate",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 643685,
+   "rules": null,
+   "spd": 256.9,
+   "med24": 750000,
+   "med7": 770000,
+   "n24": 325,
+   "rate_wk": 0.0,
+   "call_at_cap": "DIP_BUY",
+   "verdict": "KEEP",
+   "why": "cap sits inside a DIP_BUY zone (EV +3,815 after fee, 257/day, +0%/wk)"
+  },
+  {
+   "id": 7211,
+   "item_id": 1372006,
+   "name": "Fairy Wand, matk 83, watk 48, 0 slots",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 424999,
+   "rules": {
+    "matk": {
+     "min": 83,
+     "max": 83
+    },
+    "watk": {
+     "min": 48,
+     "max": 48
+    },
+    "slots": {
+     "min": 0,
+     "max": 0
+    }
+   },
+   "spd": 73.9,
+   "med24": 489999,
+   "med7": 499999,
+   "n24": 76,
+   "rate_wk": -0.015,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "no cap within 60% of current gives a dip or hold buy (SKIP at cap); nothing to catch"
+  },
+  {
+   "id": 7213,
+   "item_id": 1372006,
+   "name": "Fairy Wand, matk 69, watk 48, 7 slots",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 68000,
+   "rules": {
+    "matk": {
+     "min": 69,
+     "max": 69
+    },
+    "watk": {
+     "min": 48,
+     "max": 48
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "spd": 116.9,
+   "med24": 79999,
+   "med7": 84998,
+   "n24": 122,
+   "rate_wk": -0.057,
+   "call_at_cap": "SKIP_FALLING",
+   "verdict": "DROP",
+   "why": "falling (-6%/wk); falling books are skipped; momentum direction is right ~66% for 1-3 days"
+  },
+  {
+   "id": 7219,
+   "item_id": 2044001,
+   "name": "Two-handed Sword Attack Scroll: Intermediate",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 234221,
+   "rules": null,
+   "spd": 149.1,
+   "med24": 259999,
+   "med7": 277777,
+   "n24": 135,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 170981,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 170,981 (a DIP_BUY entry, EV +1,219); 149/day, +0%/wk"
+  },
+  {
+   "id": 7220,
+   "item_id": 1082000,
+   "name": "Work Gloves, crit 2, 4 slots, wdef 6",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 48499,
+   "rules": {
+    "crit_rate": {
+     "min": 2,
+     "max": 2
+    },
+    "slots": {
+     "min": 4,
+     "max": 4
+    },
+    "wdef": {
+     "min": 6,
+     "max": 6
+    }
+   },
+   "spd": 32.3,
+   "med24": 40000,
+   "med7": 48950,
+   "n24": 47,
+   "rate_wk": -0.123,
+   "call_at_cap": "SKIP_FALLING",
+   "verdict": "DROP",
+   "why": "falling (-12%/wk); falling books are skipped; momentum direction is right ~66% for 1-3 days"
+  },
+  {
+   "id": 7231,
+   "item_id": 1082056,
+   "name": "Blue Arten, crit_rate 2, int 4, matk 12, mdef 10, wdef 8, 0 slots",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 1181499,
+   "rules": {
+    "crit_rate": {
+     "min": 2,
+     "max": 2
+    },
+    "int": {
+     "min": 4,
+     "max": 4
+    },
+    "matk": {
+     "min": 12,
+     "max": 12
+    },
+    "mdef": {
+     "min": 10,
+     "max": 10
+    },
+    "slots": {
+     "min": 0,
+     "max": 0
+    },
+    "wdef": {
+     "min": 8,
+     "max": 8
+    }
+   },
+   "spd": 25.7,
+   "med24": 1399444,
+   "med7": 1349999,
+   "n24": 16,
+   "rate_wk": 0.0,
+   "call_at_cap": "DIP_BUY",
+   "verdict": "KEEP",
+   "why": "cap sits inside a DIP_BUY zone (EV +95,530 after fee, 26/day, +0%/wk)"
+  },
+  {
+   "id": 7232,
+   "item_id": 2041021,
+   "name": "Cape LUK Scroll: Intermediate",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 424999,
+   "rules": null,
+   "spd": 363.6,
+   "med24": 497000,
+   "med7": 499998,
+   "n24": 311,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 399499,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 399,499 (a DIP_BUY entry, EV +2,591); 364/day, +0%/wk"
+  },
+  {
+   "id": 7233,
+   "item_id": 2040505,
+   "name": "Overall Armor STR Scroll: Intermediate",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 416499,
+   "rules": null,
+   "spd": 203.1,
+   "med24": 468999,
+   "med7": 488949,
+   "n24": 204,
+   "rate_wk": -0.043,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "no cap within 60% of current gives a dip or hold buy (SKIP at cap); nothing to catch"
+  },
+  {
+   "id": 7234,
+   "item_id": 2043301,
+   "name": "Dagger Attack Scroll: Intermediate",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 595000,
+   "rules": null,
+   "spd": 166.6,
+   "med24": 689999,
+   "med7": 700000,
+   "n24": 156,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 589050,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 589,050 (a DIP_BUY entry, EV +250); 167/day, +0%/wk"
+  },
+  {
+   "id": 7236,
+   "item_id": 1472014,
+   "name": "Steel Avarice, watk 35, 0 slots",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 229499,
+   "rules": {
+    "slots": {
+     "min": 0,
+     "max": 0
+    },
+    "watk": {
+     "min": 35,
+     "max": 35
+    }
+   },
+   "spd": 100.0,
+   "med24": 249999,
+   "med7": 275000,
+   "n24": 95,
+   "rate_wk": -0.084,
+   "call_at_cap": "SKIP_FALLING",
+   "verdict": "DROP",
+   "why": "falling (-8%/wk); falling books are skipped; momentum direction is right ~66% for 1-3 days"
+  },
+  {
+   "id": 7238,
+   "item_id": 1082000,
+   "name": "Work Gloves, crit_rate 2, wdef 6, 5 slots",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 637499,
+   "rules": {
+    "crit_rate": {
+     "min": 2,
+     "max": 2
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "wdef": {
+     "min": 6,
+     "max": 6
+    }
+   },
+   "spd": 126.0,
+   "med24": 999999,
+   "med7": 750000,
+   "n24": 134,
+   "rate_wk": 0.19,
+   "call_at_cap": "DIP_BUY",
+   "verdict": "KEEP",
+   "why": "cap sits inside a DIP_BUY zone (EV +252,501 after fee, 126/day, +19%/wk)"
+  },
+  {
+   "id": 7240,
+   "item_id": 2040509,
+   "name": "Overall Armor DEX Scroll: Intermediate",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 450500,
+   "rules": null,
+   "spd": 152.9,
+   "med24": 500000,
+   "med7": 540000,
+   "n24": 177,
+   "rate_wk": -0.075,
+   "call_at_cap": "SKIP_FALLING",
+   "verdict": "DROP",
+   "why": "falling (-7%/wk); falling books are skipped; momentum direction is right ~66% for 1-3 days"
+  },
+  {
+   "id": 7241,
+   "item_id": 2041017,
+   "name": "Cape INT Scroll: Intermediate",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 414610,
+   "rules": null,
+   "spd": 80.7,
+   "med24": 455277,
+   "med7": 470000,
+   "n24": 88,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 360710,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 360,710 (a DIP_BUY entry, EV +640); 81/day, +0%/wk"
+  },
+  {
+   "id": 7245,
+   "item_id": 2040313,
+   "name": "Earring LUK Scroll: Intermediate",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 127500,
+   "rules": null,
+   "spd": 1006.6,
+   "med24": 150000,
+   "med7": 150000,
+   "n24": 1005,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 65025,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 65,025 (a DIP_BUY entry, EV +475); 1007/day, +0%/wk"
+  },
+  {
+   "id": 7577,
+   "item_id": 4003005,
+   "name": "Fairy Wing",
+   "label": "[personal]",
+   "program": null,
+   "cap": 45000,
+   "rules": null,
+   "verdict": "KEEP",
+   "why": "Ryan's personal buy; not a profit alert, not in the buy-call rules"
+  },
+  {
+   "id": 7583,
+   "item_id": 1102008,
+   "name": "Black Napoleon, acc 4, luk 3, wdef 22, 5 slots",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 254574,
+   "rules": {
+    "acc": {
+     "min": 4,
+     "max": 4
+    },
+    "luk": {
+     "min": 3,
+     "max": 3
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "wdef": {
+     "min": 22,
+     "max": 22
+    }
+   },
+   "spd": 111.6,
+   "med24": 299999,
+   "med7": 299999,
+   "n24": 102,
+   "rate_wk": 0.0,
+   "call_at_cap": "WATCH_BOTTOM",
+   "verdict": "DROP",
+   "why": "no cap within 60% of current gives a dip or hold buy (WATCH_BOTTOM at cap); nothing to catch"
+  },
+  {
+   "id": 7589,
+   "item_id": 1032007,
+   "name": "Emerald Earrings, crit_damage 3, mdef 27, 5 slots",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 121360,
+   "rules": {
+    "crit_damage": {
+     "min": 3,
+     "max": 3
+    },
+    "mdef": {
+     "min": 27,
+     "max": 27
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    }
+   },
+   "spd": 39.6,
+   "med24": 140000,
+   "med7": 144999,
+   "n24": 48,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 54611,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 54,611 (a DIP_BUY entry, EV +1,189); 40/day, +0%/wk"
+  },
+  {
+   "id": 7635,
+   "item_id": 2048000,
+   "name": "Pet Equip Speed Scroll: Lesser",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 116157,
+   "rules": null,
+   "spd": 340.7,
+   "med24": 140000,
+   "med7": 140000,
+   "n24": 350,
+   "rate_wk": 0.0,
+   "call_at_cap": "WATCH_BOTTOM",
+   "verdict": "DROP",
+   "why": "no cap within 60% of current gives a dip or hold buy (WATCH_BOTTOM at cap); nothing to catch"
+  },
+  {
+   "id": 7637,
+   "item_id": 2040001,
+   "name": "Hat Accuracy Scroll: Intermediate",
+   "label": "[personal]",
+   "program": "one-rule-deal",
+   "cap": 44999,
+   "rules": null,
+   "verdict": "KEEP",
+   "why": "Ryan's personal buy; not a profit alert, not in the buy-call rules"
+  },
+  {
+   "id": 7638,
+   "item_id": 1102004,
+   "name": "Green Napoleon, acc 4, dex 3, slots 5, wdef 22",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 80750,
+   "rules": {
+    "acc": {
+     "min": 4,
+     "max": 4
+    },
+    "dex": {
+     "min": 3,
+     "max": 3
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "wdef": {
+     "min": 22,
+     "max": 22
+    }
+   },
+   "spd": 114.3,
+   "med24": 90000,
+   "med7": 99999,
+   "n24": 116,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "no cap within 60% of current gives a dip or hold buy (SKIP at cap); nothing to catch"
+  },
+  {
+   "id": 7639,
+   "item_id": 1082063,
+   "name": "Dark Cleave, crit_rate 7, luk 4, slots 0, wdef 18",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 250750,
+   "rules": {
+    "crit_rate": {
+     "min": 7,
+     "max": 7
+    },
+    "luk": {
+     "min": 4,
+     "max": 4
+    },
+    "slots": {
+     "min": 0,
+     "max": 0
+    },
+    "wdef": {
+     "min": 18,
+     "max": 18
+    }
+   },
+   "spd": 23.1,
+   "med24": 349999,
+   "med7": 339999,
+   "n24": 23,
+   "rate_wk": 0.013,
+   "call_at_cap": "DIP_BUY",
+   "verdict": "KEEP",
+   "why": "cap sits inside a DIP_BUY zone (EV +8,749 after fee, 23/day, +1%/wk)"
+  },
+  {
+   "id": 7641,
+   "item_id": 2040518,
+   "name": "Overall Armor LUK Scroll: Greater",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 50999,
+   "rules": null,
+   "spd": 912.7,
+   "med24": 58499,
+   "med7": 56000,
+   "n24": 780,
+   "rate_wk": 0.099,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "no cap within 60% of current gives a dip or hold buy (SKIP at cap); nothing to catch"
+  },
+  {
+   "id": 7643,
+   "item_id": 2041008,
+   "name": "Cape STR Scroll: Lesser",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 59500,
+   "rules": null,
+   "spd": 347.0,
+   "med24": 69999,
+   "med7": 70000,
+   "n24": 306,
+   "rate_wk": -0.025,
+   "call_at_cap": "WATCH_BOTTOM",
+   "verdict": "DROP",
+   "why": "no cap within 60% of current gives a dip or hold buy (WATCH_BOTTOM at cap); nothing to catch"
+  },
+  {
+   "id": 7658,
+   "item_id": 2048001,
+   "name": "Pet Equip Speed Scroll: Intermediate",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 238000,
+   "rules": null,
+   "spd": 254.7,
+   "med24": 290000,
+   "med7": 280000,
+   "n24": 254,
+   "rate_wk": 0.054,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 199920,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 199,920 (a DIP_BUY entry, EV +1,380); 255/day, +5%/wk"
+  },
+  {
+   "id": 7659,
+   "item_id": 1102008,
+   "name": "Black Napoleon, acc 4, luk 3, slots 5, wdef 21",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 237999,
+   "rules": {
+    "acc": {
+     "min": 4,
+     "max": 4
+    },
+    "luk": {
+     "min": 3,
+     "max": 3
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "wdef": {
+     "min": 21,
+     "max": 21
+    }
+   },
+   "spd": 37.3,
+   "med24": 289999,
+   "med7": 289999,
+   "n24": 36,
+   "rate_wk": 0.0,
+   "call_at_cap": "WATCH_BOTTOM",
+   "verdict": "DROP",
+   "why": "no cap within 60% of current gives a dip or hold buy (WATCH_BOTTOM at cap); nothing to catch"
+  },
+  {
+   "id": 7660,
+   "item_id": 1102008,
+   "name": "Black Napoleon, acc 4, luk 3, slots 5, wdef 23",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 246499,
+   "rules": {
+    "acc": {
+     "min": 4,
+     "max": 4
+    },
+    "luk": {
+     "min": 3,
+     "max": 3
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "wdef": {
+     "min": 23,
+     "max": 23
+    }
+   },
+   "spd": 34.0,
+   "med24": 299999,
+   "med7": 300000,
+   "n24": 27,
+   "rate_wk": 0.0,
+   "call_at_cap": "WATCH_BOTTOM",
+   "verdict": "DROP",
+   "why": "no cap within 60% of current gives a dip or hold buy (WATCH_BOTTOM at cap); nothing to catch"
+  },
+  {
+   "id": 7661,
+   "item_id": 1102008,
+   "name": "Black Napoleon, acc 4, luk 3, slots 5, wdef 20",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 237999,
+   "rules": {
+    "acc": {
+     "min": 4,
+     "max": 4
+    },
+    "luk": {
+     "min": 3,
+     "max": 3
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "wdef": {
+     "min": 20,
+     "max": 20
+    }
+   },
+   "spd": 20.4,
+   "med24": 289999,
+   "med7": 288888,
+   "n24": 19,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 199919,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 199,919 (a DIP_BUY entry, EV +1,380); 20/day, +0%/wk"
+  },
+  {
+   "id": 7662,
+   "item_id": 2041020,
+   "name": "Cape LUK Scroll: Lesser",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 142800,
+   "rules": null,
+   "spd": 255.0,
+   "med24": 158888,
+   "med7": 161999,
+   "n24": 239,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 72828,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 72,828 (a DIP_BUY entry, EV +432); 255/day, +0%/wk"
+  },
+  {
+   "id": 7663,
+   "item_id": 2040301,
+   "name": "Earring STR Scroll: Intermediate",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 104956,
+   "rules": null,
+   "spd": 477.9,
+   "med24": 120000,
+   "med7": 120000,
+   "n24": 486,
+   "rate_wk": 0.01,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "no cap within 60% of current gives a dip or hold buy (SKIP at cap); nothing to catch"
+  },
+  {
+   "id": 7664,
+   "item_id": 1102008,
+   "name": "Black Napoleon, acc 4, luk 3, slots 5, wdef 24",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 250749,
+   "rules": {
+    "acc": {
+     "min": 4,
+     "max": 4
+    },
+    "luk": {
+     "min": 3,
+     "max": 3
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "wdef": {
+     "min": 24,
+     "max": 24
+    }
+   },
+   "spd": 18.9,
+   "med24": 305000,
+   "med7": 300000,
+   "n24": 14,
+   "rate_wk": 0.0,
+   "call_at_cap": "WATCH_BOTTOM",
+   "verdict": "DROP",
+   "why": "thin: 19 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 7665,
+   "item_id": 1102008,
+   "name": "Black Napoleon, acc 4, luk 3, slots 4, wdef 22",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 116399,
+   "rules": {
+    "acc": {
+     "min": 4,
+     "max": 4
+    },
+    "luk": {
+     "min": 3,
+     "max": 3
+    },
+    "slots": {
+     "min": 4,
+     "max": 4
+    },
+    "wdef": {
+     "min": 22,
+     "max": 22
+    }
+   },
+   "spd": 22.6,
+   "med24": 88888,
+   "med7": 129999,
+   "n24": 24,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "no cap within 60% of current gives a dip or hold buy (SKIP at cap); nothing to catch"
+  },
+  {
+   "id": 7666,
+   "item_id": 1472014,
+   "name": "Steel Avarice, slots 7, watk 30",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 53975,
+   "rules": {
+    "slots": {
+     "min": 7,
+     "max": 7
+    },
+    "watk": {
+     "min": 30,
+     "max": 30
+    }
+   },
+   "spd": 17.1,
+   "med24": 69999,
+   "med7": 75000,
+   "n24": 26,
+   "rate_wk": -0.178,
+   "call_at_cap": "SKIP_FALLING",
+   "verdict": "DROP",
+   "why": "thin: 17 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 7669,
+   "item_id": 2043701,
+   "name": "Wand Magic Attack Scroll: Intermediate",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 603499,
+   "rules": null,
+   "spd": 117.9,
+   "med24": 709999,
+   "med7": 725000,
+   "n24": 114,
+   "rate_wk": 0.0,
+   "call_at_cap": "DIP_BUY",
+   "verdict": "KEEP",
+   "why": "cap sits inside a DIP_BUY zone (EV +5,201 after fee, 118/day, +0%/wk)"
+  },
+  {
+   "id": 7670,
+   "item_id": 2040513,
+   "name": "Overall Armor INT Scroll: Intermediate",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 510000,
+   "rules": null,
+   "spd": 162.3,
+   "med24": 588460,
+   "med7": 610000,
+   "n24": 146,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 489600,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 489,600 (a DIP_BUY entry, EV +760); 162/day, +0%/wk"
+  },
+  {
+   "id": 7671,
+   "item_id": 2070010,
+   "name": "Icicle",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 1062500,
+   "rules": null,
+   "spd": 168.0,
+   "med24": 1180000,
+   "med7": 1250000,
+   "n24": 142,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 1030625,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 1,030,625 (a DIP_BUY entry, EV +33,975); 168/day, +0%/wk"
+  },
+  {
+   "id": 7672,
+   "item_id": 2070003,
+   "name": "Kumbi Throwing Stars",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 764999,
+   "rules": null,
+   "spd": 289.9,
+   "med24": 888721,
+   "med7": 900000,
+   "n24": 272,
+   "rate_wk": 0.0,
+   "call_at_cap": "DIP_BUY",
+   "verdict": "KEEP",
+   "why": "cap sits inside a DIP_BUY zone (EV +16,361 after fee, 290/day, +0%/wk)"
+  },
+  {
+   "id": 7673,
+   "item_id": 1092002,
+   "name": "Pan Lid, slots 7, wdef 44",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 131749,
+   "rules": {
+    "slots": {
+     "min": 7,
+     "max": 7
+    },
+    "wdef": {
+     "min": 44,
+     "max": 44
+    }
+   },
+   "spd": 76.7,
+   "med24": 155553,
+   "med7": 169999,
+   "n24": 95,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 69826,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 69,826 (a DIP_BUY entry, EV +524); 77/day, +0%/wk"
+  },
+  {
+   "id": 7674,
+   "item_id": 1082000,
+   "name": "Work Gloves, crit_rate 2, slots 5, wdef 5",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 616249,
+   "rules": {
+    "crit_rate": {
+     "min": 2,
+     "max": 2
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "wdef": {
+     "min": 5,
+     "max": 5
+    }
+   },
+   "spd": 12.0,
+   "med24": 999999,
+   "med7": 749999,
+   "n24": 19,
+   "rate_wk": 0.21,
+   "call_at_cap": "DIP_BUY",
+   "verdict": "DROP",
+   "why": "thin: 12 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 7675,
+   "item_id": 1442007,
+   "name": "The Nine Dragons, slots 7, watk 73",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 263500,
+   "rules": {
+    "slots": {
+     "min": 7,
+     "max": 7
+    },
+    "watk": {
+     "min": 73,
+     "max": 73
+    }
+   },
+   "spd": 7.7,
+   "med24": 280000,
+   "med7": 355555,
+   "n24": 5,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "thin: 8 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 7676,
+   "item_id": 2040805,
+   "name": "Gloves Magic Attack Scroll: Intermediate",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 339999,
+   "rules": null,
+   "spd": 630.1,
+   "med24": 395000,
+   "med7": 399777,
+   "n24": 685,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 302599,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 302,599 (a DIP_BUY entry, EV +551); 630/day, +0%/wk"
+  },
+  {
+   "id": 7677,
+   "item_id": 2070009,
+   "name": "Wooden Top",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 267750,
+   "rules": null,
+   "spd": 194.1,
+   "med24": 299999,
+   "med7": 320000,
+   "n24": 166,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 208845,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 208,845 (a DIP_BUY entry, EV +2,155); 194/day, +0%/wk"
+  },
+  {
+   "id": 7678,
+   "item_id": 2040705,
+   "name": "Shoes Speed Scroll: Intermediate",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 170000,
+   "rules": null,
+   "spd": 298.1,
+   "med24": 195000,
+   "med7": 196666,
+   "n24": 316,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 108800,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 108,800 (a DIP_BUY entry, EV +350); 298/day, +0%/wk"
+  },
+  {
+   "id": 7679,
+   "item_id": 2044401,
+   "name": "Polearm Attack Scroll: Intermediate",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 340000,
+   "rules": null,
+   "spd": 115.0,
+   "med24": 399999,
+   "med7": 404404,
+   "n24": 103,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 306000,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 306,000 (a DIP_BUY entry, EV +2,000); 115/day, +0%/wk"
+  },
+  {
+   "id": 7680,
+   "item_id": 1032007,
+   "name": "Emerald Earrings, crit_damage 3, mdef 26, slots 5",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 113050,
+   "rules": {
+    "crit_damage": {
+     "min": 3,
+     "max": 3
+    },
+    "mdef": {
+     "min": 26,
+     "max": 26
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    }
+   },
+   "spd": 15.1,
+   "med24": 130000,
+   "med7": 134999,
+   "n24": 11,
+   "rate_wk": -0.029,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "thin: 15 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 7681,
+   "item_id": 1032018,
+   "name": "Pink-Flowered Earrings, crit_damage 5, mdef 42, slots 5",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 679999,
+   "rules": {
+    "crit_damage": {
+     "min": 5,
+     "max": 5
+    },
+    "mdef": {
+     "min": 42,
+     "max": 42
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    }
+   },
+   "spd": 8.6,
+   "med24": 849999,
+   "med7": 800000,
+   "n24": 7,
+   "rate_wk": 0.058,
+   "call_at_cap": "DIP_BUY",
+   "verdict": "DROP",
+   "why": "thin: 9 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 7682,
+   "item_id": 1332015,
+   "name": "Shinkita, slots 7, watk 68",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 272000,
+   "rules": {
+    "slots": {
+     "min": 7,
+     "max": 7
+    },
+    "watk": {
+     "min": 68,
+     "max": 68
+    }
+   },
+   "spd": 28.7,
+   "med24": 300000,
+   "med7": 369999,
+   "n24": 34,
+   "rate_wk": -0.161,
+   "call_at_cap": "SKIP_FALLING",
+   "verdict": "DROP",
+   "why": "falling (-16%/wk); falling books are skipped; momentum direction is right ~66% for 1-3 days"
+  },
+  {
+   "id": 7683,
+   "item_id": 2040305,
+   "name": "Earring DEX Scroll: Intermediate",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 102000,
+   "rules": null,
+   "spd": 417.3,
+   "med24": 120000,
+   "med7": 120000,
+   "n24": 460,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "no cap within 60% of current gives a dip or hold buy (SKIP at cap); nothing to catch"
+  },
+  {
+   "id": 7684,
+   "item_id": 2070002,
+   "name": "Mokbi Throwing Stars",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 246500,
+   "rules": null,
+   "spd": 260.7,
+   "med24": 281111,
+   "med7": 299999,
+   "n24": 271,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 192270,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 192,270 (a DIP_BUY entry, EV +300); 261/day, +0%/wk"
+  },
+  {
+   "id": 7685,
+   "item_id": 1442007,
+   "name": "The Nine Dragons, slots 7, watk 75",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 755554,
+   "rules": {
+    "slots": {
+     "min": 7,
+     "max": 7
+    },
+    "watk": {
+     "min": 75,
+     "max": 75
+    }
+   },
+   "spd": 11.4,
+   "med24": 899999,
+   "med7": 1000500,
+   "n24": 13,
+   "rate_wk": 0.0,
+   "call_at_cap": "DIP_BUY",
+   "verdict": "DROP",
+   "why": "thin: 11 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 7686,
+   "item_id": 2040806,
+   "name": "Gloves Magic Attack Scroll: Greater",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 126649,
+   "rules": null,
+   "spd": 401.6,
+   "med24": 146999,
+   "med7": 148999,
+   "n24": 389,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 62058,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 62,058 (a DIP_BUY entry, EV +532); 402/day, +0%/wk"
+  },
+  {
+   "id": 7688,
+   "item_id": 2044301,
+   "name": "Spear Attack Scroll: Intermediate",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 266899,
+   "rules": null,
+   "spd": 136.3,
+   "med24": 299999,
+   "med7": 310000,
+   "n24": 118,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 210850,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 210,850 (a DIP_BUY entry, EV +150); 136/day, +0%/wk"
+  },
+  {
+   "id": 7689,
+   "item_id": 2040815,
+   "name": "Gloves Crit. Rate Scroll: Chaos",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 84149,
+   "rules": null,
+   "spd": 418.6,
+   "med24": 97999,
+   "med7": 95000,
+   "n24": 385,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "no cap within 60% of current gives a dip or hold buy (SKIP at cap); nothing to catch"
+  },
+  {
+   "id": 7690,
+   "item_id": 2040504,
+   "name": "Overall Armor STR Scroll: Lesser",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 161499,
+   "rules": null,
+   "spd": 48.4,
+   "med24": 188444,
+   "med7": 188000,
+   "n24": 42,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 101744,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 101,744 (a DIP_BUY entry, EV +616); 48/day, +0%/wk"
+  },
+  {
+   "id": 7691,
+   "item_id": 1092002,
+   "name": "Pan Lid, slots 7, wdef 43",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 93500,
+   "rules": {
+    "slots": {
+     "min": 7,
+     "max": 7
+    },
+    "wdef": {
+     "min": 43,
+     "max": 43
+    }
+   },
+   "spd": 34.9,
+   "med24": 109999,
+   "med7": 123528,
+   "n24": 36,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "no cap within 60% of current gives a dip or hold buy (SKIP at cap); nothing to catch"
+  },
+  {
+   "id": 7692,
+   "item_id": 1092002,
+   "name": "Pan Lid, slots 7, wdef 47",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 216513,
+   "rules": {
+    "slots": {
+     "min": 7,
+     "max": 7
+    },
+    "wdef": {
+     "min": 47,
+     "max": 47
+    }
+   },
+   "spd": 28.0,
+   "med24": 265500,
+   "med7": 277388,
+   "n24": 32,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 175375,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 175,375 (a DIP_BUY entry, EV +1,675); 28/day, +0%/wk"
+  },
+  {
+   "id": 7693,
+   "item_id": 1082056,
+   "name": "Blue Arten, crit_rate 2, int 4, matk 8, mdef 10, slots 0, wdef 8",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 552500,
+   "rules": {
+    "crit_rate": {
+     "min": 2,
+     "max": 2
+    },
+    "int": {
+     "min": 4,
+     "max": 4
+    },
+    "matk": {
+     "min": 8,
+     "max": 8
+    },
+    "mdef": {
+     "min": 10,
+     "max": 10
+    },
+    "slots": {
+     "min": 0,
+     "max": 0
+    },
+    "wdef": {
+     "min": 8,
+     "max": 8
+    }
+   },
+   "spd": 11.1,
+   "med24": 577499,
+   "med7": 520000,
+   "n24": 10,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "thin: 11 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 7694,
+   "item_id": 2041012,
+   "name": "Cape DEX Scroll: Lesser",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 110499,
+   "rules": null,
+   "spd": 216.4,
+   "med24": 124999,
+   "med7": 128888,
+   "n24": 196,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "no cap within 60% of current gives a dip or hold buy (SKIP at cap); nothing to catch"
+  },
+  {
+   "id": 7697,
+   "item_id": 1032018,
+   "name": "Pink-Flowered Earrings, crit_damage 5, mdef 43, slots 5",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 696265,
+   "rules": {
+    "crit_damage": {
+     "min": 5,
+     "max": 5
+    },
+    "mdef": {
+     "min": 43,
+     "max": 43
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    }
+   },
+   "spd": 9.1,
+   "med24": 889444,
+   "med7": 839999,
+   "n24": 4,
+   "rate_wk": 0.065,
+   "call_at_cap": "DIP_BUY",
+   "verdict": "DROP",
+   "why": "thin: 9 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 7699,
+   "item_id": 1032007,
+   "name": "Emerald Earrings, crit_damage 3, mdef 28, slots 5",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 127498,
+   "rules": {
+    "crit_damage": {
+     "min": 3,
+     "max": 3
+    },
+    "mdef": {
+     "min": 28,
+     "max": 28
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    }
+   },
+   "spd": 10.3,
+   "med24": 150000,
+   "med7": 149999,
+   "n24": 7,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "thin: 10 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 7703,
+   "item_id": 2044101,
+   "name": "Two-handed Axe Attack Scroll: Intermediate",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 127500,
+   "rules": null,
+   "spd": 142.0,
+   "med24": 165000,
+   "med7": 150000,
+   "n24": 119,
+   "rate_wk": 0.088,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 80325,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 80,325 (a BUY_TO_HOLD entry, EV +3,605); 142/day, +9%/wk"
+  },
+  {
+   "id": 7704,
+   "item_id": 1092002,
+   "name": "Pan Lid, slots 7, wdef 46",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 170000,
+   "rules": {
+    "slots": {
+     "min": 7,
+     "max": 7
+    },
+    "wdef": {
+     "min": 46,
+     "max": 46
+    }
+   },
+   "spd": 41.3,
+   "med24": 202500,
+   "med7": 220000,
+   "n24": 38,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 115599,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 115,599 (a DIP_BUY entry, EV +341); 41/day, +0%/wk"
+  },
+  {
+   "id": 7705,
+   "item_id": 1082000,
+   "name": "Work Gloves, crit_rate 2, slots 5, wdef 7",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 679999,
+   "rules": {
+    "crit_rate": {
+     "min": 2,
+     "max": 2
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "wdef": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "spd": 10.3,
+   "med24": 1069444,
+   "med7": 799999,
+   "n24": 12,
+   "rate_wk": 0.199,
+   "call_at_cap": "DIP_BUY",
+   "verdict": "DROP",
+   "why": "thin: 10 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 7707,
+   "item_id": 2041016,
+   "name": "Cape INT Scroll: Lesser",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 102000,
+   "rules": null,
+   "spd": 258.4,
+   "med24": 119999,
+   "med7": 119999,
+   "n24": 303,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "no cap within 60% of current gives a dip or hold buy (SKIP at cap); nothing to catch"
+  },
+  {
+   "id": 7708,
+   "item_id": 2040309,
+   "name": "Earring INT Scroll: Intermediate",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 127499,
+   "rules": null,
+   "spd": 479.4,
+   "med24": 150000,
+   "med7": 149999,
+   "n24": 464,
+   "rate_wk": 0.014,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 65024,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 65,024 (a DIP_BUY entry, EV +476); 479/day, +1%/wk"
+  },
+  {
+   "id": 7709,
+   "item_id": 1082000,
+   "name": "Work Gloves, crit_rate 2, slots 3, watk 2, wdef 6",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 807499,
+   "rules": {
+    "crit_rate": {
+     "min": 2,
+     "max": 2
+    },
+    "slots": {
+     "min": 3,
+     "max": 3
+    },
+    "watk": {
+     "min": 2,
+     "max": 2
+    },
+    "wdef": {
+     "min": 6,
+     "max": 6
+    }
+   },
+   "spd": 10.3,
+   "med24": 1025777,
+   "med7": 999999,
+   "n24": 8,
+   "rate_wk": 0.034,
+   "call_at_cap": "DIP_BUY",
+   "verdict": "DROP",
+   "why": "thin: 10 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 7710,
+   "item_id": 1082000,
+   "name": "Work Gloves, crit_rate 2, slots 2, watk 2, wdef 6",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 630499,
+   "rules": {
+    "crit_rate": {
+     "min": 2,
+     "max": 2
+    },
+    "slots": {
+     "min": 2,
+     "max": 2
+    },
+    "watk": {
+     "min": 2,
+     "max": 2
+    },
+    "wdef": {
+     "min": 6,
+     "max": 6
+    }
+   },
+   "spd": 8.0,
+   "med24": 640000,
+   "med7": 644444,
+   "n24": 14,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "thin: 8 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 7711,
+   "item_id": 5680001,
+   "name": "Selective 5-slot Coupon",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 131749,
+   "rules": null,
+   "spd": 467.1,
+   "med24": 159999,
+   "med7": 155000,
+   "n24": 423,
+   "rate_wk": 0.062,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 75096,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 75,096 (a DIP_BUY entry, EV +104); 467/day, +6%/wk"
+  },
+  {
+   "id": 7712,
+   "item_id": 1092002,
+   "name": "Pan Lid, slots 7, wdef 42",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 84999,
+   "rules": {
+    "slots": {
+     "min": 7,
+     "max": 7
+    },
+    "wdef": {
+     "min": 42,
+     "max": 42
+    }
+   },
+   "spd": 44.1,
+   "med24": 90000,
+   "med7": 100000,
+   "n24": 42,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "no cap within 60% of current gives a dip or hold buy (SKIP at cap); nothing to catch"
+  },
+  {
+   "id": 7713,
+   "item_id": 1040067,
+   "name": "Dark Shadow, luk 4, slots 7, wdef 49",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 42500,
+   "rules": {
+    "luk": {
+     "min": 4,
+     "max": 4
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    },
+    "wdef": {
+     "min": 49,
+     "max": 49
+    }
+   },
+   "spd": 33.1,
+   "med24": 49999,
+   "med7": 50000,
+   "n24": 30,
+   "rate_wk": -0.03,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "no cap within 60% of current gives a dip or hold buy (SKIP at cap); nothing to catch"
+  },
+  {
+   "id": 7714,
+   "item_id": 1092002,
+   "name": "Pan Lid, slots 7, wdef 45",
+   "label": "[profit]",
+   "program": "one-rule-deal",
+   "cap": 153000,
+   "rules": {
+    "slots": {
+     "min": 7,
+     "max": 7
+    },
+    "wdef": {
+     "min": 45,
+     "max": 45
+    }
+   },
+   "spd": 42.1,
+   "med24": 179998,
+   "med7": 194000,
+   "n24": 39,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 93330,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 93,330 (a DIP_BUY entry, EV +1,173); 42/day, +0%/wk"
+  },
+  {
+   "id": 9509,
+   "item_id": 1002156,
+   "name": "Dark Pilfer",
+   "label": "[personal]",
+   "program": null,
+   "cap": 180000,
+   "rules": {
+    "luk": {
+     "min": 5,
+     "max": 5
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    },
+    "wdef": {
+     "min": 33
+    }
+   },
+   "verdict": "KEEP",
+   "why": "Ryan's personal buy; not a profit alert, not in the buy-call rules"
+  },
+  {
+   "id": 9511,
+   "item_id": 1092002,
+   "name": "Pan Lid",
+   "label": "[personal]",
+   "program": null,
+   "cap": 140000,
+   "rules": {
+    "wdef": {
+     "min": 42
+    },
+    "acc": {
+     "max": 0
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "verdict": "KEEP",
+   "why": "Ryan's personal buy; not a profit alert, not in the buy-call rules"
+  },
+  {
+   "id": 9512,
+   "item_id": 2040904,
+   "name": "Shield Accuracy Scroll: Lesser",
+   "label": "[personal]",
+   "program": null,
+   "cap": 13500,
+   "rules": null,
+   "verdict": "KEEP",
+   "why": "Ryan's personal buy; not a profit alert, not in the buy-call rules"
+  },
+  {
+   "id": 9515,
+   "item_id": 2040704,
+   "name": "Shoes Speed Scroll: Lesser",
+   "label": "[personal]",
+   "program": null,
+   "cap": 15000,
+   "rules": null,
+   "verdict": "KEEP",
+   "why": "Ryan's personal buy; not a profit alert, not in the buy-call rules"
+  },
+  {
+   "id": 9661,
+   "item_id": 1472016,
+   "name": "Adamantium Avarice",
+   "label": "[profit] play",
+   "program": null,
+   "cap": 55250,
+   "rules": {
+    "crit_rate": {
+     "min": 1,
+     "max": 1
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    },
+    "watk": {
+     "min": 29,
+     "max": 29
+    }
+   },
+   "spd": 48.0,
+   "med24": 64999,
+   "med7": 66666,
+   "n24": 45,
+   "rate_wk": -0.049,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "no cap within 60% of current gives a dip or hold buy (SKIP at cap); nothing to catch"
+  },
+  {
+   "id": 10553,
+   "item_id": 1702325,
+   "name": "Evil Skull",
+   "label": "[profit] plan",
+   "program": "bankroll-24h-2026-12-06",
+   "cap": 2909999,
+   "rules": {
+    "slots": {
+     "min": 0,
+     "max": 0
+    }
+   },
+   "spd": 11.4,
+   "med24": 3799999,
+   "med7": 2499999,
+   "n24": 5,
+   "rate_wk": 0.35,
+   "call_at_cap": "DIP_BUY",
+   "verdict": "DROP",
+   "why": "thin: 11 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 10554,
+   "item_id": 1082000,
+   "name": "Work Gloves",
+   "label": "[profit] plan",
+   "program": "bankroll-24h-2026-12-06",
+   "cap": 2338776,
+   "rules": {
+    "watk": {
+     "min": 4,
+     "max": 4
+    },
+    "wdef": {
+     "min": 6,
+     "max": 6
+    },
+    "slots": {
+     "min": 1,
+     "max": 1
+    },
+    "crit_rate": {
+     "min": 2,
+     "max": 2
+    }
+   },
+   "spd": 2.3,
+   "med24": 2200000,
+   "med7": 2300000,
+   "n24": 4,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "thin: 2 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 10555,
+   "item_id": 1047060,
+   "name": "Ragged Top",
+   "label": "[profit] plan",
+   "program": "bankroll-24h-2026-12-06",
+   "cap": 862221,
+   "rules": {
+    "slots": {
+     "min": 0,
+     "max": 0
+    }
+   },
+   "spd": 15.7,
+   "med24": 950000,
+   "med7": 550000,
+   "n24": 15,
+   "rate_wk": 0.35,
+   "call_at_cap": "BUY_TO_HOLD",
+   "verdict": "DROP",
+   "why": "thin: 16 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 10556,
+   "item_id": 1067047,
+   "name": "Torn-Up Jeans",
+   "label": "[profit] plan",
+   "program": "bankroll-24h-2026-12-06",
+   "cap": 1163999,
+   "rules": {
+    "slots": {
+     "min": 0,
+     "max": 0
+    }
+   },
+   "spd": 8.4,
+   "med24": 1249999,
+   "med7": 999999,
+   "n24": 3,
+   "rate_wk": 0.295,
+   "call_at_cap": "BUY_TO_HOLD",
+   "verdict": "DROP",
+   "why": "thin: 8 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 10557,
+   "item_id": 1082056,
+   "name": "Blue Arten",
+   "label": "[profit] plan",
+   "program": "bankroll-24h-2026-12-06",
+   "cap": 208549,
+   "rules": {
+    "matk": {
+     "min": 4,
+     "max": 4
+    },
+    "int": {
+     "min": 4,
+     "max": 4
+    },
+    "wdef": {
+     "min": 8,
+     "max": 8
+    },
+    "mdef": {
+     "min": 10,
+     "max": 10
+    },
+    "slots": {
+     "min": 3,
+     "max": 3
+    },
+    "crit_rate": {
+     "min": 2,
+     "max": 2
+    }
+   },
+   "spd": 20.3,
+   "med24": 230000,
+   "med7": 200000,
+   "n24": 19,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 141813,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 141,813 (a DIP_BUY entry, EV +1,286); 20/day, +0%/wk"
+  },
+  {
+   "id": 10558,
+   "item_id": 1082086,
+   "name": "Steel Pow",
+   "label": "[profit] plan",
+   "program": "bankroll-24h-2026-12-06",
+   "cap": 144529,
+   "rules": {
+    "dex": {
+     "min": 6,
+     "max": 6
+    },
+    "wdef": {
+     "min": 26,
+     "max": 26
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "crit_rate": {
+     "min": 3,
+     "max": 3
+    }
+   },
+   "spd": 29.4,
+   "med24": 155555,
+   "med7": 149999,
+   "n24": 36,
+   "rate_wk": 0.018,
+   "call_at_cap": "SKIP",
+   "verdict": "CHANGE",
+   "new_cap": 69373,
+   "why": "cap is a plain flip price (SKIP at cap); lower to 69,373 (a DIP_BUY entry, EV +976); 29/day, +2%/wk"
+  },
+  {
+   "id": 10559,
+   "item_id": 1442006,
+   "name": "Crescent Polearm",
+   "label": "[profit] plan",
+   "program": "bankroll-24h-2026-12-06",
+   "cap": 266749,
+   "rules": {
+    "watk": {
+     "min": 69,
+     "max": 69
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "spd": 3.3,
+   "med24": 272500,
+   "med7": 249999,
+   "n24": 2,
+   "rate_wk": 0.162,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "thin: 3 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 10560,
+   "item_id": 1082000,
+   "name": "Work Gloves",
+   "label": "[profit] plan",
+   "program": "bankroll-24h-2026-12-06",
+   "cap": 614332,
+   "rules": {
+    "wdef": {
+     "min": 6,
+     "max": 6
+    },
+    "slots": {
+     "min": 4,
+     "max": 4
+    },
+    "crit_rate": {
+     "min": 5,
+     "max": 5
+    }
+   },
+   "spd": 4.3,
+   "med24": 694999,
+   "med7": 589999,
+   "n24": 4,
+   "rate_wk": 0.162,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "thin: 4 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 10561,
+   "item_id": 2040002,
+   "name": "Hat Accuracy Scroll: Greater",
+   "label": "[profit] plan",
+   "program": "bankroll-24h-2026-12-06",
+   "cap": 3879,
+   "rules": null,
+   "spd": 1240.9,
+   "med24": 3999,
+   "med7": 3999,
+   "n24": 1238,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "no cap within 60% of current gives a dip or hold buy (SKIP at cap); nothing to catch"
+  },
+  {
+   "id": 10562,
+   "item_id": 1332015,
+   "name": "Shinkita",
+   "label": "[profit] plan",
+   "program": "bankroll-24h-2026-12-06",
+   "cap": 760469,
+   "rules": {
+    "watk": {
+     "min": 76,
+     "max": 76
+    },
+    "slots": {
+     "min": 0,
+     "max": 0
+    }
+   },
+   "spd": 7.7,
+   "med24": 755555,
+   "med7": 839999,
+   "n24": 7,
+   "rate_wk": -0.103,
+   "call_at_cap": "SKIP_FALLING",
+   "verdict": "DROP",
+   "why": "thin: 8 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 10563,
+   "item_id": 1002165,
+   "name": "Bronze Crusader Helm",
+   "label": "[profit] plan",
+   "program": "bankroll-24h-2026-12-06",
+   "cap": 324410,
+   "rules": {
+    "dex": {
+     "min": 6,
+     "max": 6
+    },
+    "wdef": {
+     "min": 56,
+     "max": 56
+    },
+    "acc": {
+     "min": 5,
+     "max": 5
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "spd": 1.0,
+   "med24": null,
+   "med7": 368888,
+   "n24": 0,
+   "rate_wk": null,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "thin: 1 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 10564,
+   "item_id": 2048002,
+   "name": "Pet Equip Speed Scroll: Greater",
+   "label": "[profit] plan",
+   "program": "bankroll-24h-2026-12-06",
+   "cap": 16489,
+   "rules": null,
+   "spd": 108.9,
+   "med24": 17999,
+   "med7": 17000,
+   "n24": 278,
+   "rate_wk": 0.156,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "no cap within 60% of current gives a dip or hold buy (SKIP at cap); nothing to catch"
+  },
+  {
+   "id": 10565,
+   "item_id": 1442007,
+   "name": "The Nine Dragons",
+   "label": "[profit] plan",
+   "program": "bankroll-24h-2026-12-06",
+   "cap": 465599,
+   "rules": {
+    "watk": {
+     "min": 74,
+     "max": 74
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "spd": 8.0,
+   "med24": 420000,
+   "med7": 552777,
+   "n24": 7,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "thin: 8 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 10566,
+   "item_id": 2040501,
+   "name": "Overall Armor DEF Scroll: Intermediate",
+   "label": "[profit] plan",
+   "program": "bankroll-24h-2026-12-06",
+   "cap": 16489,
+   "rules": null,
+   "spd": 107.1,
+   "med24": 17500,
+   "med7": 17000,
+   "n24": 243,
+   "rate_wk": 0.059,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "no cap within 60% of current gives a dip or hold buy (SKIP at cap); nothing to catch"
+  },
+  {
+   "id": 10567,
+   "item_id": 1092005,
+   "name": "Mystic Shield",
+   "label": "[profit] plan",
+   "program": "bankroll-24h-2026-12-06",
+   "cap": 315249,
+   "rules": {
+    "wdef": {
+     "min": 20,
+     "max": 20
+    },
+    "mdef": {
+     "min": 42,
+     "max": 42
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    }
+   },
+   "spd": 13.3,
+   "med24": 307777,
+   "med7": 330000,
+   "n24": 18,
+   "rate_wk": -0.09,
+   "call_at_cap": "SKIP_FALLING",
+   "verdict": "DROP",
+   "why": "thin: 13 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 10568,
+   "item_id": 1072128,
+   "name": "Squishy Shoes",
+   "label": "[profit] plan",
+   "program": "bankroll-24h-2026-12-06",
+   "cap": 261899,
+   "rules": {
+    "dex": {
+     "min": 1,
+     "max": 1
+    },
+    "int": {
+     "min": 1,
+     "max": 1
+    },
+    "luk": {
+     "min": 2,
+     "max": 2
+    },
+    "mdef": {
+     "min": 7,
+     "max": 7
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "wdef": {
+     "min": 17,
+     "max": 17
+    }
+   },
+   "verdict": "DROP",
+   "why": "only 0 same-roll sales in 30d; thin, not forecastable",
+   "spd": 0
+  },
+  {
+   "id": 10569,
+   "item_id": 1072128,
+   "name": "Squishy Shoes",
+   "label": "[profit] plan",
+   "program": "bankroll-24h-2026-12-06",
+   "cap": 280760,
+   "rules": {
+    "dex": {
+     "min": 1,
+     "max": 1
+    },
+    "int": {
+     "min": 1,
+     "max": 1
+    },
+    "luk": {
+     "min": 2,
+     "max": 2
+    },
+    "mdef": {
+     "min": 7,
+     "max": 7
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "wdef": {
+     "min": 18,
+     "max": 18
+    }
+   },
+   "verdict": "DROP",
+   "why": "only 4 same-roll sales in 30d; thin, not forecastable",
+   "spd": 0
+  },
+  {
+   "id": 10570,
+   "item_id": 1082078,
+   "name": "Dark Clench",
+   "label": "[profit] plan",
+   "program": "bankroll-24h-2026-12-06",
+   "cap": 129009,
+   "rules": {
+    "acc": {
+     "min": 6,
+     "max": 6
+    },
+    "crit_rate": {
+     "min": 3,
+     "max": 3
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "wdef": {
+     "min": 38,
+     "max": 38
+    }
+   },
+   "spd": 1.7,
+   "med24": 112499,
+   "med7": 122499,
+   "n24": 2,
+   "rate_wk": -0.172,
+   "call_at_cap": "SKIP_FALLING",
+   "verdict": "DROP",
+   "why": "thin: 2 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 10571,
+   "item_id": 1051016,
+   "name": "Dark Avenger",
+   "label": "[profit] plan",
+   "program": "bankroll-24h-2026-12-06",
+   "cap": 87299,
+   "rules": {
+    "hp": {
+     "min": 5,
+     "max": 5
+    },
+    "luk": {
+     "min": 7,
+     "max": 7
+    },
+    "slots": {
+     "min": 10,
+     "max": 10
+    },
+    "wdef": {
+     "min": 83,
+     "max": 83
+    }
+   },
+   "spd": 14.1,
+   "med24": 90000,
+   "med7": 89999,
+   "n24": 14,
+   "rate_wk": -0.02,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "thin: 14 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 10572,
+   "item_id": 1082058,
+   "name": "Aqua Brace",
+   "label": "[profit] plan",
+   "program": "bankroll-24h-2026-12-06",
+   "cap": 161989,
+   "rules": {
+    "crit_rate": {
+     "min": 2,
+     "max": 2
+    },
+    "dex": {
+     "min": 5,
+     "max": 5
+    },
+    "slots": {
+     "min": 5,
+     "max": 5
+    },
+    "wdef": {
+     "min": 18,
+     "max": 18
+    }
+   },
+   "spd": 6.7,
+   "med24": 152999,
+   "med7": 129999,
+   "n24": 6,
+   "rate_wk": 0.188,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "thin: 7 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 10573,
+   "item_id": 1102012,
+   "name": "Black Justice Cape",
+   "label": "[profit] plan",
+   "program": "bankroll-24h-2026-12-06",
+   "cap": 167055,
+   "rules": {
+    "acc": {
+     "min": 7,
+     "max": 7
+    },
+    "luk": {
+     "min": 1,
+     "max": 1
+    },
+    "mdef": {
+     "min": 7,
+     "max": 7
+    },
+    "slots": {
+     "min": 0,
+     "max": 0
+    },
+    "wdef": {
+     "min": 16,
+     "max": 16
+    }
+   },
+   "spd": 2.6,
+   "med24": 163333,
+   "med7": 149999,
+   "n24": 3,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "thin: 3 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 10574,
+   "item_id": 1061068,
+   "name": "Dark Shadow Pants",
+   "label": "[profit] plan",
+   "program": "bankroll-24h-2026-12-06",
+   "cap": 116399,
+   "rules": {
+    "luk": {
+     "min": 5,
+     "max": 5
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    },
+    "wdef": {
+     "min": 35,
+     "max": 35
+    }
+   },
+   "spd": 1.1,
+   "med24": 119999,
+   "med7": 172499,
+   "n24": 1,
+   "rate_wk": -0.35,
+   "call_at_cap": "SKIP_FALLING",
+   "verdict": "DROP",
+   "why": "thin: 1 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  },
+  {
+   "id": 10575,
+   "item_id": 1040067,
+   "name": "Dark Shadow",
+   "label": "[profit] plan",
+   "program": "bankroll-24h-2026-12-06",
+   "cap": 67899,
+   "rules": {
+    "luk": {
+     "min": 4,
+     "max": 4
+    },
+    "slots": {
+     "min": 7,
+     "max": 7
+    },
+    "wdef": {
+     "min": 52,
+     "max": 52
+    }
+   },
+   "spd": 9.1,
+   "med24": 68649,
+   "med7": 65493,
+   "n24": 10,
+   "rate_wk": 0.0,
+   "call_at_cap": "SKIP",
+   "verdict": "DROP",
+   "why": "thin: 9 same-roll sales/day (<20); not forecastable and thin items are excluded from buy lists"
+  }
+ ]
+}

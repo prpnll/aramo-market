@@ -1,0 +1,6 @@
+{
+  "_doc": "Item -> the source that adds new copies. ends_at past = supply fixed; within 14d = SOURCE ENDS flag. Read by trend.events(). Sources: knowledge/cash-shop/current-rotation.md, chief/known.md 2026-12-06 12:44.",
+  "items": {
+    "1112227": {"name": "Ink-and-Wash Thought Bubble Ring", "source": "Aurora MFC (Season 1)", "ends_at": "2027-01-13T08:59:00+01:00"}
+  }
+}

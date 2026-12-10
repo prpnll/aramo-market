@@ -1,0 +1,15 @@
+BUY_FLIP {'n': 1, 'profit': 125500, 'per_trade': 125500, 'hit_rate': 1.0, 'fill_rate': 1.0, 'capital': 990000, 'roi': 0.1268, 'thin_profit': 125500}
+    worst: Overall Armor LUK Scroll: Intermediate 12-05 09:00 ask 990000 target 1149999 profit 125500
+BUY_TO_HOLD {'n': 4, 'profit': -2164535, 'per_trade': -541133, 'hit_rate': 0.25, 'fill_rate': 0.25, 'capital': 30301109, 'roi': -0.0714, 'thin_profit': -2296889}
+    worst: Steely Throwing Knives 12-03 09:00 ask 24111111 target 26818999 profit -2296889
+    worst: Icicle 12-02 21:00 ask 1449999 target 1786999 profit -237499
+DIP_BUY {'n': 5, 'profit': 1502352, 'per_trade': 300470, 'hit_rate': 1.0, 'fill_rate': 1.0, 'capital': 7474998, 'roi': 0.201, 'thin_profit': 0}
+    worst: Kumbi Throwing Stars 12-02 09:00 ask 1050000 target 1199999 profit 114000
+    worst: Dagger Attack Scroll: Intermediate 11-29 09:00 ask 425000 target 574999 profit 132750
+OLD_FLIP {'n': 260, 'profit': 1247378, 'per_trade': 4797, 'hit_rate': 0.992, 'fill_rate': 0.992, 'capital': 131664446, 'roi': 0.0095, 'thin_profit': -2529907}
+    worst: Steely Throwing Knives 12-03 09:00 ask 24111111 target 24999999 profit -2771111
+    worst: Cape STR Scroll: Intermediate 12-03 09:00 ask 474000 target 498999 profit -42350
+ACCUMULATE {'n': 0, 'profit': 0, 'note': 'no trades in the window (untested)'}
+EVENT_PRE {'n': 0, 'profit': 0, 'note': 'no trades in the window (untested)'}
+SKIP_FALLING {'n': 0, 'profit': 0, 'note': 'no-buy call'}
+WATCH_BOTTOM {'n': 0, 'profit': 0, 'note': 'no-buy call'}

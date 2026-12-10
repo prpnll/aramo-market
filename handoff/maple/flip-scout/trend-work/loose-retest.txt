@@ -1,0 +1,52 @@
+LOOSE-TRIGGER RETEST of the 3 off strategies (dr eggbot, 2026-12-08). Nothing enabled; no live code changed (loosened triggers live only in flip-scout/backtest_loose.py).
+History: sales from Oct 30, listings from 2026-11-25 23:51, data to 2026-12-08 09:36. 273 items, thin filter >=20 sales/day on, 3% floored fee, decisions 09:00/21:00.
+Slot cost = full_only (same as slot-cost-backtest): 40k/day only on hold days the shop was observed at 24/24. It never was (max 23/24), so it is 0; flat40k shown for reference.
+Split: levels fixed in advance; tuned (picked) ONLY on entries before Nov 19 00:00; graded on entries from Nov 19 (held-out).
+'realistic fill' = same entries priced at the 2nd-lowest live ask (listings era) or the median sale price of the next 2h (sales-proxy era) instead of the minimum.
+
+WHY THEY NEVER FIRED (diagnostics over 5877 decisions, 2416 with listings):
+  live calls: {'BUY_FLIP': 1, 'BUY_TO_HOLD': 50, 'DIP_BUY': 62, 'SKIP': 5310, 'SKIP_FALLING': 273, 'WATCH_BOTTOM': 181}
+  BUY_FLIP (live: not falling, not DIP/HOLD, flip EV>0 and >=3% of ask; EV = sell at the median 24h price in 2d, minus ask, minus 2 x 40k flat slot cost): 5311 decisions reach the flip stage, 2361 have an ask >=10% under the median (those are DIP_BUY-sized only on paper), but only 5 pass EV>0 and 1 pass the 3% margin. The flat 80k slot charge plus 3% fee swallows the edge on anything with a median under ~1M.
+  ACCUMULATE (live: new listings in last 24h < 70% of the prior 24h with >=3 prior, or a limited source ended / ends in 14d; not falling; EV>0 over 2/3/7d): supply_drying fired in only 36 of 2416 listings-era decisions, and none then passed EV>0 under the flat slot cost. The one limited-source item (Thought Bubble Ring) ends Jan 13, over 14d out. Before Nov 25 there are no listings, so the trigger cannot fire at all.
+  EVENT_PRE (live: avg past-patch lift >=+5% and next patch within 3d and EV>0): patch_dates.json 'upcoming' only holds Dec 9, which is after the sales window, so patch_in was never set inside the history (n=0 by construction). With the scheduled patches injected as 'upcoming' (v2.0.0 Forgotten Hollow, v2.1.0 maint, v3.0.0 Hearth and Hollow (announced)) the live rule fires only 3 times (patch EV haircut -10% + flat slot cost).
+  Past patch / event dates in the window (from patch_dates.json, news/timeline, knowledge/events/patch-timeline.md): Oct 31 00:25 emergency maint, Nov 5 01:54 unscheduled maint (both unannounced), Nov 18 19:37 v2.0.0 (announced), Nov 24 18:16 v2.1.0 (announced), Dec 9 v3.0.0 (announced; no outcome yet).
+
+LEVELS (L0 = today's live trigger):
+  BUY_FLIP   hold 2d, list at median_24h. L1 margin 1.5%, slot 0 in gate | L2 margin 0%, slot 0 | L3 margin 0%, slot 0, also takes mild falls (rate > -1.5%/d)
+  ACCUMULATE hold best of 2/3/7d. L1 new<85% of prior (>=3 prior), slot 0 | L2 any drop in new listings (>=2 prior), slot 0 | L3 L2 or live listings down >=25% vs 24h ago
+  EVENT_PRE  hold = days-to-patch+1 (2-4d), list at median x exp(rate*d + 0.5*avg lift). L1 avg lift >=2%, patch within 3d | L2 lift >=0% | L3 ignores lift, patch within 5d
+
+== BUY_FLIP   (train pick = L1)
+  L0  train n=  0 hit=   - net=         +0 | held n=  1 hit=100% net=   +149,000 worst=149000 | realistic fill: train hit=- net=+0  held hit=100% net=+49,001 | flat40k held net=+69,000
+  L1  train n=558 hit=100% net= +6,617,322 | held n=674 hit=100% net= +5,593,134 worst=-158889 | realistic fill: train hit=18% net=-2,241,288  held hit=47% net=-812,673 | flat40k held net=-48,326,865
+  L2  train n=569 hit=100% net= +6,319,544 | held n=724 hit=100% net= +5,493,626 worst=-158889 | realistic fill: train hit=15% net=-2,779,557  held hit=45% net=-1,305,356 | flat40k held net=-52,426,373
+  L3  train n=577 hit=100% net= +6,337,306 | held n=740 hit=100% net= +5,595,744 worst=-158889 | realistic fill: train hit=16% net=-2,780,028  held hit=45% net=-1,551,601 | flat40k held net=-53,604,255
+
+== ACCUMULATE   (train pick = none: train n=0)
+  L0  train n=  0 hit=   - net=         +0 | held n=  0 hit=   - net=         +0 worst=- | realistic fill: train hit=- net=+0  held hit=- net=+0 | flat40k held net=+0
+  L1  train n=  0 hit=   - net=         +0 | held n= 70 hit=100% net=   +854,852 worst=1 | realistic fill: train hit=- net=+0  held hit=64% net=+292,214 | flat40k held net=-11,185,147
+  L2  train n=  0 hit=   - net=         +0 | held n=212 hit=100% net= +1,682,953 worst=1 | realistic fill: train hit=- net=+0  held hit=64% net=+795,694 | flat40k held net=-24,717,046
+  L3  train n=  0 hit=   - net=         +0 | held n=249 hit=100% net= +1,834,403 worst=-31000 | realistic fill: train hit=- net=+0  held hit=62% net=+634,280 | flat40k held net=-27,725,596
+
+== EVENT_PRE   (train pick = L3)
+  L0  train n=  3 hit=100% net=   +291,819 | held n=  0 hit=   - net=         +0 worst=- | realistic fill: train hit=100% net=+90,264  held hit=- net=+0 | flat40k held net=+0
+  L1  train n= 59 hit= 90% net= +1,419,585 | held n= 48 hit= 98% net= +1,241,998 worst=-22738 | realistic fill: train hit=75% net=+300,495  held hit=79% net=+406,060 | flat40k held net=-6,358,002
+  L2  train n= 62 hit= 90% net= +1,422,796 | held n= 57 hit= 98% net= +1,362,434 worst=-22738 | realistic fill: train hit=74% net=+297,679  held hit=75% net=+427,792 | flat40k held net=-7,637,566
+  L3  train n=133 hit= 99% net= +1,841,721 | held n=128 hit= 99% net= +2,043,466 worst=-23199 | realistic fill: train hit=28% net=-205,952  held hit=34% net=-218,823 | flat40k held net=-14,236,534
+
+REALIZED PATCH EFFECT (median sale 3d after vs 3d before, >=20/day items): Oct 31 emergency maint (unannounced): 57 items, median +15.5%, up>=5%: 77%, down>=5%: 4%; Nov 5 unscheduled maint (unannounced): 69 items, median +16.7%, up>=5%: 72%, down>=5%: 7%; Nov 18 v2.0.0 (scheduled): 73 items, median -3.4%, up>=5%: 20%, down>=5%: 40%; Nov 24 v2.1.0 (scheduled): 87 items, median +0.0%, up>=5%: 29%, down>=5%: 20%
+
+OVERFITTING / TRUST FLAGS
+  - Min-ask fill is optimistic (sales-proxy = lowest real sale in the next 2h = hindsight; listings = lowest live ask, which usually vanishes in 20-30 min). altfill = same entries re-priced at 2nd-lowest live ask (listings) or median sale price of the next 2h (proxy).
+  - full_only slot cost is 0 because Aramo's shop was never observed at 24/24 (max 23). At the flat 40k/day every loosened level loses tens of millions.
+  - ACCUMULATE has no train data by construction. EVENT_PRE has one patch in train (v2.0.0) and one in held-out (v2.1.0); trades inside a patch are not independent.
+  - No live code or switch was changed; the loosened triggers exist only in flip-scout/backtest_loose.py.
+  - BUY_FLIP: 558 train and 674 held-out trades at ~8k each. The held-out result matches train, so no tuning overfit, but the sign flips with a realistic fill, so the edge is the fill assumption, not the trigger.
+  - EVENT_PRE L3 'wins' on train because it has the most trades; it has no patch signal and is negative with a realistic fill.
+
+VERDICTS
+  BUY_FLIP: NOT worth turning on. Train pick L1: held-out n=674, hit 99.9%, +5.59M at the minimum-ask fill, but that fill is optimistic: with a realistic fill (2nd-lowest live ask / typical 2h price) held-out hit 47%, net -0.81M. Edge is ~8k per trade; flat 40k/day slot cost makes it -48M.
+  ACCUMULATE: NOT worth turning on yet. Train n=0 (supply-drying needs listings, which start Nov 25), so no tuning was possible. Held-out L2 n=212, hit 100% at min-ask fill (+1.68M) but 64% hit and +0.80M (3.8k/trade) with a realistic fill, one 12-day window, 68-166 items, no train check.
+  EVENT_PRE: NOT worth turning on. Train pick L3 ignores the patch-lift signal and is a flip in disguise: held-out +2.04M at min fill, -0.22M with realistic fill. L1/L2 (pe-gated) held-out n=48-57, hit 98%, +1.24-1.36M (+0.41-0.43M realistic fill) but all fills are sales-proxy, only 2 scheduled patches, and the scheduled patches did not lift prices (Nov 18 median -3.4%, Nov 24 0.0%); the +15% lifts were the two unannounced launch-phase maintenances.
+
+Next evidence: Dec 9 v3.0.0 is the first patch with listings data. Shadow-log EVENT_PRE L1/L2 and ACCUMULATE L1 (no buys) through it, then regrade. Rerun: python3 flip-scout/backtest_loose.py (about 4 min).

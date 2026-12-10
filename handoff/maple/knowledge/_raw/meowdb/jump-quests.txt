@@ -1,0 +1,132 @@
+← All guides
+World4 min read·By Nia Meow·Updated 2026-11-05
+Jump Quests in MapleStory Classic World
+ContentsShumi's subway jump quest1/5
+John's Deep Forest of Patience is the jump quest to plan around. Its third run rewards Pink-Flowered Earrings, a Lv 60 earring with 5 slots and +5 Crit Damage. Victoria Island has two more jump quest chains at launch, and Pet-Walking Road in Henesys has no quest at all.
+Jump quest | Start | Level | Stages | Best reward | 
+Shumi's subway jump quest | Shumi, Kerning City | 35 | 10 maps | Mana Elixir x30 + 10,000 mesos | 
+John's Deep Forest of Patience | John, Lith Harbor | 65 | 7 maps | Pink-Flowered Earrings (Lv 60) | 
+Sabitrama's Forest of Patience | Sabitrama, Sleepywood | 25, then 50 | 5 maps | Star Rock | 
+Pet-Walking Road | Henesys Park portal | Any | 1 map | No quest | 
+Shumi's subway jump quest
+Kerning City Subway, Construction Site B1 to B3
+Start: Shumi in Kerning City
+Get in: Show a ticket at The Ticket Gate in Subway Ticketing Booth. Each floor (B1, B2, B3) takes its own ticket.
+Map rules on every stage
+No movement skills
+No summoning bags
+No Mystic Door
+No Teleport Rock
+Each Subway Depot, the last map of a floor, has a 99-minute timer. When it runs out, you go back to Kerning City.
+Stages
+B1 <Area 1> · Quest 10312
+B1 <Area 2> · Quest 10312
+B1 <Subway Depot> · Quest 10312
+B2 <Area 1> · Quest 10313
+B2 <Area 2> · Quest 10313
+B2 <Subway Depot> · Quest 10313
+B3 <Area 1> · Quest 10314
+B3 <Area 2> · Quest 10314
+B3 <Area 3> · Quest 10314
+B3 <Subway Depot> · Quest 10314
+Quests, in order
+Shumi's Lost Coin
+Level 35+Bring back Shumi's Coin x1
+6,720 EXP, 1,111 mesos, 1 fame; Return Scroll - Nearest Town x5, Return Scroll to Lith Harbor x3, Return Scroll to Ellinia x3, Return Scroll to Perion x3, Return Scroll to Henesys x3, Return Scroll to Kerning City x3, Return Scroll to Sleepywood x3
+Shumi's Lost Roll of Cash
+Level 35+Bring back Shumi's Roll of Cash x1
+6,720 EXP, 1,111 mesos, 2 fame; Blue Potion x30
+Shumi's Lost Sack of Cash
+Level 35+Bring back Shumi's Sack of Cash x1
+6,720 EXP, 10,000 mesos, 3 fame; Mana Elixir x30
+Quest | Level | Bring back | Reward | 
+Shumi's Lost Coin | 35+ | Shumi's Coin x1 | 6,720 EXP, 1,111 mesos, 1 fame; Return Scroll - Nearest Town x5, Return Scroll to Lith Harbor x3, Return Scroll to Ellinia x3, Return Scroll to Perion x3, Return Scroll to Henesys x3, Return Scroll to Kerning City x3, Return Scroll to Sleepywood x3 | 
+Shumi's Lost Roll of Cash | 35+ | Shumi's Roll of Cash x1 | 6,720 EXP, 1,111 mesos, 2 fame; Blue Potion x30 | 
+Shumi's Lost Sack of Cash | 35+ | Shumi's Sack of Cash x1 | 6,720 EXP, 10,000 mesos, 3 fame; Mana Elixir x30 | 
+John's Deep Forest of Patience
+Sleepywood
+Start: John in Lith Harbor
+Get in: Talk to the Mysterious Statue in Sleepywood.
+Map rules on every stage
+No Haste or other movement skills
+No summoning bags
+No Teleport Rock
+Speed and Jump set to default
+All three runs start at level 65, up from 45 before launch. The earrings need level 60 to wear.
+Stages
+<Step 1> · Quest 10006
+<Step 2> · Quest 10006
+<Step 3> · Quest 10007
+<Step 4> · Quest 10007
+<Step 5> · Quest 10008
+<Step 6> · Quest 10008
+<Step 7> · Quest 10008
+Quests, in order
+John's Pink Flower Basket
+Level 65+Bring back Pink Viola x10
+25,900 EXP, 2,032 mesos, 1 fame; Screw x30
+John's Present
+Level 65+Bring back Blue Viola x20
+25,900 EXP, 2,032 mesos, 1 fame; the glove for your job: Work Gloves, Dark Clench, Dark Manute, Dark Garner, Steel Pow
+John's Last Present
+Level 65+Bring back White Viola x30
+25,900 EXP, 2,032 mesos, 3 fame; Pink-Flowered Earrings
+Quest | Level | Bring back | Reward | 
+John's Pink Flower Basket | 65+ | Pink Viola x10 | 25,900 EXP, 2,032 mesos, 1 fame; Screw x30 | 
+John's Present | 65+ | Blue Viola x20 | 25,900 EXP, 2,032 mesos, 1 fame; the glove for your job: Work Gloves, Dark Clench, Dark Manute, Dark Garner, Steel Pow | 
+John's Last Present | 65+ | White Viola x30 | 25,900 EXP, 2,032 mesos, 3 fame; Pink-Flowered Earrings | 
+Ad blocked? Fair. NiaDB pays for catnip with ads. No hard feelings.Tip jar →
+Sabitrama's Forest of Patience
+Ellinia
+Start: Sabitrama in Sleepywood
+Get in: Talk to Shane in Ellinia. He charges an entrance fee until you finish the first quest.
+Map rules on every stage
+No Haste or other movement skills, except on Step 3
+No summoning bags
+No Teleport Rock
+Speed and Jump set to default
+Arwen the Fairy in Ellinia trades Star Rocks too. If the rock is all you want, skip the second run.
+Stages
+<Step 1> · Quest 10509
+<Step 2> · Quest 10509
+<Step 3> · Quest 10510
+<Step 4> · Quest 10510
+<Step 5> · Quest 10510
+Quests, in order
+Sabitrama and the Diet Medicine
+Level 25+Bring back Pink Anthurium x1
+3,060 EXP, 804 mesos, 1 fame; One of: Overall Armor DEF Scroll: Intermediate or Overall Armor DEF Scroll: Greater
+Sabitrama's Anti-Aging Medicine
+Level 50+Bring back Double-Rooted Red Ginseng x1
+12,900 EXP, 1,579 mesos, 2 fame; Star Rock
+Quest | Level | Bring back | Reward | 
+Sabitrama and the Diet Medicine | 25+ | Pink Anthurium x1 | 3,060 EXP, 804 mesos, 1 fame; One of: Overall Armor DEF Scroll: Intermediate or Overall Armor DEF Scroll: Greater | 
+Sabitrama's Anti-Aging Medicine | 50+ | Double-Rooted Red Ginseng x1 | 12,900 EXP, 1,579 mesos, 2 fame; Star Rock | 
+Pet-Walking Road
+Henesys
+Get in: Take the portal from Henesys Park. No quest or entry item.
+Map rules on every stage
+No Haste or other movement skills
+Stages
+Pet-Walking Road · Free map
+GM event jump maps
+Two GM events run on jump maps and only open on scheduled event days. Talk to Paul in Lith Harbor while the event is on.
+Physical Fitness Test has 13 maps across three tracks: Standard, Easy and Normal. Speed and Jump reset to default. No Haste or Teleport.
+Up and Up: three portal-choice stages. Jumping itself is blocked on these maps, and so are Haste and Teleport.
+Contents5
+1Shumi's subway jump quest
+2John's Deep Forest of Patience
+3Sabitrama's Forest of Patience
+4Pet-Walking Road
+5GM event jump maps
+Random Dad Joke
+I followed a training guide so closely, the Stumps started taking notes.
+More guides
+World
+What is MapleStory Classic World?
+World
+Forgotten Hollow Guide: Quests, Monsters and Maps (Lv 39-60)
+Classes
+Beginner's Guide: MapleStory Classic World
+Comments
+Loading comments...

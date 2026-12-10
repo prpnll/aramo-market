@@ -1,0 +1,851 @@
+
+The holiday season has arrived in Happyville and you can get into the holiday spirit by Decorating the Christmas Tree! While you're In Preparation for the Party, receive A Gift from Cliff. Party up and help Zelya find her way home in The Road Home Party Quest, then head over to Florina Beach to challenge the new boss, King Clang! Keep an eye out for Winter Boxes as you ring in the new year with our New Year’s Celebration.
+TABLE OF CONTENTS
+The v.3.0 update is coming soon on December 9, 2026!
+New Updates
+Guild
+The Road Home Party Quest
+New Boss: King Clang
+New Quests
+New Equipment
+Job Skill Changes
+Map and Mob Changes
+Housing Changes
+Crafting Changes
+General Changes and Bug Fixes
+Seasonal Event: Happyville
+Happyville
+Decorating the Christmas Tree
+In Preparation for the Party
+Find the Lost Rudolph
+Torr’s Antlers
+Tasty Snowball from Happyville
+A Gift from Cliff
+Maple Claws’ Gift Box
+Other Events
+New Year’s Celebration
+Winter Box
+NEW UPDATES
+Guild
+Create your own guild or join an existing one with other Maplers, because adventures are always better together!
+Creating and Joining a Guild
+Visit Mariel at the Guild Headquarters located in Lith Harbor to create a guild.
+The following requirements must be met to create a guild:
+Characters Lv. 25 and above
+Not currently in a guild
+Have 500,000 mesos
+Characters Lv. 10 and above can join a guild by accepting a guild invitation.
+Guild members with invitation permissions can send invites to other players through the Guild UI or by right-clicking their character.
+Guilds can be disbanded by talking to Mariel.
+Guild Journal and Chat
+Access the Guild Journal through the Guild UI to view your guild's history and achievements!
+The Guild UI can be opened by using the newly added  Guild hotkey.
+Communicate with other guild members using the newly added Guild Chat option.
+Notifications for guild activities and certain achievements will appear in Guild Chat.
+Guild Management
+View your guild information, member list, notices, and access various guild management features through the Guild UI.
+Guilds have five default ranks, which can be customized:
+Master
+Officer
+Veteran
+Member
+Recruit
+Guild Masters can assign permissions to certain ranks to manage the following:
+Invite other players to the guild.
+Change the rank of other guild members.
+Remove guild members from the guild.
+Create or edit guild notices.
+Create or change the guild emblem.
+Manage guild ranks and their permissions.
+Guild Masters can transfer guild leadership to another guild member through the Guild UI.
+The Guild Capacity starts at 20 and can be expanded to a maximum of 200 members by talking to Mariel and spending mesos.
+Guild Capacity Expansion Prices
+Guild Capacity
+Price (Mesos)
+20
+Default
+25
+250,000
+30
+300,000
+35
+350,000
+40
+400,000
+45
+450,000
+50
+500,000
+55
+550,000
+60
+600,000
+65
+650,000
+70
+700,000
+75
+750,000
+80
+800,000
+85
+850,000
+90
+900,000
+95
+950,000
+100
+1,000,000
+105
+1,050,000
+110
+1,100,000
+115
+1,150,000
+120
+1,200,000
+125
+1,250,000
+130
+1,300,000
+135
+1,350,000
+140
+1,400,000
+145
+1,450,000
+150
+1,500,000
+155
+1,550,000
+160
+1,600,000
+165
+1,650,000
+170
+1,700,000
+175
+1,750,000
+180
+1,800,000
+185
+1,850,000
+190
+1,900,000
+195
+1,950,000
+200
+2,000,000
+Guilds will become dormant if no guild members Lv. 25 or above have logged in for a certain period of time.
+Guild Maximum Capacity
+Inactivity Period
+20
+30 days
+25 - 200
+60 days
+Dormant guilds will have their guild name changed to a random name. All other guild information will be kept.
+The original guild name will not be restored even if the guild becomes active again.
+Guild Emblem and Tag
+Talk to Inky in the Guild Headquarters to create or change your guild emblem.
+Customize your guild emblem by selecting various frames, symbols, and colors. You can also have an emblem randomly generated.
+Emblem
+Price (Mesos)
+Random Guild Emblem
+250,000
+Custom Guild Emblem
+1,000,000
+A Guild Tag can be registered which displays the guild’s name and emblem below the character name of each guild member.
+Guild Tags last for 30 days and the registration cost is based on the guild’s maximum member capacity.
+Guild Tags can be extended by an additional 30 days when the remaining duration is 7 days or less.
+Maximum Capacity
+Price (Mesos)
+20
+500,000
+25
+550,000
+50
+800,000
+100
+1,300,000
+150
+1,800,000
+200
+2,300,000
+Back to Top
+The Road Home Party Quest
+The old road to Zelya’s home is filled with dangers and she needs your help! Team up with other players to guide her safely back home.
+Requirements
+Characters Lv. 41 and above.
+Completed the ‘Light for the Road’ quest.
+Talk to Moss Firefly located in The Faded Threshold to start the quest.
+Must be in a party of 3 - 4.
+Windia: Available only on Channels 10 - 14.
+Zenith: Available only on Channels 5 - 6.
+How to Participate
+Talk to Moss Firefly located in The Faded Threshold to enter the Road Home Party Quest.
+The party quest has a 45-minute time limit.
+The Road Home Party Quest has 5 stages. Work together with your party and solve puzzles, defeat monsters, and take on Darkwood for a chance to obtain the newly added  Firefly Earrings!
+Receive EXP for each stage cleared. Clear the final stage to randomly receive items like potions, scrolls, and equipment.
+After clearing the party quest, players can enter a bonus map to hunt monsters.
+Enter Zelya’s house after clearing the party quest to automatically receive Zelya’s Magic Box: Untradable, Permanent.
+Open Zelya’s Magic Box to randomly receive rewards such as potions, scrolls, equipment, and furniture.
+Blossom Antennae
+Moonlight Antennae
+Sprout Antennae
+Moss Antennae
+Zelya's Bronze Statue
+Zelya's Golden Statue
+Zelya's Platinum Statue
+Break boxes inside Zelya’s house for a chance to obtain potions, materials, and furniture.
+Hollow Bakery Basket
+Glowshroom Planter
+Hollow Oak Dresser
+Hollow Nest Bed
+Firefly Lantern
+Back to Top
+New Boss: King Clang
+A new boss, King Clang, is ready to clash with the bravest in Florina Beach.
+Challenge King Clang (Lv. 50) by entering the map, The King’s Sandbar.
+Added a new quest, ‘[Defeat King Clang!]’
+Added the following new maps:
+Scorching Sand
+The King's Sandbar
+Back to Top
+New Quests
+New quests are available in Lith Harbor, Henesys, Ellinia, Florina Beach, and Forgotten Hollow.
+Lith Harbor Quests:
+‘[A Hero's Welcome]’
+Henesys Quests:
+‘[Jenny's Big Show]’
+Ellinia Quests:
+‘[The Circulation Desk]’
+‘[Mar’s Forest Watch]’
+‘[Shane’s Spicy Stew]’
+Florina Beach Quests:
+‘[Word from the Docks]’
+‘[Florina Food Fight]’
+Forgotten Hollow Quests:
+‘Light for the Road’
+‘[The Road Home]’
+Note: Quest names shown in brackets indicate quest chains.
+Back to Top
+New Equipment
+New weapons and a shield have been added!
+ Manhole Cover (Shield)
+Req Lv: 30
+Req Job: Warrior, Thief
+Weapon Defense: +56
+ Kaiser (One-handed Axe)
+Req Lv: 45
+Req Job: Warrior
+Req STR: 90
+Req DEX: 40
+Attack Speed: Fast
+Weapon Attack: +65
+ Iron Truncheon (One-handed Blunt Weapon)
+Req Lv: 45
+Req Job: Warrior
+Req STR: 90
+Req DEX: 40
+Attack Speed: Fast
+Weapon Attack: +64
+ Bardiche (Two-handed Axe)
+Req Lv: 45
+Req Job: Warrior
+Req STR: 95
+Req DEX: 45
+Attack Speed: Fast
+Weapon Attack: +65
+ Spiked Mace (Two-handed Blunt Weapon)
+Req Lv: 45
+Req Job: Warrior
+Req STR: 95
+Req DEX: 45
+Attack Speed: Average
+Weapon Attack: +67
+ Heavenpiercer (Spear)
+Req Lv: 45
+Req Job: Warrior
+Req STR: 95
+Req DEX: 45
+Attack Speed: Slow
+Weapon Attack: +67
+ Ascetic Path (Polearm)
+Req Lv: 45
+Req Job: Warrior
+Req STR: 95
+Req DEX: 45
+Attack Speed: Slow
+Weapon Attack: +70
+Back to Top
+Job Skill Changes
+[Developer Team Comment]
+After reviewing hunting efficiency across 2nd Job Advancements, we've identified several areas that could be improved. With this update, we're looking to narrow the gap in hunting efficiency between jobs while bringing out the unique strengths of each job. We've made adjustments to skill damage, mobility, skill effects, and resource costs.
+We’ll continue to review player feedback and analyze data to make further job balance improvements in future updates.
+Warrior
+Swordsman
+Slash Blast
+Updated the skill description.
+Fighter
+Axe Mastery
+Chance to Inflict Bleed (Lv. 1 - 20): 5% - 25% → 20% - 40%
+Final Attack: Axe
+Changed so the skill always triggers a swinging attack.
+Updated the skill description.
+Rush
+Distance (Lv. 1 - 20): 130 - 150 → 140 - 160
+Changed so the skill can now be used with a Dagger equipped.
+Page
+Final Attack: Sword
+Damage (Lv. 1 - 30): 270% - 360% → 280% - 370%
+Final Attack: Blunt Weapon
+Damage (Lv. 1 - 30): 270% - 360% → 280% - 370%
+Changed so the skill always triggers a swinging attack.
+Updated the skill description.
+Rush
+Distance (Lv. 1 - 20): 130 - 150 → 140 - 160
+Changed so the skill can now be used with a Dagger equipped.
+Spearman
+Final Attack: Spear
+Maximum HP Recovery per Attack: 15% → 10% of Max HP
+Added a 30-second cooldown to the HP recovery effect.
+The cooldown only applies to the HP recovery effect and does not affect the activation of Final Attack.
+Changed so the skill always triggers a stabbing attack.
+Updated the skill description.
+Final Attack: Polearm
+Maximum HP Recovery per Attack: 15% → 10% of Max HP
+Added a 30-second cooldown to the HP recovery effect.
+The cooldown only applies to the HP recovery effect and does not affect the activation of Final Attack.
+Changed so the skill always triggers a swinging attack.
+Updated the skill description.
+Rush
+Distance (Lv. 1 - 20): 130 - 150 → 140 - 160
+General Warrior Changes
+Adjusted the damage multipliers of the following weapons to increase their damage:
+One-handed Swords
+One-handed Axes
+One-handed Blunt Weapons
+Magician
+Wizard (Ice/Lightning)
+Cold Beam
+Basic Attack (Lv. 1 - 30): 110 - 170 → 120 - 180
+Cleric
+Holy Arrow
+Basic Attack (Lv. 1 - 30): 100 - 160 → 110 - 170
+Bowman
+Archer
+Power Knockback
+Max Enemies Knockback (Lv. 1 - 15): 2 - 4 → 3 - 6
+Knockback Distance (Lv. 1 - 15): 140 - 170 → 160 - 180
+Increased the attack range of the skill.
+Hunter
+Amazon's Judgement
+Critical Hit Chance (Lv. 1 - 20): 60% - 100% → 80% - 100%
+Crossbowman
+Amazon's Judgement
+Critical Hit Chance (Lv. 1 - 20): 60% - 100% → 80% - 100%
+General Bowman Changes
+Increased the damage multiplier of Crossbows to better reflect their unique characteristics of powerful damage and slower attack speed.
+Decreased the range at which Bows and Crossbows trigger melee attacks when attacking nearby monsters by ~30%.
+Thief
+Rogue
+Lucky Seven
+Damage (Lv. 1 - 20): 60% - 140% → 50% - 130%
+Assassin
+Critical Recovery
+Removed the MP recovery effect of the skill.
+Bandit
+Nimble Recovery
+Removed the MP recovery effect of the skill.
+Steal
+Attack Power (Lv. 1 - 30): 5 - 35 → 5 - 20
+General Thief Changes
+Increased the cost to recharge the following items:
+Subi Throwing Stars: 300 mesos → 500 mesos
+Wolbi Throwing Stars: 400 mesos → 700 mesos
+Mokbi Throwing Stars: 500 mesos → 1,000 mesos
+Wooden Top: 500 mesos → 1,000 mesos
+Kumbi Throwing Stars: 600 mesos → 1,200 mesos
+Icicle: 600 mesos → 1,200 mesos
+Tobi Throwing Stars: 700 mesos → 1,500 mesos
+Steely Throwing Knives: 800 mesos → 1,800 mesos
+Ilbi Throwing Stars: 900 mesos → 2,200 mesos
+Back to Top
+Map and Mob Changes
+Map Changes
+Added the following new Forgotten Hollow maps:
+Rotting Shaft I
+Rotting Shaft II
+Improved the hunting efficiency of the following maps. Adjustments vary by map and include increasing the number of monsters that spawn, reducing the number of low-level monsters, decreasing monster respawn times, and adjusting monster placement.
+Remains <Cliff>
+Remains <Tomb> II, IV
+Golem's Temple I
+The Entrance of Golem's Temple
+Decayed Tunnel II
+Lorang and Clang
+Perilous Descent II
+Wild Kargo's Area
+Drake's Meal Table
+Sleepy Dungeon V
+The Breathing Rock
+Dangerous Croko I, II
+Lorang Lorang Lorang
+Dangerous Valley II
+Sleepy Dungeon III
+Precipice of Darkness
+Primeval Forest I
+The Faded Canopy
+East Rocky Mountain VII
+Monkey Swamp III
+Slightly reduced the hunting efficiency of the following maps to better balance them with other hunting grounds:
+Primeval Forest II
+Perilous Descent III
+Dilapidated Tomb
+Mob Changes
+Decreased the respawn time of the following monsters:
+Tauromacis - Sanctuary Entrance I, II, III, IV
+Taurospear - Sanctuary Entrance III, IV
+Cold Eye - Sanctuary Entrance III, IV
+Wild Kargo - Wild Kargo's Area, Drake's Meal Table
+Stone Golem - The Breathing Rock
+Red Drake - Dangerous Valley II
+Added a respawn time for Jr. Boogies and Fairies across all Forgotten Hollow maps.
+Increased the number of monsters that can drop Mokbi Throwing Stars, Tobi Throwing Stars, and Steely Throwing Knives.
+[Developer Team Comment]
+As certain Throwing Stars could only be obtained from a limited number of monsters, we’ve made them available as drops from more monsters to give players more opportunities to obtain them.
+Decreased the drop rate of certain items from monsters whose respawn times were reduced.
+[Developer Team Comment]
+With more monsters now dropping Throwing Stars and the decreased monster respawn times, we’ve adjusted the drop rates of some items to help maintain their value.
+Back to Top
+Housing Changes
+Added a feature where a custom notice can be displayed through the Mailbox inside the house. Access the feature through the Home Management UI.
+Changed so Atmospheric Effect items can be used inside houses.
+Changed so mini-games like Omok and Match Cards can now be played inside houses.
+Increased the maximum furniture limit from 30 → 50.
+The requirements for expanding furniture limits have been adjusted.
+Furniture Limit
+Citizenship Grade
+Price (Mesos)
+14
+Visitor
+-
+16
+Visitor
+300,000
+18
+Visitor
+400,000
+20
+Helpful Stranger
+500,000
+22
+Helpful Stranger
+600,000
+24
+Recognized Guest
+700,000
+26
+Recognized Guest
+800,000
+28
+Town Resident
+900,000
+30
+Town Resident
+1,000,000
+32
+Trusted Neighbor
+1,000,000
+34
+Trusted Neighbor
+1,000,000
+36
+Distinguished Citizen
+1,000,000
+38
+Distinguished Citizen
+1,000,000
+40
+Town Patron
+1,000,000
+42
+Town Patron
+1,000,000
+44
+Guardian of the Village
+1,000,000
+46
+Guardian of the Village
+1,000,000
+48
+Citizen of Honor
+1,000,000
+50
+Citizen of Honor
+1,000,000
+Decreased the storage fees for the following storage furnishings:
+Worn Wooden Chest: 100 mesos → 80 mesos
+Maximum discounted fee: 40 mesos
+Reinforced Wooden Chest: 100 mesos → 60 mesos
+Maximum discounted fee: 30 mesos
+Rusty Safe: 100 mesos → 80 mesos
+Maximum discounted fee: 40 mesos
+Reinforced Safe: 100 mesos → 60 mesos
+Maximum discounted fee: 30 mesos
+Back to Top
+Crafting Changes
+New Weaponcrafting recipes have been added!
+Level 6
+ Fireman's Axe
+ War Hammer
+Level 8
+ Blue Counter
+ Jacker
+Back to Top
+General Changes and Bug Fixes
+General Changes
+Kerning City Party Quest channels have been changed:
+Windia: Available only on Channels 3 - 9.
+Zenith: Available only on Channels 3 - 4.
+Increased the duration of monsters summoned from Black Sacks from 5 minutes → 15 minutes.
+Added an HP Gauge that displays at the top of the screen when fighting a Party Quest boss.
+Bug Fixes
+Resolved an issue where Hero’s Gloves appeared incorrectly while in a combat stance.
+Resolved an issue where Stores could not be opened in Excavation Site III.
+Resolved an issue where players would sometimes not receive a Citizenship daily quest.
+Resolved an issue where players would disconnect when answering Taner Barto’s third question correctly if language settings were set to Spanish.
+Resolved an issue where UI could be opened while in the Cash Shop.
+Resolved an issue where the Return to My Home scroll listed its cooldown in seconds instead of hours or minutes.
+Resolved an issue where the letter spacing of the White Label Ring was misaligned.
+Back to Top
+SEASONAL EVENT: HAPPYVILLE
+Happyville
+December 9, 2026 (after maintenance) - January 5, 2027 11:59 PM UTC
+Celebrate the holiday season in Happyville! Decorate Christmas trees with your fellow Maplers, help the residents prepare for the holidays, and earn some festive rewards!
+Requirements
+Characters Lv. 10 and above.
+How to Enter Happyville
+Accept the ‘[Event] Welcome to Happyville!’ quest by talking to Rooney in Ellinia.
+Talk to Rooney to enter Happyville. The first trip requires the following:
+Squishy Liquid (x10)
+Tree Branch (x10)
+1,000 mesos
+Each subsequent trip to Happyville will only cost 1,000 mesos.
+When the Seasonal Event ends, characters in Happyville will automatically be moved out of the map upon logging in.
+Back to Top
+Decorating the Christmas Tree
+December 9, 2026 (after maintenance) - January 5, 2027 11:59 PM UTC
+Join your fellow Maplers in Happyville to decorate the Maplemas Tree and spread some holiday cheer together!
+Requirements
+Characters Lv. 10 and above.
+Completed the ‘[Event] Welcome to Happyville!’ quest.
+How to Participate
+Accept the ‘[Event] Decorating the Christmas Tree’ quest by talking to Branch Snowman in Happyville and receive the following ornaments:
+Santa Ornament
+Tradable, Permanent
+Rudolph Ornament
+Tradable, Permanent
+Talk to any of the following snowmen in Happyville to enter a room with a Maplemas Tree:
+Branch Snowman
+Metal Bucket Snowman
+Straw Hat Snowman
+Up to 6 players can be in a room.
+Trade and stores are disabled while in the room.
+Decorating the Christmas Tree
+Decorate the tree with numbers and ornaments on the map!
+Decorations will not disappear while in the room and you can only pick up decorations that you dropped.
+All decorations will automatically be returned when you leave the room.
+Rudi’s Shop
+Decorations can be purchased from Rudi’s shop in Happyville.
+All items are tradable and permanent.
+Item
+Price (Mesos)
+Red and Green Numbers (0 - 9)
+100 per item
+Red and Green Symbols (+ and -)
+100 per item
+Santa, Rudolph, Mushroom, Pig, Slime Ornament
+150 per item
+Red, Blue, Yellow Gift Box
+150 per item
+Red, Blue, Green, Pink, Orange Star Miniature Bulb
+150 per item
+Red, Blue, Yellow, Green Miniature Bulb
+150 per item
+Red, Blue, Yellow Ball Ornament
+150 per item
+Red Sock
+150
+The Gingerbread Man
+150
+The Gingerbread Woman
+150
+Candy Cane
+150
+Red, Blue, Yellow Candle
+150 per item
+Red, Blue, Yellow Candy Canes
+150 per item
+Red, Yellow Fruit Leaves
+150 per item
+Red-Ribboned, Blue-Ribboned, Yellow-Ribboned Gift Box
+150 per item
+Snowman Transformation
+Receive a  Snowman Transformation to turn into a little snowman once a day by talking to Branch Snowman!
+Snowman Transformation
+Tradable within world, 30-day duration.
+Back to Top
+In Preparation for the Party
+December 9, 2026 (after maintenance) - January 5, 2027 11:59 PM UTC
+The reindeer are getting ready for Christmas! Help Cliff by grabbing food to fuel their journey as they dash through the snow in Maple World on Christmas Eve!
+Requirements
+Characters Lv. 10 and above.
+Completed the ‘[Event] Welcome to Happyville!’ quest.
+Can participate once per world.
+How to Participate
+Accept the ‘[Event] In Preparation for the Party’ quest by talking to Rooney in Ellinia.
+Complete the quest by delivering 10 Pet Food to Cliff in Happyville and receive the following rewards:
+EXP
+Fame +1
+Back to Top
+Find the Lost Rudolph
+December 9, 2026 (after maintenance) - January 5, 2027 11:59 PM UTC
+One of Cliff’s Rudolphs has wandered off and gotten lost! Help Cliff find the missing Rudolph and bring him back to Happyville.
+Requirements
+Characters Lv. 10 and above.
+Completed the ‘[Event] Welcome to Happyville!’ quest.
+Can participate once per world.
+How to Participate
+Accept the ‘[Event] Find the Lost Rudolph’ quest by talking to Cliff in Happyville and receive  Cliff’s Magic Cane.
+The Lost Rudolph will appear in major towns (Henesys, Ellinia, Kerning City, and Perion) during the event period.
+Weaken him first, then use Cliff’s Magic Cane to tame him and obtain a  Tamed Rudolph.
+Bring the Tamed Rudolph to Cliff and receive  Rudolph’s Horn: Tradable within world, Permanent.
+Req Lv: 10
+Weapon DEF: +15
+Accuracy: +2
+Available Enhancements: 7
+Back to Top
+Torr’s Antlers
+December 9, 2026 (after maintenance) - January 5, 2027 11:59 PM UTC
+Torr lost his antlers and needs your help finding them!
+Requirements
+Characters Lv. 10 and above.
+Completed the ‘[Event] Welcome to Happyville!’ quest.
+Can participate once per world.
+How to Participate
+Accept the ‘[Event] Torr’s Antlers’ quest by talking to Torr in Happyville.
+Defeat monsters Lv. 10 or above for a chance to obtain  Torr’s Antlers: Untradable, Permanent.
+Bring Torr’s Antlers to Torr and receive  Rudolph’s Red Nose: Tradable within world, 30-day duration.
+You’ll also receive one of the following rewards:
+Circular Tree Ornament
+Tradable, Permanent
+King-sized Star
+Tradable, Permanent
+Maplemas Wreath
+Tradable, Permanent
+Back to Top
+Tasty Snowball from Happyville
+December 9, 2026 (after maintenance) - January 5, 2027 11:59 PM UTC
+Monsters have been stealing snowballs from Happyville and Cliff needs your help retrieving the missing snowballs!
+Requirements
+Characters Lv. 10 and above.
+Completed the ‘[Event] Welcome to Happyville!’ quest.
+Can participate once a day per world.
+How to Participate
+Accept the ‘[Event] Tasty Snowball from Happyville’ quest by talking to Cliff in Happyville.
+Defeat monsters Lv. 10 or above for a chance to obtain  Delicious Snowball: Untradable, expires January 5, 2027 at 11:59 PM UTC.
+Collect 30 Delicious Snowball items and return them to Cliff to receive the following rewards:
+EXP
+ Magic Christmas Socks (x10): Tradable within world, expires January 5, 2027 at 11:59 PM UTC.
+Magic Christmas Socks can be exchanged for tree decorations, consumable Maplemas treats, and furniture!
+Magic Christmas Socks Exchange
+Talk to Cliff to exchange your Magic Christmas Socks.
+Tree Ornament
+Magic Christmas Socks: x5
+Randomly receive one of the following items:
+Santa Ornament
+Rudolph Ornament
+Mushroom Ornament
+Pig Ornament
+Circular Tree Ornament
+King-sized Star
+Maplemas Wreath
+Red Candy Canes
+Blue Candy Canes
+Yellow Candy Canes
+Note: All ornaments are tradable and permanent.
+Maplemas Treat
+Magic Christmas Socks: x10
+Randomly receive one of the following items:
+Hot Chocolate (x10)
+Restores 100 HP
+Christmas Candy (x10)
+Restores 100 MP
+Gingerbread Man Cookie (x10)
+Restores 200 HP
+Gingerbread Woman Cookie (x10)
+Restores 200 MP
+Snow Cake Piece (x10)
+Restores 200 HP and MP
+Maplemas Ham (x5)
+Attack Power and Magic Attack +15 for 10 minutes
+Note: All Maplemas treats are tradable within world and expire February 2, 2027 at 11:59 PM UTC.
+Checkered Rocker
+Magic Christmas Socks: x30
+Maplemas Chandelier
+Magic Christmas Socks: x80
+Maplemas Lightbulb Tree
+Magic Christmas Socks: x100
+Back to Top
+A Gift from Cliff
+December 9, 2026 (after maintenance) - January 5, 2027 11:59 PM UTC
+Spread some holiday cheer across Maple World by delivering Christmas gifts!
+Requirements
+Characters Lv. 10 and above.
+Completed the ‘[Event] Welcome to Happyville!’ quest.
+Can participate once a week per world.
+How to Participate
+Accept the ‘[Event] A Gift from Cliff’ quest by talking to Cliff in Happyville and receive Cliff’s Gift Box.
+Each week, Cliff will ask you to deliver the gift to someone specific. Complete the quest to receive the following rewards:
+EXP
+Christmas Tree Decoration (x3)
+Randomly receive one of the following items:
+Circular Tree Ornament
+King-sized Star
+Maplemas Wreath
+Santa Ornament
+Rudolph Ornament
+Mushroom Ornament
+Slime Ornament
+Red Candle
+Blue Candle
+Yellow Candle
+Maplemas Treat
+Randomly receive one of the following items:
+Hot Chocolate (x30): Tradable within world, expires February 2, 2027 at 11:59 PM UTC.
+Restores 100 HP
+Christmas Candy (x30): Tradable within world, expires February 2, 2027 at 11:59 PM UTC.
+Restores 100 MP
+Gingerbread Man Cookie (x30): Tradable within world, expires February 2, 2027 at 11:59 PM UTC.
+Restores 200 HP
+Gingerbread Woman Cookie (x30): Tradable within world, expires February 2, 2027 at 11:59 PM UTC.
+Restores 200 MP
+Snow Cake Piece (x30): Tradable within world, expires February 2, 2027 at 11:59 PM UTC.
+Restores 200 HP and MP
+Maplemas Ham (x10): Tradable within world, expires February 2, 2027 at 11:59 PM UTC.
+Attack Power and Magic Attack +15 for 10 minutes
+ Maplemas Furniture Box: Tradable within world, expires January 19, 2027 at 11:59 PM UTC.
+Open to choose one of the following items:
+Maplemas Wooden Doll (Santa)
+Maplemas Wooden Doll (Reindeer)
+Maplemas Wooden Doll (Snowman)
+Potted Poinsettia
+Winter Snow Globe
+Maplemas Tree Garland
+Back to Top
+Maple Claws’ Gift Box
+December 9, 2026 (after maintenance) - January 5, 2027 11:59 PM UTC
+Some mischievous Rudolphs have run off with Maple Claws’ Christmas gifts. Track them down and retrieve the stolen gift boxes!
+Requirements
+Characters Lv. 10 and above.
+Completed the ‘[Event] Welcome to Happyville!’ quest.
+Can participate once a week per world.
+How to Participate
+Accept the ‘[Event] Maple Claws’ Gift Box’ quest by talking to Maple Claws in Happyville.
+Delinquent Rudolphs will appear in maps throughout Maple World.
+Defeat them for a chance to receive  Red-Nose Gift Boxes: Tradable within world, expires January 5, 2027 at 11:59 PM UTC.
+Bring 5 Red-Nose Gift Boxes to Maple Claws to receive the following rewards:
+ Maple Claws' Gift Box (x10): Tradable within world, expires January 5, 2027 at 11:59 PM UTC.
+Open to randomly receive one of the following items:
+Hot Chocolate (x30): Tradable within world, expires February 2, 2027 at 11:59 PM UTC.
+Restores 100 HP
+Christmas Candy (x30): Tradable within world, expires February 2, 2027 at 11:59 PM UTC.
+Restores 100 MP
+Gingerbread Man Cookie (x30): Tradable within world, expires February 2, 2027 at 11:59 PM UTC.
+Restores 200 HP
+Gingerbread Woman Cookie (x30): Tradable within world, expires February 2, 2027 at 11:59 PM UTC.
+Restores 200 MP
+Snow Cake Piece (x30): Tradable within world, expires February 2, 2027 at 11:59 PM UTC.
+Restores 200 HP and MP
+Maplemas Ham (x10): Tradable within world, expires February 2, 2027 at 11:59 PM UTC.
+Attack Power and Magic Attack +15 for 10 minutes
+Santa Ornament (x3)
+Rudolph Ornament (x3)
+Pig Ornament (x3)
+Slime Ornament (x3)
+Red-Ribboned Gift Box (x3)
+Blue-Ribboned Gift Box (x3)
+Yellow-Ribboned Gift Box (x3)
+Circular Tree Ornament (x3)
+King-sized Star (x3)
+Maplemas Wreath (x3)
+Snowball
+ Maplemas Furniture Box: Tradable within world, expires January 19, 2027 at 11:59 PM UTC.
+Open to choose one of the following items:
+Maplemas Wooden Doll (Santa)
+Maplemas Wooden Doll (Reindeer)
+Maplemas Wooden Doll (Snowman)
+Potted Poinsettia
+Winter Snow Globe
+Maplemas Tree Garland
+Back to Top
+OTHER EVENTS
+New Year’s Celebration
+December 31, 2026 12:00 AM UTC - January 1, 2027 11:59 PM UTC
+Say goodbye to 2026 and welcome the new year by celebrating with other Maplers!
+Requirements
+Characters Lv. 10 and above.
+How to Participate
+Accept the ‘[Event] New Year's Celebration’ quest by talking to Maple Administrator and receive the following rewards:
+ Small Firework: Tradable within world, 7-day duration. (Cooldown: 30 seconds)
+ Big Firework: Tradable within world, 7-day duration. (Cooldown: 30 seconds)
+Visit New Year Hill during the event period to celebrate the new year with other Maplers!
+New Year’s Celebration Special Shop
+Special items can be purchased at the Special Shop located in New Year Hill.
+Item
+Price (Mesos)
+Qty. Limit
+Mysterious Loveletter: Tradable within world, 7-day duration.
+Fame +27
+100,000
+1
+Happy New Year! Buff: Tradable within world, 7-day duration.
+Increases Attack Power and Magic Attack by +27 for 10 minutes.
+2,000
+10
+Small Firework: Tradable within world, 7-day duration.
+Cooldown: 30 seconds
+1,000
+Unlimited
+Big Firework: Tradable within world, 7-day duration.
+Cooldown: 30 seconds
+2,500
+Unlimited
+Back to Top
+Winter Box
+January 6, 2027 12:00 AM UTC - January 19, 2027 11:59 PM UTC
+Monsters across Maple World are carrying Winter Boxes filled with special items!
+Requirements
+Characters Lv. 10 and above.
+How to Participate
+Accept the ‘[Event] Winter Box’ quest by talking to Polar Bear Poch located in Henesys and Kerning City.
+Defeat monsters Lv. 10 or above for a chance to obtain a  Winter Box: Tradable within world, expires January 19, 2027 at 11:59 PM UTC.
+Open to randomly receive one of the following items:
+ Sky Snowboard (Polearm): Tradable, Permanent.
+ Aqua Snowboard (Polearm): Tradable, Permanent.
+Req Lv: 12
+ Silver Snowboard (Polearm): Tradable, Permanent.
+Req Lv: 24
+ Hot Chocolate: Tradable within world, expires February 16, 2027 at 11:59 PM UTC.
+Restores 100 HP
+ Hot Coffee: Tradable within world, expires February 16, 2027 at 11:59 PM UTC.
+Restores 100 MP
+ Amazing Hot Chocolate: Tradable within world, expires February 16, 2027 at 11:59 PM UTC.
+Restores 200 HP and MP
+ Roasted Chestnut: Tradable within world, expires February 16, 2027 at 11:59 PM UTC.
+Attack Power +15 for 10 minutes
+ Roasted Sweet Potato: Tradable within world, expires February 16, 2027 at 11:59 PM UTC.
+Magic Attack +15 for 10 minutes
+ Alaskan Ice Candy: Tradable within world, expires February 16, 2027 at 11:59 PM UTC.
+Weapon DEF and Magic DEF +50 for 10 minutes
+Back to Top

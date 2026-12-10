@@ -1,0 +1,4 @@
+paper DIP_BUY calls logged: 2 (thin filter off; 0 dip calls dropped as thin)
+wrote trend-work/plan-before-thin.md and trend-work/relist-before-thin.md in 99s
+plan ready, 18 buys, 4 relists
+exit 0

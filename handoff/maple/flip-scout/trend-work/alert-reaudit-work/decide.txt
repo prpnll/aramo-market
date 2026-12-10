@@ -1,0 +1,100 @@
+LIVE KEEP 7231 one- Blue Arten, crit_rate 2, int cap 1181499 maxbuy 1309499 | at cap n=3 +113,342 h1=+113,342 h2=+0 | robust-best thr=1,300,000 n=4 +182,361 h1=+75,861 h2=+117,501 (robust=True)
+LIVE KEEP 6436 one- Claw Attack Scroll: Intermed cap 643685 maxbuy 766299 | at cap n=2 +16,601 h1=+16,601 h2=+0 | robust-best thr=788,900 n=5 +88,901 h1=+52,201 h2=+36,700 (robust=True)
+LIVE KEEP 7639 one- Dark Cleave, crit_rate 7, lu cap 250750 maxbuy 363749 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=340,000 n=2 +54,167 h1=+48,000 h2=+74,168 (robust=True)
+LIVE KEEP 9509 pers Dark Pilfer cap 180000 maxbuy 236679 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=229,999 n=1 +17,351 h1=+0 h2=+17,351 (robust=False)
+LIVE KEEP 7577 pers Fairy Wing cap 45000 maxbuy 43649 | at cap n=1 +6,470 h1=+0 h2=+6,470 | robust-best thr=54,000 n=5 +18,364 h1=+13,662 h2=+11,052 (robust=True)
+LIVE KEEP 5967 one- Gloves Attack Scroll: Greate cap 722499 maxbuy 820619 | at cap n=3 +36,001 h1=+36,001 h2=+0 | robust-best thr=811,111 n=5 +117,541 h1=+36,001 h2=+91,791 (robust=True)
+LIVE KEEP 7637 pers Hat Accuracy Scroll: Interme cap 44999 maxbuy 52379 | at cap n=5 +25,923 h1=+7,793 h2=+18,130 | robust-best thr=44,000 n=5 +29,553 h1=+7,793 h2=+21,760 (robust=True)
+LIVE KEEP 7672 one- Kumbi Throwing Stars cap 764999 maxbuy 824499 | at cap n=1 +14,360 h1=+14,360 h2=+0 | robust-best thr=1,090,000 n=5 +141,460 h1=+46,100 h2=+95,360 (robust=True)
+LIVE KEEP 9511 pers Pan Lid cap 140000 maxbuy 179449 | at cap n=6 +561,947 h1=+252,213 h2=+245,141 | robust-best thr=125,000 n=6 +562,267 h1=+252,213 h2=+280,292 (robust=True)
+LIVE KEEP 9512 pers Shield Accuracy Scroll: Less cap 13500 maxbuy 14549 | at cap n=1 +1,453 h1=+0 h2=+1,453 | robust-best thr=13,000 n=1 +1,453 h1=+0 h2=+1,453 (robust=False)
+LIVE KEEP 9515 pers Shoes Speed Scroll: Lesser cap 15000 maxbuy 17459 | at cap n=1 +2,460 h1=+0 h2=+2,460 | robust-best thr=13,636.363636363636 n=1 +3,823 h1=+0 h2=+3,823 (robust=False)
+LIVE KEEP 7669 one- Wand Magic Attack Scroll: In cap 603499 maxbuy 727499 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=719,000 n=4 +64,961 h1=+31,151 h2=+33,810 (robust=True)
+LIVE KEEP 7238 one- Work Gloves, crit_rate 2, wd cap 637499 maxbuy 1163999 | at cap n=2 +125,611 h1=+125,611 h2=+0 | robust-best thr=670,000 n=4 +182,640 h1=+125,140 h2=+38,251 (robust=True)
+LIVE CHAN 7661 one- Black Napoleon, acc 4, luk 3 cap 199919 maxbuy 290999 | at cap n=0 +0 h1=+0 h2=+0 | none
+LIVE CHAN 10557 Dec  Blue Arten cap 141813 maxbuy 232799 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=225,000 n=2 +20,672 h1=+3,172 h2=+19,500 (robust=True)
+LIVE CHAN 5963 one- Bow Attack Scroll: Intermedi cap 258186 maxbuy 339499 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=359,999 n=5 +34,453 h1=+2,101 h2=+32,352 (robust=True)
+LIVE CHAN 7241 one- Cape INT Scroll: Intermediat cap 360710 maxbuy 446199 | at cap n=1 +4,200 h1=+4,200 h2=+0 | robust-best thr=484,999 n=5 +60,421 h1=+31,840 h2=+25,413 (robust=True)
+LIVE CHAN 7232 one- Cape LUK Scroll: Intermediat cap 399499 maxbuy 484999 | at cap n=2 +13,079 h1=+13,079 h2=+0 | robust-best thr=479,999 n=5 +36,654 h1=+19,580 h2=+17,074 (robust=True)
+LIVE CHAN 7662 one- Cape LUK Scroll: Lesser cap 72828 maxbuy 155199 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=155,000 n=5 +43,801 h1=+13,301 h2=+30,500 (robust=True)
+LIVE CHAN 7234 one- Dagger Attack Scroll: Interm cap 589050 maxbuy 678902 | at cap n=2 +47,001 h1=+47,001 h2=+0 | robust-best thr=730,000 n=5 +110,191 h1=+77,501 h2=+32,690 (robust=True)
+LIVE CHAN 7708 one- Earring INT Scroll: Intermed cap 65024 maxbuy 145499 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=142,000 n=5 +25,272 h1=+8,512 h2=+24,581 (robust=True)
+LIVE CHAN 7245 one- Earring LUK Scroll: Intermed cap 65025 maxbuy 149379 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=140,000 n=5 +41,460 h1=+15,910 h2=+31,052 (robust=True)
+LIVE CHAN 7589 one- Emerald Earrings, crit_damag cap 54611 maxbuy 130949 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=149,999 n=4 +37,065 h1=+24,952 h2=+26,228 (robust=True)
+LIVE CHAN 7686 one- Gloves Magic Attack Scroll:  cap 62058 maxbuy 152192 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=123,999 n=4 +44,452 h1=+13,251 h2=+31,201 (robust=True)
+LIVE CHAN 7676 one- Gloves Magic Attack Scroll:  cap 302599 maxbuy 387999 | at cap n=2 +28,560 h1=+28,560 h2=+0 | robust-best thr=379,999 n=5 +54,882 h1=+19,181 h2=+35,701 (robust=True)
+LIVE CHAN 7671 one- Icicle cap 1030625 maxbuy 1086399 | at cap n=1 +8,900 h1=+8,900 h2=+0 | robust-best thr=1,414,995 n=5 +183,085 h1=+83,580 h2=+99,505 (robust=True)
+LIVE CHAN 7684 one- Mokbi Throwing Stars cap 192270 maxbuy 271599 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=300,000 n=5 +98,384 h1=+47,411 h2=+50,973 (robust=True)
+LIVE CHAN 7670 one- Overall Armor INT Scroll: In cap 489600 maxbuy 562599 | at cap n=2 +18,520 h1=+18,520 h2=+0 | robust-best thr=617,777 n=5 +52,253 h1=+27,830 h2=+24,423 (robust=True)
+LIVE CHAN 7690 one- Overall Armor STR Scroll: Le cap 101744 maxbuy 184299 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=175,000 n=4 +26,831 h1=+17,531 h2=+9,300 (robust=True)
+LIVE CHAN 7673 one- Pan Lid, slots 7, wdef 44 cap 69826 maxbuy 146469 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=160,000 n=4 +81,823 h1=+43,892 h2=+37,931 (robust=True)
+LIVE CHAN 7714 one- Pan Lid, slots 7, wdef 45 cap 93330 maxbuy 179449 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=180,000 n=4 +82,941 h1=+46,211 h2=+36,730 (robust=True)
+LIVE CHAN 7704 one- Pan Lid, slots 7, wdef 46 cap 115599 maxbuy 223099 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=188,888 n=2 +74,685 h1=+37,122 h2=+37,563 (robust=True)
+LIVE CHAN 7692 one- Pan Lid, slots 7, wdef 47 cap 175375 maxbuy 260929 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=294,888 n=4 +38,543 h1=+24,001 h2=+14,542 (robust=True)
+LIVE CHAN 7658 one- Pet Equip Speed Scroll: Inte cap 199920 maxbuy 310399 | at cap n=2 +5,450 h1=+5,450 h2=+0 | robust-best thr=265,000 n=5 +60,550 h1=+17,800 h2=+42,750 (robust=True)
+LIVE CHAN 7679 one- Polearm Attack Scroll: Inter cap 306000 maxbuy 387999 | at cap n=2 +22,302 h1=+22,302 h2=+0 | robust-best thr=420,000 n=6 +36,762 h1=+6,801 h2=+29,961 (robust=True)
+LIVE CHAN 7711 one- Selective 5-slot Coupon cap 75096 maxbuy 160049 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=149,999 n=6 +56,453 h1=+18,852 h2=+34,093 (robust=True)
+LIVE CHAN 7678 one- Shoes Speed Scroll: Intermed cap 108800 maxbuy 193999 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=200,000 n=6 +47,233 h1=+20,682 h2=+29,701 (robust=True)
+LIVE CHAN 7688 one- Spear Attack Scroll: Interme cap 210850 maxbuy 310399 | at cap n=2 +6,413 h1=+6,413 h2=+0 | robust-best thr=320,000 n=5 +34,934 h1=+8,613 h2=+24,601 (robust=True)
+LIVE CHAN 10558 Dec  Steel Pow cap 69373 maxbuy 174599 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=155,000 n=3 +28,078 h1=+19,600 h2=+10,700 (robust=True)
+LIVE CHAN 7703 one- Two-handed Axe Attack Scroll cap 80325 maxbuy 184299 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=145,999 n=5 +42,503 h1=+21,981 h2=+9,060 (robust=True)
+LIVE CHAN 7219 one- Two-handed Sword Attack Scro cap 170981 maxbuy 252199 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=270,000 n=5 +29,552 h1=+5,951 h2=+23,601 (robust=True)
+LIVE CHAN 7677 one- Wooden Top cap 208845 maxbuy 290999 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=320,000 n=5 +63,201 h1=+23,451 h2=+39,750 (robust=True)
+drop DROP 9661 play Adamantium Avarice cap 55250 maxbuy 58199 | at cap n=1 +13,050 h1=+0 h2=+13,050 | robust-best thr=67,775 n=5 +31,727 h1=+14,656 h2=+13,105 (robust=True)
+drop DROP 10572 Dec  Aqua Brace cap 161989 maxbuy 171689 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 10573 Dec  Black Justice Cape cap 167055 maxbuy 123189 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 7665 one- Black Napoleon, acc 4, luk 3 cap 116399 maxbuy 114459 | at cap n=2 +74,881 h1=+16,101 h2=+58,780 | robust-best thr=135,000 n=4 +124,708 h1=+28,268 h2=+62,101 (robust=True)
+drop DROP 7659 one- Black Napoleon, acc 4, luk 3 cap 237999 maxbuy 289059 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=300,000 n=4 +27,953 h1=+25,651 h2=+2,302 (robust=True)
+drop DROP 7660 one- Black Napoleon, acc 4, luk 3 cap 246499 maxbuy 290999 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=310,000 n=3 +21,502 h1=+11,101 h2=+10,401 (robust=True)
+drop DROP 7664 one- Black Napoleon, acc 4, luk 3 cap 250749 maxbuy 300699 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 7583 one- Black Napoleon, acc 4, luk 3 cap 254574 maxbuy 290999 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=288,888 n=4 +73,084 h1=+11,984 h2=+61,100 (robust=True)
+drop DROP 7693 one- Blue Arten, crit_rate 2, int cap 552500 maxbuy 559689 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 10563 Dec  Bronze Crusader Helm cap 324410 maxbuy -1 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 7694 one- Cape DEX Scroll: Lesser cap 110499 maxbuy 121249 | at cap n=3 +5,922 h1=+5,922 h2=+0 | robust-best thr=124,999 n=6 +19,134 h1=+5,832 h2=+9,421 (robust=True)
+drop DROP 7707 one- Cape INT Scroll: Lesser cap 102000 maxbuy 116399 | at cap n=4 +29,001 h1=+2,901 h2=+16,400 | robust-best thr=108,000 n=5 +37,401 h1=+2,901 h2=+19,245 (robust=True)
+drop DROP 7643 one- Cape STR Scroll: Lesser cap 59500 maxbuy 68869 | at cap n=3 +17,812 h1=+17,812 h2=+0 | robust-best thr=60,000 n=5 +34,462 h1=+10,902 h2=+23,560 (robust=True)
+drop DROP 10559 Dec  Crescent Polearm cap 266749 maxbuy 244439 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 10571 Dec  Dark Avenger cap 87299 maxbuy 96999 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 10570 Dec  Dark Clench cap 129009 maxbuy 92149 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 10575 Dec  Dark Shadow cap 67899 maxbuy 77599 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 10574 Dec  Dark Shadow Pants cap 116399 maxbuy 116399 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 7713 one- Dark Shadow, luk 4, slots 7, cap 42500 maxbuy 56259 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=59,999 n=5 +39,308 h1=+35,518 h2=+3,790 (robust=True)
+drop DROP 7683 one- Earring DEX Scroll: Intermed cap 102000 maxbuy 121152 | at cap n=3 +8,591 h1=+8,591 h2=+0 | robust-best thr=115,000 n=5 +22,940 h1=+5,590 h2=+17,350 (robust=True)
+drop DROP 7663 one- Earring STR Scroll: Intermed cap 104956 maxbuy 121249 | at cap n=3 +15,844 h1=+15,844 h2=+0 | robust-best thr=110,000 n=5 +32,372 h1=+9,872 h2=+22,500 (robust=True)
+drop DROP 7680 one- Emerald Earrings, crit_damag cap 113050 maxbuy 126099 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 7699 one- Emerald Earrings, crit_damag cap 127498 maxbuy 145499 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 10553 Dec  Evil Skull cap 2909999 maxbuy 4073999 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 7213 one- Fairy Wand, matk 69, watk 48 cap 68000 maxbuy 76629 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=90,000 n=6 +35,045 h1=+20,030 h2=+15,674 (robust=True)
+drop DROP 7211 one- Fairy Wand, matk 83, watk 48 cap 424999 maxbuy 484999 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=480,000 n=5 +181,062 h1=+132,301 h2=+40,300 (robust=True)
+drop DROP 7689 one- Gloves Crit. Rate Scroll: Ch cap 84149 maxbuy 96999 | at cap n=3 +15,510 h1=+15,510 h2=+7,300 | robust-best thr=90,000 n=6 +34,721 h1=+15,510 h2=+21,301 (robust=True)
+drop DROP 7638 one- Green Napoleon, acc 4, dex 3 cap 80750 maxbuy 87299 | at cap n=1 +15,361 h1=+15,361 h2=+0 | robust-best thr=95,999 n=5 +51,508 h1=+23,362 h2=+17,761 (robust=True)
+drop DROP 10561 Dec  Hat Accuracy Scroll: Greater cap 3879 maxbuy 4364 | at cap n=6 +6,688 h1=+2,606 h2=+4,583 | robust-best thr=2,222 n=5 +8,991 h1=+3,901 h2=+5,090 (robust=True)
+drop DROP 10567 Dec  Mystic Shield cap 315249 maxbuy 339499 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 10566 Dec  Overall Armor DEF Scroll: In cap 16489 maxbuy 17459 | at cap n=1 +4,400 h1=+0 h2=+4,400 | robust-best thr=15,000 n=1 +4,400 h1=+0 h2=+4,400 (robust=False)
+drop DROP 7240 one- Overall Armor DEX Scroll: In cap 450500 maxbuy 484999 | at cap n=2 +15,452 h1=+15,452 h2=+0 | robust-best thr=540,000 n=5 +68,415 h1=+19,254 h2=+49,161 (robust=True)
+drop DROP 7641 one- Overall Armor LUK Scroll: Gr cap 50999 maxbuy 58199 | at cap n=5 +21,864 h1=+10,001 h2=+14,640 | robust-best thr=50,000 n=5 +21,864 h1=+10,001 h2=+14,640 (robust=True)
+drop DROP 7233 one- Overall Armor STR Scroll: In cap 416499 maxbuy 436499 | at cap n=2 +20,817 h1=+20,817 h2=+0 | robust-best thr=479,999 n=5 +93,208 h1=+46,417 h2=+46,791 (robust=True)
+drop DROP 7712 one- Pan Lid, slots 7, wdef 42 cap 84999 maxbuy 92149 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=110,000 n=5 +64,462 h1=+34,751 h2=+19,861 (robust=True)
+drop DROP 7691 one- Pan Lid, slots 7, wdef 43 cap 93500 maxbuy 106699 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=130,000 n=5 +65,571 h1=+40,460 h2=+33,811 (robust=True)
+drop DROP 10564 Dec  Pet Equip Speed Scroll: Grea cap 16489 maxbuy 19399 | at cap n=1 +2,461 h1=+0 h2=+2,461 | robust-best thr=14,999 n=1 +2,461 h1=+0 h2=+2,461 (robust=False)
+drop DROP 7635 one- Pet Equip Speed Scroll: Less cap 116157 maxbuy 145402 | at cap n=2 +17,580 h1=+17,580 h2=+0 | robust-best thr=129,999 n=5 +45,682 h1=+28,231 h2=+17,451 (robust=True)
+drop DROP 7681 one- Pink-Flowered Earrings, crit cap 679999 maxbuy 824499 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 7697 one- Pink-Flowered Earrings, crit cap 696265 maxbuy 861359 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 10555 Dec  Ragged Top cap 862221 maxbuy 969999 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 10562 Dec  Shinkita cap 760469 maxbuy 721679 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 7682 one- Shinkita, slots 7, watk 68 cap 272000 maxbuy 266749 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=415,000 n=3 +78,717 h1=+21,500 h2=+26,001 (robust=True)
+drop DROP 10568 Dec  Squishy Shoes cap 261899 maxbuy -1 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 10569 Dec  Squishy Shoes cap 280760 maxbuy 339499 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 7666 one- Steel Avarice, slots 7, watk cap 53975 maxbuy 67899 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 7236 one- Steel Avarice, watk 35, 0 sl cap 229499 maxbuy 258019 | at cap n=0 +0 h1=+0 h2=+0 | robust-best thr=279,999 n=5 +226,147 h1=+112,746 h2=+94,213 (robust=True)
+drop DROP 10565 Dec  The Nine Dragons cap 465599 maxbuy 436499 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 7675 one- The Nine Dragons, slots 7, w cap 263500 maxbuy 273442 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 7685 one- The Nine Dragons, slots 7, w cap 755554 maxbuy 872999 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 10556 Dec  Torn-Up Jeans cap 1163999 maxbuy 1260999 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 10554 Dec  Work Gloves cap 2338776 maxbuy 2133999 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 10560 Dec  Work Gloves cap 614332 maxbuy 659599 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 7220 one- Work Gloves, crit 2, 4 slots cap 48499 maxbuy 58199 | at cap n=4 +43,600 h1=+17,255 h2=+50,758 | robust-best thr=34,999 n=4 +112,246 h1=+27,151 h2=+85,095 (robust=True)
+drop DROP 7710 one- Work Gloves, crit_rate 2, sl cap 630499 maxbuy 620799 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 7709 one- Work Gloves, crit_rate 2, sl cap 807499 maxbuy 916649 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 7674 one- Work Gloves, crit_rate 2, sl cap 616249 maxbuy 1141689 | at cap n=0 +0 h1=+0 h2=+0 | none
+drop DROP 7705 one- Work Gloves, crit_rate 2, sl cap 679999 maxbuy 1357999 | at cap n=0 +0 h1=+0 h2=+0 | none

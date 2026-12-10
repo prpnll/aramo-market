@@ -1,0 +1,755 @@
+ | NiaMeowDB | / | Citizenship | Citizenship
+ | Classic World's town-membership system: pick Henesys or Kerning City, work the community board, and climb ten grades that unlock town shops and, from grade 2, the option to buy a house in that town.
+ | Account-wide. | All characters on your account share one citizenship. Signing up in the other town on any character, alts included, moves the whole account there and costs 100,000 mesos. | 
+ | Work in progress. | Henesys shop stock and prices, Ben's six visible scroll prices, and Weston's chair price are confirmed for launch. Max's Return Scroll and Lie Detector Test are confirmed for launch. The rest of his shop and the storage fee still come from the second closed online test. Housing details, daily contribution limits, and reactivation fees at most grades are still being confirmed. | 
+ | 127
+ | Quests
+ | 35
+ | NPC
+ | 2
+ | Towns
+ | 10
+ | Grades
+ | Lv 12
+ | Unlock
+ | Pick a town | Grades | Resident items | Citizenship shops | All 127 citizenship quests | How it works | 01 | Unlocks at level 12 - sign with Arthur (Henesys Town Hall) or Roxy (Kerning City Civic Center); these are the only two citizenship towns. The Henesys intro quest rewards 5 Red and 8 Blue Potions; the Kerning City one rewards 8 of each. | 
+ | 02 | One town at a time, each with its own progress. Switching starts the new town fresh; the old town's progress is banked and restored when you return. Every switch costs 100,000 mesos. | 
+ | 03 | The community board offers dailies and a weekly donation. Dailies give 100 contribution at grade 1, +25 per grade. First Greeting runs once; Asking After repeats. | 
+ | 04 | The weekly asks for 30 of one monster's ETC drop and rewards 700 contribution at grade 1, +175 per grade. Its EXP and mesos rise with the grade, and it pays more potions than a daily. | 
+ | 05 | Grade 5 unlocks VIP dailies from town leaders: 5,850 EXP vs 334 for a regular daily. | 
+ | 06 | Stores are open to everyone - your grade unlocks more of their items. Citizen discounts apply across your active town, on tagged items - buff potions, pet food, return scrolls, and the town cab - and scale from 5% at Traveler to 25% at Citizen of Honor. Storage in your active citizenship town uses a separate 5%-per-grade discount, from 5% at Traveler to 50% at Citizen of Honor. | 
+ | 07 | Double-click your own character or another player to open Character Info, then open Citizenship to see the grade and contribution progress. | 
+ | 08 | Ten NPCs in each town greet you with different dialogue as your grade rises. | 
+ | 09 | Promotion is not automatic. Once you meet the next grade's contribution and level, talk to your town's citizenship NPC to move up. | 
+ | 10 | The weekly donation resets on Mondays at 00:00 UTC. | 
+ | Pick a town
+ | Henesys
+ | Arthur | Community Board (Henesys) | Raymond | Oak | Flint | Tommy | Chief Stan | Athena Pierce | 
+ | 01 | Sign with Arthur at the Town Hall; Raymond runs the general store, Flint the scroll shop, Oak the furnishings, Tommy the estate agency | 
+ | 02 | Buffs: Supreme Sniper Potion (accuracy +7) and Sharpness Potion (crit chance +3%) | 
+ | 03 | Five story arcs, from A Family Reunited (Lv 17) to A Gift for a Citizen of Honor (Lv 57) | 
+ | 04 | Grade 5 VIP dailies: Chief Stan and Athena Pierce | 
+ | Kerning City
+ | Roxy | Community Board (Kerning City) | Max | Weston | Ben | Jack | Dr. Faymus | Chun Ji | Dark Lord | 
+ | 01 | Sign with Roxy at the Civic Center; Weston runs the furnishings store, Jack the estate agency | 
+ | 02 | Buffs: Supreme Dexterity Potion (evasion +7) and Destructive Potion (crit damage +3%); the scroll shop carries Overall LUK and INT - a magician draw | 
+ | 03 | Five story arcs, from Jake's Trauma (Lv 17) to A Task for a Citizen of Honor (Lv 57) | 
+ | 04 | Grade 5 VIP dailies: Chun Ji and the Dark Lord | 
+ | Grades
+ | Level gates step +5 per grade. Each card shows the contribution needed to reach that grade. Contribution earned past that requirement is lost, so promote before you hand in more quests.
+ | Grade | Lv | Contribution | Discounts by grade | 
+ | Shops / taxis / services | Storage discount | Storage fee per item | 
+ | 01 | Traveler | 12 | from the quest | 5 | % | 5 | % | 95 mesos | 
+ | 02 | Visitor | 17 | 1,500 | 7 | % | 10 | % | 90 mesos | 
+ | 03 | Helpful Stranger | 22 | 3,500 | 9 | % | 15 | % | 85 mesos | 
+ | 04 | Recognized Guest | 27 | 4,000 | 11 | % | 20 | % | 80 mesos | 
+ | 05 | Town Resident | VIP dailies | 32 | 4,500 | 13 | % | 25 | % | 75 mesos | 
+ | 06 | Trusted Neighbor | 37 | 5,000 | 15 | % | 30 | % | 70 mesos | 
+ | 07 | Distinguished Citizen | 42 | 5,500 | 17 | % | 35 | % | 65 mesos | 
+ | 08 | Town Patron | 47 | 6,000 | 19 | % | 40 | % | 60 mesos | 
+ | 09 | Guardian of the Village | 52 | 6,500 | 21 | % | 45 | % | 55 mesos | 
+ | 10 | Citizen of Honor | 57 | 8,500 | 25 | % | 50 | % | 50 mesos | 
+ | Discounts require an active citizenship in the matching town. Shops, taxis, and other services discount only eligible prices. Storage uses its own schedule and starts from 100 mesos per item.
+ | Resident items
+ | Item | Details / requirement | 
+ | Henesys Resident's Chair | 500,000 mesos in the furnishings store at Distinguished Citizen+, trade-blocked, restores 20 HP / 5 MP per 10 seconds seated. One per town. | 
+ | Kerning City Resident's Chair | 500,000 mesos in the furnishings store at Distinguished Citizen+, trade-blocked, restores 20 HP / 5 MP per 10 seconds seated. One per town. | 
+ | Henesys Earrings | Lv 57 · 42 magic defense · +2% crit damage · +2 avoidability · 5 upgrade slots · untradeable. An honorable earring awarded to the Citizen of Honor of each town, per the item's own description. | 
+ | Kerning City Earrings | Lv 57 · 42 magic defense · +2% crit damage · +2 avoidability · 5 upgrade slots · untradeable. An honorable earring awarded to the Citizen of Honor of each town, per the item's own description. | 
+ | Town Earrings | Citizenship shops
+ | The six civic-center stores now have recorded inventories. Stores stay open to non-citizens. Items unlock by grade, and locked rows stay visible in the shop.
+ | Henesys
+ | Raymond | 
+ | Town General Store - Raymond
+ | Henesys Town Hall | 
+ | Item | Price | Details / requirement | 
+ | Bronze Arrows for Bows | 
+ | 2 | Weapon Attack +1 · Helpful Stranger+ | 
+ | Bronze Arrows for Crossbows | 
+ | 2 | Weapon Attack +1 · Helpful Stranger+ | 
+ | Fried Chicken | 
+ | 60 | - | 
+ | Hot Dog | 
+ | 180 | - | 
+ | Salad | 
+ | 220 | Visitor+ | 
+ | Pizza | 
+ | 252 | Recognized Guest+ | 
+ | Hamburger | 
+ | 350 | Town Resident+ | 
+ | Mrs. Ming Ming's Stew | 
+ | 480 | Trusted Neighbor+ | 
+ | Orange Mushroom Daydream | 
+ | 500 | untradeable · Citizen of Honor+ | 
+ | Orange Juice | 
+ | 540 | 450 MP · Trusted Neighbor+ | 
+ | Supreme Sniper Potion | 
+ | 600 | Accuracy +7, 15 min | 
+ | Sharpness Potion | 
+ | 750 | Crit chance +3%, 15 min · Helpful Stranger+ | 
+ | Fat Sausage | 
+ | 800 | 800 HP · Distinguished Citizen+ | 
+ | Unagi | 
+ | 1,000 | Town Patron+ | 
+ | Grape Juice | 
+ | 1,260 | Guardian of the Village+ | 
+ | Elixir | 
+ | 3,000 | 35% HP + MP, 30s cooldown · Citizen of Honor+ | 
+ | Oak | 
+ | Town Furnishings
+ | Henesys Town Hall | 
+ | Item | Price | Details / requirement | 
+ | Worn Wooden Chest | 
+ | 10,000 | Visitor+ | 
+ | Oak Window | 
+ | 500 | Visitor+ | 
+ | Cherry Lattice Window | 
+ | 500 | Visitor+ | 
+ | Cherry Bookshelf | 
+ | 500 | Visitor+ | 
+ | Oak Bench | 
+ | 500 | Visitor+ | 
+ | Potted Sunflower | 
+ | 500 | Visitor+ | 
+ | Steel Milk Can | 
+ | 500 | Visitor+ | 
+ | Wooden Scrub Brush | 
+ | 500 | Visitor+ | 
+ | Rope-Wrapped Jug | 
+ | 500 | Visitor+ | 
+ | Corked Storage Jar | 
+ | 500 | Visitor+ | 
+ | Assorted Pottery Set | 
+ | 500 | Visitor+ | 
+ | Oak Barrel | 
+ | 500 | Visitor+ | 
+ | Wheat Sheaves | 
+ | 500 | Visitor+ | 
+ | Tomato Tree | 
+ | 500 | Visitor+ | 
+ | Strawberry Patch | 
+ | 500 | Visitor+ | 
+ | Tall Sunflower | 
+ | 500 | Visitor+ | 
+ | Little Sunflower | 
+ | 500 | Visitor+ | 
+ | Small Garden Plot | 
+ | 500 | Visitor+ | 
+ | Cherry Bench | 
+ | 5,000 | Helpful Stranger+ | 
+ | Yellow Butterfly | 
+ | 10,000 | Helpful Stranger+ | 
+ | Straw Training Dummy | 
+ | 300,000 | Recognized Guest+ | 
+ | Henesys Table | 
+ | 100,000 | Town Resident+ | 
+ | Henesys Resident's Chair | 
+ | 500,000 | Distinguished Citizen+ | 
+ | Henesys Flag | 
+ | 500,000 | Guardian of the Village+ | 
+ | Portrait of Helena | 
+ | 1,000,000 | Citizen of Honor+ | 
+ | Flint | 
+ | Town Scroll Shop - Flint (all scrolls 100%)
+ | Henesys Town Hall | 
+ | Item | Price | Details / requirement | 
+ | Topwear DEF Scroll: Lesser | 
+ | 20,000 | +2 weapon def · Town Resident+ | 
+ | Bottomwear DEF Scroll: Lesser | 
+ | 20,000 | +2 weapon def · Town Resident+ | 
+ | Overall Armor DEX Scroll: Lesser | 
+ | 40,000 | Distinguished Citizen+ | 
+ | Overall Armor STR Scroll: Lesser | 
+ | 40,000 | Distinguished Citizen+ | 
+ | Earring Crit. Damage Scroll: Lesser | 
+ | 40,000 | Helpful Stranger+ | 
+ | Gloves Attack Scroll: Lesser | 
+ | 40,000 | Guardian of the Village+ | 
+ | Gloves Magic Attack Scroll: Lesser | 
+ | 40,000 | Guardian of the Village+ | 
+ | Luna | 
+ | Henesys Grocer - citizen discount, prices shown at Helpful Stranger (9%)
+ | Item | Price | 
+ | Sniper Potion | 500 -> 455 | 
+ | Dexterity Potion | 500 -> 455 | 
+ | Speed Potion | 500 -> 455 | 
+ | Return Scroll - Nearest Town | 400 -> 364 | 
+ | Return Scroll to Henesys | 500 -> 455 | 
+ | Pet Food | 35 -> 32 | 
+ | Pet Food | Doofus | 30 -> 27 | 
+ | Kerning City
+ | Max | 
+ | City General Store - Max
+ | Kerning City Civic Center | 
+ | Item | Price | Details / requirement | 
+ | Fried Chicken | 
+ | 60 | - | 
+ | Dried Squid | 
+ | 180 | - | 
+ | Salad | 
+ | 220 | 200 MP · Visitor+ | 
+ | Pizza | 
+ | 252 | Recognized Guest+ | 
+ | Hamburger | 
+ | 350 | Town Resident+ | 
+ | Andre's Seafood Soup | 
+ | 480 | 300 HP + 300 MP · Trusted Neighbor+ | 
+ | Ribbon Pig Daydream | 
+ | 500 | untradeable · Citizen of Honor+ | 
+ | Orange Juice | 
+ | 540 | Trusted Neighbor+ | 
+ | Supreme Dexterity Potion | 
+ | 600 | Evasion +7, 15 min | 
+ | Destructive Potion | 
+ | 750 | Crit damage +3%, 15 min · Helpful Stranger+ | 
+ | Fat Sausage | 
+ | 800 | Distinguished Citizen+ | 
+ | Wolbi Throwing Stars | 
+ | 1,000 | 17 weapon attack · Helpful Stranger+ | 
+ | Unagi | 
+ | 1,000 | Town Patron+ | 
+ | Grape Juice | 
+ | 1,260 | Guardian of the Village+ | 
+ | Elixir | 
+ | 3,000 | 35% HP + MP, 30s cooldown · Citizen of Honor+ | 
+ | Return Scroll to My Home | 
+ | 300 | Visitor+ | 
+ | Lie Detector Test (Alt 2) | 
+ | 1,000 | Visitor+ | 
+ | Weston | 
+ | City Furnishings
+ | Kerning City Civic Center | 
+ | Item | Price | Details / requirement | 
+ | Rusty Safe | 
+ | 10,000 | Visitor+ | 
+ | Metal Window with Curtains | 
+ | 500 | Visitor+ | 
+ | Metal Window | 
+ | 500 | Visitor+ | 
+ | Metal Bookshelf | 
+ | 500 | Visitor+ | 
+ | Wooden Bench | 
+ | 500 | Visitor+ | 
+ | Metal Scale | 
+ | 500 | Visitor+ | 
+ | Small Potted Vine | 
+ | 500 | Visitor+ | 
+ | Kerning City Street Sign | 
+ | 500 | Visitor+ | 
+ | No Smoking Sign | 
+ | 500 | Visitor+ | 
+ | Fire Extinguisher | 
+ | 500 | Visitor+ | 
+ | Exit Sign | 
+ | 500 | Visitor+ | 
+ | Fire Hydrant | 
+ | 500 | Visitor+ | 
+ | Metal Trash Can | 
+ | 500 | Visitor+ | 
+ | Steel Drum | 
+ | 500 | Visitor+ | 
+ | Brick Pile | 
+ | 500 | Visitor+ | 
+ | No Biking Sign | 
+ | 500 | Visitor+ | 
+ | Small Barbed Wire Garden Plot | 
+ | 500 | Visitor+ | 
+ | Purple Barstool | 
+ | 5,000 | Helpful Stranger+ | 
+ | Little Bug | 
+ | 10,000 | Helpful Stranger+ | 
+ | Straw Training Dummy | 
+ | 300,000 | Recognized Guest+ | 
+ | Kerning City Table | 
+ | 100,000 | Town Resident+ | 
+ | Kerning City Resident's Chair | 
+ | 500,000 | Distinguished Citizen+ | 
+ | Kerning City Flag | 
+ | 500,000 | Guardian of the Village+ | 
+ | Portrait of the Dark Lord | 
+ | 1,000,000 | Citizen of Honor+ | 
+ | Ben | 
+ | City Scroll Shop - Ben (all scrolls 100%)
+ | Kerning City Civic Center | 
+ | Item | Price | Details / requirement | 
+ | Earring Evasion Scroll: Lesser | 
+ | 40,000 | Helpful Stranger+ | 
+ | Topwear DEF Scroll: Lesser | 
+ | 20,000 | Town Resident+ | 
+ | Bottomwear DEF Scroll: Lesser | 
+ | 20,000 | Town Resident+ | 
+ | Overall Armor LUK Scroll: Lesser | 
+ | 40,000 | Distinguished Citizen+ | 
+ | Overall Armor INT Scroll: Lesser | 
+ | 40,000 | Distinguished Citizen+ | 
+ | Gloves Attack Scroll: Lesser | 
+ | 40,000 | Guardian of the Village+ | 
+ | Gloves Magic Attack Scroll: Lesser | 
+ | 40,000 | Guardian of the Village+ | 
+ | Dr. Faymus | 
+ | Kerning City Pharmacy - citizen discount (5% to 25% by grade)
+ | Item | Price | 
+ | Warrior Potion | 500 -> 475 | 
+ | Dexterity Potion | 500 -> 475 | 
+ | Speed Potion | 500 -> 475 | 
+ | Return Scroll - Nearest Town | 400 -> 380 | 
+ | Return Scroll to Kerning City | 500 -> 475 | 
+ | Pet Food | 35 -> 33 | 
+ | All 127 citizenship quests
+ | Quest | NPC | Lv | EXP | Mesos | Contribution | Reward | 
+ | Getting started (2) | One quest per town. The one you accept sets where your citizenship builds. | 
+ | To Henesys, the Prairie Town | # | 506000
+ | Arthur | 
+ | 12 | 334 | 409 | - | Red Potion x5, Blue Potion x8 | 
+ | To the Gray City, Kerning City | # | 506100
+ | Arthur | -> | Roxy | 
+ | 12 | 334 | 409 | - | Red Potion x8, Blue Potion x8 | 
+ | Henesys daily greetings (18) | The board posts one resident each day. The four covering Chief Stan and Athena Pierce need Lv 32; the rest are open from Lv 12. You clear whichever one is posted, so the order below follows quest ID. | 
+ | First Greeting with Rina, the Town Resident | Daily | # | 506001
+ | Community Board (Henesys) | -> | Rina | 
+ | 12 | 334 | 409 | 100 + 25 per grade | Orange x8 | 
+ | Asking After Rina, the Town Resident | Daily | # | 506002
+ | Community Board (Henesys) | -> | Rina | 
+ | 12 | 233 | 286 | 100 + 25 per grade | Lemon x8 | 
+ | First Greeting with Mrs. Ming Ming, the Town Resident | Daily | # | 506003
+ | Community Board (Henesys) | -> | Mrs. Ming Ming | 
+ | 12 | 334 | 409 | 100 + 25 per grade | Orange x8 | 
+ | Asking After Mrs. Ming Ming, the Town Resident. | Daily | # | 506004
+ | Community Board (Henesys) | -> | Mrs. Ming Ming | 
+ | 12 | 233 | 286 | 100 + 25 per grade | Lemon x8 | 
+ | First Greeting with Camila, the Town Resident | Daily | # | 506005
+ | Community Board (Henesys) | -> | Camila | 
+ | 12 | 334 | 409 | 100 + 25 per grade | Orange x8 | 
+ | Asking After Camila, the Town Resident | Daily | # | 506006
+ | Community Board (Henesys) | -> | Camila | 
+ | 12 | 233 | 286 | 100 + 25 per grade | Lemon x8 | 
+ | First Greeting with Bruce, the Town Resident | Daily | # | 506007
+ | Community Board (Henesys) | -> | Bruce | 
+ | 12 | 334 | 409 | 100 + 25 per grade | Orange x8 | 
+ | Asking After Bruce, the Town Resident | Daily | # | 506008
+ | Community Board (Henesys) | -> | Bruce | 
+ | 12 | 233 | 286 | 100 + 25 per grade | Lemon x8 | 
+ | First Greeting with Maya, the Town Resident | Daily | # | 506009
+ | Community Board (Henesys) | -> | Maya | 
+ | 12 | 334 | 409 | 100 + 25 per grade | Orange x8 | 
+ | Asking After Maya, the Town Resident | Daily | # | 506010
+ | Community Board (Henesys) | -> | Maya | 
+ | 12 | 233 | 286 | 100 + 25 per grade | Lemon x8 | 
+ | First Greeting with Pia, the Town Resident | Daily | # | 506011
+ | Community Board (Henesys) | -> | Pia | 
+ | 12 | 334 | 409 | 100 + 25 per grade | Orange x8 | 
+ | Asking After Pia, the Town Resident | Daily | # | 506012
+ | Community Board (Henesys) | -> | Pia | 
+ | 12 | 233 | 286 | 100 + 25 per grade | Lemon x8 | 
+ | First Greeting with Anne, the Town Resident | Daily | # | 506013
+ | Community Board (Henesys) | -> | Anne | 
+ | 12 | 334 | 409 | 100 + 25 per grade | Orange x8 | 
+ | Asking After Anne, the Town Resident | Daily | # | 506014
+ | Community Board (Henesys) | -> | Anne | 
+ | 12 | 233 | 286 | 100 + 25 per grade | Lemon x8 | 
+ | First Greeting with Chief Stan | Daily | # | 506015
+ | Community Board (Henesys) | -> | Chief Stan | 
+ | 32 | 5,850 | 1,023 | 100 + 25 per grade | Blue Potion x15 | 
+ | Asking After Chief Stan | Daily | # | 506016
+ | Community Board (Henesys) | -> | Chief Stan | 
+ | 32 | 4,095 | 716 | 100 + 25 per grade | Blue Potion x8 | 
+ | First Greeting with Athena Pierce | Daily | # | 506017
+ | Community Board (Henesys) | -> | Athena Pierce | 
+ | 32 | 5,850 | 1,023 | 100 + 25 per grade | Blue Potion x15 | 
+ | Asking After Athena Pierce | Daily | # | 506018
+ | Community Board (Henesys) | -> | Athena Pierce | 
+ | 32 | 4,095 | 716 | 100 + 25 per grade | Blue Potion x8 | 
+ | Henesys weekly donations (17) | The board asks for 30 of one Etc item each week. EXP scales with the item, from 334 for Blue Snail Shell up to 14,200 for Drake Skull. | 
+ | Donating to Henesys | Weekly | Blue Snail Shell x30
+ | # | 506019
+ | Community Board (Henesys) | -> | Arthur | 
+ | 12 | 334 | 409 | 700 | Blue Potion x20 | 
+ | Donating to Henesys | Weekly | Mushroom Spore x30
+ | # | 506020
+ | Community Board (Henesys) | -> | Arthur | 
+ | 12 | 334 | 409 | 700 | Blue Potion x20 | 
+ | Donating to Henesys | Weekly | Red Snail Shell x30
+ | # | 506021
+ | Community Board (Henesys) | -> | Arthur | 
+ | 12 | 334 | 409 | 700 | Blue Potion x20 | 
+ | Donating to Henesys | Weekly | Squishy Liquid x30
+ | # | 506022
+ | Community Board (Henesys) | -> | Arthur | 
+ | 12 | 334 | 409 | 700 | Blue Potion x20 | 
+ | Donating to Henesys | Weekly | Orange Mushroom Cap x30
+ | # | 506023
+ | Community Board (Henesys) | -> | Arthur | 
+ | 12 | 334 | 409 | 700 | Blue Potion x20 | 
+ | Donating to Henesys | Weekly | Green Mushroom Cap x30
+ | # | 506024
+ | Community Board (Henesys) | -> | Arthur | 
+ | 12 | 334 | 409 | 700 | Blue Potion x20 | 
+ | Donating to Henesys | Weekly | Blue Mushroom Cap x30
+ | # | 506025
+ | Community Board (Henesys) | -> | Arthur | 
+ | 17 | 982 | 409 | 875 | Blue Potion x20 | 
+ | Donating to Henesys | Weekly | Horny Mushroom Cap x30
+ | # | 506026
+ | Community Board (Henesys) | -> | Arthur | 
+ | 22 | 2,140 | 716 | 1,050 | Blue Potion x20 | 
+ | Donating to Henesys | Weekly | Charm of the Undead x30
+ | # | 506027
+ | Community Board (Henesys) | -> | Arthur | 
+ | 22 | 2,140 | 716 | 1,050 | Blue Potion x20 | 
+ | Donating to Henesys | Weekly | Wild Boar Tooth x30
+ | # | 506028
+ | Community Board (Henesys) | -> | Arthur | 
+ | 22 | 2,140 | 716 | 1,050 | Blue Potion x20 | 
+ | Donating to Henesys | Weekly | Evil Eye Tail x30
+ | # | 506029
+ | Community Board (Henesys) | -> | Arthur | 
+ | 27 | 3,750 | 862 | 1,225 | Blue Potion x20 | 
+ | Donating to Henesys | Weekly | Ligator Skin x30
+ | # | 506030
+ | Community Board (Henesys) | -> | Arthur | 
+ | 32 | 5,850 | 1,023 | 1,400 | Blue Potion x20 | 
+ | Donating to Henesys | Weekly | Curse Eye Tail x30
+ | # | 506031
+ | Community Board (Henesys) | -> | Arthur | 
+ | 32 | 5,850 | 1,023 | 1,400 | Blue Potion x20 | 
+ | Donating to Henesys | Weekly | Lorang Claw x30
+ | # | 506032
+ | Community Board (Henesys) | -> | Arthur | 
+ | 37 | 7,310 | 1,170 | 1,575 | Blue Potion x20 | 
+ | Donating to Henesys | Weekly | Cold Eye Tail x30
+ | # | 506033
+ | Community Board (Henesys) | -> | Arthur | 
+ | 42 | 9,060 | 1,330 | 1,750 | Blue Potion x20 | 
+ | Donating to Henesys | Weekly | Tortie Shell x30
+ | # | 506034
+ | Community Board (Henesys) | -> | Arthur | 
+ | 47 | 11,400 | 1,477 | 1,925 | Blue Potion x20 | 
+ | Donating to Henesys | Weekly | Drake Skull x30
+ | # | 506035
+ | Community Board (Henesys) | -> | Arthur | 
+ | 52 | 14,200 | 1,638 | 2,100 | Blue Potion x20 | 
+ | Kerning City daily greetings (18) | The board posts one resident each day. The four covering Chun Ji and Dark Lord need Lv 32; the rest are open from Lv 12. You clear whichever one is posted, so the order below follows quest ID. | 
+ | First Greeting with Alex, the Town Resident | Daily | # | 506101
+ | Community Board (Kerning City) | -> | Alex | 
+ | 12 | 334 | 409 | 100 + 25 per grade | Orange x8 | 
+ | Asking After Alex, the Town Resident | Daily | # | 506102
+ | Community Board (Kerning City) | -> | Alex | 
+ | 12 | 233 | 286 | 100 + 25 per grade | Lemon x8 | 
+ | First Greeting with Shumi, the Town Resident | Daily | # | 506103
+ | Community Board (Kerning City) | -> | Shumi | 
+ | 12 | 334 | 409 | 100 + 25 per grade | Orange x8 | 
+ | Asking After Shumi, the Town Resident | Daily | # | 506104
+ | Community Board (Kerning City) | -> | Shumi | 
+ | 12 | 233 | 286 | 100 + 25 per grade | Lemon x8 | 
+ | First Greeting with Nella, the Town Resident | Daily | # | 506105
+ | Community Board (Kerning City) | -> | Nella | 
+ | 12 | 334 | 409 | 100 + 25 per grade | Orange x8 | 
+ | Asking After Nella, the Town Resident | Daily | # | 506106
+ | Community Board (Kerning City) | -> | Nella | 
+ | 12 | 233 | 286 | 100 + 25 per grade | Lemon x8 | 
+ | First Greeting with Icarus, the Town Resident | Daily | # | 506107
+ | Community Board (Kerning City) | -> | Icarus | 
+ | 12 | 334 | 409 | 100 + 25 per grade | Orange x8 | 
+ | Asking After Icarus, the Town Resident | Daily | # | 506108
+ | Community Board (Kerning City) | -> | Icarus | 
+ | 12 | 233 | 286 | 100 + 25 per grade | Lemon x8 | 
+ | First Greeting with Jane Doe, the Town Resident | Daily | # | 506109
+ | Community Board (Kerning City) | -> | Jane Doe | 
+ | 12 | 334 | 409 | 100 + 25 per grade | Orange x8 | 
+ | Asking After Jane Doe, the Town Resident | Daily | # | 506110
+ | Community Board (Kerning City) | -> | Jane Doe | 
+ | 12 | 233 | 286 | 100 + 25 per grade | Lemon x8 | 
+ | First Greeting with Jake, the Town Resident | Daily | # | 506111
+ | Community Board (Kerning City) | -> | Jake | 
+ | 12 | 334 | 409 | 100 + 25 per grade | Orange x8 | 
+ | Asking After Jake, the Town Resident | Daily | # | 506112
+ | Community Board (Kerning City) | -> | Jake | 
+ | 12 | 233 | 286 | 100 + 25 per grade | Lemon x8 | 
+ | First Greeting with Mr. Pickall, the Town Resident | Daily | # | 506113
+ | Community Board (Kerning City) | -> | Mr. Pickall | 
+ | 12 | 334 | 409 | 100 + 25 per grade | Orange x8 | 
+ | Asking After Mr. Pickall, the Town Resident | Daily | # | 506114
+ | Community Board (Kerning City) | -> | Mr. Pickall | 
+ | 12 | 233 | 286 | 100 + 25 per grade | Lemon x8 | 
+ | First Greeting with Chun Ji | Daily | # | 506115
+ | Community Board (Kerning City) | -> | Chun Ji | 
+ | 32 | 5,850 | 1,023 | 100 + 25 per grade | Blue Potion x15 | 
+ | Asking After Chun Ji | Daily | # | 506116
+ | Community Board (Kerning City) | -> | Chun Ji | 
+ | 32 | 4,095 | 716 | 100 + 25 per grade | Blue Potion x8 | 
+ | First Greeting with Dark Lord | Daily | # | 506117
+ | Community Board (Kerning City) | -> | Dark Lord | 
+ | 32 | 5,850 | 1,023 | 100 + 25 per grade | Blue Potion x15 | 
+ | Asking After Dark Lord | Daily | # | 506118
+ | Community Board (Kerning City) | -> | Dark Lord | 
+ | 32 | 4,095 | 716 | 100 + 25 per grade | Blue Potion x8 | 
+ | Kerning City weekly donations (18) | The board asks for 30 of one Etc item each week. EXP scales with the item, from 334 for Red Snail Shell up to 14,200 for Medicine With Weird Vibes. | 
+ | Donating to Kerning City | Weekly | Red Snail Shell x30
+ | # | 506119
+ | Community Board (Kerning City) | -> | Roxy | 
+ | 12 | 334 | 409 | 700 | Blue Potion x20 | 
+ | Donating to Kerning City | Weekly | Orange Mushroom Cap x30
+ | # | 506120
+ | Community Board (Kerning City) | -> | Roxy | 
+ | 12 | 334 | 409 | 700 | Blue Potion x20 | 
+ | Donating to Kerning City | Weekly | Leaf x30
+ | # | 506121
+ | Community Board (Kerning City) | -> | Roxy | 
+ | 12 | 334 | 409 | 700 | Blue Potion x20 | 
+ | Donating to Kerning City | Weekly | Pig's Ribbon x30
+ | # | 506122
+ | Community Board (Kerning City) | -> | Roxy | 
+ | 12 | 334 | 409 | 700 | Blue Potion x20 | 
+ | Donating to Kerning City | Weekly | Octopus Leg x30
+ | # | 506123
+ | Community Board (Kerning City) | -> | Roxy | 
+ | 12 | 334 | 409 | 700 | Blue Potion x20 | 
+ | Donating to Kerning City | Weekly | Bubbling's Huge Bubble x30
+ | # | 506124
+ | Community Board (Kerning City) | -> | Roxy | 
+ | 12 | 334 | 409 | 700 | Blue Potion x20 | 
+ | Donating to Kerning City | Weekly | Firewood x30
+ | # | 506125
+ | Community Board (Kerning City) | -> | Roxy | 
+ | 17 | 982 | 555 | 875 | Blue Potion x20 | 
+ | Donating to Kerning City | Weekly | Stirge Wing x30
+ | # | 506126
+ | Community Board (Kerning City) | -> | Roxy | 
+ | 22 | 2,140 | 716 | 1,050 | Blue Potion x20 | 
+ | Donating to Kerning City | Weekly | Charm of the Undead x30
+ | # | 506127
+ | Community Board (Kerning City) | -> | Roxy | 
+ | 22 | 2,140 | 716 | 1,050 | Blue Potion x20 | 
+ | Donating to Kerning City | Weekly | Wild Boar Tooth x30
+ | # | 506128
+ | Community Board (Kerning City) | -> | Roxy | 
+ | 22 | 2,140 | 716 | 1,050 | Blue Potion x20 | 
+ | Donating to Kerning City | Weekly | Evil Eye Tail x30
+ | # | 506129
+ | Community Board (Kerning City) | -> | Roxy | 
+ | 27 | 3,750 | 862 | 1,225 | Blue Potion x20 | 
+ | Donating to Kerning City | Weekly | Ligator Skin x30
+ | # | 506130
+ | Community Board (Kerning City) | -> | Roxy | 
+ | 32 | 5,850 | 1,023 | 1,400 | Blue Potion x20 | 
+ | Donating to Kerning City | Weekly | Fire Boar's Tooth x30
+ | # | 506131
+ | Community Board (Kerning City) | -> | Roxy | 
+ | 32 | 5,850 | 1,023 | 1,400 | Blue Potion x20 | 
+ | Donating to Kerning City | Weekly | Tablecloth x30
+ | # | 506132
+ | Community Board (Kerning City) | -> | Roxy | 
+ | 32 | 5,850 | 1,023 | 1,400 | Blue Potion x20 | 
+ | Donating to Kerning City | Weekly | Lupin's Banana x30
+ | # | 506133
+ | Community Board (Kerning City) | -> | Roxy | 
+ | 37 | 7,310 | 1,170 | 1,575 | Blue Potion x20 | 
+ | Donating to Kerning City | Weekly | Cold Eye Tail x30
+ | # | 506134
+ | Community Board (Kerning City) | -> | Roxy | 
+ | 42 | 9,060 | 1,330 | 1,750 | Blue Potion x20 | 
+ | Donating to Kerning City | Weekly | Tortie Shell x30
+ | # | 506135
+ | Community Board (Kerning City) | -> | Roxy | 
+ | 47 | 11,400 | 1,477 | 1,925 | Blue Potion x20 | 
+ | Donating to Kerning City | Weekly | Medicine With Weird Vibes x30
+ | # | 506136
+ | Community Board (Kerning City) | -> | Roxy | 
+ | 52 | 14,200 | 1,638 | 2,100 | Blue Potion x20 | 
+ | Story arcs (50) | Ten arcs of five steps each. These run in order. | 
+ | Bruce's Dilemma | # | 506036
+ | Bruce | -> | Mrs. Ming Ming | 
+ | 17 | 687 | 388 | 50 | - | 
+ | Mrs. Ming Ming's Advice | Mrs. Ming Ming's Cooking Recipe x1
+ | # | 506037
+ | Mrs. Ming Ming | -> | Bruce | 
+ | 17 | 687 | 388 | 50 | - | 
+ | Bruce's Cooking Ingredients | Firewood x15, Egg x3, Apple x3, Orange x3
+ | # | 506038
+ | Bruce | 
+ | 17 | 982 | 555 | 50 | Blue Potion x10 | 
+ | A Father's Love for His Daughter | Bruce's Special Cake x1
+ | # | 506039
+ | Bruce | -> | Ayan | 
+ | 17 | 982 | 555 | 50 | Blue Potion x10 | 
+ | The Best Dad | # | 506040
+ | Ayan | -> | Bruce | 
+ | 17 | 982 | 555 | 100 | - | 
+ | Mrs. Ming Ming's Concern | # | 506041
+ | Mrs. Ming Ming | -> | Jay | 
+ | 27 | 2,625 | 603 | 80 | - | 
+ | Chief Stan's Past | # | 506042
+ | Jay | -> | Mrs. Ming Ming | 
+ | 27 | 2,625 | 603 | 80 | - | 
+ | Chief Stan's Hammer | Old Chief Stan's Hammer x1
+ | # | 506043
+ | Mrs. Ming Ming | 
+ | 27 | 3,750 | 862 | 80 | Blue Potion x15 | 
+ | Memories of Youth | Chief Stan's Hammer x1
+ | # | 506044
+ | Mrs. Ming Ming | -> | Chief Stan | 
+ | 27 | 2,625 | 603 | 80 | Blue Potion x15 | 
+ | Regained Vitality | # | 506045
+ | Chief Stan | -> | Mrs. Ming Ming | 
+ | 27 | 3,750 | 862 | 180 | - | 
+ | A Gift for Pia | # | 506046
+ | Camila | -> | Pia | 
+ | 37 | 5,117 | 819 | 120 | - | 
+ | Pia's Mischievous Wish | # | 506047
+ | Pia | -> | Camila | 
+ | 37 | 5,117 | 819 | 120 | - | 
+ | Materials for a Special Marble | Jr. Boogie Horn x10
+ | # | 506048
+ | Camila | 
+ | 37 | 7,310 | 1,170 | 120 | Blue Potion x20 | 
+ | A Marble Made With Care | Smooth Horn Marble x1
+ | # | 506049
+ | Camila | -> | Pia | 
+ | 37 | 7,310 | 1,170 | 120 | Blue Potion x20 | 
+ | A Promise Between Three Friends | # | 506050
+ | Pia | -> | Camila | 
+ | 37 | 7,310 | 1,170 | 220 | - | 
+ | An Unknown Savior | Torn Note x1
+ | # | 506051
+ | Maya | 
+ | 47 | 11,400 | 1,477 | 180 | Elixir x10 | 
+ | A Name on a Note | # | 506052
+ | Maya | -> | Chrishrama | 
+ | 47 | 11,400 | 1,477 | 180 | - | 
+ | A Price to Pay | Drake Skull x50
+ | # | 506053
+ | Chrishrama | 
+ | 47 | 11,400 | 1,477 | 180 | Blue Potion x20 | 
+ | A Man Atoning | # | 506054
+ | Chrishrama | -> | Manji | 
+ | 47 | 11,400 | 1,477 | 180 | - | 
+ | A Name Never Given | # | 506055
+ | Manji | -> | Maya | 
+ | 47 | 11,400 | 1,477 | 280 | - | 
+ | Becoming a Citizen of Honor | # | 506056
+ | Athena Pierce | 
+ | 57 | 12,460 | 1,248 | - | - | 
+ | A Box Hidden Long Ago | Athena Pierce's Box x1
+ | # | 506057
+ | Athena Pierce | 
+ | 57 | 17,800 | 1,784 | - | Elixir x10 | 
+ | A Worn-Out Bow | Broken Wooden Bow x1
+ | # | 506058
+ | Athena Pierce | -> | Vicious | 
+ | 57 | 12,460 | 1,248 | - | - | 
+ | A Craftsman's Touch | Dragon Skin x10, Fragment of Magic x10
+ | # | 506059
+ | Vicious | 
+ | 57 | 17,800 | 1,784 | - | Blue Potion x20 | 
+ | A Memory Restored | Repaired Wooden Bow x1
+ | # | 506060
+ | Vicious | -> | Athena Pierce | 
+ | 57 | 17,800 | 1,784 | - | Henesys Earrings x1 | 
+ | Stirge Phobia | # | 506137
+ | Jake | -> | Mong from Kong | 
+ | 17 | 687 | 388 | 50 | - | 
+ | Making the Medicine | Bubbling's Huge Bubble x10, Stirge Wing x10
+ | # | 506138
+ | Mong from Kong | 
+ | 17 | 982 | 555 | 50 | Blue Potion x10 | 
+ | The Final Ingredient for the Cure | # | 506139
+ | Mong from Kong | -> | Mr. Goldstein | 
+ | 17 | 982 | 555 | 50 | - | 
+ | Grandfather's Vitamin Gummy | Vitamin Gummy x1
+ | # | 506140
+ | Mr. Goldstein | -> | Mong from Kong | 
+ | 17 | 982 | 555 | 50 | - | 
+ | It's All in the Mind | Special Stirge Phobia Cure x1
+ | # | 506141
+ | Mong from Kong | -> | Jake | 
+ | 17 | 982 | 555 | 100 | - | 
+ | A Lost Thank-You | Alex's Gift Sack x1
+ | # | 506142
+ | Alex | 
+ | 27 | 3,750 | 862 | 80 | Blue Potion x15 | 
+ | Too Shy to Say It Himself | A Gift for Nella x1
+ | # | 506143
+ | Alex | -> | Nella | 
+ | 27 | 2,625 | 603 | 80 | - | 
+ | Nella's Old Memory | # | 506144
+ | Nella | -> | Alex | 
+ | 27 | 3,750 | 862 | 80 | Lemon x15 | 
+ | One More Debt to Repay | A Gift for JM x1
+ | # | 506145
+ | Alex | -> | JM From tha Streetz | 
+ | 27 | 2,625 | 603 | 80 | - | 
+ | Not Ready to Go Home Yet | # | 506146
+ | JM From tha Streetz | -> | Alex | 
+ | 27 | 3,750 | 862 | 180 | - | 
+ | Worn Bandages | Tablecloth x35
+ | # | 506147
+ | Jane Doe | 
+ | 37 | 7,310 | 1,170 | 120 | Blue Potion x20 | 
+ | A Torn Letter | # | 506148
+ | Jane Doe | -> | Roxy | 
+ | 37 | 5,117 | 819 | 120 | - | 
+ | Once a Renowned Doctor | # | 506149
+ | Roxy | -> | Nella | 
+ | 37 | 5,117 | 819 | 120 | - | 
+ | The Price of Information | Fairy's Tentacle x10
+ | # | 506150
+ | Nella | 
+ | 37 | 7,310 | 1,170 | 120 | Supreme Dexterity Potion x3 | 
+ | A Truth Finally Known | # | 506151
+ | Nella | -> | Jane Doe | 
+ | 37 | 7,310 | 1,170 | 220 | - | 
+ | A Quiet Line of Work | Defeat Wraith x50
+ | # | 506152
+ | Chun Ji | 
+ | 47 | 11,400 | 1,477 | 180 | Blue Potion x20 | 
+ | Another Lead | # | 506153
+ | Chun Ji | -> | Roxy | 
+ | 47 | 7,980 | 1,033 | 180 | - | 
+ | A Name She Couldn't Say | # | 506154
+ | Roxy | -> | Jane Doe | 
+ | 47 | 7,980 | 1,033 | 180 | - | 
+ | An Old Grudge | Defeat Shade x1
+ | # | 506155
+ | Jane Doe | -> | Roxy | 
+ | 47 | 11,400 | 1,477 | 180 | Elixir x10 | 
+ | An Unresolved Question | # | 506156
+ | Roxy | -> | Chun Ji | 
+ | 47 | 11,400 | 1,477 | 280 | - | 
+ | Becoming a Citizen of Honor | # | 506157
+ | Dark Lord | 
+ | 57 | 12,460 | 1,248 | - | - | 
+ | A Missing Comrade | Encrypted Document x1
+ | # | 506158
+ | Dark Lord | 
+ | 57 | 17,800 | 1,784 | - | - | 
+ | An Unbreakable Code | Encrypted Document x1
+ | # | 506159
+ | Dark Lord | -> | Slade | 
+ | 57 | 17,800 | 1,784 | - | - | 
+ | What It Takes | Ink of Truth x1
+ | # | 506160
+ | Slade | 
+ | 57 | 17,800 | 1,784 | - | Mana Elixir x10 | 
+ | The Weight of Truth | Deciphered Document x1
+ | # | 506161
+ | Slade | -> | Dark Lord | 
+ | 57 | 17,800 | 1,784 | - | Kerning City Earrings x1 | 
+ | Housing (4) | Two quests per town, open from citizenship grade 2 and Lv 17. The first grants you the right to own a house; the second sends you to the house seller: Bianca in Henesys, Scarlett in Kerning City. | 
+ | The Right to Own a Home | # | 506061
+ | Arthur | -> | Tommy | 
+ | 17 | 772 | 388 | 100 | - | 
+ | Looking for a House | # | 506062
+ | Tommy | -> | Bianca | 
+ | 17 | 772 | 388 | 100 | Oak Window x1, Corked Storage Jar x1, Oak Barrel x1 | 
+ | The Right to Own a Home | # | 506162
+ | Roxy | -> | Jack | 
+ | 17 | 772 | 388 | 100 | - | 
+ | Looking for a House | # | 506163
+ | Jack | -> | Scarlett | 
+ | 17 | 772 | 388 | 100 | Metal Window x1, Small Potted Vine x1, Metal Trash Can x1 | 
+ | Full quest details live in the | Quest Tracker | ; before/after data changes are on the | client changelog | .
+ | A cozy fan database kept by a little cat family: the dad, the mom, and baby Nia. Say hi on | our Discord | . | 
+ | Browse all | MapleStory Classic | · | Items | · | Monsters | · | NPCs | · | Quests | · | Events | · | Maps | · | Classes | · | Crafting | · | Shops | · | Tier List | · | News | · | Guides | · | Builds | 
+ | Privacy | · | Ad preferences | · | Terms | · | Reuse | · | Security | · | Business | · | Credits | · | Report content | · | Report bug | · | Do Not Sell or Share My Personal Information | English | EN | 
+ | Meet at the town square | Forum | → | Community Polls | → | Browse builds | → | 
+ | members archive | 

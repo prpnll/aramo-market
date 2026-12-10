@@ -1,0 +1,78 @@
+{
+ "items": 271,
+ "listings_from": "2026-11-25 23:51",
+ "signals": {
+  "n": 6313,
+  "momentum": {
+   "mae": 0.0777,
+   "direction_hit": 0.665,
+   "n_calls": 2485
+  },
+  "momentum_half": {
+   "mae": 0.0688,
+   "direction_hit": 0.664,
+   "n_calls": 2400
+  },
+  "reversion": {
+   "mae": 0.08,
+   "direction_hit": 0.308,
+   "n_calls": 1239
+  },
+  "naive_mae": 0.0663
+ },
+ "signals_thin_ok": {
+  "n": 5766,
+  "momentum": {
+   "mae": 0.0785,
+   "direction_hit": 0.661,
+   "n_calls": 2329
+  },
+  "momentum_half": {
+   "mae": 0.069,
+   "direction_hit": 0.66,
+   "n_calls": 2253
+  },
+  "reversion": {
+   "mae": 0.0799,
+   "direction_hit": 0.304,
+   "n_calls": 1176
+  },
+  "naive_mae": 0.066
+ }
+}
+== thin threshold 0/day
+  ACCUMULATE   sales-proxy: n=0 wins=0 net=+0 hit=None per=None slot-net=+0 | listings: n=0 wins=0 net=+0 hit=None per=None slot-net=+0 | all: n=0 wins=0 net=+0 hit=None per=None slot-net=+0
+  BUY_FLIP     sales-proxy: n=1 wins=1 net=+149,000 hit=1.0 per=149000 slot-net=+69,000 | listings: n=1 wins=1 net=+125,500 hit=1.0 per=125500 slot-net=+45,500 | all: n=2 wins=2 net=+274,500 hit=1.0 per=137250 slot-net=+114,500
+  BUY_TO_HOLD  sales-proxy: n=26 wins=22 net=+3,316,981 hit=0.846 per=127576 slot-net=+36,981 BAR | listings: n=3 wins=1 net=+62,854 hit=0.333 per=20951 slot-net=-257,146 | all: n=29 wins=23 net=+3,379,835 hit=0.793 per=116546 slot-net=-220,165 BAR
+  DIP_BUY      sales-proxy: n=40 wins=40 net=+5,315,304 hit=1.0 per=132882 slot-net=+2,115,304 BAR | listings: n=5 wins=5 net=+1,502,352 hit=1.0 per=300470 slot-net=+1,102,352 | all: n=45 wins=45 net=+6,817,656 hit=1.0 per=151503 slot-net=+3,217,656 BAR
+  EVENT_PRE    sales-proxy: n=0 wins=0 net=+0 hit=None per=None slot-net=+0 | listings: n=0 wins=0 net=+0 hit=None per=None slot-net=+0 | all: n=0 wins=0 net=+0 hit=None per=None slot-net=+0
+  OLD_FLIP     sales-proxy: n=896 wins=890 net=+17,489,179 hit=0.993 per=19519 slot-net=-54,190,821 BAR | listings: n=463 wins=462 net=+4,201,671 hit=0.998 per=9074 slot-net=-32,838,328 BAR | all: n=1359 wins=1352 net=+21,690,850 hit=0.995 per=15960 slot-net=-87,029,149 BAR
+== thin threshold 10/day
+  ACCUMULATE   sales-proxy: n=0 wins=0 net=+0 hit=None per=None slot-net=+0 | listings: n=0 wins=0 net=+0 hit=None per=None slot-net=+0 | all: n=0 wins=0 net=+0 hit=None per=None slot-net=+0
+  BUY_FLIP     sales-proxy: n=1 wins=1 net=+149,000 hit=1.0 per=149000 slot-net=+69,000 | listings: n=1 wins=1 net=+125,500 hit=1.0 per=125500 slot-net=+45,500 | all: n=2 wins=2 net=+274,500 hit=1.0 per=137250 slot-net=+114,500
+  BUY_TO_HOLD  sales-proxy: n=26 wins=22 net=+3,316,981 hit=0.846 per=127576 slot-net=+36,981 BAR | listings: n=3 wins=1 net=+62,854 hit=0.333 per=20951 slot-net=-257,146 | all: n=29 wins=23 net=+3,379,835 hit=0.793 per=116546 slot-net=-220,165 BAR
+  DIP_BUY      sales-proxy: n=39 wins=39 net=+5,148,292 hit=1.0 per=132007 slot-net=+2,028,292 BAR | listings: n=5 wins=5 net=+1,502,352 hit=1.0 per=300470 slot-net=+1,102,352 | all: n=44 wins=44 net=+6,650,644 hit=1.0 per=151151 slot-net=+3,130,644 BAR
+  EVENT_PRE    sales-proxy: n=0 wins=0 net=+0 hit=None per=None slot-net=+0 | listings: n=0 wins=0 net=+0 hit=None per=None slot-net=+0 | all: n=0 wins=0 net=+0 hit=None per=None slot-net=+0
+  OLD_FLIP     sales-proxy: n=873 wins=871 net=+17,183,090 hit=0.998 per=19682 slot-net=-52,656,910 BAR | listings: n=443 wins=443 net=+4,222,285 hit=1.0 per=9531 slot-net=-31,217,714 BAR | all: n=1316 wins=1314 net=+21,405,375 hit=0.998 per=16265 slot-net=-83,874,624 BAR
+== thin threshold 20/day
+  ACCUMULATE   sales-proxy: n=0 wins=0 net=+0 hit=None per=None slot-net=+0 | listings: n=0 wins=0 net=+0 hit=None per=None slot-net=+0 | all: n=0 wins=0 net=+0 hit=None per=None slot-net=+0
+  BUY_FLIP     sales-proxy: n=1 wins=1 net=+149,000 hit=1.0 per=149000 slot-net=+69,000 | listings: n=0 wins=0 net=+0 hit=None per=None slot-net=+0 | all: n=1 wins=1 net=+149,000 hit=1.0 per=149000 slot-net=+69,000
+  BUY_TO_HOLD  sales-proxy: n=26 wins=22 net=+3,316,981 hit=0.846 per=127576 slot-net=+36,981 BAR | listings: n=3 wins=1 net=+62,854 hit=0.333 per=20951 slot-net=-257,146 | all: n=29 wins=23 net=+3,379,835 hit=0.793 per=116546 slot-net=-220,165 BAR
+  DIP_BUY      sales-proxy: n=36 wins=35 net=+4,659,590 hit=0.972 per=129433 slot-net=+1,779,590 BAR | listings: n=5 wins=5 net=+1,502,352 hit=1.0 per=300470 slot-net=+1,102,352 | all: n=41 wins=40 net=+6,161,942 hit=0.976 per=150291 slot-net=+2,881,942 BAR
+  EVENT_PRE    sales-proxy: n=0 wins=0 net=+0 hit=None per=None slot-net=+0 | listings: n=0 wins=0 net=+0 hit=None per=None slot-net=+0 | all: n=0 wins=0 net=+0 hit=None per=None slot-net=+0
+  OLD_FLIP     sales-proxy: n=855 wins=855 net=+17,216,577 hit=1.0 per=20136 slot-net=-51,183,423 BAR | listings: n=393 wins=393 net=+4,107,218 hit=1.0 per=10450 slot-net=-27,332,781 BAR | all: n=1248 wins=1248 net=+21,323,795 hit=1.0 per=17086 slot-net=-78,516,204 BAR
+== thin threshold 30/day
+  ACCUMULATE   sales-proxy: n=0 wins=0 net=+0 hit=None per=None slot-net=+0 | listings: n=0 wins=0 net=+0 hit=None per=None slot-net=+0 | all: n=0 wins=0 net=+0 hit=None per=None slot-net=+0
+  BUY_FLIP     sales-proxy: n=1 wins=1 net=+149,000 hit=1.0 per=149000 slot-net=+69,000 | listings: n=0 wins=0 net=+0 hit=None per=None slot-net=+0 | all: n=1 wins=1 net=+149,000 hit=1.0 per=149000 slot-net=+69,000
+  BUY_TO_HOLD  sales-proxy: n=24 wins=20 net=+2,862,493 hit=0.833 per=119270 slot-net=-57,507 BAR | listings: n=3 wins=1 net=+62,854 hit=0.333 per=20951 slot-net=-257,146 | all: n=27 wins=21 net=+2,925,347 hit=0.778 per=108346 slot-net=-314,653 BAR
+  DIP_BUY      sales-proxy: n=33 wins=33 net=+4,589,090 hit=1.0 per=139063 slot-net=+1,949,090 BAR | listings: n=5 wins=5 net=+1,502,352 hit=1.0 per=300470 slot-net=+1,102,352 | all: n=38 wins=38 net=+6,091,442 hit=1.0 per=160301 slot-net=+3,051,442 BAR
+  EVENT_PRE    sales-proxy: n=0 wins=0 net=+0 hit=None per=None slot-net=+0 | listings: n=0 wins=0 net=+0 hit=None per=None slot-net=+0 | all: n=0 wins=0 net=+0 hit=None per=None slot-net=+0
+  OLD_FLIP     sales-proxy: n=835 wins=835 net=+16,869,737 hit=1.0 per=20203 slot-net=-49,930,263 BAR | listings: n=391 wins=391 net=+4,166,632 hit=1.0 per=10656 slot-net=-27,113,367 BAR | all: n=1226 wins=1226 net=+21,036,369 hit=1.0 per=17158 slot-net=-77,043,630 BAR
+== thin threshold 50/day
+  ACCUMULATE   sales-proxy: n=0 wins=0 net=+0 hit=None per=None slot-net=+0 | listings: n=0 wins=0 net=+0 hit=None per=None slot-net=+0 | all: n=0 wins=0 net=+0 hit=None per=None slot-net=+0
+  BUY_FLIP     sales-proxy: n=1 wins=1 net=+149,000 hit=1.0 per=149000 slot-net=+69,000 | listings: n=0 wins=0 net=+0 hit=None per=None slot-net=+0 | all: n=1 wins=1 net=+149,000 hit=1.0 per=149000 slot-net=+69,000
+  BUY_TO_HOLD  sales-proxy: n=19 wins=18 net=+2,070,619 hit=0.947 per=108979 slot-net=-49,381 BAR | listings: n=4 wins=2 net=+888,785 hit=0.5 per=222196 slot-net=+288,785 | all: n=23 wins=20 net=+2,959,404 hit=0.87 per=128669 slot-net=+239,404 BAR
+  DIP_BUY      sales-proxy: n=30 wins=30 net=+4,184,795 hit=1.0 per=139493 slot-net=+1,784,795 BAR | listings: n=5 wins=5 net=+1,502,352 hit=1.0 per=300470 slot-net=+1,102,352 | all: n=35 wins=35 net=+5,687,147 hit=1.0 per=162489 slot-net=+2,887,147 BAR
+  EVENT_PRE    sales-proxy: n=0 wins=0 net=+0 hit=None per=None slot-net=+0 | listings: n=0 wins=0 net=+0 hit=None per=None slot-net=+0 | all: n=0 wins=0 net=+0 hit=None per=None slot-net=+0
+  OLD_FLIP     sales-proxy: n=781 wins=781 net=+14,437,804 hit=1.0 per=18486 slot-net=-48,042,196 BAR | listings: n=366 wins=366 net=+3,907,348 hit=1.0 per=10675 slot-net=-25,372,651 BAR | all: n=1147 wins=1147 net=+18,345,152 hit=1.0 per=15994 slot-net=-73,414,847 BAR
+exit 0
