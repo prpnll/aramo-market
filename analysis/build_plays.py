@@ -28,6 +28,20 @@ k7 = {(r["item_id"], r["key"], r["start_roll"]): r for r in r7["routes"]}
 TIER = {"L": "Lesser", "I": "Intermediate", "G": "Greater"}
 STAT = {"watk": "W.ATK", "matk": "M.ATK", "wdef": "W.DEF", "mdef": "M.DEF", "acc": "Accuracy", "avoid": "Avoid", "speed": "Speed",
         "jump": "Jump", "str": "STR", "dex": "DEX", "int": "INT", "luk": "LUK", "hp": "HP", "mp": "MP", "crit_damage": "Crit dmg", "crit_rate": "Crit rate"}
+WEAPONS = {"1h sword", "1h axe", "1h blunt", "dagger", "wand", "staff", "2h sword", "2h axe", "2h blunt", "spear", "polearm",
+           "bow", "crossbow", "claw"}
+
+
+def gains(slot, key):  # same table as scroll_plays.gains: stat added per passed scroll, by tier
+    if key in ("hp", "mp"):
+        return {"L": 10, "I": 15, "G": 20}
+    if key == "watk" and slot in WEAPONS:
+        return {"L": 1, "I": 2, "G": 4}
+    if key == "matk" and slot in ("wand", "staff"):
+        return {"L": 2, "I": 4, "G": 8}
+    if key in ("wdef", "mdef") or (key == "matk" and slot == "gloves"):
+        return {"L": 2, "I": 4, "G": 6}
+    return {"L": 1, "I": 2, "G": 3}
 
 
 def path_text(p):
@@ -53,6 +67,8 @@ def route_play(r, label, why):
         "stat": STAT.get(r["key"], r["key"]), "start_roll": r["start_roll"], "usual_roll": r["usual_roll"],
         "buy": r["buy"], "buy_n": r["buy_n"], "max_buy": max_buy,
         "path": path_text(r["plan_likely_path"]), "first": r["first_action"],
+        "steps": [x for x in r["plan_likely_path"].split("-") if x in TIER], "gains": gains(r["slot"], r["key"]),
+        "all_scrolls": {t[0]: {"name": v["name"], "price": v["price"]} for t, v in r["scrolls"].items()},
         "scrolls": {t: sc[t] for t in used if t in sc},
         "cash": r["max_cash"], "ev": r["ev"], "ev_low": r["ev_p25"], "ret": round(r["ev"] / r["max_cash"], 3) if r["max_cash"] else None,
         "p_loss": r["p_loss"], "worst": r["worst"],

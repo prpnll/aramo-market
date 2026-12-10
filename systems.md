@@ -57,3 +57,4 @@ Built Dec 10, 2026 from file names, docs and the process list on the old host (t
 - To update plays: run analysis/build_plays.py on the Mac, copy site-feeds/plays.json to the server. Notes: edit
   site-feeds/status_notes.json and copy it over.
 - The old box is still running its Ledger/Alerts/Shop tab pushers (seen Dec 10 ~13:40 UTC); only its collector is off.
+- aramoflips v36 (Dec 10): Bank and Scroll tabs live; site D1 has scroll_jobs, scroll_steps and kv 'bankroll'. Details in site/README.md.

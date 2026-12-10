@@ -31,3 +31,15 @@ v34 live: version 58a48bbc-2982-4aa4-ae6a-6b3a6dfb986a. Roll back: deploy versio
   site-feeds/plays.json changes, and hourly). plays.json comes from analysis/build_plays.py. Stored in D1 kv tab_plays / tab_status.
 - Status verdict "usable for alerts" = fresh post-patch listings (<15 min, mesos.watch's own seen_at) + collector answering +
   relay connected + server report < 10 min old.
+
+## v36 Bankroll + Scrolling tabs (Dec 10, 2026)
+- `patch_v36.py` builds v36 from v35 (git a9406f6). Two passes: the main changes, then a second pass added after the first
+  test copy (read-only hides edit controls; reserve wording). Output sha256 cf228397...; patch_v36.flat.json = all replacements.
+- Live: version 0afca48f-b585-4ebd-a38e-aaa7bcdcecd7. Roll back: deploy ae478fc6-6a70-4f6c-91a4-c6b79b6b882b (v35).
+  The new D1 tables (v36_schema.sql) and kv 'bankroll' are harmless to v35, so a rollback needs no database change.
+- Bank tab: deployable = confirmed cash − reserve − budget left on active scroll jobs. Cash/reserve edits need the PIN session,
+  keep the last 50 changes (kv 'bankroll'.history). Seeded with the Dec 9 21:20 CET in-game reconcile (10,488,345) and the
+  provisional 2.5M reserve. Items at cost come from the ledger tab feed (tag flip, held/listed).
+- Scroll tab: scroll_jobs / scroll_steps. A job starts from a Plays scroll card (plan, gains, scroll prices filled in) or by hand.
+  Undo marks the last step void (kept, struck through). Closed jobs refuse changes. Shows passes vs the assumed rates.
+- Tested on a throwaway Worker + D1 (aramo-v36-test, deleted): API with a test session, read-only view at 375px.
