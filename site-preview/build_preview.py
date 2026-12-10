@@ -136,9 +136,8 @@ def profit_block(h):
     p = h["profit"]
     cls = "pos" if p > 0 and h["pct"] >= 3 else ("thin" if p > 0 else "neg")
     sign = "+" if p > 0 else "−"
-    return (f'<div class="profit {cls}"><span class="pl">Est. profit each</span>'
-            f'<b>{sign}{abs(p):,}</b><span class="pp">{sign}{abs(h["pct"]):.1f}%</span>'
-            f'<span class="ps">resale {h["usual"]:,} − 3% fee = {h["net"]:,}</span></div>')
+    return (f'<div class="profit {cls}"><b>{sign}{abs(p):,}</b> <span class="pp">{sign}{abs(h["pct"]):.1f}%</span> '
+            f'<span class="ps">est. profit · resale {h["usual"]:,} − 3% = {h["net"]:,}</span></div>')
 
 
 def card(h):
@@ -149,20 +148,19 @@ def card(h):
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>{h["channel"]}</b></div>
-    <div class="loc rm"><span>ROOM</span><b>{h["room"]}</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>{h["unit_price"]:,}</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>{h["room"]}</b></div>
   </header>
+  {minimap(h)}
+  <div class="who"><b>{e(h["owner"])}</b> <span class="shoptitle">{title}</span></div>
   <div class="item">
     <div class="iconwrap">{icon(h["name"])}{qty_badge}</div>
-    <div class="iname"><h3>{e(h["name"])}</h3><div class="kind">{kind_line(h)}{f' · {h["qty"]} in shop' if h["qty"] > 1 else ''}</div>{vs_line(h)}</div>
+    <div class="iname"><h3>{e(h["name"])}</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>{h["unit_price"]:,}</span> each · {kind_line(h)}{f' · {h["qty"]} in shop' if h["qty"] > 1 else ''}</div>
+      {vs_line(h)}</div>
   </div>
   {stats_block(h)}
   {profit_block(h)}
-  <div class="seller">
-    {minimap(h)}
-    <div class="who"><b>{e(h["owner"])}</b><span class="shoptitle">{title}</span>
-      <span class="meta">{when} · alert {h["alert_id"]} · cap {h["cap"]:,}</span></div>
-  </div>
+  <div class="meta">{when} · alert {h["alert_id"]} · cap {h["cap"]:,}</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -186,39 +184,36 @@ body{{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-
 .top h1{{font-size:20px;margin:4px 0}} .top p{{color:var(--dim);margin:4px 0 14px;font-size:13px;max-width:780px}}
 .grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px}}
 .card{{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:10px}}
-.where{{display:flex;gap:8px;align-items:stretch}}
-.loc{{border-radius:10px;padding:4px 10px;display:flex;align-items:baseline;gap:6px;min-width:84px;justify-content:center}}
-.loc span{{font-size:12px;font-weight:700;opacity:.75}} .loc b{{font-size:28px;line-height:1.1}}
+.where{{display:grid;grid-template-columns:1fr 1fr;gap:8px}}
+.loc{{border-radius:12px;padding:6px 12px;display:flex;flex-direction:column;align-items:center;justify-content:center}}
+.loc span{{font-size:13px;font-weight:800;letter-spacing:.06em;opacity:.75}} .loc b{{font-size:64px;line-height:1;font-variant-numeric:tabular-nums}}
 .ch{{background:var(--ch);color:var(--chtext)}} .rm{{background:var(--rm);color:var(--rmtext)}}
-.price{{margin-left:auto;display:flex;align-items:center;gap:6px}}
-.price b{{font-size:24px;font-variant-numeric:tabular-nums}} .each{{color:var(--dim);font-size:12px}}
-.coin{{width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffe58a,var(--gold) 55%,#b8860b);display:inline-block}}
-.item{{display:flex;gap:10px;align-items:flex-start}}
-.iconwrap{{position:relative;width:44px;height:44px;flex:none;background:var(--card2);border-radius:10px;display:flex;align-items:center;justify-content:center}}
-.ic{{width:32px;height:32px;background-size:contain;background-repeat:no-repeat;background-position:center}}
-.ic-none{{width:20px;height:20px;border:2px dashed var(--line);border-radius:6px}}
-.qty{{position:absolute;right:-6px;bottom:-6px;background:#0b0f13;border:1px solid var(--line);border-radius:9px;font-size:12px;font-weight:700;padding:0 6px;line-height:18px}}
-.iname h3{{margin:0;font-size:17px}} .kind{{color:var(--dim);font-size:13px}}
-.vs{{font-size:13px;color:var(--dim);margin-top:2px}} .vs.good{{color:var(--pos);font-weight:600}} .vs.over{{color:var(--amb)}} .unk{{color:var(--dim);font-style:italic}}
-.stats{{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:4px 12px;background:var(--card2);border-radius:10px;padding:8px 10px}}
-.st{{display:flex;justify-content:space-between;font-size:14px}} .st span{{color:var(--dim)}} .st b{{color:var(--blue)}} .st.slots b{{color:var(--text)}}
-.profit{{display:grid;grid-template-columns:auto auto 1fr;align-items:baseline;gap:2px 10px;border-radius:10px;padding:8px 10px;background:var(--card2);border-left:4px solid var(--line)}}
-.profit .pl{{grid-column:1/-1;font-size:12px;color:var(--dim)}} .profit b{{font-size:24px;font-variant-numeric:tabular-nums}} .profit .pp{{font-size:15px;font-weight:600}}
-.profit .ps{{grid-column:1/-1;font-size:12px;color:var(--dim)}}
+.map{{position:relative;width:100%;height:170px;border-radius:12px;background:linear-gradient(#4c86d8,#8fbdf2);overflow:hidden}}
+.map.none{{display:flex;align-items:center;justify-content:center;font-size:14px;color:#dfe9f5;text-align:center;padding:8px}}
+.floor{{position:absolute;left:8%;right:8%;height:6px;background:#6b4f2a;border-radius:3px}} .f1{{top:30%}} .f2{{top:58%}} .f3{{top:88%;left:0;right:0;height:14%}}
+.dot{{position:absolute;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:#ff2d2d;border:3px solid #fff;box-shadow:0 0 0 5px rgba(255,45,45,.35)}}
+.who{{font-size:15px;margin-top:-2px}} .shoptitle{{color:var(--dim);font-size:13px;overflow-wrap:anywhere}}
+.item{{display:flex;gap:8px;align-items:flex-start}}
+.iconwrap{{position:relative;width:34px;height:34px;flex:none;background:var(--card2);border-radius:8px;display:flex;align-items:center;justify-content:center}}
+.ic{{width:26px;height:26px;background-size:contain;background-repeat:no-repeat;background-position:center}}
+.ic-none{{width:16px;height:16px;border:2px dashed var(--line);border-radius:5px}}
+.qty{{position:absolute;right:-6px;bottom:-6px;background:#0b0f13;border:1px solid var(--line);border-radius:8px;font-size:11px;font-weight:700;padding:0 5px;line-height:16px}}
+.iname h3{{margin:0;font-size:14px}} .kind{{color:var(--dim);font-size:12px}}
+.pr{{color:var(--text);font-weight:600;font-variant-numeric:tabular-nums}}
+.coin{{width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffe58a,var(--gold) 55%,#b8860b);display:inline-block;margin-right:3px}}
+.vs{{font-size:12px;color:var(--dim)}} .vs.good{{color:var(--pos);font-weight:600}} .vs.over{{color:var(--amb)}} .unk{{color:var(--dim);font-style:italic}}
+.stats{{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:12px}}
+.st span{{color:var(--dim);margin-right:3px}} .st b{{color:var(--blue)}} .st.slots b{{color:var(--text)}}
+.profit{{font-size:12px;border-left:3px solid var(--line);padding:2px 8px}}
+.profit b{{font-size:15px;font-variant-numeric:tabular-nums}} .profit .pp{{font-weight:600}} .profit .ps{{color:var(--dim)}}
 .profit.pos{{border-color:var(--pos)}} .profit.pos b,.profit.pos .pp{{color:var(--pos)}}
 .profit.thin{{border-color:var(--amb)}} .profit.thin b,.profit.thin .pp{{color:var(--amb)}}
 .profit.neg{{border-color:var(--neg)}} .profit.neg b,.profit.neg .pp{{color:var(--neg)}}
-.seller{{display:flex;gap:10px;align-items:center}}
-.map{{position:relative;width:120px;height:64px;flex:none;border-radius:8px;background:linear-gradient(#4c86d8,#7fb2ee);overflow:hidden}}
-.map.none{{display:flex;align-items:center;justify-content:center;font-size:11px;color:#dfe9f5;text-align:center;padding:4px}}
-.floor{{position:absolute;left:8%;right:8%;height:4px;background:#6b4f2a;border-radius:2px}} .f1{{top:30%}} .f2{{top:58%}} .f3{{top:88%;left:0;right:0;height:8px}}
-.dot{{position:absolute;width:11px;height:11px;margin:-5px 0 0 -5px;border-radius:50%;background:#ff3b3b;border:2px solid #fff;box-shadow:0 0 0 2px rgba(255,59,59,.35)}}
-.who{{display:flex;flex-direction:column;min-width:0}} .who b{{font-size:15px}} .shoptitle{{color:var(--dim);font-size:13px;overflow-wrap:anywhere}}
-.meta{{color:var(--dim);font-size:12px;margin-top:2px}}
+.meta{{color:var(--dim);font-size:11px}}
 .btns{{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:8px}}
 .btns button{{min-height:44px;border-radius:10px;border:1px solid var(--line);background:#222a33;color:var(--text);font:600 15px system-ui,sans-serif;cursor:pointer}}
 .btns .b-buy{{background:#1f4d36;border-color:#2f7a55}}
-@media (max-width:520px){{.wrap{{padding:12px 16px}} .grid{{grid-template-columns:1fr}} .loc b{{font-size:24px}} .price b{{font-size:21px}}}}
+@media (max-width:520px){{.wrap{{padding:12px 16px}} .grid{{grid-template-columns:1fr}} .loc b{{font-size:56px}} .map{{height:150px}}}}
 </style></head>
 <body><div class="wrap">
 <div class="top"><h1>Hit card preview · {len(enriched)} real hits from Dec 8, 2026</h1>

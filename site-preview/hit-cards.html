@@ -81,39 +81,36 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 .top h1{font-size:20px;margin:4px 0} .top p{color:var(--dim);margin:4px 0 14px;font-size:13px;max-width:780px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:10px}
-.where{display:flex;gap:8px;align-items:stretch}
-.loc{border-radius:10px;padding:4px 10px;display:flex;align-items:baseline;gap:6px;min-width:84px;justify-content:center}
-.loc span{font-size:12px;font-weight:700;opacity:.75} .loc b{font-size:28px;line-height:1.1}
+.where{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.loc{border-radius:12px;padding:6px 12px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.loc span{font-size:13px;font-weight:800;letter-spacing:.06em;opacity:.75} .loc b{font-size:64px;line-height:1;font-variant-numeric:tabular-nums}
 .ch{background:var(--ch);color:var(--chtext)} .rm{background:var(--rm);color:var(--rmtext)}
-.price{margin-left:auto;display:flex;align-items:center;gap:6px}
-.price b{font-size:24px;font-variant-numeric:tabular-nums} .each{color:var(--dim);font-size:12px}
-.coin{width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffe58a,var(--gold) 55%,#b8860b);display:inline-block}
-.item{display:flex;gap:10px;align-items:flex-start}
-.iconwrap{position:relative;width:44px;height:44px;flex:none;background:var(--card2);border-radius:10px;display:flex;align-items:center;justify-content:center}
-.ic{width:32px;height:32px;background-size:contain;background-repeat:no-repeat;background-position:center}
-.ic-none{width:20px;height:20px;border:2px dashed var(--line);border-radius:6px}
-.qty{position:absolute;right:-6px;bottom:-6px;background:#0b0f13;border:1px solid var(--line);border-radius:9px;font-size:12px;font-weight:700;padding:0 6px;line-height:18px}
-.iname h3{margin:0;font-size:17px} .kind{color:var(--dim);font-size:13px}
-.vs{font-size:13px;color:var(--dim);margin-top:2px} .vs.good{color:var(--pos);font-weight:600} .vs.over{color:var(--amb)} .unk{color:var(--dim);font-style:italic}
-.stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:4px 12px;background:var(--card2);border-radius:10px;padding:8px 10px}
-.st{display:flex;justify-content:space-between;font-size:14px} .st span{color:var(--dim)} .st b{color:var(--blue)} .st.slots b{color:var(--text)}
-.profit{display:grid;grid-template-columns:auto auto 1fr;align-items:baseline;gap:2px 10px;border-radius:10px;padding:8px 10px;background:var(--card2);border-left:4px solid var(--line)}
-.profit .pl{grid-column:1/-1;font-size:12px;color:var(--dim)} .profit b{font-size:24px;font-variant-numeric:tabular-nums} .profit .pp{font-size:15px;font-weight:600}
-.profit .ps{grid-column:1/-1;font-size:12px;color:var(--dim)}
+.map{position:relative;width:100%;height:170px;border-radius:12px;background:linear-gradient(#4c86d8,#8fbdf2);overflow:hidden}
+.map.none{display:flex;align-items:center;justify-content:center;font-size:14px;color:#dfe9f5;text-align:center;padding:8px}
+.floor{position:absolute;left:8%;right:8%;height:6px;background:#6b4f2a;border-radius:3px} .f1{top:30%} .f2{top:58%} .f3{top:88%;left:0;right:0;height:14%}
+.dot{position:absolute;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:#ff2d2d;border:3px solid #fff;box-shadow:0 0 0 5px rgba(255,45,45,.35)}
+.who{font-size:15px;margin-top:-2px} .shoptitle{color:var(--dim);font-size:13px;overflow-wrap:anywhere}
+.item{display:flex;gap:8px;align-items:flex-start}
+.iconwrap{position:relative;width:34px;height:34px;flex:none;background:var(--card2);border-radius:8px;display:flex;align-items:center;justify-content:center}
+.ic{width:26px;height:26px;background-size:contain;background-repeat:no-repeat;background-position:center}
+.ic-none{width:16px;height:16px;border:2px dashed var(--line);border-radius:5px}
+.qty{position:absolute;right:-6px;bottom:-6px;background:#0b0f13;border:1px solid var(--line);border-radius:8px;font-size:11px;font-weight:700;padding:0 5px;line-height:16px}
+.iname h3{margin:0;font-size:14px} .kind{color:var(--dim);font-size:12px}
+.pr{color:var(--text);font-weight:600;font-variant-numeric:tabular-nums}
+.coin{width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffe58a,var(--gold) 55%,#b8860b);display:inline-block;margin-right:3px}
+.vs{font-size:12px;color:var(--dim)} .vs.good{color:var(--pos);font-weight:600} .vs.over{color:var(--amb)} .unk{color:var(--dim);font-style:italic}
+.stats{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:12px}
+.st span{color:var(--dim);margin-right:3px} .st b{color:var(--blue)} .st.slots b{color:var(--text)}
+.profit{font-size:12px;border-left:3px solid var(--line);padding:2px 8px}
+.profit b{font-size:15px;font-variant-numeric:tabular-nums} .profit .pp{font-weight:600} .profit .ps{color:var(--dim)}
 .profit.pos{border-color:var(--pos)} .profit.pos b,.profit.pos .pp{color:var(--pos)}
 .profit.thin{border-color:var(--amb)} .profit.thin b,.profit.thin .pp{color:var(--amb)}
 .profit.neg{border-color:var(--neg)} .profit.neg b,.profit.neg .pp{color:var(--neg)}
-.seller{display:flex;gap:10px;align-items:center}
-.map{position:relative;width:120px;height:64px;flex:none;border-radius:8px;background:linear-gradient(#4c86d8,#7fb2ee);overflow:hidden}
-.map.none{display:flex;align-items:center;justify-content:center;font-size:11px;color:#dfe9f5;text-align:center;padding:4px}
-.floor{position:absolute;left:8%;right:8%;height:4px;background:#6b4f2a;border-radius:2px} .f1{top:30%} .f2{top:58%} .f3{top:88%;left:0;right:0;height:8px}
-.dot{position:absolute;width:11px;height:11px;margin:-5px 0 0 -5px;border-radius:50%;background:#ff3b3b;border:2px solid #fff;box-shadow:0 0 0 2px rgba(255,59,59,.35)}
-.who{display:flex;flex-direction:column;min-width:0} .who b{font-size:15px} .shoptitle{color:var(--dim);font-size:13px;overflow-wrap:anywhere}
-.meta{color:var(--dim);font-size:12px;margin-top:2px}
+.meta{color:var(--dim);font-size:11px}
 .btns{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:8px}
 .btns button{min-height:44px;border-radius:10px;border:1px solid var(--line);background:#222a33;color:var(--text);font:600 15px system-ui,sans-serif;cursor:pointer}
 .btns .b-buy{background:#1f4d36;border-color:#2f7a55}
-@media (max-width:520px){.wrap{padding:12px 16px} .grid{grid-template-columns:1fr} .loc b{font-size:24px} .price b{font-size:21px}}
+@media (max-width:520px){.wrap{padding:12px 16px} .grid{grid-template-columns:1fr} .loc b{font-size:56px} .map{height:150px}}
 </style></head>
 <body><div class="wrap">
 <div class="top"><h1>Hit card preview · 29 real hits from Dec 8, 2026</h1>
@@ -122,20 +119,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>12</b></div>
-    <div class="loc rm"><span>ROOM</span><b>3</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>119,999</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>3</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:35%;top:8%"></span></div>
+  <div class="who"><b>LoveYou3000</b> <span class="shoptitle">“hi”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i12" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Earring STR Scroll: Intermediate</h3><div class="kind">Use</div><div class="vs good">6% under resale 128k</div></div>
+    <div class="iname"><h3>Earring STR Scroll: Intermediate</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>119,999</span> each · Use</div>
+      <div class="vs good">6% under resale 128k</div></div>
   </div>
   
-  <div class="profit pos"><span class="pl">Est. profit each</span><b>+4,160</b><span class="pp">+3.5%</span><span class="ps">resale 127,999 − 3% fee = 124,159</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:35%;top:8%"></span></div>
-    <div class="who"><b>LoveYou3000</b><span class="shoptitle">“hi”</span>
-      <span class="meta">11:35 · alert 11040 · cap 123,660</span></div>
-  </div>
+  <div class="profit pos"><b>+4,160</b> <span class="pp">+3.5%</span> <span class="ps">est. profit · resale 127,999 − 3% = 124,159</span></div>
+  <div class="meta">11:35 · alert 11040 · cap 123,660</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -144,20 +140,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>20</b></div>
-    <div class="loc rm"><span>ROOM</span><b>19</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>118,888</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>19</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:43%;top:83%"></span></div>
+  <div class="who"><b>ZzShunZz</b> <span class="shoptitle">“HERE”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i11" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Cape DEX Scroll: Lesser</h3><div class="kind">Use</div><div class="vs">About resale 122k</div></div>
+    <div class="iname"><h3>Cape DEX Scroll: Lesser</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>118,888</span> each · Use</div>
+      <div class="vs">About resale 122k</div></div>
   </div>
   
-  <div class="profit neg"><span class="pl">Est. profit each</span><b>−549</b><span class="pp">−0.5%</span><span class="ps">resale 121,999 − 3% fee = 118,339</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:43%;top:83%"></span></div>
-    <div class="who"><b>ZzShunZz</b><span class="shoptitle">“HERE”</span>
-      <span class="meta">11:34 · alert 11036 · cap 122,690</span></div>
-  </div>
+  <div class="profit neg"><b>−549</b> <span class="pp">−0.5%</span> <span class="ps">est. profit · resale 121,999 − 3% = 118,339</span></div>
+  <div class="meta">11:34 · alert 11036 · cap 122,690</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -166,20 +161,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>25</b></div>
-    <div class="loc rm"><span>ROOM</span><b>15</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>118,998</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>15</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:75%;top:92%"></span></div>
+  <div class="who"><b>krkyu</b> <span class="shoptitle">“Scrolls and Equips”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i12" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Earring STR Scroll: Intermediate</h3><div class="kind">Use</div><div class="vs good">7% under resale 128k</div></div>
+    <div class="iname"><h3>Earring STR Scroll: Intermediate</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>118,998</span> each · Use</div>
+      <div class="vs good">7% under resale 128k</div></div>
   </div>
   
-  <div class="profit pos"><span class="pl">Est. profit each</span><b>+5,161</b><span class="pp">+4.3%</span><span class="ps">resale 127,999 − 3% fee = 124,159</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:75%;top:92%"></span></div>
-    <div class="who"><b>krkyu</b><span class="shoptitle">“Scrolls and Equips”</span>
-      <span class="meta">11:33 · alert 11040 · cap 123,660</span></div>
-  </div>
+  <div class="profit pos"><b>+5,161</b> <span class="pp">+4.3%</span> <span class="ps">est. profit · resale 127,999 − 3% = 124,159</span></div>
+  <div class="meta">11:33 · alert 11040 · cap 123,660</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -188,20 +182,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>25</b></div>
-    <div class="loc rm"><span>ROOM</span><b>15</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>754,000</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>15</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:75%;top:92%"></span></div>
+  <div class="who"><b>krkyu</b> <span class="shoptitle">“Scrolls and Equips”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i12" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Claw Attack Scroll: Intermediate</h3><div class="kind">Use</div><div class="vs good">6% under resale 800k</div></div>
+    <div class="iname"><h3>Claw Attack Scroll: Intermediate</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>754,000</span> each · Use</div>
+      <div class="vs good">6% under resale 800k</div></div>
   </div>
   
-  <div class="profit thin"><span class="pl">Est. profit each</span><b>+21,999</b><span class="pp">+2.9%</span><span class="ps">resale 799,999 − 3% fee = 775,999</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:75%;top:92%"></span></div>
-    <div class="who"><b>krkyu</b><span class="shoptitle">“Scrolls and Equips”</span>
-      <span class="meta">11:33 · alert 6436 · cap 775,500</span></div>
-  </div>
+  <div class="profit thin"><b>+21,999</b> <span class="pp">+2.9%</span> <span class="ps">est. profit · resale 799,999 − 3% = 775,999</span></div>
+  <div class="meta">11:33 · alert 6436 · cap 775,500</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -210,20 +203,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>32</b></div>
-    <div class="loc rm"><span>ROOM</span><b>8</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>269,999</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>8</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:68%;top:92%"></span></div>
+  <div class="who"><b>KeyyyGlockk</b> <span class="shoptitle">“TRXZH”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i43" aria-hidden="true"></span><span class="qty" aria-label="4 in this shop">4</span></div>
-    <div class="iname"><h3>Mokbi Throwing Stars</h3><div class="kind">Use · 4 in shop</div><div class="vs good">4% under resale 280k</div></div>
+    <div class="iname"><h3>Mokbi Throwing Stars</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>269,999</span> each · Use · 4 in shop</div>
+      <div class="vs good">4% under resale 280k</div></div>
   </div>
   
-  <div class="profit thin"><span class="pl">Est. profit each</span><b>+1,600</b><span class="pp">+0.6%</span><span class="ps">resale 279,999 − 3% fee = 271,599</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:68%;top:92%"></span></div>
-    <div class="who"><b>KeyyyGlockk</b><span class="shoptitle">“TRXZH”</span>
-      <span class="meta">11:33 · alert 7684 · cap 270,130</span></div>
-  </div>
+  <div class="profit thin"><b>+1,600</b> <span class="pp">+0.6%</span> <span class="ps">est. profit · resale 279,999 − 3% = 271,599</span></div>
+  <div class="meta">11:33 · alert 7684 · cap 270,130</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -232,20 +224,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>25</b></div>
-    <div class="loc rm"><span>ROOM</span><b>13</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>120,000</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>13</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:59%;top:8%"></span></div>
+  <div class="who"><b>xKuKuBird</b> <span class="shoptitle">“MESO CAN BE EARNED”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i11" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Cape DEX Scroll: Lesser</h3><div class="kind">Use</div><div class="vs">About resale 122k</div></div>
+    <div class="iname"><h3>Cape DEX Scroll: Lesser</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>120,000</span> each · Use</div>
+      <div class="vs">About resale 122k</div></div>
   </div>
   
-  <div class="profit neg"><span class="pl">Est. profit each</span><b>−1,661</b><span class="pp">−1.4%</span><span class="ps">resale 121,999 − 3% fee = 118,339</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:59%;top:8%"></span></div>
-    <div class="who"><b>xKuKuBird</b><span class="shoptitle">“MESO CAN BE EARNED”</span>
-      <span class="meta">11:33 · alert 11036 · cap 122,690</span></div>
-  </div>
+  <div class="profit neg"><b>−1,661</b> <span class="pp">−1.4%</span> <span class="ps">est. profit · resale 121,999 − 3% = 118,339</span></div>
+  <div class="meta">11:33 · alert 11036 · cap 122,690</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -254,20 +245,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>20</b></div>
-    <div class="loc rm"><span>ROOM</span><b>15</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>222,222</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>15</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:77%;top:62%"></span></div>
+  <div class="who"><b>Spongebox</b> <span class="shoptitle">“WHISPER IF SHOP GONE”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i23" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Pan Lid</h3><div class="kind">Shield</div><div class="vs good">3% under resale 230k</div></div>
+    <div class="iname"><h3>Pan Lid</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>222,222</span> each · Shield</div>
+      <div class="vs good">3% under resale 230k</div></div>
   </div>
   <div class="stats"><div class="st"><span>W.DEF</span><b>+46</b></div><div class="st slots"><span>Slots</span><b>7</b></div></div>
-  <div class="profit thin"><span class="pl">Est. profit each</span><b>+877</b><span class="pp">+0.4%</span><span class="ps">resale 229,999 − 3% fee = 223,099</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:77%;top:62%"></span></div>
-    <div class="who"><b>Spongebox</b><span class="shoptitle">“WHISPER IF SHOP GONE”</span>
-      <span class="meta">11:33 · alert 7704 · cap 222,600</span></div>
-  </div>
+  <div class="profit thin"><b>+877</b> <span class="pp">+0.4%</span> <span class="ps">est. profit · resale 229,999 − 3% = 223,099</span></div>
+  <div class="meta">11:33 · alert 7704 · cap 222,600</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -276,20 +266,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>20</b></div>
-    <div class="loc rm"><span>ROOM</span><b>13</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>274,999</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>13</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:66%;top:87%"></span></div>
+  <div class="who"><b>MouldyTofu</b> <span class="shoptitle">“Misc”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i16" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Black Napoleon</h3><div class="kind">Cape</div><div class="vs good">14% under resale 320k</div></div>
+    <div class="iname"><h3>Black Napoleon</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>274,999</span> each · Cape</div>
+      <div class="vs good">14% under resale 320k</div></div>
   </div>
   <div class="stats"><div class="st"><span>Accuracy</span><b>+4</b></div><div class="st"><span>LUK</span><b>+3</b></div><div class="st"><span>W.DEF</span><b>+22</b></div><div class="st slots"><span>Slots</span><b>5</b></div></div>
-  <div class="profit pos"><span class="pl">Est. profit each</span><b>+35,400</b><span class="pp">+12.9%</span><span class="ps">resale 319,999 − 3% fee = 310,399</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:66%;top:87%"></span></div>
-    <div class="who"><b>MouldyTofu</b><span class="shoptitle">“Misc”</span>
-      <span class="meta">11:32 · alert 11035 · cap 288,888</span></div>
-  </div>
+  <div class="profit pos"><b>+35,400</b> <span class="pp">+12.9%</span> <span class="ps">est. profit · resale 319,999 − 3% = 310,399</span></div>
+  <div class="meta">11:32 · alert 11035 · cap 288,888</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -298,20 +287,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>22</b></div>
-    <div class="loc rm"><span>ROOM</span><b>13</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>140,000</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>13</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:70%;top:8%"></span></div>
+  <div class="who"><b>IAmOld</b> <span class="shoptitle">“scrolls”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i11" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Pet Equip Speed Scroll: Lesser</h3><div class="kind">Use</div><div class="vs good">6% under resale 149k</div></div>
+    <div class="iname"><h3>Pet Equip Speed Scroll: Lesser</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>140,000</span> each · Use</div>
+      <div class="vs good">6% under resale 149k</div></div>
   </div>
   
-  <div class="profit pos"><span class="pl">Est. profit each</span><b>+4,529</b><span class="pp">+3.2%</span><span class="ps">resale 148,999 − 3% fee = 144,529</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:70%;top:8%"></span></div>
-    <div class="who"><b>IAmOld</b><span class="shoptitle">“scrolls”</span>
-      <span class="meta">11:32 · alert 11044 · cap 144,030</span></div>
-  </div>
+  <div class="profit pos"><b>+4,529</b> <span class="pp">+3.2%</span> <span class="ps">est. profit · resale 148,999 − 3% = 144,529</span></div>
+  <div class="meta">11:32 · alert 11044 · cap 144,030</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -320,20 +308,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>4</b></div>
-    <div class="loc rm"><span>ROOM</span><b>6</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>140,000</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>6</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:46%;top:92%"></span></div>
+  <div class="who"><b>DogBum</b> <span class="shoptitle">“sale”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i11" aria-hidden="true"></span><span class="qty" aria-label="4 in this shop">4</span></div>
-    <div class="iname"><h3>Pet Equip Speed Scroll: Lesser</h3><div class="kind">Use · 4 in shop</div><div class="vs good">6% under resale 149k</div></div>
+    <div class="iname"><h3>Pet Equip Speed Scroll: Lesser</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>140,000</span> each · Use · 4 in shop</div>
+      <div class="vs good">6% under resale 149k</div></div>
   </div>
   
-  <div class="profit pos"><span class="pl">Est. profit each</span><b>+4,529</b><span class="pp">+3.2%</span><span class="ps">resale 148,999 − 3% fee = 144,529</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:46%;top:92%"></span></div>
-    <div class="who"><b>DogBum</b><span class="shoptitle">“sale”</span>
-      <span class="meta">11:31 · alert 11044 · cap 144,030</span></div>
-  </div>
+  <div class="profit pos"><b>+4,529</b> <span class="pp">+3.2%</span> <span class="ps">est. profit · resale 148,999 − 3% = 144,529</span></div>
+  <div class="meta">11:31 · alert 11044 · cap 144,030</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -342,20 +329,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>20</b></div>
-    <div class="loc rm"><span>ROOM</span><b>6</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>69,000</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>6</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:26%;top:50%"></span></div>
+  <div class="who"><b>Ememy</b> <span class="shoptitle">“cape scroll”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i11" aria-hidden="true"></span><span class="qty" aria-label="2 in this shop">2</span></div>
-    <div class="iname"><h3>Cape STR Scroll: Lesser</h3><div class="kind">Use · 2 in shop</div><div class="vs">About resale 70k</div></div>
+    <div class="iname"><h3>Cape STR Scroll: Lesser</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>69,000</span> each · Use · 2 in shop</div>
+      <div class="vs">About resale 70k</div></div>
   </div>
   
-  <div class="profit neg"><span class="pl">Est. profit each</span><b>−1,101</b><span class="pp">−1.6%</span><span class="ps">resale 69,999 − 3% fee = 67,899</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:26%;top:50%"></span></div>
-    <div class="who"><b>Ememy</b><span class="shoptitle">“cape scroll”</span>
-      <span class="meta">11:31 · alert 11038 · cap 70,310</span></div>
-  </div>
+  <div class="profit neg"><b>−1,101</b> <span class="pp">−1.6%</span> <span class="ps">est. profit · resale 69,999 − 3% = 67,899</span></div>
+  <div class="meta">11:31 · alert 11038 · cap 70,310</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -364,20 +350,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>20</b></div>
-    <div class="loc rm"><span>ROOM</span><b>5</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>64,000</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>5</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:78%;top:62%"></span></div>
+  <div class="who"><b>ShadowBaller</b> <span class="shoptitle">“Scrolls, Ores, Etc”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i11" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Cape STR Scroll: Lesser</h3><div class="kind">Use</div><div class="vs good">9% under resale 70k</div></div>
+    <div class="iname"><h3>Cape STR Scroll: Lesser</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>64,000</span> each · Use</div>
+      <div class="vs good">9% under resale 70k</div></div>
   </div>
   
-  <div class="profit pos"><span class="pl">Est. profit each</span><b>+3,899</b><span class="pp">+6.1%</span><span class="ps">resale 69,999 − 3% fee = 67,899</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:78%;top:62%"></span></div>
-    <div class="who"><b>ShadowBaller</b><span class="shoptitle">“Scrolls, Ores, Etc”</span>
-      <span class="meta">11:31 · alert 11038 · cap 70,310</span></div>
-  </div>
+  <div class="profit pos"><b>+3,899</b> <span class="pp">+6.1%</span> <span class="ps">est. profit · resale 69,999 − 3% = 67,899</span></div>
+  <div class="meta">11:31 · alert 11038 · cap 70,310</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -386,20 +371,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>10</b></div>
-    <div class="loc rm"><span>ROOM</span><b>18</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>69,999</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>18</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:43%;top:39%"></span></div>
+  <div class="who"><b>Sableu</b> <span class="shoptitle">“Scrolls / Crafting / equips”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i11" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Cape STR Scroll: Lesser</h3><div class="kind">Use</div><div class="vs">About resale 70k</div></div>
+    <div class="iname"><h3>Cape STR Scroll: Lesser</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>69,999</span> each · Use</div>
+      <div class="vs">About resale 70k</div></div>
   </div>
   
-  <div class="profit neg"><span class="pl">Est. profit each</span><b>−2,100</b><span class="pp">−3.0%</span><span class="ps">resale 69,999 − 3% fee = 67,899</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:43%;top:39%"></span></div>
-    <div class="who"><b>Sableu</b><span class="shoptitle">“Scrolls / Crafting / equips”</span>
-      <span class="meta">11:29 · alert 11038 · cap 70,310</span></div>
-  </div>
+  <div class="profit neg"><b>−2,100</b> <span class="pp">−3.0%</span> <span class="ps">est. profit · resale 69,999 − 3% = 67,899</span></div>
+  <div class="meta">11:29 · alert 11038 · cap 70,310</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -408,20 +392,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>39</b></div>
-    <div class="loc rm"><span>ROOM</span><b>7</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>755,000</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>7</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:53%;top:39%"></span></div>
+  <div class="who"><b>FundMoar</b> <span class="shoptitle">“Store”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i12" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Claw Attack Scroll: Intermediate</h3><div class="kind">Use</div><div class="vs good">6% under resale 800k</div></div>
+    <div class="iname"><h3>Claw Attack Scroll: Intermediate</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>755,000</span> each · Use</div>
+      <div class="vs good">6% under resale 800k</div></div>
   </div>
   
-  <div class="profit thin"><span class="pl">Est. profit each</span><b>+20,999</b><span class="pp">+2.8%</span><span class="ps">resale 799,999 − 3% fee = 775,999</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:53%;top:39%"></span></div>
-    <div class="who"><b>FundMoar</b><span class="shoptitle">“Store”</span>
-      <span class="meta">11:29 · alert 6436 · cap 775,500</span></div>
-  </div>
+  <div class="profit thin"><b>+20,999</b> <span class="pp">+2.8%</span> <span class="ps">est. profit · resale 799,999 − 3% = 775,999</span></div>
+  <div class="meta">11:29 · alert 6436 · cap 775,500</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -430,20 +413,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>2</b></div>
-    <div class="loc rm"><span>ROOM</span><b>15</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>269,999</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>15</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:94%;top:92%"></span></div>
+  <div class="who"><b>dqxrosinante</b> <span class="shoptitle">“mokbi”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i43" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Mokbi Throwing Stars</h3><div class="kind">Use</div><div class="vs good">4% under resale 280k</div></div>
+    <div class="iname"><h3>Mokbi Throwing Stars</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>269,999</span> each · Use</div>
+      <div class="vs good">4% under resale 280k</div></div>
   </div>
   
-  <div class="profit thin"><span class="pl">Est. profit each</span><b>+1,600</b><span class="pp">+0.6%</span><span class="ps">resale 279,999 − 3% fee = 271,599</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:94%;top:92%"></span></div>
-    <div class="who"><b>dqxrosinante</b><span class="shoptitle">“mokbi”</span>
-      <span class="meta">11:28 · alert 7684 · cap 270,130</span></div>
-  </div>
+  <div class="profit thin"><b>+1,600</b> <span class="pp">+0.6%</span> <span class="ps">est. profit · resale 279,999 − 3% = 271,599</span></div>
+  <div class="meta">11:28 · alert 7684 · cap 270,130</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -452,20 +434,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>7</b></div>
-    <div class="loc rm"><span>ROOM</span><b>3</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>119,999</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>3</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:46%;top:50%"></span></div>
+  <div class="who"><b>izin</b> <span class="shoptitle">“mlem”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i12" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Earring STR Scroll: Intermediate</h3><div class="kind">Use</div><div class="vs good">6% under resale 128k</div></div>
+    <div class="iname"><h3>Earring STR Scroll: Intermediate</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>119,999</span> each · Use</div>
+      <div class="vs good">6% under resale 128k</div></div>
   </div>
   
-  <div class="profit pos"><span class="pl">Est. profit each</span><b>+4,160</b><span class="pp">+3.5%</span><span class="ps">resale 127,999 − 3% fee = 124,159</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:46%;top:50%"></span></div>
-    <div class="who"><b>izin</b><span class="shoptitle">“mlem”</span>
-      <span class="meta">11:28 · alert 11040 · cap 123,660</span></div>
-  </div>
+  <div class="profit pos"><b>+4,160</b> <span class="pp">+3.5%</span> <span class="ps">est. profit · resale 127,999 − 3% = 124,159</span></div>
+  <div class="meta">11:28 · alert 11040 · cap 123,660</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -474,20 +455,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>7</b></div>
-    <div class="loc rm"><span>ROOM</span><b>3</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>69,999</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>3</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:46%;top:50%"></span></div>
+  <div class="who"><b>izin</b> <span class="shoptitle">“mlem”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i11" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Cape STR Scroll: Lesser</h3><div class="kind">Use</div><div class="vs">About resale 70k</div></div>
+    <div class="iname"><h3>Cape STR Scroll: Lesser</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>69,999</span> each · Use</div>
+      <div class="vs">About resale 70k</div></div>
   </div>
   
-  <div class="profit neg"><span class="pl">Est. profit each</span><b>−2,100</b><span class="pp">−3.0%</span><span class="ps">resale 69,999 − 3% fee = 67,899</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:46%;top:50%"></span></div>
-    <div class="who"><b>izin</b><span class="shoptitle">“mlem”</span>
-      <span class="meta">11:28 · alert 11038 · cap 70,310</span></div>
-  </div>
+  <div class="profit neg"><b>−2,100</b> <span class="pp">−3.0%</span> <span class="ps">est. profit · resale 69,999 − 3% = 67,899</span></div>
+  <div class="meta">11:28 · alert 11038 · cap 70,310</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -496,20 +476,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>7</b></div>
-    <div class="loc rm"><span>ROOM</span><b>3</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>119,999</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>3</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:46%;top:50%"></span></div>
+  <div class="who"><b>izin</b> <span class="shoptitle">“mlem”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i11" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Cape DEX Scroll: Lesser</h3><div class="kind">Use</div><div class="vs">About resale 122k</div></div>
+    <div class="iname"><h3>Cape DEX Scroll: Lesser</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>119,999</span> each · Use</div>
+      <div class="vs">About resale 122k</div></div>
   </div>
   
-  <div class="profit neg"><span class="pl">Est. profit each</span><b>−1,660</b><span class="pp">−1.4%</span><span class="ps">resale 121,999 − 3% fee = 118,339</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:46%;top:50%"></span></div>
-    <div class="who"><b>izin</b><span class="shoptitle">“mlem”</span>
-      <span class="meta">11:28 · alert 11036 · cap 122,690</span></div>
-  </div>
+  <div class="profit neg"><b>−1,660</b> <span class="pp">−1.4%</span> <span class="ps">est. profit · resale 121,999 − 3% = 118,339</span></div>
+  <div class="meta">11:28 · alert 11036 · cap 122,690</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -518,20 +497,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>39</b></div>
-    <div class="loc rm"><span>ROOM</span><b>4</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>219,000</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>4</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:38%;top:8%"></span></div>
+  <div class="who"><b>dohann</b> <span class="shoptitle">“Glove Atk Scrolls 60%”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i23" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Pan Lid</h3><div class="kind">Shield</div><div class="vs good">5% under resale 230k</div></div>
+    <div class="iname"><h3>Pan Lid</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>219,000</span> each · Shield</div>
+      <div class="vs good">5% under resale 230k</div></div>
   </div>
   <div class="stats"><div class="st"><span>W.DEF</span><b>+46</b></div><div class="st slots"><span>Slots</span><b>7</b></div></div>
-  <div class="profit thin"><span class="pl">Est. profit each</span><b>+4,099</b><span class="pp">+1.9%</span><span class="ps">resale 229,999 − 3% fee = 223,099</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:38%;top:8%"></span></div>
-    <div class="who"><b>dohann</b><span class="shoptitle">“Glove Atk Scrolls 60%”</span>
-      <span class="meta">11:28 · alert 7704 · cap 222,600</span></div>
-  </div>
+  <div class="profit thin"><b>+4,099</b> <span class="pp">+1.9%</span> <span class="ps">est. profit · resale 229,999 − 3% = 223,099</span></div>
+  <div class="meta">11:28 · alert 7704 · cap 222,600</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -540,20 +518,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>39</b></div>
-    <div class="loc rm"><span>ROOM</span><b>1</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>140,000</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>1</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:28%;top:8%"></span></div>
+  <div class="who"><b>CaoBi</b> <span class="shoptitle">“Scrolls”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i11" aria-hidden="true"></span><span class="qty" aria-label="3 in this shop">3</span></div>
-    <div class="iname"><h3>Pet Equip Speed Scroll: Lesser</h3><div class="kind">Use · 3 in shop</div><div class="vs good">6% under resale 149k</div></div>
+    <div class="iname"><h3>Pet Equip Speed Scroll: Lesser</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>140,000</span> each · Use · 3 in shop</div>
+      <div class="vs good">6% under resale 149k</div></div>
   </div>
   
-  <div class="profit pos"><span class="pl">Est. profit each</span><b>+4,529</b><span class="pp">+3.2%</span><span class="ps">resale 148,999 − 3% fee = 144,529</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:28%;top:8%"></span></div>
-    <div class="who"><b>CaoBi</b><span class="shoptitle">“Scrolls”</span>
-      <span class="meta">11:27 · alert 11044 · cap 144,030</span></div>
-  </div>
+  <div class="profit pos"><b>+4,529</b> <span class="pp">+3.2%</span> <span class="ps">est. profit · resale 148,999 − 3% = 144,529</span></div>
+  <div class="meta">11:27 · alert 11044 · cap 144,030</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -562,20 +539,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>39</b></div>
-    <div class="loc rm"><span>ROOM</span><b>1</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>56,000</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>1</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:28%;top:8%"></span></div>
+  <div class="who"><b>CaoBi</b> <span class="shoptitle">“Scrolls”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i10" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Overall Armor LUK Scroll: Greater</h3><div class="kind">Use</div><div class="vs unk">Resale price UNKNOWN</div></div>
+    <div class="iname"><h3>Overall Armor LUK Scroll: Greater</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>56,000</span> each · Use</div>
+      <div class="vs unk">Resale price UNKNOWN</div></div>
   </div>
   
   <div class="profit unk"><span class="pl">Profit</span><b>UNKNOWN</b><span class="ps">no resale price</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:28%;top:8%"></span></div>
-    <div class="who"><b>CaoBi</b><span class="shoptitle">“Scrolls”</span>
-      <span class="meta">11:27 · alert 11043 · cap 57,700</span></div>
-  </div>
+  <div class="meta">11:27 · alert 11043 · cap 57,700</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -584,20 +560,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>39</b></div>
-    <div class="loc rm"><span>ROOM</span><b>1</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>69,999</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>1</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:28%;top:8%"></span></div>
+  <div class="who"><b>CaoBi</b> <span class="shoptitle">“Scrolls”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i11" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Cape STR Scroll: Lesser</h3><div class="kind">Use</div><div class="vs">About resale 70k</div></div>
+    <div class="iname"><h3>Cape STR Scroll: Lesser</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>69,999</span> each · Use</div>
+      <div class="vs">About resale 70k</div></div>
   </div>
   
-  <div class="profit neg"><span class="pl">Est. profit each</span><b>−2,100</b><span class="pp">−3.0%</span><span class="ps">resale 69,999 − 3% fee = 67,899</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:28%;top:8%"></span></div>
-    <div class="who"><b>CaoBi</b><span class="shoptitle">“Scrolls”</span>
-      <span class="meta">11:27 · alert 11038 · cap 70,310</span></div>
-  </div>
+  <div class="profit neg"><b>−2,100</b> <span class="pp">−3.0%</span> <span class="ps">est. profit · resale 69,999 − 3% = 67,899</span></div>
+  <div class="meta">11:27 · alert 11038 · cap 70,310</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -606,20 +581,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>16</b></div>
-    <div class="loc rm"><span>ROOM</span><b>19</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>192,998</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>19</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:48%;top:39%"></span></div>
+  <div class="who"><b>Baoliqingnia</b> <span class="shoptitle">“1”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i12" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Shoes Speed Scroll: Intermediate</h3><div class="kind">Use</div><div class="vs good">4% under resale 200k</div></div>
+    <div class="iname"><h3>Shoes Speed Scroll: Intermediate</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>192,998</span> each · Use</div>
+      <div class="vs good">4% under resale 200k</div></div>
   </div>
   
-  <div class="profit thin"><span class="pl">Est. profit each</span><b>+1,001</b><span class="pp">+0.5%</span><span class="ps">resale 199,999 − 3% fee = 193,999</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:48%;top:39%"></span></div>
-    <div class="who"><b>Baoliqingnia</b><span class="shoptitle">“1”</span>
-      <span class="meta">11:26 · alert 7678 · cap 193,500</span></div>
-  </div>
+  <div class="profit thin"><b>+1,001</b> <span class="pp">+0.5%</span> <span class="ps">est. profit · resale 199,999 − 3% = 193,999</span></div>
+  <div class="meta">11:26 · alert 7678 · cap 193,500</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -628,20 +602,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>16</b></div>
-    <div class="loc rm"><span>ROOM</span><b>14</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>65,000</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>14</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:88%;top:62%"></span></div>
+  <div class="who"><b>FogSora</b> <span class="shoptitle">“scroll”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i11" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Cape STR Scroll: Lesser</h3><div class="kind">Use</div><div class="vs good">7% under resale 70k</div></div>
+    <div class="iname"><h3>Cape STR Scroll: Lesser</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>65,000</span> each · Use</div>
+      <div class="vs good">7% under resale 70k</div></div>
   </div>
   
-  <div class="profit pos"><span class="pl">Est. profit each</span><b>+2,899</b><span class="pp">+4.5%</span><span class="ps">resale 69,999 − 3% fee = 67,899</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:88%;top:62%"></span></div>
-    <div class="who"><b>FogSora</b><span class="shoptitle">“scroll”</span>
-      <span class="meta">11:25 · alert 11038 · cap 70,310</span></div>
-  </div>
+  <div class="profit pos"><b>+2,899</b> <span class="pp">+4.5%</span> <span class="ps">est. profit · resale 69,999 − 3% = 67,899</span></div>
+  <div class="meta">11:25 · alert 11038 · cap 70,310</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -650,20 +623,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>31</b></div>
-    <div class="loc rm"><span>ROOM</span><b>8</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>69,999</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>8</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:52%;top:39%"></span></div>
+  <div class="who"><b>IncredibIe</b> <span class="shoptitle">“power elixir”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i11" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Cape STR Scroll: Lesser</h3><div class="kind">Use</div><div class="vs">About resale 70k</div></div>
+    <div class="iname"><h3>Cape STR Scroll: Lesser</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>69,999</span> each · Use</div>
+      <div class="vs">About resale 70k</div></div>
   </div>
   
-  <div class="profit neg"><span class="pl">Est. profit each</span><b>−2,100</b><span class="pp">−3.0%</span><span class="ps">resale 69,999 − 3% fee = 67,899</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:52%;top:39%"></span></div>
-    <div class="who"><b>IncredibIe</b><span class="shoptitle">“power elixir”</span>
-      <span class="meta">11:23 · alert 11038 · cap 70,310</span></div>
-  </div>
+  <div class="profit neg"><b>−2,100</b> <span class="pp">−3.0%</span> <span class="ps">est. profit · resale 69,999 − 3% = 67,899</span></div>
+  <div class="meta">11:23 · alert 11038 · cap 70,310</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -672,20 +644,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>3</b></div>
-    <div class="loc rm"><span>ROOM</span><b>14</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>1,050,000</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>14</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:97%;top:92%"></span></div>
+  <div class="who"><b>Omertosa</b> <span class="shoptitle">“S&gt;stuff”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic-none" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Icicle</h3><div class="kind">Use</div><div class="vs good">5% under resale 1.1m</div></div>
+    <div class="iname"><h3>Icicle</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>1,050,000</span> each · Use</div>
+      <div class="vs good">5% under resale 1.1m</div></div>
   </div>
   
-  <div class="profit thin"><span class="pl">Est. profit each</span><b>+16,999</b><span class="pp">+1.6%</span><span class="ps">resale 1,099,999 − 3% fee = 1,066,999</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:97%;top:92%"></span></div>
-    <div class="who"><b>Omertosa</b><span class="shoptitle">“S&gt;stuff”</span>
-      <span class="meta">11:22 · alert 7671 · cap 1,066,500</span></div>
-  </div>
+  <div class="profit thin"><b>+16,999</b> <span class="pp">+1.6%</span> <span class="ps">est. profit · resale 1,099,999 − 3% = 1,066,999</span></div>
+  <div class="meta">11:22 · alert 7671 · cap 1,066,500</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -694,20 +665,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>38</b></div>
-    <div class="loc rm"><span>ROOM</span><b>18</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>754,999</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>18</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:41%;top:83%"></span></div>
+  <div class="who"><b>Bulmon</b> <span class="shoptitle">“power sell”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i12" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Claw Attack Scroll: Intermediate</h3><div class="kind">Use</div><div class="vs good">6% under resale 800k</div></div>
+    <div class="iname"><h3>Claw Attack Scroll: Intermediate</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>754,999</span> each · Use</div>
+      <div class="vs good">6% under resale 800k</div></div>
   </div>
   
-  <div class="profit thin"><span class="pl">Est. profit each</span><b>+21,000</b><span class="pp">+2.8%</span><span class="ps">resale 799,999 − 3% fee = 775,999</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:41%;top:83%"></span></div>
-    <div class="who"><b>Bulmon</b><span class="shoptitle">“power sell”</span>
-      <span class="meta">11:22 · alert 6436 · cap 775,500</span></div>
-  </div>
+  <div class="profit thin"><b>+21,000</b> <span class="pp">+2.8%</span> <span class="ps">est. profit · resale 799,999 − 3% = 775,999</span></div>
+  <div class="meta">11:22 · alert 6436 · cap 775,500</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -716,20 +686,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>1</b></div>
-    <div class="loc rm"><span>ROOM</span><b>2</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>720,000</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>2</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:29%;top:50%"></span></div>
+  <div class="who"><b>xia0much</b> <span class="shoptitle">“scrolls n random”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic-none" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Wand Magic Attack Scroll: Intermediate</h3><div class="kind">Use</div><div class="vs good">4% under resale 750k</div></div>
+    <div class="iname"><h3>Wand Magic Attack Scroll: Intermediate</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>720,000</span> each · Use</div>
+      <div class="vs good">4% under resale 750k</div></div>
   </div>
   
-  <div class="profit thin"><span class="pl">Est. profit each</span><b>+7,499</b><span class="pp">+1.0%</span><span class="ps">resale 749,999 − 3% fee = 727,499</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:29%;top:50%"></span></div>
-    <div class="who"><b>xia0much</b><span class="shoptitle">“scrolls n random”</span>
-      <span class="meta">11:22 · alert 7669 · cap 727,000</span></div>
-  </div>
+  <div class="profit thin"><b>+7,499</b> <span class="pp">+1.0%</span> <span class="ps">est. profit · resale 749,999 − 3% = 727,499</span></div>
+  <div class="meta">11:22 · alert 7669 · cap 727,000</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
@@ -738,20 +707,19 @@ body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-a
 <article class="card">
   <header class="where">
     <div class="loc ch"><span>CH</span><b>3</b></div>
-    <div class="loc rm"><span>ROOM</span><b>13</b></div>
-    <div class="price"><span class="coin" aria-hidden="true"></span><b>120,000</b><span class="each">each</span></div>
+    <div class="loc rm"><span>FM ROOM</span><b>13</b></div>
   </header>
+  <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:24%;top:50%"></span></div>
+  <div class="who"><b>NoirLuna</b> <span class="shoptitle">“Hmm”</span></div>
   <div class="item">
     <div class="iconwrap"><span class="ic i12" aria-hidden="true"></span></div>
-    <div class="iname"><h3>Earring STR Scroll: Intermediate</h3><div class="kind">Use</div><div class="vs good">6% under resale 128k</div></div>
+    <div class="iname"><h3>Earring STR Scroll: Intermediate</h3>
+      <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>120,000</span> each · Use</div>
+      <div class="vs good">6% under resale 128k</div></div>
   </div>
   
-  <div class="profit pos"><span class="pl">Est. profit each</span><b>+4,159</b><span class="pp">+3.5%</span><span class="ps">resale 127,999 − 3% fee = 124,159</span></div>
-  <div class="seller">
-    <div class="map" role="img" aria-label="Shop position in the room"><div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div><span class="dot" style="left:24%;top:50%"></span></div>
-    <div class="who"><b>NoirLuna</b><span class="shoptitle">“Hmm”</span>
-      <span class="meta">11:22 · alert 11040 · cap 123,660</span></div>
-  </div>
+  <div class="profit pos"><b>+4,159</b> <span class="pp">+3.5%</span> <span class="ps">est. profit · resale 127,999 − 3% = 124,159</span></div>
+  <div class="meta">11:22 · alert 11040 · cap 123,660</div>
   <div class="btns" role="group" aria-label="What did you do?">
     <button class="b-buy" type="button">I bought it</button><button type="button">Missed</button><button type="button">Ignore</button>
   </div>
