@@ -2,7 +2,7 @@
 suggested list price,sold price,sale date). Replaces the old box's ledger_lib.py / ledger_add.py, which were not handed over.
 
 - payload(): the Ledger tab data, same shape the old tabs_sync.py sent (rows, summary, fee_pct, rows_total, shop).
-- buy / sell / list_price / note / cash: write one change, append a BANKROLL row with the running cash after it, and record the
+- buy / sell / list_price / note / cash / set_status: write one change, append a BANKROLL row with the running cash after it, and record the
   ref in ledger_journal.jsonl so a retried entry is never written twice. Every write holds an exclusive lock on the ledger.
 - Tags (flip / personal / own_pull / usd) live in ledger_tags.json by csv line; rows written here record their own tag.
 Cash in BANKROLL rows is the ledger's running estimate; Ryan's confirmed cash lives on the site's Bank tab.
@@ -164,6 +164,30 @@ def add_note(line, item, note, ref="") -> str:
         rows[line - 1][2] = (old + "; " if old else "") + note; write(rows)
         _journal({"ref": ref, "action": "note", "line": line, "note": note})
     return f"note added to line {line}"
+
+
+STATUS_SET = {"OPEN": "held", "LISTED": "listed", "CONSUMED": "used up"}
+
+
+def set_status(line, item, status, ref="") -> str:
+    """Ryan's manual status change (Ledger "+ Log" -> Status). Held / Listed / Used up only: a sale needs its price, so it goes
+    through sell(). A SOLD row is left alone (its sale price and date would no longer match)."""
+    if status not in STATUS_SET:
+        raise ValueError(f"status must be one of {', '.join(STATUS_SET)}")
+    with locked():
+        if journal_has(ref):
+            return "already in ledger"
+        rows = read()
+        if not (2 <= line <= len(rows)) or rows[line - 1][1].strip().lower() != item.strip().lower():
+            raise ValueError(f"ledger line {line} is not {item!r}; pick the row again")
+        old = rows[line - 1][6].strip()
+        if old.upper() == "SOLD":
+            raise ValueError(f"line {line} is sold; log a correcting entry or ask Claude to fix a sold row")
+        if old.upper() == status or (old.upper() == "HOLD" and status == "OPEN"):
+            return f"line {line} is already {STATUS_SET[status]}"
+        rows[line - 1][6] = status; write(rows)
+        _journal({"ref": ref, "action": "status", "line": line, "from": old, "to": status})
+    return f"line {line} status {STATUS_MAP.get(old.upper(), old.lower() or 'held')} -> {STATUS_SET[status]}"
 
 
 def cash_check(amount, note="", when=None, ref="") -> str:

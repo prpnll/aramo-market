@@ -50,6 +50,8 @@ def handle_manual(e: dict) -> tuple[str, bool, str]:
             txt = L.set_list_price(int(e["ledger_line"]), e["item"], e["price"], ref)
         elif k == "note":
             txt = L.add_note(int(e["ledger_line"]), e["item"], e["note"], ref)
+        elif k == "status":
+            txt = L.set_status(int(e["ledger_line"]), e["item"], e.get("status") or "", ref)
         else:
             return "rejected", False, f"unknown kind {k}"
     except ValueError as x:
