@@ -1,0 +1,16 @@
+[Unit]
+Description=aramoflips sync job (/workspace/maple/ops/sync.py)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=aramo
+WorkingDirectory=/workspace/maple/ops
+ExecStart=/usr/bin/python3 -u sync.py
+Restart=always
+RestartSec=10
+StandardOutput=append:/workspace/maple/ops/logs/sync.log
+StandardError=append:/workspace/maple/ops/logs/sync.log
+
+[Install]
+WantedBy=multi-user.target

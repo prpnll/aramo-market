@@ -2,6 +2,22 @@
  "changes": [
   {
    "at": "2026-12-10",
+   "text": "Server takes over from the old box: on/off switch job, ledger writer (taps and + Log), Ledger/Alerts/Shop tab sync. Old box locked out (new site passwords)."
+  },
+  {
+   "at": "2026-12-10",
+   "text": "Global hold (v37): your own hold on the Status tab, plus an automatic hold whenever the data is not usable. Hit cards show how many of the item you already hold."
+  },
+  {
+   "at": "2026-12-10",
+   "text": "Watcher: phone notice when mesos.watch data is back; plays rebuild on post-patch sales automatically."
+  },
+  {
+   "at": "2026-12-10",
+   "text": "Bank and Scroll tabs added (v36)."
+  },
+  {
+   "at": "2026-12-10",
    "text": "Plays and Status tabs added to aramoflips (v35)."
   },
   {
@@ -43,8 +59,8 @@
    "owner": "Claude"
   },
   {
-   "text": "The old box still sends the Ledger, Alerts and Shop tabs (and reads mesos.watch for the Alerts tab, which uses the shared call pool). Moving those jobs to the new server is open.",
-   "owner": "Claude"
+   "text": "Shop tab list prices are UNKNOWN until each item has 3 post-patch sales (the old pre-patch price model was retired).",
+   "owner": "mesos.watch"
   }
  ]
 }

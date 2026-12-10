@@ -1,0 +1,11 @@
+[Unit]
+Description=aramoflips post-patch data watcher (one run)
+
+[Service]
+Type=oneshot
+User=aramo
+WorkingDirectory=/workspace/maple/ops
+ExecStart=/usr/bin/python3 -u watcher.py
+StandardOutput=append:/workspace/maple/ops/logs/watcher.log
+StandardError=append:/workspace/maple/ops/logs/watcher.log
+TimeoutStartSec=2400

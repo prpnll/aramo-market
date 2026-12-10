@@ -43,3 +43,12 @@ v34 live: version 58a48bbc-2982-4aa4-ae6a-6b3a6dfb986a. Roll back: deploy versio
 - Scroll tab: scroll_jobs / scroll_steps. A job starts from a Plays scroll card (plan, gains, scroll prices filled in) or by hand.
   Undo marks the last step void (kept, struck through). Closed jobs refuse changes. Shows passes vs the assumed rates.
 - Tested on a throwaway Worker + D1 (aramo-v36-test, deleted): API with a test session, read-only view at 375px.
+
+## v37 global hold, exposure, notices (Dec 10, 2026)
+- `patch_v37.py` builds v37 from v36 (git 111c9db). Live code version 54262161; then 9d151af1 (same code, BOX_HASH and
+  SWITCH_HASH rotated to the server's new secrets). Roll back code: deploy 0afca48f (v36), but note it carries the OLD hashes,
+  so the server jobs would be refused until the hashes are set again.
+- Hold: kv 'hold' (Ryan, POST /api/hold, PIN) + automatic on unusable data (no report 10 min, no post-patch listings, newest
+  listing > 15 min, collector not answering). Checked in gateOpen at send time; returned by /api/alert-switch and /api/status.
+- Exposure: hit card line + push text "you hold N" from open flip rows of the same item. No limit applied.
+- POST /box/notice (feed secret): one push per key per 6 h, not switch-gated (system notices only).

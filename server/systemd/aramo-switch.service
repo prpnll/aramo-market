@@ -1,0 +1,16 @@
+[Unit]
+Description=aramoflips switch job (/workspace/maple/ops/switch.py)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=aramo
+WorkingDirectory=/workspace/maple/ops
+ExecStart=/usr/bin/python3 -u switch.py
+Restart=always
+RestartSec=10
+StandardOutput=append:/workspace/maple/ops/logs/switch.log
+StandardError=append:/workspace/maple/ops/logs/switch.log
+
+[Install]
+WantedBy=multi-user.target
