@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#101418">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon-v17.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Alert hits">
+<title>Alert hits</title>
+<style>
+:root{--bg:#101418;--card:#1a2027;--line:#2a333d;--txt:#e8edf2;--dim:#8d9aa7;--buy:#1f9d55;--miss:#c77d1a;--ign:#56616d;--bad:#d9534f;--buyb:#157a40;--missb:#9a5a0c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.35 -apple-system,system-ui,Segoe UI,Roboto,sans-serif;padding:0 max(12px,env(safe-area-inset-right)) calc(80px + env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+.topbar{position:sticky;top:0;background:var(--bg);z-index:3;border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+header{padding:12px 0 6px;display:flex;justify-content:space-between;align-items:baseline}
+h1{font-size:18px;margin:0}.sub{color:var(--dim);font-size:12px}
+.banner{background:#3a2f12;color:#f2c75c;font-size:12px;padding:6px 10px;border-radius:8px;margin:10px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin:12px 0}
+.card.done{opacity:.8}
+.top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.name{font-size:18px;font-weight:650}.roll{color:var(--dim);font-size:13px;margin-top:2px}
+.ago{color:var(--dim);font-size:13px;white-space:nowrap}
+.price{font-size:26px;font-weight:700;margin:8px 0 2px;font-variant-numeric:tabular-nums}
+.plabel{font-size:12px;font-weight:500;color:var(--dim);margin-left:4px}.alt{font-size:13px;color:var(--miss);margin:-2px 0 2px}.shopq{color:var(--dim);font-size:12px;margin-bottom:3px}.hitnote{color:var(--dim);font-size:12px;margin-bottom:3px}.cap{color:var(--dim);font-size:13px}
+.meta{color:var(--dim);font-size:12px;margin:6px 0 10px}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:99px;border:1px solid var(--line);color:var(--dim);margin-left:6px}
+.tag.bad{color:var(--bad);border-color:var(--bad)}
+.btns{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:8px}.btns button{font-size:15px;line-height:1.15;padding:6px 4px}.rawtxt{color:var(--dim);font-size:12px;word-break:break-word;margin:6px 0}
+button{min-height:56px;border:0;border-radius:12px;font-size:17px;font-weight:650;color:#fff}
+button:active{transform:scale(.98)}
+.b{background:var(--buyb)}.m{background:var(--missb)}.i{background:var(--ign)}
+.edit{margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}
+.row{display:grid;grid-template-columns:2fr 1fr;gap:8px}
+label{display:block;color:var(--dim);font-size:12px;margin-bottom:3px}
+input{width:100%;min-height:48px;font-size:20px;background:#0e1216;color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:0 10px;font-variant-numeric:tabular-nums}
+.confirm{width:100%;margin-top:10px;background:var(--buyb)}.confirm:disabled{opacity:.6}
+.cancel{width:100%;margin-top:8px;min-height:44px;background:transparent;border:1px solid var(--line);color:var(--dim);font-weight:500}
+.state{margin-top:8px;font-size:14px}.state.ok{color:#6fd28f}.state.bad{color:var(--bad)}.state.wait{color:var(--dim)}
+.empty{color:var(--dim);text-align:center;margin:60px 0}
+h2{font-size:13px;color:var(--dim);text-transform:uppercase;letter-spacing:.06em;margin:22px 0 0}
+.swbox{margin:10px 0 0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px}
+.swrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.swbtn{min-height:68px;font-size:24px;letter-spacing:.04em;border-radius:14px;opacity:.55;border:3px solid transparent}
+.swbtn.cur{opacity:1;border-color:#fff}.swon{background:var(--buy)}.swoff{background:var(--bad)}
+.pinbox{margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}.pinbox button{min-height:48px;font-size:17px}.pinbox .go{background:var(--buy);width:100%}.pinerr{color:var(--bad);font-size:14px;margin-top:6px}
+.swst{margin-top:8px;font-size:14px;color:var(--dim)}.swst b{color:var(--txt)}.swst.ok{color:#6fd28f}.swst.bad{color:var(--bad)}.swst.wait{color:#f2c75c}
+.pushbar{margin:10px 0 0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;font-size:14px}
+.pushbar button{min-height:48px;width:100%;font-size:17px;background:#2a6fdb;margin-top:8px}.pushbar button.sm{min-height:40px;font-size:14px;background:transparent;border:1px solid var(--line);color:var(--dim);width:auto;padding:0 12px;margin:8px 8px 0 0}
+.pushbar .ok{color:#6fd28f}.pushbar .bad{color:var(--bad)}
+.card.flash{outline:3px solid #2a6fdb}
+.page{max-width:1800px;margin:0 auto}
+.tabs{display:flex;gap:6px;padding:2px 0 8px}.tabs button{flex:1;min-height:44px;font-size:16px;background:var(--card);border:1px solid var(--line);color:var(--dim);border-radius:10px}
+.tabs button.cur{background:#2a6fdb;border-color:#2a6fdb;color:#fff}
+section[hidden]{display:none}
+.sumrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:12px 0}
+.sumc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px}.sumc .k{color:var(--dim);font-size:12px}.sumc .v{font-size:20px;font-weight:700;font-variant-numeric:tabular-nums;margin-top:2px}.sumc .s{color:var(--dim);font-size:12px;margin-top:2px}
+.pos{color:#6fd28f}.neg{color:var(--bad)}.amb{color:#f2c75c}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}.chips button{min-height:38px;font-size:14px;font-weight:600;padding:0 14px;background:transparent;border:1px solid var(--line);color:var(--dim);border-radius:99px}.chips button.cur{background:var(--card);color:var(--txt);border-color:#2a6fdb}
+.sortbar{display:none;gap:8px;align-items:center;margin:8px 0}.sortbar label{margin:0}.sortbar select{flex:1;min-height:44px;font-size:16px;background:var(--card);color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:0 8px}
+@media(max-width:759px){.sortbar{display:flex}}
+#ltab th[data-k]{cursor:pointer;user-select:none}#ltab th[data-k]:hover{color:var(--txt)}#ltab th .ar{color:#6fb3f2;margin-left:4px}
+.chips select{min-height:38px;font-size:14px;background:var(--card);color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:0 8px}
+.tw{overflow-x:auto}
+@media(min-width:1100px){.tw{overflow:visible}}
+table.dt{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.dt th{background:var(--bg);text-align:left;color:var(--dim);font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+.dt td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}.dt .r,.dt th.r{text-align:right}
+.dt tr.bad td{background:#3a1a1a}.dt tr.bad td:first-child{box-shadow:inset 4px 0 0 var(--bad)}.dt tr.warn td:first-child{box-shadow:inset 4px 0 0 #f2c75c}
+.dt .nm{font-weight:650}.dt .nt{color:var(--dim);font-size:12px;max-width:520px}
+.badge{display:inline-block;font-size:11px;padding:1px 7px;border-radius:99px;border:1px solid var(--line);color:var(--dim);margin-left:6px;white-space:nowrap}.badge.bad{color:var(--bad);border-color:var(--bad)}.badge.warn{color:#f2c75c;border-color:#f2c75c}.badge.ok{color:#6fd28f;border-color:#6fd28f}
+.st-sold{color:#6fd28f}.st-listed{color:#6fb3f2}.st-held{color:#f2c75c}.st-consumed{color:var(--dim)}
+.flagbanner{background:#3a1a1a;color:#ff9c98;border:1px solid var(--bad);border-radius:10px;padding:10px;margin:10px 0;font-size:14px}
+.note{color:var(--dim);font-size:12px;margin:8px 0}
+.hitsgrid{display:block}
+@media(max-width:759px){
+ .dt thead{display:none}.dt,.dt tbody,.dt tr,.dt td{display:block}
+ .dt tr{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;margin:10px 0;display:grid;grid-template-columns:repeat(12,1fr);gap:8px 10px}
+ .dt td{padding:0;border:0;grid-column:span 6;order:9;min-width:0}.dt tr.bad td,.dt tr.bad td:first-child,.dt tr.warn td:first-child{background:none;box-shadow:none}.dt tr.bad{border-color:var(--bad);background:#2d1717}.dt tr.warn{border-color:#f2c75c}
+ .dt td::before{content:attr(data-l);display:block;color:var(--dim);font-size:11px}.dt td.full{grid-column:1/-1}.dt td.c3{grid-column:span 3}.dt td.c4{grid-column:span 4}.dt td.c6{grid-column:span 6}
+ #ltab td:nth-child(1){order:1}#ltab td:nth-child(7){order:2}#ltab td:nth-child(2){order:3}#ltab td:nth-child(3){order:4}#ltab td:nth-child(4){order:5}#ltab td:nth-child(5){order:6}#ltab td:nth-child(6){order:7}#ltab td:nth-child(8){order:8}.dt td.full::before{display:none}.dt td.full.lb::before{display:block}.dt td.r{text-align:left}
+}
+@media(min-width:1100px){.dt th{position:sticky;top:var(--tb,104px);z-index:2}}
+@media(min-width:900px){
+ body{padding:0 28px 60px}
+ .hitsgrid{display:grid;grid-template-columns:360px 1fr;gap:20px;align-items:start}
+ .ctl{position:sticky;top:calc(var(--tb,104px) + 8px)}
+ #list{display:grid;grid-template-columns:repeat(auto-fill,minmax(400px,1fr));gap:14px;align-content:start}
+ #list .card{margin:0}#list h2,#list .empty{grid-column:1/-1;margin:6px 0 0}#list .empty{margin:40px 0}
+ .tabs{max-width:520px}.tabs button{font-size:15px}
+ .sumrow{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}.sumc .v{font-size:22px}
+ table.dt{font-size:15px}
+}
+@media(min-width:1500px){#list{grid-template-columns:repeat(auto-fill,minmax(440px,1fr))}}
+
+/* v13: hit card location head, grouping, qty chips, phone strip, focus, reduced motion */
+.map{margin:-12px -12px 10px;aspect-ratio:16/9;max-height:220px;width:calc(100% + 24px);background:#0e1216;border-radius:14px 14px 0 0;overflow:hidden}.map img{width:100%;height:100%;object-fit:contain;display:block}
+.loc{display:grid;grid-template-columns:auto auto 1fr;gap:8px;align-items:stretch;margin:0 0 10px}
+.blk{background:#0e1216;border:1px solid var(--line);border-radius:12px;padding:6px 12px 4px;min-width:96px;text-align:center}
+.blk .k{display:block;font-size:11px;letter-spacing:.08em;color:var(--dim);font-weight:700}
+.blk .v{display:block;font-size:42px;line-height:1.05;font-weight:800;font-variant-numeric:tabular-nums;color:#fff}
+.who{display:flex;flex-direction:column;justify-content:center;align-items:flex-end;min-width:0;text-align:right;gap:2px}.who .sel{font-size:16px;font-weight:650;overflow-wrap:anywhere}
+.cnt{display:inline-block;background:#1f5fc4;color:#fff;font-size:12px;font-weight:700;border-radius:99px;padding:1px 8px}
+details.more{margin-top:12px;border-top:1px dashed var(--line)}details.more>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:#8fb4ff;font-size:15px;font-weight:600}
+.subhit{border-top:1px solid var(--line);padding-top:10px;margin-top:6px}.subhit>.ago{float:right}
+.qlab{font-size:14px;font-weight:600;margin-bottom:6px}.qlab .sub{color:var(--dim);font-weight:400}
+.qrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.qchips{display:flex;gap:6px;flex-wrap:wrap;flex:1 1 auto}
+.qc{min-height:48px;min-width:48px;padding:0 10px;font-size:18px;background:#0e1216;border:2px solid var(--line);color:var(--txt);border-radius:12px}.qc.cur{background:#1f5fc4;border-color:#8fb4ff;color:#fff}
+.step{display:flex;align-items:center;gap:4px}.stp{min-height:44px;min-width:44px;font-size:22px;background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:0}.step output{min-width:2.2em;text-align:center;font-size:20px;font-weight:700;font-variant-numeric:tabular-nums}
+details.paid{margin-top:10px}details.paid>summary{cursor:pointer;color:var(--dim);font-size:14px;min-height:32px;display:flex;align-items:center}details.paid label{margin-top:6px}
+.ctlstrip{display:none}
+:focus-visible{outline:3px solid #8fb4ff;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){button:active{transform:none}.card.flash{outline-width:2px}}
+@media(max-width:899px){
+ .ctlstrip{display:flex;width:100%;min-height:44px;margin:8px 0 0;background:var(--card);border:1px solid var(--line);color:var(--txt);font-size:15px;font-weight:600;justify-content:space-between;align-items:center;padding:0 12px;border-radius:12px;gap:8px;text-align:left}
+ .ctlstrip .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--dim)}.ctlstrip .dot.on{background:#6fd28f}.ctlstrip .dot.off{background:var(--bad)}
+ .ctl:not(.open) #ctlbody{display:none}.ctl.open .chev{transform:rotate(180deg)}
+ .blk .v{font-size:40px}
+}
+@media(max-width:359px){.blk{min-width:78px;padding:6px 8px 4px}.blk .v{font-size:34px}}
+
+/* v14: + Log sheet */
+.fab{display:none;position:fixed;right:max(16px,env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom));z-index:5;min-height:60px;padding:0 22px;border-radius:30px;background:#1f5fc4;font-size:19px;box-shadow:0 6px 20px rgba(0,0,0,.5)}
+body[data-tab=ledger] .fab{display:block}
+body.noscroll{overflow:hidden}
+.sheet{position:fixed;inset:0;z-index:10}.sheet[hidden]{display:none}.sheetbg{position:absolute;inset:0;background:rgba(0,0,0,.6)}
+.sheetp{position:absolute;left:0;right:0;bottom:0;max-height:92vh;overflow:auto;background:var(--card);border-top:1px solid var(--line);border-radius:18px 18px 0 0;padding:14px max(14px,env(safe-area-inset-right)) calc(16px + env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+@media(min-width:760px){.sheetp{left:50%;right:auto;width:520px;transform:translateX(-50%);bottom:24px;border-radius:18px;border:1px solid var(--line)}}
+.sheeth{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.sheeth h2{margin:0;font-size:18px;color:var(--txt);text-transform:none;letter-spacing:0}
+.sheeth button{min-height:44px;min-width:44px;background:transparent;border:1px solid var(--line);color:var(--dim);font-size:20px;padding:0}
+.seg{display:flex;gap:6px;flex-wrap:wrap}.seg button{flex:1;min-height:44px;font-size:15px;background:#0e1216;border:2px solid var(--line);color:var(--txt);border-radius:10px;padding:0 10px}.seg button.cur{background:#1f5fc4;border-color:#8fb4ff;color:#fff}
+#mkinds{margin-bottom:6px}#mkinds button{min-height:40px;font-size:14px}
+.sheetp label.mt{margin-top:10px}.sheetp select{width:100%;min-height:48px;font-size:16px;background:#0e1216;color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:0 8px}
+.sheetp input{font-size:18px}
+.mprev{margin-top:8px;font-size:14px;color:var(--dim)}#merr{color:var(--bad);font-size:14px;margin-top:6px}
+#mgo{width:100%;margin-top:14px;background:var(--buyb)}#mgo:disabled{opacity:.55}
+.snack{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(88px + env(safe-area-inset-bottom));z-index:9;width:min(520px,calc(100% - 24px));display:flex;gap:8px;align-items:center;background:#24303c;border:1px solid var(--line);border-radius:14px;padding:8px 8px 8px 14px;font-size:15px;box-shadow:0 6px 20px rgba(0,0,0,.5)}.snack[hidden]{display:none}.snack span{flex:1}
+.snack .undo,.undo.sm2{min-height:44px;padding:0 16px;background:transparent;border:2px solid #8fb4ff;color:#8fb4ff;font-size:16px}.snack .sx{min-height:44px;min-width:44px;background:transparent;color:var(--dim);padding:0}
+.undo.sm2{min-height:36px;font-size:14px;padding:0 10px;margin-left:6px}
+details.mine{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 12px;margin:12px 0}details.mine>summary{min-height:40px;display:flex;align-items:center;cursor:pointer;font-weight:600}
+.mrow{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line);font-size:14px;align-items:center}.mrow .mst{text-align:right}
+
+/* v15 Set up shop */
+.shconc{color:var(--dim);font-size:13px;margin:0 0 4px}.shconc b{color:var(--txt)}
+.shbar{height:4px;border-radius:2px;background:#232c36;margin:8px 0 2px;overflow:hidden}.shbar i{display:block;height:100%;background:#2f9e63;border-radius:2px}.shbar.neg i{background:var(--bad)}
+.shbarl{color:var(--dim);font-size:11px;font-variant-numeric:tabular-nums}
+.shopc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin:10px 0}.shopc.hold{opacity:.75}
+.shtop{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.shname{font-size:18px;font-weight:700;overflow-wrap:anywhere}.shqty{font-size:26px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.shprice{font-size:34px;font-weight:800;font-variant-numeric:tabular-nums;margin:4px 0 8px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.nomp{font-size:18px;font-weight:600;color:#f2c75c}
+.shgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;font-size:14px;font-variant-numeric:tabular-nums}.shgrid .k,.shtot .k{display:block;color:var(--dim);font-size:11px}
+@media(max-width:420px){.shgrid{grid-template-columns:1fr 1fr}}
+.shtot{position:sticky;bottom:calc(8px + env(safe-area-inset-bottom));background:#24303c;border:1px solid var(--line);border-radius:14px;padding:10px 14px;display:flex;gap:18px;flex-wrap:wrap;align-items:center;font-size:16px;margin-top:12px}
+@media(min-width:900px){#shoplist{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:12px}#shoplist .shopc{margin:0}}
+
+/* v19: tidier Ledger tab (summary cards, toolbar, grouped rows, phone cards, empty states). Scoped to #tab-ledger / #ltab. */
+#tab-ledger select{color-scheme:dark;-webkit-appearance:none;appearance:none}
+.lsum{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 12px}
+.lchart{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px 6px;margin:0 0 12px}.lchart:empty{display:none}
+.lch-h{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.lch-h .k{color:var(--dim);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.05em}.lch-h .v{font-size:20px;font-weight:700;font-variant-numeric:tabular-nums}
+.lchart svg{display:block;width:100%;height:96px;margin:6px 0 2px}.lch-ax{display:flex;justify-content:space-between;color:#8693a0;font-size:11px;font-variant-numeric:tabular-nums}
+.lch-r{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:6px}.lch-r button{min-height:44px;background:none;border:0;color:var(--txt);font:inherit;cursor:pointer;padding:4px 0}
+.lch-r button b{display:block;font-size:12px;letter-spacing:.04em;color:var(--dim)}.lch-r button span{font-size:12px;font-variant-numeric:tabular-nums}.lch-r button[aria-pressed=true] b{color:#6fb3f2}
+.lch-e{color:var(--dim);font-size:13px;padding:24px 0;text-align:center}
+.lc .gain{display:block;margin-top:5px;padding-top:5px;border-top:1px dashed var(--line);font-size:12px;color:var(--dim)}.lc .gain b{font-weight:700}.lc .gain.stale{opacity:.55}.lc .gain.stale b{color:var(--dim)}
+.lc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;min-width:0}
+.lc .k{color:var(--dim);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+.lc .v{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums;margin-top:3px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lc .s{color:var(--dim);font-size:12px;margin-top:3px;font-variant-numeric:tabular-nums}
+.lc.hero{border-color:#2d5a3f;background:linear-gradient(180deg,#1b2a24,var(--card))}.lc.hero.loss{border-color:#6b2f2d;background:linear-gradient(180deg,#2b1c1c,var(--card))}
+.ltools{display:flex;gap:8px;align-items:center;overflow-x:auto;margin:0 -12px 8px;padding:2px 12px 6px;scrollbar-width:none}.ltools::-webkit-scrollbar{display:none}
+.ltools button{flex:none;min-height:40px;font-size:14px;font-weight:600;padding:0 13px;background:transparent;border:1px solid var(--line);color:var(--dim);border-radius:99px;display:inline-flex;align-items:center;gap:6px}
+.ltools button .n{font-weight:500;font-size:12px;color:#8693a0;font-variant-numeric:tabular-nums}.ltools button.cur{background:var(--card);color:var(--txt);border-color:#2a6fdb}.ltools button.cur .n{color:var(--dim)}
+.ltools .sep{flex:none;width:1px;height:22px;background:var(--line)}
+.sortbar select{min-height:40px;font-size:15px;padding:0 12px;background:var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%238d9aa7' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 12px center;padding-right:32px}
+.sortbar label{color:var(--dim);font-size:13px}
+details.mine{margin:0 0 10px;padding:2px 12px}details.mine>summary{min-height:38px;font-size:14px;color:var(--dim)}
+.lt{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;font-variant-numeric:tabular-nums}
+.lt th{background:var(--bg);text-align:left;color:var(--dim);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;padding:9px 10px;border-bottom:1px solid var(--line);white-space:nowrap;cursor:pointer;user-select:none}
+.lt th:hover{color:var(--txt)}.lt th .ar{color:#6fb3f2;margin-left:4px}.lt th.r,.lt td.r{text-align:right}
+.lt td{padding:9px 10px;border-bottom:1px solid #212932;vertical-align:top}
+.lt tbody tr.lr:hover td{background:#161c22}
+.lt td.c-date{color:var(--dim);font-size:13px;white-space:nowrap}.lt td.c-date .sub{margin-top:1px}
+.lt .nm{font-weight:650}.lt .nt{color:var(--dim);font-size:12px;margin-top:2px;max-width:560px;line-height:1.3}
+.lt td.c-sell .sub{margin-right:2px}.lt .dash{color:#556070}
+.lt .pv{font-weight:700;font-size:15px}.lt .pn{color:var(--dim);font-size:12px}
+.pill{display:inline-block;font-size:12px;font-weight:600;line-height:1;padding:4px 9px;border-radius:99px;border:1px solid transparent;text-transform:capitalize;white-space:nowrap}
+.pill.sold{background:#16291f;color:#6fd28f;border-color:#244a35}.pill.listed{background:#15233a;color:#7db9f5;border-color:#233f66}.pill.held{background:#2d2813;color:#f2c75c;border-color:#51471d}.pill.consumed{background:#1d232a;color:#8d9aa7;border-color:#2a333d}
+.lt .st .sub{margin-top:3px}
+.lt tr.grp td{padding:16px 10px 6px;border-bottom:1px solid var(--line);background:none;color:var(--txt)}
+.lt tr.grp .gd{font-weight:700;font-size:14px}.lt tr.grp .gs{color:var(--dim);font-size:12px;margin-left:8px;font-weight:400}
+.lt tr.grp+tr.lr td{border-top:0}
+.lfoot{color:var(--dim);font-size:12px;margin:12px 0 4px;line-height:1.5}.lfoot span{display:block}
+.lempty{text-align:center;color:var(--dim);padding:44px 12px;border:1px dashed var(--line);border-radius:12px;margin:10px 0}.lempty b{display:block;color:var(--txt);font-size:16px;margin-bottom:4px}.lempty button{margin-top:12px;min-height:40px;padding:0 16px;border-radius:99px;border:1px solid #2a6fdb;background:var(--card);color:var(--txt);font-size:14px;font-weight:600}
+@media(min-width:760px){.lsum{grid-template-columns:repeat(4,1fr);gap:10px}.lc .v{font-size:24px}.ltools{margin:0 0 8px;padding:2px 0 6px;flex-wrap:wrap;overflow:visible}}
+@media(min-width:1100px){.lt th{position:sticky;top:var(--tb,104px);z-index:2}.lt{font-size:15px}}
+@media(max-width:759px){
+ .lt thead{display:none}.lt,.lt tbody{display:block}
+ .lt tr.lr{display:grid;grid-template-columns:repeat(4,1fr);grid-template-areas:"item item item prof" "stat stat date date" "qty buy cost sell";gap:8px 10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 12px;margin:8px 0}
+ .lt tr.lr td{display:block;padding:0;border:0;min-width:0;background:none!important}
+ .lt td.c-item{grid-area:item}.lt td.c-prof{grid-area:prof;text-align:right}.lt td.c-stat{grid-area:stat;align-self:center}.lt td.c-date{grid-area:date;text-align:right;align-self:center;font-size:12px}
+ .lt td.c-qty{grid-area:qty}.lt td.c-buy{grid-area:buy}.lt td.c-cost{grid-area:cost}.lt td.c-sell{grid-area:sell}
+ .lt td.c-qty,.lt td.c-buy,.lt td.c-cost,.lt td.c-sell{text-align:left;border-top:1px solid #212932!important;padding-top:7px}
+ .lt td.c-qty::before,.lt td.c-buy::before,.lt td.c-cost::before,.lt td.c-sell::before{content:attr(data-l);display:block;color:var(--dim);font-size:11px;margin-bottom:1px}
+ .lt td.c-sell .sub{display:none}
+ .lt .nt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;max-width:none}
+ .lt .nm{font-size:16px;line-height:1.25}.lt .pv{font-size:18px}
+ .lt tr.grp{display:block}.lt tr.grp td{display:block;padding:14px 2px 2px;border:0}
+ .lt tr.lempty-r{display:block}.lt tr.lempty-r td{display:block;padding:0;border:0}
+}
+
+/* v20: minimal collapsed ledger rows; details expand in place (button aria-expanded). Built on v19. */
+.lt tr.lr>td{padding:0}
+.lt tr.lr>td.lrc{border-bottom:1px solid #212932}
+.lrx{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"nm pv" "meta dt";gap:3px 12px;width:100%;min-height:44px;padding:9px 10px;background:none;border:0;border-radius:0;color:inherit;font:inherit;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ldx-tr{margin:0 0 10px;padding:8px 10px;border-radius:10px;background:#141a20;border:1px solid var(--line);font-size:13px;color:var(--dim);font-variant-numeric:tabular-nums;line-height:1.5}.ldx-tr b{color:var(--txt);font-weight:650}.ldx-tr .k{display:block;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;margin-bottom:2px}
+.ic{display:none;width:22px;height:22px;background:center/contain no-repeat;vertical-align:-5px;margin-right:7px;image-rendering:pixelated;flex:none}.shname .ic{width:26px;height:26px;vertical-align:-6px}
+.lrx:focus-visible{outline:2px solid #6fb3f2;outline-offset:-2px}
+.lrx .nm{grid-area:nm;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:650}
+.lrx .pv{grid-area:pv;font-weight:700;font-size:15px;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.lrx .pv.open{font-weight:500;font-size:13px;color:var(--dim)}
+.lrx .meta{grid-area:meta;display:flex;align-items:center;gap:8px;min-width:0;color:var(--dim);font-size:13px;font-variant-numeric:tabular-nums}
+.lrx .meta .flow{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lrx .dt{grid-area:dt;color:var(--dim);font-size:12px;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums;align-self:center}
+.lrx .pill{font-size:11px;padding:3px 8px;flex:none}
+.lrx .chev{display:inline-block;width:7px;height:7px;border-right:1.6px solid #8693a0;border-bottom:1.6px solid #8693a0;transform:rotate(45deg);margin:0 3px 3px 4px;transition:transform .15s}
+.lrx[aria-expanded=true] .chev{transform:rotate(-135deg);margin-bottom:0}
+.lt tr.lr:hover .lrx{background:#161c22}
+.lt tr.lr.open>td.lrc{border-bottom:0}
+.lt tr.ldx>td{padding:0 10px 12px;border-bottom:1px solid #212932;background:none}
+.ldx-in{background:#141a20;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.ldx-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 14px;margin:0}
+.ldx-g div{min-width:0}.ldx-g dt{color:var(--dim);font-size:11px;margin:0 0 1px}.ldx-g dd{margin:0;font-size:13px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.ldx-tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}.ldx-tags:empty{display:none}
+.ldx-note{color:var(--dim);font-size:12px;line-height:1.4;margin-top:8px;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(min-width:760px){.lrx{grid-template-columns:minmax(0,1fr) minmax(0,300px) 90px 110px;grid-template-areas:"nm meta dt pv";align-items:center;gap:0 16px;padding:8px 10px}
+ .lrx .dt{font-size:13px}.ldx-g{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:759px){
+ .lt tr.lr{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;margin:8px 0;overflow:hidden}
+ .lt tr.lr>td.lrc{display:block;padding:0;border:0}
+ .lrx{padding:10px 12px}.lrx .nm{font-size:16px}.lrx .pv{font-size:17px}
+ .lt tr.ldx{display:block;margin:-8px 0 8px}.lt tr.ldx>td{display:block;padding:0;border:0}
+ .ldx-in{border-top:0;border-radius:0 0 12px 12px;background:#161d24}
+ .lt tr.lr.open{border-radius:12px 12px 0 0;margin-bottom:0;border-bottom-color:var(--line)}
+ .ldx-g{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+
+.lt thead th{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"hs hd hp";gap:0 12px;cursor:default}
+.lt thead .hs{grid-area:hs;display:flex;flex-direction:column;gap:1px;min-width:0}.lt thead .hm{font-size:10px;text-transform:none;letter-spacing:0;color:#8693a0}
+.lt thead .hd{grid-area:hd;text-align:right}.lt thead .hp{grid-area:hp;text-align:right}
+.lt thead [data-k]{cursor:pointer}.lt thead [data-k]:hover{color:var(--txt)}
+@media(min-width:760px){.lt thead th{grid-template-columns:minmax(0,1fr) minmax(0,300px) 90px 110px;grid-template-areas:"hs hm hd hp"}.lt thead .hs{display:block}.lt thead .hm{grid-area:hm;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--dim)}}
+.lt tr.ldx[hidden]{display:none}
+.lt thead .hfee{display:none;font-weight:500;text-transform:none;letter-spacing:0}
+@media(min-width:760px){.lt thead .hfee{display:inline}}
+
+/* v28: data freshness. Header "newest hit X ago", and a visible "synced X ago" line / stale banner on Ledger and Alerts. */
+header{align-items:center}.hdr-r{display:flex;flex-direction:column;align-items:flex-end;gap:1px;min-width:0}
+.fr{font-size:12px;line-height:1.25;color:var(--dim);font-variant-numeric:tabular-nums;white-space:nowrap}.fr:empty{display:none}
+.fr.warn{color:#f2c75c;font-weight:600}.fr.bad{color:#ff9c98;font-weight:700}
+#sync.off{color:#ff9c98;font-weight:700}
+.sy{display:flex;align-items:center;gap:8px;margin:10px 0 0;font-size:13px;color:var(--dim);font-variant-numeric:tabular-nums}.sy .dot{width:9px;height:9px;border-radius:50%;background:#6fd28f;flex:none}
+.sy.warn,.sy.bad{border-radius:12px;padding:10px 12px;font-size:15px;line-height:1.35;align-items:flex-start}.sy.warn .dot,.sy.bad .dot{margin-top:5px}
+.sy.warn{background:#3a2f12;border:1px solid #6b5a22;color:#f2d98a}.sy.warn .dot{background:#f2c75c}
+.sy.bad{background:#3a1a1a;border:1px solid var(--bad);color:#ffb3b0}.sy.bad .dot{background:var(--bad)}
+.sy b{color:#fff;font-weight:700}
+
+/* v29: phone readability on Ledger + Alerts (390 px). Bigger type, better contrast, calmer spacing. Same data and layout logic as v19-v28. */
+#tab-alerts select{color-scheme:dark;-webkit-appearance:none;appearance:none;min-height:44px;font-size:16px;padding:0 34px 0 12px;background:var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%238d9aa7' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 12px center;color:var(--txt);border:1px solid var(--line);border-radius:10px}
+.asortw{margin:6px 0 4px}.asortw select{flex:1;max-width:340px}
+details.flagbanner{padding:0}details.flagbanner>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px;min-height:48px;font-size:15px;line-height:1.3}details.flagbanner>summary::-webkit-details-marker{display:none}
+.chev2{flex:none;width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:0 4px 3px 0;transition:transform .15s}details[open]>summary .chev2{transform:rotate(-135deg);margin-bottom:-3px}
+details.flagbanner ul{list-style:none;margin:0;padding:0 12px 6px}details.flagbanner li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid #5a2a29;font-size:14px}details.flagbanner li .dim{color:#d99a97}details.flagbanner li b{white-space:nowrap}
+.dt .pn2{display:inline-block}
+@media(max-width:759px){
+ body{font-size:16px}
+ .sumrow{grid-template-columns:1fr 1fr;gap:10px}.sumrow .sumc:last-child:nth-child(odd){grid-column:1/-1}
+ .sumc{padding:12px}.sumc .k{font-size:13px}.sumc .v{font-size:24px;margin-top:3px}.sumc .s{font-size:13px;line-height:1.35;margin-top:4px}
+ .lsum{gap:10px}.lc{padding:12px 14px}.lc .k{font-size:12px}.lc .v{font-size:24px}.lc .s{font-size:13px}.lc .gain{font-size:13px}
+ .lch-ax{font-size:12px}.lch-r button b{font-size:13px}.lch-r button span{font-size:13px}.lch-h .k{font-size:12px}
+ .ltools{gap:10px}.ltools button{min-height:44px;font-size:15px;padding:0 15px}.ltools button .n{font-size:13px}
+ .sortbar{margin:6px 0 10px}.sortbar select{min-height:44px;font-size:16px}.sortbar label{font-size:14px}
+ .lt tr.grp td{padding:18px 2px 4px}.lt tr.grp .gd{font-size:17px}.lt tr.grp .gs{font-size:14px;margin-left:10px}
+ .lt tr.lr{margin:10px 0}.lt tr.lr.s-sold{box-shadow:inset 4px 0 0 #2e7d52}.lt tr.lr.s-listed{box-shadow:inset 4px 0 0 #2f6db5}.lt tr.lr.s-held{box-shadow:inset 4px 0 0 #a8841f}
+ .lrx{padding:13px 14px 12px;min-height:64px;gap:5px 12px}.lrx .nm{font-size:17px}.lrx .pv{font-size:19px}.lrx .pv.open{font-size:15px}
+ .lrx .meta{font-size:14px;gap:9px}.lrx .dt{font-size:13px}.lrx .pill{font-size:12px;padding:4px 9px}
+ .ic{width:26px;height:26px;vertical-align:-7px;margin-right:8px}
+ .ldx-tr{font-size:14px;padding:10px 12px}.ldx-tr .k{font-size:12px}.ldx-g dt{font-size:12px}.ldx-g dd{font-size:15px}.ldx-g{gap:12px 14px}.ldx-note{font-size:13px}.ldx-in{padding:12px 14px}
+ .lfoot,.note{font-size:13px;line-height:1.5}.lfoot span{margin-top:3px}
+ details.mine>summary{font-size:15px}.mrow{font-size:15px}
+ /* Alerts cards: name + profit on the first line, badges under the name, roll rules only when there are some, six stats in two rows of three */
+ #atab tr{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 12px;padding:14px;margin:12px 0}
+ #atab td{grid-column:span 1;order:9}
+ #atab td.a-nm{grid-column:1/3;order:1}#atab td.a-pr{grid-column:3;order:2;text-align:right}
+ #atab td.a-rl{grid-column:1/-1;order:3;font-size:14px;line-height:1.4}#atab td.a-rl.norule{display:none}
+ #atab td:nth-child(3){order:4}#atab td:nth-child(4){order:5}#atab td:nth-child(6){order:6}#atab td:nth-child(7){order:7}#atab td:nth-child(8){order:8}#atab td:nth-child(9){order:9}
+ #atab td.a-st{text-align:left;border-top:1px solid #262f38;padding-top:8px;font-size:18px;font-weight:650}
+ #atab td::before{font-size:12px;margin-bottom:2px;font-weight:400}
+ #atab td.a-nm::before,#atab td.a-rl::before{display:none}
+ #atab td.a-pr::before{text-align:right;white-space:nowrap}
+ #atab .nm{display:block;font-size:17px;line-height:1.25;margin-bottom:6px}#atab .badge{font-size:12px;padding:2px 8px;margin:0 6px 4px 0}
+ #atab .pn1{font-size:20px;display:block;line-height:1.15;white-space:nowrap}#atab .pn2{display:flex;justify-content:flex-end;align-items:center;gap:6px;margin-top:3px;font-size:13px;flex-wrap:wrap}#atab .pn2 .badge{margin:0}
+ #atab td.a-st .sub{font-size:12px;font-weight:400;color:var(--dim)}
+ #atab .nx{display:none}
+ .lrx .nm{white-space:normal;overflow:visible;text-overflow:clip;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.25;overflow-wrap:anywhere}
+ .lrx{min-height:0;padding:12px 14px}
+}
+
+/* v30 notification UX */
+.pushbar{padding:12px}.pst{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:700;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:#0e1216}.pst .dot{width:10px;height:10px;border-radius:50%;background:var(--dim)}
+.pst.ok{color:#6fd28f;border-color:#244a35}.pst.ok .dot{background:#6fd28f}.pst.bad{color:#ff9c98;border-color:var(--bad)}.pst.bad .dot{background:var(--bad)}.pst.warn{color:#f2c75c;border-color:#6b5a22}.pst.warn .dot{background:#f2c75c}
+.pdesc{font-size:14px;line-height:1.45;margin:8px 0 0;color:var(--txt)}.pdesc.small{font-size:13px;color:var(--dim)}
+.pbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.pushbar .pbtns button.sm{margin:0;min-height:44px;font-size:15px;color:var(--txt)}
+.pul{margin:10px 0 0;padding-left:20px;font-size:14px;line-height:1.45;color:var(--dim)}.pul li{margin:3px 0}.pul b{color:var(--txt)}.pul.big{font-size:15px;color:var(--txt)}
+.npv{display:flex;gap:10px;align-items:center;margin:10px 0 0;padding:10px 12px;background:#2a323b;border-radius:16px}.npi{flex:none;width:36px;height:36px;border-radius:9px;background:#0b2a6b;color:#f5c542;font-weight:800;font-size:22px;display:flex;align-items:center;justify-content:center}
+.npt{display:flex;flex-direction:column;min-width:0;font-size:14px;line-height:1.3}.npt b{font-size:15px}.npt span{color:#c3ccd5;overflow-wrap:anywhere}
+details.pex{margin-top:10px;border-top:1px dashed var(--line)}details.pex>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:#8fb4ff;font-size:15px;font-weight:600}
+.psteps{margin:10px 0 0;padding-left:22px;font-size:15px;line-height:1.5}.psteps li{margin:4px 0}
+.pwarn{margin-top:10px;padding:10px 12px;border-radius:10px;background:#3a2f12;border:1px solid #6b5a22;color:#f2d98a;font-size:14px;line-height:1.4}.pwarn.bad{background:#3a1a1a;border-color:var(--bad);color:#ffb3b0}
+/* v31: read-only until unlocked with the PIN (the Worker enforces it; this only hides the controls) */
+body.ro .btns,body.ro #logfab,body.ro .swrow,body.ro #pinbox,body.ro #pushbar,body.ro .undo{display:none!important}
+.unlock{display:none;font-size:12px;padding:3px 9px;border:1px solid #3a4a5a;border-radius:999px;color:#cfe3ff;text-decoration:none;white-space:nowrap;margin-left:8px}
+body.ro .unlock{display:inline-block}
+.robox{display:none;font-size:13px;color:#9aa;margin:6px 0}body.ro .robox{display:block}
+/* v32: all-models review items (M1, M2, M4-M10) */
+.unlock{min-height:44px;align-items:center;gap:6px;font-size:14px;font-weight:650;padding:0 14px;border:1px solid #5a6b7d;background:#1b2530}
+body.ro .unlock{display:inline-flex}
+.roline{display:none}
+@media(max-width:759px){body.ro .roline{display:block;font-size:13px;color:#cfe3ff;padding:2px 2px 4px}.roline a{color:#8fb4ff}}
+.chips button,.ltools button{min-height:44px}.undo.sm2{min-height:44px}
+.pac{font-size:14px;margin-top:4px}.pac .sub{color:var(--dim);font-size:12px}
+.ago.warn{color:#f2c75c;font-weight:650}.ago.bad{color:#ff9c98;font-weight:700}
+.est{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;padding:1px 6px;border:1px solid #5a6b7d;border-radius:999px;color:#cfd8e3;margin-left:6px;vertical-align:1px}
+.lc .gain.stale{opacity:1}
+.lc .v{overflow:visible;text-overflow:clip;white-space:normal;overflow-wrap:anywhere}
+.lc[data-x]{cursor:pointer}.lc[data-x]:focus-visible{outline:2px solid #8fb4ff;outline-offset:2px}
+.lsearch{margin:8px 0}.lsearch input{width:100%;max-width:420px;min-height:44px;font-size:16px;padding:0 12px;background:var(--card);color:var(--txt);border:1px solid var(--line);border-radius:10px}
+details.decd>summary{cursor:pointer;font-size:18px;font-weight:700;margin:18px 0 8px;min-height:44px;display:flex;align-items:center}
+#ltab thead [data-k]:focus-visible{outline:2px solid #8fb4ff;outline-offset:2px;border-radius:4px}
+#sync:empty{display:none}
+header{gap:8px}header h1{white-space:nowrap;flex:none}.unlock{flex:none}.hdr-r{flex:1 1 auto}
+@media(max-width:759px){header h1{font-size:19px}.unlock{font-size:13px;padding:0 10px;margin-left:0}.hdr-r .fr{white-space:normal;text-align:right}}
+</style><link rel="stylesheet" href="/i/icons-4428f127dac0.css" media="print" onload="this.media='all'"></head><body class="ro">
+<div class="page">
+<div class="topbar"><header><h1>Alert hits</h1><a class="unlock" id="unlock" href="/login"><span aria-hidden="true">🔒</span>Read-only · Unlock</a><span class="hdr-r"><span class="sub" id="sync">connecting…</span><span class="fr" id="newest" role="status"></span></span></header>
+<nav class="tabs" id="tabs" role="tablist" aria-label="Sections"><button role="tab" data-tab="hits" id="tabhits" aria-controls="tab-hits" class="cur">Hits</button><button role="tab" data-tab="ledger" id="tabledger" aria-controls="tab-ledger">Ledger</button><button role="tab" data-tab="shop" id="tabshop" aria-controls="tab-shop">Shop</button><button role="tab" data-tab="alerts" id="tabalerts" aria-controls="tab-alerts">Alerts</button></nav><div class="roline" role="note">Read-only view. <a href="/login">Unlock with PIN</a> to make changes.</div></div>
+<section id="tab-hits" role="tabpanel" aria-labelledby="tabhits"><div class="hitsgrid"><aside class="ctl" id="ctl">
+<button class="ctlstrip" id="ctlstrip" aria-expanded="false" aria-controls="ctlbody"><span id="striptxt">Alerts switch</span><span class="chev" aria-hidden="true">▾</span></button>
+<div id="ctlbody"><div class="swbox"><div class="swrow"><button class="swbtn swon" id="swon" data-sw="on">ON</button><button class="swbtn swoff" id="swoff" data-sw="off">OFF</button></div><div class="swst" id="swst">loading…</div><div class="robox">Read-only. <a href="/login">Unlock with PIN</a> to change anything.</div><div class="pinbox" id="pinbox" hidden></div></div>
+<div class="pushbar" id="pushbar"></div></div>
+<div id="banner"></div>
+</aside><div id="list"></div></div></section>
+<section id="tab-ledger" role="tabpanel" aria-labelledby="tabledger" hidden>
+<div id="lsy" role="status"></div>
+<div class="lsum" id="lsum"></div>
+<div class="lchart" id="lchart"></div>
+<div id="mine"></div>
+<div class="lsearch"><input id="lq" type="search" placeholder="Search item name" aria-label="Search ledger by item name" autocomplete="off" enterkeyhint="search"></div>
+<div class="ltools" id="lchips" role="group" aria-label="Filter ledger rows"></div>
+<div class="sortbar" id="lsortbar"><label for="lsort">Sort</label><select id="lsort"></select></div>
+<div class="tw"><table class="lt" id="ltab"><thead><tr><th><span class="hs"><span data-k="item" tabindex="0" role="button">Item</span></span><span class="hm"><span data-k="status" tabindex="0" role="button">Status</span> · <span data-k="qty" tabindex="0" role="button">qty</span> × <span data-k="buy" tabindex="0" role="button">buy</span> → <span data-k="sell" tabindex="0" role="button">sell</span> · <span data-k="cost" tabindex="0" role="button">cost</span></span><span class="hd" data-k="date" tabindex="0" role="button">Date</span><span class="r hp" data-k="profit" tabindex="0" role="button">Profit <span class="hfee">(after 3% fee)</span></span></th></tr></thead><tbody></tbody></table></div>
+<div class="lfoot" id="lfoot"></div>
+</section>
+<section id="tab-shop" role="tabpanel" aria-labelledby="tabshop" hidden>
+<div id="shophead"></div><div class="ltools" id="shopsort" role="group" aria-label="Sort the shop list"></div><div class="shconc" id="shopconc"></div><div id="shoplist"></div><div id="shoptot"></div>
+</section>
+<section id="tab-alerts" role="tabpanel" aria-labelledby="tabalerts" hidden>
+<div id="asy" role="status"></div>
+<div class="sumrow" id="asum"></div>
+<div id="aflag"></div>
+<div class="chips asortw"><select id="asort" aria-label="Sort alerts"><option value="hits">Sort: hits (7 days)</option><option value="pct">Sort: profit % (lowest first)</option><option value="cap">Sort: cap (highest first)</option><option value="name">Sort: name</option></select></div>
+<div class="tw"><table class="dt" id="atab"><thead><tr><th>Alert</th><th>Roll rules</th><th class="r">Cap</th><th class="r">Resale today</th><th class="r">Profit at cap (after 3% fee)</th><th class="r">Hits 7d</th><th class="r">Bought</th><th class="r">Ignored</th><th class="r">Missed</th></tr></thead><tbody></tbody></table></div>
+<div class="note" id="afoot"></div>
+</section>
+</div>
+<button class="fab" id="logfab" aria-haspopup="dialog" aria-controls="sheet">+ Log</button>
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheett"><div class="sheetbg" data-close></div><div class="sheetp">
+<div class="sheeth"><h2 id="sheett">Log to the ledger</h2><button type="button" data-close aria-label="Close">×</button></div>
+<div class="seg" id="mkinds" role="radiogroup" aria-label="Entry type"></div><div id="mbody"></div><div id="merr" role="alert"></div>
+<button type="button" id="mgo" disabled>Log</button><div class="note">Goes into the ledger 90 s after you log it; Undo works until then.</div></div></div>
+<div class="snack" id="snack" role="status" aria-live="polite" hidden></div>
+<script>
+fetch('api/me',{cache:'no-store'}).then(r=>r.json()).then(d=>{if(d&&d.unlocked)document.body.classList.remove('ro')}).catch(()=>{});
+const $=s=>document.querySelector(s);
+const fmt=n=>Number(n).toLocaleString('en-US');
+let hits=[],skew=0,open=null,draft={},sw=null,wantHit=location.hash.startsWith('#hit-')?location.hash.slice(5):null;
+function focusHit(id){setTab('hits');const el=document.getElementById('hit-'+id);if(!el)return false;const dt=el.closest('details');if(dt)dt.open=true;el.scrollIntoView({block:'start'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),4000);return true}
+function ago(at){const s=Math.max(0,Math.floor(Date.now()/1000+skew-at));
+ if(s<60)return s+'s ago';if(s<3600)return Math.floor(s/60)+'m ago';if(s<86400)return Math.floor(s/3600)+'h '+Math.floor(s%3600/60)+'m ago';return Math.floor(s/86400)+'d ago'}
+function shopP(h){return (h.shop_price!==null&&h.shop_price!==undefined)?h.shop_price:null}
+function differs(h){const s=shopP(h);return s!==null&&s!==h.unit_price}
+function esc(t){return String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function stateLine(h){
+ if(!h.tap)return '';
+ const t=h.tap,what=t.action==='bought'?`Bought ${t.qty}× · hit price ${fmt(h.unit_price)}${differs(h)?` · shop price ${fmt(shopP(h))}`:''} · paid ${fmt(t.price)} = ${fmt(t.qty*t.price)}`:t.action==='missed'?'Missed':'Ignored';
+ if(t.result_ok===null||t.result_ok===undefined)return `<div class="state wait">${what} · sent, waiting for ledger…</div>`;
+ if(t.result_ok)return `<div class="state ok">${what} · ${esc(t.result_text)}</div>`;
+ return `<div class="state bad">${what} · ${esc(t.result_text)}</div>`}
+// v13 hit cards: Discord-style location head (map card image when the relay stored one, big CHANNEL / FM ROOM blocks), same-shop grouping,
+// one-thumb qty chips on "I bought it" (the qty picked is what api/tap sends; the stack is never assumed).
+const LOC_SR=h=>h.channel?`Channel ${h.channel}${h.room?', Free Market room '+h.room:''}`:'location unknown';
+function locHead(h,n,img){
+ const map=img?`<div class="map"><img src="${esc(img)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="Map card: ${esc(h.owner||'seller')}'s shop, ${esc(LOC_SR(h))}" onerror="this.parentNode.remove()"></div>`:'';
+ return `${map}<div class="loc" aria-label="${esc(LOC_SR(h))}"><div class="blk"><span class="k">CHANNEL</span><span class="v">${h.channel??'?'}</span></div><div class="blk"><span class="k">FM ROOM</span><span class="v">${h.room??'?'}</span></div>
+ <div class="who"><span class="sel">${esc(h.owner||'seller n/a')}</span><span class="ago${ageCls(h)}">${ago(h.at)}</span>${n>1?`<span class="cnt">${n} hits</span>`:''}</div></div>`}
+// v32 (M9): undecided hits amber after 30 min, red after 2 h.
+const ageCls=h=>{if(h.tap)return '';const a=Date.now()/1000+skew-h.at;return a>=7200?' bad':a>=1800?' warn':''};
+function stackOf(h){return h.shop_qty>1?h.shop_qty:null}
+function qtyChips(h,q){const N=stackOf(h);let v;
+ if(N&&N<=6)v=Array.from({length:N},(_,i)=>i+1);else if(N)v=[1,2,3,5,10].filter(x=>x<N).concat([N]);else v=[1,2,3,5,10];
+ return v.map(x=>`<button type="button" class="qc${x===q?' cur':''}" role="radio" aria-checked="${x===q}" data-q="${x}" data-id="${h.id}">${N&&x===N&&x>1?'All '+x:x}</button>`).join('')}
+// v32 (M1): the matching alert's stored profit at cap + resale today, from the open api/alerts (same numbers and colours as the Alerts tab).
+function pacHtml(h){if(!h.alert_id||!alr||!alr.alerts)return '';const a=alr.alerts.find(x=>String(x.id)===String(h.alert_id));if(!a)return '';
+ const ck=` <span class="sub">· profit check ${esc(alr.check_at||'n/a')}</span>`;
+ if(a.profit===null||a.profit===undefined)return `<div class="pac"><b class="neg">no profit number</b> for this cap${ck}</div>`;
+ const bad=a.profit<=0,thin=!bad&&a.pct<3,c=bad?'neg':thin?'amb':'pos';
+ return `<div class="pac">Profit at cap <b class="${c}">${sgn(a.profit)}</b> <span class="${bad||thin?c:''}">(${a.pct}%)</span>${bad?'<span class="badge bad">LOSS</span>':thin?'<span class="badge warn">&lt;3%</span>':''}${a.resale!==null&&a.resale!==undefined?' · resale today '+fmt(a.resale):''}${ck}</div>`}
+function hitBody(h){
+ const gap=h.cap?Math.round((h.unit_price/h.cap-1)*100):null;
+ const tags=(h.status!=='sent'?`<span class="tag bad">${esc(h.status)}</span>`:'')+(h.fixture?'<span class="tag">fixture</span>':'')+(/^TEST/.test(h.name)?'<span class="tag">test</span>':'');
+ let body=`<div class="name">${esc(h.name)}${tags}</div>${h.label?`<div class="roll">${esc(h.label)}</div>`:''}
+ <div class="price">${fmt(shopP(h)??h.unit_price)} <span class="plabel">${shopP(h)!==null?'shop price':'hit price'}</span></div>
+ ${differs(h)?`<div class="alt">hit price ${fmt(h.unit_price)} · shop scan ${fmt(shopP(h))}</div>`:''}${h.shop_qty>1?`<div class="alt" style="color:var(--dim)">shop had ${h.shop_qty}</div>`:''}
+ ${h.raw_text?`<div class="rawtxt">Could not read this alert, raw text: ${esc(h.raw_text)}</div>`:''}
+ <div class="cap">${h.cap?`cap ${fmt(h.cap)} (${gap>0?'+':''}${gap}%)`:'cap n/a'} · ${h.alert_id?'alert '+h.alert_id:'alert n/a (push)'}${h.alert_label?' '+esc(h.alert_label):''}</div>${pacHtml(h)}`;
+ if(h.tap)return body+stateLine(h);
+ if(open===h.id){const d=draft[h.id]||(draft[h.id]={price:shopP(h)??h.unit_price,qty:1});
+  const note=differs(h)?`shop price ${fmt(shopP(h))} · hit price ${fmt(h.unit_price)}`:(shopP(h)!==null?`shop price ${fmt(shopP(h))}`:`hit price ${fmt(h.unit_price)}`),N=stackOf(h);
+  return body+`<div class="edit"><div class="qlab">How many did you buy?${N?` <span class="sub">shop had ${N}</span>`:''}</div>
+  <div class="qrow"><div class="qchips" role="radiogroup" aria-label="Quantity bought">${qtyChips(h,d.qty)}</div>
+  <div class="step"><button type="button" class="stp" data-qd="-1" data-id="${h.id}" aria-label="One less">−</button><output id="qv-${h.id}" aria-live="polite">${d.qty}</output><button type="button" class="stp" data-qd="1" data-id="${h.id}" aria-label="One more">+</button></div></div>
+  <details class="paid"${d.po?' open':''} data-id="${h.id}"><summary id="ps-${h.id}"></summary><label for="p-${h.id}">Paid each (${note})</label><input id="p-${h.id}" inputmode="numeric" value="${d.price}"></details>
+  <button class="confirm" id="c-${h.id}">Confirm</button><button class="cancel" data-x="${h.id}">Cancel</button></div>`}
+ return body+`<div class="btns"><button class="b" data-a="bought" data-id="${h.id}">I bought it</button><button class="m" data-a="missed" data-id="${h.id}">I missed it</button><button class="i" data-a="ignored" data-id="${h.id}">I ignored it</button></div>`}
+const gkey=h=>h.owner&&h.channel?`${h.owner}|${h.channel}|${h.room}`:'id:'+h.id;
+let openGroups=new Set();
+function groupCard(g){const h=g[0],img=(g.find(x=>x.map_img)||{}).map_img,k=gkey(h),rest=g.slice(1);
+ const showMore=openGroups.has(k)||rest.some(x=>x.id===open||x.id===wantHit);
+ return `<div class="card" id="hit-${h.id}">${locHead(h,g.length,img)}${hitBody(h)}${rest.length?`<details class="more" data-g="${esc(k)}"${showMore?' open':''}><summary>${rest.length} more from this shop</summary>${rest.map(x=>`<div class="subhit" id="hit-${x.id}"><div class="ago${ageCls(x)}">${ago(x.at)}</div>${hitBody(x)}</div>`).join('')}</details>`:''}</div>`}
+function card(h){return `<div class="card${h.tap?' done':''}" id="hit-${h.id}">${locHead(h,1,h.map_img)}${hitBody(h)}</div>`}
+// v32 (M6): Decided hits in a closed <details>; open state remembered; opened for a notification link to a decided hit (not remembered).
+let decOpen=false;try{decOpen=localStorage.getItem('decOpen')==='1'}catch(_){}
+document.addEventListener('click',e=>{const sm=e.target.closest&&e.target.closest('#decd>summary');if(sm){decOpen=!sm.parentNode.open;try{localStorage.setItem('decOpen',decOpen?'1':'0')}catch(_){}}});
+function render(){
+ const pend=hits.filter(h=>!h.tap),done=hits.filter(h=>h.tap),groups=new Map();
+ for(const h of pend){const k=gkey(h);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(h)}
+ $('#tabhits').textContent='Hits'+(pend.length?' ('+pend.length+')':'');
+ const ae=document.activeElement,fsel=ae&&ae.closest&&ae.closest('#list')?(ae.dataset.a?`[data-a="${ae.dataset.a}"][data-id="${ae.dataset.id}"]`:ae.dataset.q?`[data-q="${ae.dataset.q}"][data-id="${ae.dataset.id}"]`:ae.id?'#'+CSS.escape(ae.id):null):null,y=scrollY;
+ $('#list').innerHTML=(pend.length?[...groups.values()].map(groupCard).join(''):'<div class="empty">No new hits.</div>')+(done.length?`<details class="decd" id="decd"${decOpen||(wantHit&&done.some(x=>x.id===wantHit))?' open':''}><summary>Decided (${done.length})</summary>${done.map(card).join('')}</details>`:'');
+ if(open){const h=hits.find(x=>x.id===open);if(h&&!h.tap)wire(h)}
+ if(fsel){const el=$(fsel);if(el)el.focus({preventScroll:true})}
+ if(Math.abs(scrollY-y)>1)scrollTo(0,y);
+ if(wantHit&&focusHit(wantHit))wantHit=null;
+ $('#banner').innerHTML=hits.some(h=>h.fixture)?'<div class="banner">PREVIEW — fixture hits, ledger gate OFF (nothing is written).</div>':''}
+function total(h){const d=draft[h.id];const inp=$('#p-'+h.id);if(inp)d.price=parseInt(inp.value.replace(/[,\s]/g,''))||0;const p=d.price,q=d.qty;
+ const s=$('#ps-'+h.id);if(s)s.textContent=`Paid ${fmt(p)} each · total ${fmt(p*q)} (tap to edit)`;
+ const o=$('#qv-'+h.id);if(o)o.textContent=q;
+ document.querySelectorAll(`.qc[data-id="${h.id}"]`).forEach(b=>{const on=+b.dataset.q===q;b.classList.toggle('cur',on);b.setAttribute('aria-checked',on)});
+ const b=$('#c-'+h.id);b.textContent=p>0&&q>0?`Bought ${q} × ${h.name} · ${fmt(p*q)}`:'Enter the price';b.disabled=!(p>0&&q>0);return{p,q}}
+function wire(h){const inp=$('#p-'+h.id);inp.addEventListener('input',()=>total(h));
+ const dt=inp.closest('details');dt.addEventListener('toggle',()=>{draft[h.id].po=dt.open});total(h);
+ $('#c-'+h.id).onclick=async()=>{const{p,q}=total(h);if(!(p>0&&q>0))return;$('#c-'+h.id).disabled=true;await tap(h.id,'bought',p,q);open=null;delete draft[h.id];render()}}
+async function tap(id,action,price,qty){
+ const r=await fetch('api/tap',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({hit_id:id,action,price,qty})});
+ if(!r.ok&&r.status!==409)alert('Could not send tap ('+r.status+')');await load(true)}
+document.addEventListener('toggle',e=>{const d=e.target;if(d.matches&&d.matches('details.more')){d.open?openGroups.add(d.dataset.g):openGroups.delete(d.dataset.g)}},true);
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.x){open=null;render();return}
+ if(b.dataset.q||b.dataset.qd){const h=hits.find(x=>x.id===b.dataset.id),d=draft[b.dataset.id];if(!h||!d)return;const N=stackOf(h)||9999;
+  d.qty=b.dataset.q?+b.dataset.q:Math.min(N,Math.max(1,d.qty+(+b.dataset.qd)));total(h);return}
+ if(!b.dataset.a)return;const id=b.dataset.id;
+ if(b.dataset.a==='bought'){const hh=hits.find(x=>x.id===id);if(hh&&!draft[id])draft[id]={price:shopP(hh)??hh.unit_price,qty:1};open=id;render();const c=$('#c-'+id);if(c)c.closest('.edit').scrollIntoView({block:'nearest'});return}
+ b.disabled=true;await tap(id,b.dataset.a,null,null)});
+// v28 freshness. Thresholds: newest hit <2h normal, 2-6h amber, 6h+ red (hits are sporadic, so this only hints that the feed may be quiet or down).
+// Ledger/Alerts sync: the box pushes at least every 5 min, so <10 min is fine, 10-30 min amber, 30 min+ red.
+let newestAt=null,okAt=0,syncT={ledger:null,alerts:null};
+function dur(s){s=Math.max(0,Math.floor(s));if(s<60)return s+'s';if(s<3600)return Math.floor(s/60)+'m';if(s<86400)return Math.floor(s/3600)+'h '+Math.floor(s%3600/60)+'m';return Math.floor(s/86400)+'d '+Math.floor(s%86400/3600)+'h'}
+const srvNow=()=>Date.now()/1000+skew;
+function freshHdr(){const el=$('#newest');if(!el)return;
+ if(newestAt===null){el.className='fr';el.textContent=okAt?'no hits yet':'';return}
+ const a=srvNow()-newestAt,lv=a>=21600?'bad':a>=7200?'warn':'';
+ el.className='fr '+lv;el.textContent=(lv?'⚠ ':'')+'newest hit '+dur(a)+' ago'}
+function syBar(el,t,what){if(!el)return;
+ if(!t){el.innerHTML=`<div class="sy bad"><span class="dot"></span><span><b>${what} has not synced yet.</b> The box pushes it every few minutes.</span></div>`;return}
+ const a=srvNow()-t,lv=a>=1800?'bad':a>=600?'warn':'';
+ el.innerHTML=lv?`<div class="sy ${lv}"><span class="dot"></span><span><b>${lv==='bad'?'Out of date: ':'Behind: '}${what} last synced ${dur(a)} ago.</b> The box normally pushes every 5 min, so these numbers may be old.</span></div>`
+  :`<div class="sy"><span class="dot"></span><span>Synced ${dur(a)} ago</span></div>`}
+function syncBars(){syBar($('#lsy'),syncT.ledger,'Ledger');syBar($('#asy'),syncT.alerts,'Alerts');freshHdr()}
+setInterval(syncBars,15000);
+function fitBar(){const t=document.querySelector('.topbar');if(t)document.documentElement.style.setProperty('--tb',(t.offsetHeight+7)+'px')}
+addEventListener('resize',fitBar);
+let lastSig='';
+async function load(force){if(document.hidden&&!force)return;
+ try{const r=await fetch('api/hits',{cache:'no-store'});if(!r.ok)throw r.status;const d=await r.json();
+ skew=d.now-Math.floor(Date.now()/1000);sw=d.sw;renderSw();okAt=Date.now();newestAt=d.hits.length?Math.max(...d.hits.map(h=>h.at)):null;$('#sync').className='sub';$('#sync').textContent='';freshHdr();fitBar();if(Date.now()-alrAt>60000){alrAt=Date.now();loadAlerts()}
+ const sig=JSON.stringify(d.hits);if(sig===lastSig&&!force)return;   // nothing changed: no re-render (keeps scroll, focus, open forms)
+ lastSig=sig;hits=d.hits;
+ if(!open||!document.activeElement||document.activeElement.tagName!=='INPUT')render()}catch(e){$('#sync').className='sub off';$('#sync').textContent=okAt?'offline · last data '+new Date(okAt).toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'}):'offline'}}
+
+const hhmm=t=>new Date(t*1000).toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});
+function renderSw(){if(!sw)return;try{renderSw0()}finally{strip()}}
+let pushTxt='';
+function strip(){if(!sw)return;pnote();const on=sw.state==='on',c=$('#swst').className.replace('swst','').trim();
+ $('#striptxt').innerHTML=`<span class="dot ${on?'on':'off'}"></span>Switch <b>${on?'ON':'OFF'}</b>${c==='wait'?' · waiting':c==='bad'?' · check':c==='ok'?' · live':''}${pushTxt?' · phone alerts '+pushTxt:''}`}
+$('#ctlstrip').addEventListener('click',()=>{const o=$('#ctl').classList.toggle('open');$('#ctlstrip').setAttribute('aria-expanded',o)});
+function renderSw0(){const on=sw.state==='on';$('#swon').classList.toggle('cur',on);$('#swoff').classList.toggle('cur',!on);
+ const a=sw.ack,la=sw.last_ack,el=$('#swst'),W=on?'ON':'OFF';
+ // runner-side On lock, or no PIN yet -> On is locked
+ if((la&&la.ignored==='on_gate_closed')||!sw.pin_set){el.className='swst wait';
+  el.innerHTML=`<b>${W}</b> · <b>On locked: waiting for runner</b>`+(!sw.pin_set?'<br><b>Set your PIN to enable On</b>':'');
+  return}
+ if(!a&&sw.pressed_at===0){el.className='swst';el.innerHTML='<b>OFF</b> (start state) · alerts are not confirmed yet';return}
+ if(!a){el.className='swst wait';el.innerHTML=`<b>${W}</b> pressed ${hhmm(sw.pressed_at)} · <b>pending</b>, waiting for the alert runner${on?' (turning on can take about 3 min)':' (a few seconds)'}…`;return}
+ if(a.ignored){el.className='swst bad';el.innerHTML=`<b>${W}</b> press was <b>ignored (${esc(a.ignored)})</b> · nothing changed. Press ${W} again.`;return}
+ const held=a.held&&a.held.length?` · held: ${a.held.map(x=>esc(x.id)+(x.reason?' ('+esc(x.reason)+')':'')).join(', ')}`:'',fl=a.fails&&a.fails.length?` · <b>${a.fails.length} failed</b>: ${esc(a.fails.join(', '))}`:'';
+ if(a.applied===false){el.className='swst bad';el.innerHTML=`<b>${W}</b> <b>not applied</b>${a.active!==null?` · ${a.active}/${a.total} live`:''}${fl} · ${hhmm(a.applied_at)}. Press ${W} again.`;return}
+ el.className='swst '+((a.fails&&a.fails.length)?'bad':'ok');
+ el.innerHTML=`<b>${W}</b>: ${a.active}/${a.total} alerts live${held}${fl} · applied ${hhmm(a.applied_at)}`}
+// ---- PIN (never stored or logged on the phone)
+const pinv=s=>String(($(s)||{}).value||'').replace(/\D/g,'');
+function pinField(id,label){return `<div><label>${label}</label><input id="${id}" type="password" inputmode="numeric" autocomplete="off" maxlength="12"></div>`}
+function showPin(kind){const box=$('#pinbox');box.hidden=false;$('#ctl').classList.add('open');$('#ctlstrip').setAttribute('aria-expanded',true);
+ if(kind==='setup'||kind==='change'){
+  box.innerHTML=`<div class="row" style="grid-template-columns:1fr">${kind==='change'?pinField('pin0','Old PIN'):''}${pinField('pin1','New PIN (6+ digits)')}${pinField('pin2','Repeat new PIN')}</div><button class="go" id="pinsave">Save PIN</button><button class="cancel" id="pincancel">Cancel</button><div class="pinerr" id="pinerr"></div>`;
+  $('#pincancel').onclick=()=>{box.hidden=true};
+  $('#pinsave').onclick=async()=>{const p1=pinv('#pin1');if(p1.length<6){$('#pinerr').textContent='Use at least 6 digits.';return}if(p1!==pinv('#pin2')){$('#pinerr').textContent='The two PINs differ.';return}
+   const r=await fetch('api/pin',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({pin:p1,old_pin:kind==='change'?pinv('#pin0'):undefined})});
+   if(r.ok){box.hidden=true;await load();return}
+   const e=await r.json().catch(()=>({}));$('#pinerr').textContent=e.error==='old_pin_wrong'?`Wrong old PIN (${e.tries_left} tries left).`:e.error==='old_pin_locked'?`Locked for ${Math.ceil(e.retry_in_s/60)} min.`:esc(e.error||r.status)};
+  return}
+ box.innerHTML=`<div class="row" style="grid-template-columns:1fr">${pinField('pino','Your PIN')}</div><button class="go" id="pingo">Confirm: turn ON</button><button class="cancel" id="pincancel">Cancel</button><div class="pinerr" id="pinerr"></div><button class="cancel" id="pinchg">Change PIN</button>`;
+ $('#pincancel').onclick=()=>{box.hidden=true};$('#pinchg').onclick=()=>showPin('change');
+ $('#pingo').onclick=async()=>{const ok=await setSw('on',pinv('#pino'));if(ok)box.hidden=true}}
+async function setSw(state,pin){let ok=false;
+ try{const r=await fetch('api/switch',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(state==='on'?{state,pin}:{state})});ok=r.ok;
+  if(!r.ok){const e=await r.json().catch(()=>({}));const m=e.reason==='wrong'?`Wrong PIN (${e.tries_left} tries left).`:e.reason==='locked'?`Too many wrong PINs: On locked for ${Math.ceil(e.retry_in_s/60)} min.`:'On needs your PIN.';
+   if($('#pinerr'))$('#pinerr').textContent=m;else alert(m)}}catch(e){alert('Offline')}
+ await load();return ok}
+document.addEventListener('click',e=>{const b=e.target.closest('.swbtn');if(!b||b.disabled)return;
+ if(b.dataset.sw==='off'){setSw('off');return}
+ if(!sw)return;showPin(sw.pin_set?'on':'setup')});
+// ---- Web Push
+const IOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const STANDALONE=!!navigator.standalone||matchMedia('(display-mode: standalone)').matches;
+const u8=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
+let reg=null;
+// v30 notification UX (page text + permission flow only; push sending, sw.js and the notification text are unchanged).
+const PST={on:['ok','Phone alerts are ON'],off:['off','Phone alerts are OFF'],blocked:['bad','Blocked in your phone settings'],home:['warn','Needs the Home Screen app'],na:['off','Not supported in this browser']};
+const pstate=k=>`<div class="pst ${PST[k][0]}"><span class="dot"></span>${PST[k][1]}</div>`;
+const PEXP=`<ul class="pul"><li>One notification per new hit: the item, the price, the channel and room (<b>ch12r3</b> = channel 12, room 3) and the seller.</li><li>They only arrive while the alert switch above is <b>ON</b>.</li><li>Tap one to open that hit's card.</li></ul><div class="npv" aria-label="Example notification"><span class="npi" aria-hidden="true">A</span><span class="npt"><b>Blue Arten</b><span>119,999 mesos · ch12r3 · SellerName</span></span></div>`;
+const pexp=open=>`<details class="pex"${open?' open':''}><summary>What a notification says</summary>${PEXP}</details>`;
+const IOSSTEPS='<ol class="psteps"><li>Open this page in <b>Safari</b> and tap the Share button <b>⬆</b>.</li><li>Choose <b>Add to Home Screen</b>.</li><li>Open <b>Alert hits</b> from your Home Screen.</li><li>Tap <b>Enable alerts on this phone</b> there.</li></ol>';
+async function pushInit(){const bar=$('#pushbar');await pushInit0(bar);pushTxt={on:'on',blocked:'blocked',home:'need Home Screen',na:'n/a',off:'off'}[bar.dataset.st]||'off';strip();pnote()}
+function pnote(){const el=$('#pnote');if(!el)return;const on=sw&&sw.state==='on';
+ el.innerHTML=pushTxt==='on'&&sw&&!on?'<div class="pwarn">Phone alerts are set up, but the alert switch is <b>OFF</b>, so no hit alerts will arrive until it is ON.</div>':''}
+async function pushInit0(bar){
+ const set=(k,html)=>{bar.dataset.st=k;bar.innerHTML=html};
+ const can='serviceWorker' in navigator&&'PushManager' in window&&'Notification' in window;
+ if('serviceWorker' in navigator){try{reg=await navigator.serviceWorker.register('sw.js');await Promise.race([navigator.serviceWorker.ready,new Promise(r=>setTimeout(r,4000))])}catch(e){}
+  navigator.serviceWorker.addEventListener('message',e=>{if(e.data&&e.data.type==='open'&&e.data.id)focusHit(e.data.id);if(e.data&&e.data.type==='push'){console.log('PUSH_RECEIVED '+e.data.t+' '+e.data.id+' '+e.data.title);load()}})}
+ if(!can||!reg){if(IOS&&!STANDALONE)set('home',pstate('home')+'<div class="pdesc">iPhone only shows alerts for apps added to the Home Screen.</div>'+IOSSTEPS+pexp(false));
+  else set('na',pstate('na')+'<div class="pdesc">This browser can\'t receive push alerts. Use Chrome, Edge or Firefox on your phone, or Safari with the app on your Home Screen.</div>');return}
+ if(IOS&&!STANDALONE){set('home',pstate('home')+'<div class="pdesc">iPhone only shows alerts for apps added to the Home Screen.</div>'+IOSSTEPS+pexp(false));return}
+ const sub=await reg.pushManager.getSubscription();
+ if(sub&&Notification.permission==='granted'){await saveSub(sub);
+  set('on',pstate('on')+'<div class="pdesc">New hits will show up on this phone, even when the page is closed.</div><div class="pbtns"><button class="sm" id="ptest">Send test alert</button><button class="sm" id="poff">Turn off on this phone</button></div><div class="pdesc small">The test works even with the switch OFF. Real hit alerts need the switch ON.</div><div id="pnote"></div>'+pexp(false));
+  $('#ptest').onclick=async()=>{const b=$('#ptest');b.disabled=true;b.textContent='Sending…';try{const r=await fetch('api/testpush',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({endpoint:sub.endpoint})});b.textContent=r.ok?'Sent. Check your notifications':'Failed ('+r.status+'). Try again'}catch(e){b.textContent='Failed. Try again'}setTimeout(()=>{b.disabled=false;b.textContent='Send test alert'},6000)};
+  $('#poff').onclick=async()=>{await fetch('api/unsubscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({endpoint:sub.endpoint})});await sub.unsubscribe();pushInit()};return}
+ if(Notification.permission==='denied'){set('blocked',pstate('blocked')+'<div class="pdesc">'+(IOS?'iPhone: Settings → Notifications → Alert hits → Allow Notifications.':'Tap the lock icon in the address bar → Notifications → Allow. Then reload this page.')+'</div>'+pexp(false));return}
+ set('off',pstate('off')+PEXP.replace('class="pul"','class="pul big"')+'<button id="pon">Enable alerts on this phone</button><div class="pdesc small">Your phone will ask for permission. Choose Allow. You can turn this off here any time.</div>');
+ $('#pon').onclick=async()=>{try{const p=await Notification.requestPermission();if(p!=='granted'){pushInit();return}
+  const key=(await (await fetch('api/vapid')).json()).key;const s=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:u8(key)});await saveSub(s);pushInit()}catch(e){set('off',pstate('off')+'<div class="pwarn bad">Could not turn on alerts: '+esc(e.message||e)+'</div><button id="pon2">Try again</button>');$('#pon2').onclick=pushInit}}}
+async function saveSub(s){try{await fetch('api/subscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({subscription:s.toJSON()})})}catch(e){}}
+
+// ---- Tabs: Hits / Ledger / Alerts (Ledger and Alerts are read-only views of data the box syncs into the relay)
+let tab=['#ledger','#alerts','#shop'].includes(location.hash)?location.hash.slice(1):'hits';
+function setTab(t){tab=t;document.querySelectorAll('#tabs button').forEach(b=>{const on=b.dataset.tab===t;b.classList.toggle('cur',on);b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1});document.body.dataset.tab=t;
+ ['hits','ledger','shop','alerts'].forEach(x=>{$('#tab-'+x).hidden=x!==t});
+ if(t==='hits'){if(['#ledger','#alerts','#shop'].includes(location.hash))history.replaceState(null,'',location.pathname+location.search)}else history.replaceState(null,'',location.pathname+location.search+'#'+t);
+ if(t==='ledger'){loadLedger();loadMine()}if(t==='shop')loadShop();if(t==='alerts')loadAlerts()}
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setTab(b.dataset.tab)});
+document.getElementById('tabs').addEventListener('keydown',e=>{const T=['hits','ledger','shop','alerts'];let i=T.indexOf(tab);if(e.key==='ArrowRight')i=(i+1)%4;else if(e.key==='ArrowLeft')i=(i+3)%4;else if(e.key==='Home')i=0;else if(e.key==='End')i=3;else return;e.preventDefault();setTab(T[i]);document.querySelector(`#tabs [data-tab="${T[i]}"]`).focus()});
+const day=s=>s?String(s).slice(0,10):'';
+const hm=t=>new Date(t*1000).toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});
+const mm=n=>n===null||n===undefined?'n/a':fmt(n);
+const sgn=n=>(n>0?'+':'')+fmt(n);
+function syncAgo(t){return t?ago(t):'never'}
+// Ledger
+let led=null,lstat='all',lflip=false;
+// sort: key + dir. Default date newest first. Remembered in localStorage.
+const LSORTS={date:['Date: newest first','Date: oldest first'],item:['Item: A to Z','Item: Z to A'],qty:['Qty: most to least','Qty: least to most'],
+ buy:['Buy price: high to low','Buy price: low to high'],cost:['Cost: high to low','Cost: low to high'],sell:['Sell / list price: high to low','Sell / list price: low to high'],
+ status:['Status: held, listed, sold','Status: sold, listed, held'],profit:['Profit: most to least','Profit: least to most']};
+const LDEF={date:'desc',item:'asc',qty:'desc',buy:'desc',cost:'desc',sell:'desc',status:'asc',profit:'desc'};
+let lsort={k:'date',d:'desc'};
+try{const s=JSON.parse(localStorage.getItem('ledgerSort')||'null');if(s&&LSORTS[s.k]&&(s.d==='asc'||s.d==='desc'))lsort=s}catch(e){}
+function saveSort(){try{localStorage.setItem('ledgerSort',JSON.stringify(lsort))}catch(e){}}
+function sortClick(k){if(lsort.k===k)lsort={k,d:lsort.d==='asc'?'desc':'asc'};else lsort={k,d:LDEF[k]};saveSort();renderLedger()}
+const STORD={held:0,listed:1,sold:2,consumed:3};
+function lkey(x,k){
+ if(k==='date'){const d=x.status==='sold'&&x.sale_date?String(x.sale_date):String(x.date);return d.length<=10?d+' 00:00':d.slice(0,16)}
+ if(k==='item')return String(x.item||'').toLowerCase();
+ if(k==='status')return STORD[x.status]??9;
+ if(k==='profit')return x.profit===null||x.profit===undefined?null:x.profit;
+ if(k==='sell')return x.sell||null;
+ return x[k]??null}
+function sortRows(rows){const {k,d}=lsort,sg=d==='asc'?1:-1;
+ return rows.map((x,i)=>[x,i]).sort((A,B)=>{const a=lkey(A[0],k),b=lkey(B[0],k);
+  if(a===null&&b===null)return A[1]-B[1];if(a===null)return 1;if(b===null)return -1;   // missing values (no profit yet, no price) always last
+  const c=typeof a==='string'?a.localeCompare(b):a-b;return c?sg*c:(B[0].line-A[0].line)||(A[1]-B[1])}).map(p=>p[0])}
+function sortLabel(){return LSORTS[lsort.k][lsort.d===(lsort.k==='item'||lsort.k==='status'?'asc':'desc')?0:1]}
+async function loadLedger(){try{const r=await fetch('api/ledger',{cache:'no-store'});if(!r.ok)throw r.status;led=await r.json();skew=led.now-Math.floor(Date.now()/1000);syncT.ledger=led.synced_at;syncBars();renderLedger();if(Date.now()-shpAt>60000){shpAt=Date.now();loadShop().then(()=>{if(tab==='ledger')renderLedger()})}}catch(e){$('#lfoot').innerHTML='<span>Could not load the ledger ('+esc(String(e))+'). Retrying.</span>'}}
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+const dparts=s=>{const m=/^(\d{4})-(\d\d)-(\d\d)/.exec(String(s||''));return m?{y:+m[1],mo:+m[2]-1,d:+m[3]}:null};
+const dshort=s=>{const p=dparts(s);return p?p.d+' '+MON[p.mo]:esc(String(s||''))};
+const tshort=s=>{const m=/^\d{4}-\d\d-\d\d[ T](\d\d:\d\d)/.exec(String(s||''));return m?m[1]:''};
+function dlong(s){const p=dparts(s);if(!p)return String(s||'');const dt=new Date(Date.UTC(p.y,p.mo,p.d)),n=new Date(),tod=Date.UTC(n.getFullYear(),n.getMonth(),n.getDate()),diff=Math.round((tod-dt.getTime())/864e5);
+ return (diff===0?'Today · ':diff===1?'Yesterday · ':'')+DOW[dt.getUTCDay()]+' '+p.d+' '+MON[p.mo]+(p.y!==n.getFullYear()?' '+p.y:'')}
+// meso format: 1,200,000 -> 1.2m (up to 2 decimals), 596,748 -> 596.7k when big=true (cards); exact otherwise. Exact value stays in the title/sub line.
+function fm(n,big){if(n===null||n===undefined||n==='')return '<span class="dash">–</span>';const v=Number(n),a=Math.abs(v);
+ if(a>=1e6)return (v/1e6).toFixed(2).replace(/\.?0+$/,'')+'m';if(big&&a>=1e5)return (v/1e3).toFixed(1).replace(/\.?0+$/,'')+'k';return fmt(v)}
+const fmx=n=>n===null||n===undefined?'':fmt(n);
+const fms=n=>(n>0?'+':n<0?'−':'')+fm(Math.abs(n),true);
+const lopen=new Set();
+// v20 compact meso for collapsed rows: 140,000 -> 140k, 4,530 -> 4.5k, 1,080,000 -> 1.08m. Exact numbers are in the expanded details.
+function fk(n){if(n===null||n===undefined||n==='')return '–';const v=Number(n),a=Math.abs(v),t=(x,d)=>{const r=x.toFixed(d);return r.includes('.')?r.replace(/0+$/,'').replace(/\.$/,''):r};
+ if(a>=1e6)return t(v/1e6,2)+'m';if(a>=1e4)return t(v/1e3,0)+'k';if(a>=1e3)return t(v/1e3,1)+'k';return fmt(v)}
+const dayDiff=s=>{const p=dparts(s);if(!p)return null;const n=new Date();return Math.round((Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())-Date.UTC(p.y,p.mo,p.d))/864e5)};
+// short date: under a "Today" header -> time if known ("16:58") else nothing extra is needed; otherwise "8 Dec".
+const fks=n=>(n>0?'+':n<0?'−':'')+fk(Math.abs(n));
+// short date on a collapsed row: today with a known time -> "16:58"; otherwise the day, "8 Dec".
+function dcompact(ev){const dd=dayDiff(ev),tm=tshort(ev);return dd===0&&tm?tm:dshort(ev)}
+function dhead(g){const dd=dayDiff(g);if(dd===0)return 'Today';if(dd===1)return 'Yesterday';const p=dparts(g);return p?DOW[new Date(Date.UTC(p.y,p.mo,p.d)).getUTCDay()]+' '+p.d+' '+MON[p.mo]+(p.y!==new Date().getFullYear()?' '+p.y:''):String(g)}
+// v21: track record for this item across every ledger row with the same name (existing row values only).
+const dayN=d=>{const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(String(d||''));return m?Date.UTC(+m[1],+m[2]-1,+m[3])/864e5:null};
+function trackHtml(x){const nk=String(x.item||'').trim().toLowerCase();if(!nk||!led)return '';
+ const rs=(led.rows||[]).filter(r=>String(r.item||'').trim().toLowerCase()===nk);
+ const bq=rs.filter(r=>r.buy>0&&r.qty>0),sq=rs.filter(r=>r.status==='sold'&&r.sell_kind==='sold'&&r.sell>0&&r.qty>0);
+ const wavg=(a,f)=>{const q=a.reduce((t,r)=>t+r.qty,0);return q?a.reduce((t,r)=>t+f(r)*r.qty,0)/q:null};
+ const ab=wavg(bq,r=>r.buy),as=wavg(sq,r=>r.sell),pr=rs.filter(r=>r.profit!==null&&r.profit!==undefined),tp=pr.reduce((t,r)=>t+r.profit,0);
+ const dd=sq.map(r=>{const a=dayN(r.date),b=dayN(r.sale_date);return a!==null&&b!==null&&b>=a?b-a:null}).filter(v=>v!==null);
+ const ad=dd.length?dd.reduce((t,v)=>t+v,0)/dd.length:null;
+ const parts=[`<b>${sq.length}</b> sold of <b>${rs.length}</b> row${rs.length===1?'':'s'}`];
+ if(ab!==null)parts.push(`avg buy <b>${fk(Math.round(ab))}</b>`);if(as!==null)parts.push(`avg sold <b>${fk(Math.round(as))}</b>`);
+ if(pr.length)parts.push(`total <b class="${tp>=0?'pos':'neg'}">${fks(tp)}</b>`);
+ if(ad!==null)parts.push(ad<0.5?'sells <b>same day</b>':`<b>${ad.toFixed(ad<10?1:0)}</b> days to sell`);
+ return `<div class="ldx-tr"><span class="k">This item, all rows</span>${parts.join(' · ')}</div>`}
+// v23: cumulative realized flip profit (sum of existing row profit values; flips only, like the Realized profit card).
+let lrange='7d';try{lrange=localStorage.getItem('lrange')||'7d'}catch(_){}
+const ymdL=d=>{const z=n=>String(n).padStart(2,'0');return d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate())};
+function lchartHtml(){const rows=(led&&led.rows||[]).filter(x=>x.tag==='flip'&&x.profit!==null&&x.profit!==undefined);
+ if(!rows.length)return '';
+ const ev=rows.map(x=>{const s=String(x.status==='sold'&&x.sale_date?x.sale_date:x.date||''),d=s.slice(0,10),m=/\d{2}:\d{2}/.exec(s.slice(10));return{d,t:d+' '+(m?m[0]:'00:00'),p:x.profit}}).filter(e=>/^\d{4}-\d{2}-\d{2}$/.test(e.d)).sort((a,b)=>a.t<b.t?-1:a.t>b.t?1:0);
+ const today=ymdL(new Date()),w=new Date();w.setDate(w.getDate()-6);const wk=ymdL(w);
+ const R={today:['Today',e=>e.d===today],'7d':['7D',e=>e.d>=wk],all:['All',()=>true]};
+ const sum=f=>ev.filter(f).reduce((a,e)=>a+e.p,0);
+ const sel=ev.filter(R[lrange][1]);let pts=[],lab=['',''];
+ if(lrange==='today'){let c=0;pts=[{k:'00:00',v:0}];sel.forEach(e=>{c+=e.p;pts.push({k:e.t.slice(11),v:c})});lab=['00:00',pts.length>1?pts[pts.length-1].k:'now']}
+ else{const by={};sel.forEach(e=>{by[e.d]=(by[e.d]||0)+e.p});let days=Object.keys(by).sort();
+  if(lrange==='7d'){days=[];for(let i=6;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);days.push(ymdL(d))}}
+  let c=0;pts=[{k:'',v:0}];days.forEach(d=>{c+=by[d]||0;pts.push({k:d,v:c})});const sd=d=>d?new Date(d+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short'}):'';lab=[sd(days[0]),sd(days[days.length-1])]}
+ const tot=pts[pts.length-1].v,W=600,H=96,P=4,vs=pts.map(p=>p.v),lo=Math.min(0,...vs),hi=Math.max(0,...vs),sp=hi-lo||1;
+ const X=i=>P+(W-2*P)*(pts.length>1?i/(pts.length-1):1),Y=v=>P+(H-2*P)*(1-(v-lo)/sp);
+ const line=pts.map((p,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(p.v).toFixed(1)).join(''),col=tot>=0?'#3ccf7e':'#ff7b72';
+ const svg=pts.length>1?`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Flip profit, ${R[lrange][0]}: ${fks(tot)}"><line x1="0" x2="${W}" y1="${Y(0).toFixed(1)}" y2="${Y(0).toFixed(1)}" stroke="#2a333d" stroke-dasharray="4 4" vector-effect="non-scaling-stroke"/><path d="${line}L${X(pts.length-1).toFixed(1)} ${Y(0).toFixed(1)}L${X(0).toFixed(1)} ${Y(0).toFixed(1)}Z" fill="${col}" fill-opacity=".12"/><path d="${line}" fill="none" stroke="${col}" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg><div class="lch-ax"><span>${esc(lab[0])}</span><span>${esc(lab[1])}</span></div>`:'<div class="lch-e">No sales in this range yet.</div>';
+ return `<div class="lch-h"><span class="k">Flip profit · ${R[lrange][0]}</span><span class="v ${tot>=0?'pos':'neg'}">${fks(tot)}</span></div>${svg}
+ <div class="lch-r" role="group" aria-label="Chart range">${Object.keys(R).map(k=>{const v=sum(R[k][1]);return `<button type="button" data-lr="${k}" aria-pressed="${lrange===k}"><b>${R[k][0]}</b><span class="${v>=0?'pos':'neg'}">${fks(v)}</span></button>`}).join('')}</div>`}
+document.addEventListener('click',e=>{const b=e.target.closest('#lchart button[data-lr]');if(!b)return;lrange=b.dataset.lr;try{localStorage.setItem('lrange',lrange)}catch(_){}$('#lchart').innerHTML=lchartHtml()});
+// v24: expected gain on held stock = dr eggbot's model snapshot (api/shop), shown as his number, never computed here. Greyed out when stale (>5 min, same rule as the Shop tab).
+function gainHtml(){if(!shp||!shp.as_of)return '';const rows=(shp.rows||[]).filter(x=>x.list_price!==null&&x.list_price!==undefined&&x.profit_total!==null&&x.profit_total!==undefined);if(!rows.length)return '';
+ const g=rows.reduce((a,x)=>a+x.profit_total,0),srv=Date.now()/1000+(shp.now-Date.now()/1000),age=srv-Date.parse(shp.as_of)/1000,stale=!(age<=300);
+ return `<span class="gain${stale?' stale':''}" title="dr eggbot's model estimate if the ${rows.length} item${rows.length===1?'':'s'} in his shop snapshot sell at his list prices (after 3% fee). Not a site calculation.${stale?' Snapshot is stale.':''}">Eggbot est. gain<span class="est">estimate</span> <b class="${stale?'':g>=0?'pos':'neg'}">${fks(g)}</b>${stale?` · stale · ${isFinite(age)?dur(age)+' old':'age unknown'}`:''}</span>`}
+let shpAt=0;
+// v25: icons from the box's own icon set, only for confident name matches (built into the page by build_icons.py).
+const ICONS={"adamantium avarice":46,"amethyst ore":29,"angelic ribbon":20,"auto mp potion skill":57,"bazlud":5,"black knucklevest":53,"black knucklevest pants":35,"black napoleon":16,"blue arten":45,"blue pajama hat":3,"bomber jacket":19,"bow attack scroll: greater":10,"bow attack scroll: intermediate":12,"brown guiltian":52,"bunny slippers":1,"bunny-padded snowboard pants":37,"cape dex scroll: chaos":13,"cape dex scroll: lesser":11,"cape int scroll: lesser":11,"cape luk scroll: lesser":11,"cape str scroll: lesser":11,"claw attack scroll: intermediate":12,"dark cleave":34,"dark guise":2,"dark pilfer":51,"dark shadow pants":32,"diamond ore":27,"doros robe":33,"earring luk scroll: intermediate":12,"earring str scroll: intermediate":12,"emerald earrings":6,"expanded auto move skill":56,"fairy wand":4,"fairy wing":40,"fluffy cat hood":50,"gloves attack scroll intermediate":12,"gold arbion":30,"gold ingot":8,"hat accuracy scroll: greater":10,"hat accuracy scroll: intermediate":12,"hat accuracy scroll: lesser":11,"ice cold red":36,"ink-and-wash thought bubble ring":28,"iron hog's metal hoof":39,"iron ore":26,"jr. necki skin":55,"kumbi throwing-stars":44,"leather":21,"light blue ripped jeans":42,"man's shirts":64,"mokbi throwing stars":43,"mokbi throwing-stars":43,"moon and sun cape":58,"mystery hair color coupon":65,"mystery palette exchange coupon":22,"mystic shield":63,"old school uniform pants":31,"olive beanie":54,"olympus":62,"overall armor dex scroll intermediate":12,"overall armor dex scroll: greater":10,"overall armor int scroll: greater":10,"overall armor luk scroll: greater":10,"pan lid":23,"pet equip speed scroll: lesser":11,"pink rabbit puppet":49,"sai":14,"sapphire":24,"scroll for helmet for accuracy 10%":10,"shield accuracy scroll: lesser":11,"shoes speed scroll intermediate":12,"shoes speed scroll: intermediate":12,"shoes speed scroll: lesser":11,"signature eye color coupon":60,"silver guardian":18,"spool of thread":61,"starry sky blue beanie":17,"steel avarice":47,"steel pow":38,"steel sylvia":15,"tania cloak":9,"tania gloves":66,"tania sword":67,"teddy bear":48,"topaz":25,"vaulter 2000":59,"water of life":7,"white doros robe":33,"work gloves":41,"yo yo":0};
+// v33 (M3): ICONS maps name -> index into the long-cached /i/icons-<hash>.css (classes .iN). If that file fails to load, .ic stays display:none.
+const icon=n=>{const i=ICONS[String(n||'').trim().toLowerCase()];return i!==undefined?`<span class="ic i${i}" aria-hidden="true"></span>`:''};
+const lexact=new Set();
+function renderLedger(){if(!led)return;const S=led.summary||{};
+ const card=(k,v,s,cls,tt,ex)=>{const x=ex!==undefined&&ex!==''&&lexact.has(k);return `<div class="lc ${cls||''}"${tt?` title="${esc(tt)}"`:''}${ex!==undefined&&ex!==''?` data-x="${esc(k)}" tabindex="0" role="button" aria-pressed="${x}" aria-label="${esc(k)}: tap to show ${x?'compact':'exact'} value"`:''}><div class="k">${k}</div><div class="v ${cls&&cls.includes('hero')?(S.realized_profit>=0?'pos':'neg'):''}">${x?ex:v}</div><div class="s">${s}</div></div>`};
+ $('#lsum').innerHTML=!led.summary?'<div class="lc" style="grid-column:1/-1"><div class="k">Ledger</div><div class="v">Not synced yet</div><div class="s">The box pushes the ledger every few minutes.</div></div>':
+  card('Realized profit',fms(S.realized_profit),`${S.sold_rows} sold · after 3% fee`,'hero'+(S.realized_profit<0?' loss':''),`Exact: ${fmx(S.realized_profit)}`,S.realized_profit===null||S.realized_profit===undefined?undefined:sgn(S.realized_profit))+
+  card('Spent on flips',fm(S.spent,true),`flip buys`,'',`Exact: ${fmx(S.spent)} · crafted-away rows counted once`,fmx(S.spent))+
+  card('Open stock at cost',fm(S.open_cost,true),`${S.open_rows} held or listed${gainHtml()}`,'',`Exact: ${fmx(S.open_cost)}`,fmx(S.open_cost))+
+  card('Cash (last balance)',S.cash===null||S.cash===undefined?'n/a':fm(S.cash,true),`last ledger balance`,'',`${S.cash===null||S.cash===undefined?'':'Exact: '+fmx(S.cash)+' · '}own pulls sold ${fms(S.other_realized)}, not in flip profit`,S.cash===null||S.cash===undefined?undefined:fmx(S.cash));
+ $('#lchart').innerHTML=led.summary?lchartHtml():'';
+ const rows=led.rows||[],cnt=k=>rows.filter(x=>k==='all'||x.status===k).length;
+ $('#lchips').innerHTML=['all','held','listed','sold','consumed'].map(k=>`<button type="button" data-ls="${k}" aria-pressed="${lstat===k}" class="${lstat===k?'cur':''}">${k[0].toUpperCase()+k.slice(1)} <span class="n">${cnt(k)}</span></button>`).join('')+`<span class="sep"></span><button type="button" data-lf="1" aria-pressed="${lflip}" class="${lflip?'cur':''}">Flips only</button>`;
+ const show=sortRows(rows.filter(x=>(lstat==='all'||x.status===lstat)&&(!lflip||x.tag==='flip')&&(!lq||String(x.item||'').toLowerCase().includes(lq))));
+ document.querySelectorAll('#ltab thead [data-k]').forEach(th=>{const on=th.dataset.k===lsort.k;th.innerHTML=th.innerHTML.replace(/<span class="ar">.*?<\/span>/,'')+(on?`<span class="ar">${lsort.d==='asc'?'▲':'▼'}</span>`:'');th.setAttribute('aria-sort',on?(lsort.d==='asc'?'ascending':'descending'):'none')});
+ const sel=$('#lsort');if(sel&&!sel.options.length){for(const k in LSORTS)for(const d of (k==='item'||k==='status'?['asc','desc']:['desc','asc'])){const o=document.createElement('option');o.value=k+'|'+d;o.textContent=LSORTS[k][d===(k==='item'||k==='status'?'asc':'desc')?0:1];sel.appendChild(o)}}
+ if(sel)sel.value=lsort.k+'|'+lsort.d;
+ const byDay=lsort.k==='date',gkey=x=>String(lkey(x,'date')).slice(0,10);
+ const rowHtml=x=>{
+  const id='ld-'+x.line, open=lopen.has(String(x.line));
+  const hasP=!(x.profit===null||x.profit===undefined);
+  const pv=hasP?`<span class="pv ${x.profit>=0?'pos':'neg'}">${fks(x.profit)}</span>`:'<span class="pv open">open</span>';
+  const sold=x.status==='sold'&&x.sell_kind==='sold';
+  let flow=`${x.qty} × ${fk(x.buy)}`;
+  if(x.sell)flow+=sold?` → ${fk(x.sell)}`:x.sell_kind==='shop'?` → shop ${fk(x.sell)}`:` → list ${fk(x.sell)}`;
+  const ev=x.status==='sold'&&x.sale_date?x.sale_date:x.date;
+  const dt=dcompact(ev);
+  return `<tr class="lr s-${esc(x.status)}${open?' open':''}"><td class="lrc"><button type="button" class="lrx" data-lx="${x.line}" aria-expanded="${open}" aria-controls="${id}">
+   <span class="nm">${icon(x.item)}${esc(x.item)}</span>${pv}
+   <span class="meta"><span class="pill ${esc(x.status)}">${esc(x.status)}</span><span class="flow">${flow}</span></span>
+   <span class="dt">${esc(dt)}<span class="chev" aria-hidden="true"></span></span></button></td></tr>
+  <tr class="ldx" id="${id}"${open?'':' hidden'}><td><div class="ldx-in">${detailHtml(x)}</div></td></tr>`};
+ const detailHtml=x=>{
+  const ex=n=>n===null||n===undefined?'<span class="dash">–</span>':fmt(n);
+  const sellLbl=x.sell_kind==='sold'?'Sold each':x.sell_kind==='shop'?'Shop price each':'List price each';
+  const cell=(k,v)=>`<div><dt>${k}</dt><dd>${v}</dd></div>`;
+  const tags=[x.tag&&x.tag!=='flip'?`<span class="badge">${esc(String(x.tag).replace('_',' '))}</span>`:'',x.alert_id?`<span class="badge">alert ${x.alert_id}</span>`:''].join('');
+  const stSub=x.sell_kind==='shop'&&x.status==='listed'?` · in shop scan ${x.shop_scan_at?hm(x.shop_scan_at):''}${x.split?' · '+esc(x.split):''}`:x.not_in_shop?' · ledger: listed, not in shop scan':'';
+  const hasP=!(x.profit===null||x.profit===undefined);
+  return `${trackHtml(x)}<div class="ldx-tags">${tags}</div><dl class="ldx-g">
+   ${cell('Qty',x.qty)}${cell('Buy each',ex(x.buy))}${cell('Cost',ex(x.cost))}${cell(sellLbl,x.sell?ex(x.sell):'<span class="dash">none</span>')}
+   ${cell('Net',x.net===null||x.net===undefined?'<span class="dash">–</span>':fmt(x.net))}${cell('Profit (after 3% fee)',hasP?`<span class="${x.profit>=0?'pos':'neg'}">${sgn(x.profit)}</span>`:'<span class="sub">open</span>')}
+   ${cell('Bought',esc(String(x.date||'')))}${x.sale_date?cell('Sold',esc(String(x.sale_date))):''}${cell('Status',`<span class="pill ${esc(x.status)}">${esc(x.status)}</span>${stSub}`)}
+   </dl>${x.note?`<div class="ldx-note">${esc(x.note)}</div>`:''}`};
+ let html='',last=null;
+ if(!show.length)html=`<tr class="lempty-r"><td><div class="lempty"><b>${rows.length?'No rows match these filters':'No ledger rows yet'}</b>${rows.length?(lq?'No item name contains "'+esc(lq)+'". ':'')+'Try another status, turn off Flips only or clear the search.':'Buys and sales will show up here once the box syncs them.'}${rows.length?'<br><button type="button" data-lreset="1">Show all rows</button>':''}</div></td></tr>`;
+ else for(let i=0;i<show.length;i++){const x=show[i];
+  if(byDay){const g=gkey(x);if(g!==last){last=g;const grp=show.filter(y=>gkey(y)===g),flips=grp.filter(y=>y.tag==='flip'&&y.status==='sold'&&y.profit!==null&&y.profit!==undefined),fp=flips.reduce((a,y)=>a+y.profit,0);
+   html+=`<tr class="grp"><td><span class="gd">${esc(dhead(g))}</span>${flips.length?`<span class="gs"> · <span class="${fp>=0?'pos':'neg'}">${fms(fp)}</span></span>`:''}</td></tr>`}}
+  html+=rowHtml(x)}
+ $('#ltab tbody').innerHTML=html;
+ const sh=led.shop,shopTxt=sh&&sh.scan_at?`Shop scan ${esc(sh.scan_hm||'')}: ${sh.shop_units} units in shop, ${sh.matched_units} matched to ledger rows`+(sh.unmatched&&sh.unmatched.length?`, ${sh.unmatched.reduce((s,u)=>s+u.units,0)} not in ledger`:'')+(Date.now()/1000-sh.scan_at>3600?' (scan over 1 h old)':''):'';
+ $('#lfoot').innerHTML=`<span>Showing ${show.length} of ${rows.length} rows · sorted by ${esc(sortLabel().toLowerCase())} · synced ${esc(syncAgo(led.synced_at))}</span><span>Tap a row for details.</span>${shopTxt?`<span>${shopTxt}</span>`:''}`}
+document.getElementById('ltab').querySelector('thead').addEventListener('click',e=>{const th=e.target.closest('[data-k]');if(th)sortClick(th.dataset.k)});
+document.getElementById('ltab').querySelector('thead').addEventListener('keydown',e=>{const th=e.target.closest('[data-k]');if(th&&(e.key==='Enter'||e.key===' ')){e.preventDefault();const k=th.dataset.k;sortClick(k);const t=document.querySelector(`#ltab thead [data-k="${k}"]`);if(t)t.focus()}});
+let lq='';document.getElementById('lq').addEventListener('input',e=>{lq=e.target.value.trim().toLowerCase();renderLedger()});
+document.getElementById('lsum').addEventListener('click',e=>{const c=e.target.closest('.lc[data-x]');if(c)lxTog(c.dataset.x)});
+document.getElementById('lsum').addEventListener('keydown',e=>{const c=e.target.closest('.lc[data-x]');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();lxTog(c.dataset.x)}});
+function lxTog(k){if(lexact.has(k))lexact.delete(k);else lexact.add(k);renderLedger();const c=document.querySelector(`#lsum .lc[data-x="${k}"]`);if(c)c.focus()}
+document.getElementById('ltab').querySelector('tbody').addEventListener('click',e=>{const b=e.target.closest('button.lrx');if(!b)return;const k=String(b.dataset.lx),open=!lopen.has(k);if(open)lopen.add(k);else lopen.delete(k);
+ b.setAttribute('aria-expanded',String(open));b.closest('tr').classList.toggle('open',open);const d=document.getElementById(b.getAttribute('aria-controls'));if(d)d.hidden=!open});
+document.getElementById('lsort').addEventListener('change',e=>{const [k,d]=e.target.value.split('|');lsort={k,d};saveSort();renderLedger()});
+document.getElementById('tab-ledger').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.ls){lstat=b.dataset.ls;renderLedger()}if(b.dataset.lf){lflip=!lflip;renderLedger()}if(b.dataset.lreset){lstat='all';lflip=false;lq='';$('#lq').value='';renderLedger()}});
+// Alerts
+let alrAt=0,alr=null,asort='hits',aflagOpen=null;try{const v=localStorage.getItem('alertsSort');if(['hits','pct','cap','name'].includes(v))asort=v}catch(_){}
+document.addEventListener('toggle',e=>{if(e.target.id==='aflagd')aflagOpen=e.target.open},true);
+async function loadAlerts(){try{const r=await fetch('api/alerts',{cache:'no-store'});if(!r.ok)throw r.status;alr=await r.json();skew=alr.now-Math.floor(Date.now()/1000);syncT.alerts=alr.synced_at;if(alr.sw){sw=alr.sw;renderSw()}syncBars();renderAlerts();if(tab==='hits'&&!open)render()}catch(e){$('#afoot').textContent='Could not load alerts ('+e+')'}}
+function nameSplit(a){const n=String(a.name||''),i=n.indexOf(', ');if(i<1||!a.rules||rollText(a.rules)==='no roll filter')return esc(n);return `<span class="nb">${esc(n.slice(0,i))}</span><span class="nx">${esc(n.slice(i))}</span>`}
+function rollText(rules){if(!rules)return 'no roll filter';const o=[];for(const k in rules){const v=rules[k]||{},lo=v.min,hi=v.max;
+ if(k==='slots'){if(lo!==undefined&&lo!==null)o.push((lo===hi?lo:lo+'–'+hi)+' slots')}else if(lo!==undefined&&lo!==null&&lo===hi)o.push(k+' '+lo);else if(lo!==undefined&&lo!==null)o.push(k+' ≥'+lo);else if(hi!==undefined&&hi!==null)o.push(k+' ≤'+hi)}
+ return o.join(' · ')||'no roll filter'}
+function renderAlerts(){if(!alr)return;const A=alr.alerts||[],st=alr.hit_stats||{},op=alr.operator||{},pl=alr.plan,s=alr.sw;
+ const bad=A.filter(a=>a.profit===null||a.profit===undefined||a.profit<=0),thin=A.filter(a=>!bad.includes(a)&&a.pct<3);
+ const on=s&&s.state==='on';
+ $('#asum').innerHTML=`<div class="sumc"><div class="k">On / Off switch</div><div class="v ${on?'pos':'neg'}">${s?(on?'ON':'OFF'):'?'}</div><div class="s">${s&&s.ack?`runner: ${s.ack.active}/${s.ack.total} live`:'runner: waiting for confirmation'}${op.global_hold?' · hold: '+esc(op.global_hold):''}</div></div>
+  <div class="sumc"><div class="k">Alerts set up</div><div class="v">${A.length}</div><div class="s">${op.active||0} active on mesos.watch · site switch ${esc(op.site_switch||'n/a')}</div></div>
+  <div class="sumc"><div class="k">Caps leaving no profit</div><div class="v ${bad.length?'neg':'pos'}">${bad.length}</div><div class="s">${thin.length} below the 3% margin</div></div>
+  <div class="sumc"><div class="k">Hits, last 7 days</div><div class="v">${alr.hits_7d_total||0}</div><div class="s">${alr.hits_7d_unattributed||0} not matched to an alert</div></div>
+  <div class="sumc"><div class="k">Profit check</div><div class="v" style="font-size:17px">${esc(alr.check_at||'n/a')}</div><div class="s">live resale (shop_guard) · synced ${syncAgo(alr.synced_at)}</div></div>`;
+ $('#aflag').innerHTML=bad.length?`<details class="flagbanner" id="aflagd"${aflagOpen===null?(innerWidth>=760?' open':''):(aflagOpen?' open':'')}><summary><b>${bad.length} alert${bad.length>1?'s leave':' leaves'} no profit at the current cap</b><span class="chev2" aria-hidden="true"></span></summary><ul>${bad.map(a=>`<li><span>${esc(a.name)} <span class="dim">(${a.id})</span></span><b>${a.profit===null||a.profit===undefined?'no number':sgn(a.profit)}</b></li>`).join('')}</ul></details>`:'';
+ const v=a=>{const h=st[a.id]||{hits:0};return asort==='hits'?-h.hits:asort==='pct'?(a.pct===null||a.pct===undefined?-1e9:a.pct):asort==='cap'?-a.cap:0};
+ const L=[...A].sort((x,y)=>asort==='name'?String(x.name).localeCompare(String(y.name)):(v(x)-v(y))||String(x.name).localeCompare(String(y.name)));
+ $('#atab tbody').innerHTML=L.map(a=>{const h=st[a.id]||{hits:0,bought:0,ignored:0,missed:0},isbad=bad.includes(a),isthin=thin.includes(a);
+  const und=h.hits-h.bought-h.ignored-h.missed;
+  const planTag=a.plan_cap!==null&&a.plan_cap!==undefined&&a.plan_cap!==a.cap?`<span class="badge warn">plan cap ${fmt(a.plan_cap)}</span>`:'';
+  const pr=a.profit===null||a.profit===undefined?'<b class="neg">no profit number</b>':`<b class="pn1 ${isbad?'neg':isthin?'amb':'pos'}">${sgn(a.profit)}</b> <span class="pn2"><span class="${isbad?'neg':isthin?'amb':''}">(${a.pct}%)</span>${isbad?'<span class="badge bad">LOSS</span>':isthin?'<span class="badge warn">&lt;3%</span>':''}</span>`;
+  return `<tr class="${isbad?'bad':isthin?'warn':''}"><td class="a-nm"><span class="nm">${nameSplit(a)}</span><span class="badge">${a.id}</span><span class="badge ${a.active?'ok':''}">${a.active?'active':'off'}</span>${planTag}</td>
+  <td data-l="Roll rules" class="a-rl${a.rules&&rollText(a.rules)!=='no roll filter'?'':' norule'}" style="color:var(--dim)">${esc(rollText(a.rules))}</td>
+  <td class="r a-st" data-l="Cap">${fmt(a.cap)}</td><td class="r a-st" data-l="Resale today">${mm(a.resale)}</td><td class="r a-pr" data-l="Profit at cap">${pr}</td>
+  <td class="r a-st" data-l="Hits 7d">${h.hits}${und>0?`<div class="sub">${und} undecided</div>`:''}</td><td class="r a-st" data-l="Bought">${h.bought}</td><td class="r a-st" data-l="Ignored">${h.ignored}</td><td class="r a-st" data-l="Missed">${h.missed}</td></tr>`}).join('')||'<tr><td colspan="9" class="empty" style="display:table-cell">No alerts synced yet.</td></tr>';
+ $('#afoot').innerHTML=`Caps as loaded on mesos.watch. Profit = after-fee resale − cap (3% fee), from the profit check at ${esc(alr.check_at||'n/a')}.`+(pl?` 3% plan: ${pl.present} of ${pl.plan_alerts} loaded, ${pl.same_cap} at plan cap, ${pl.retuned} re-tuned lower.`:'')+' Hit counts come from this page; bought / ignored / missed are your taps.'}
+document.getElementById('asort').value=asort;
+document.getElementById('asort').addEventListener('change',e=>{asort=e.target.value;try{localStorage.setItem('alertsSort',asort)}catch(_){}renderAlerts()});
+setInterval(()=>{if(document.hidden)return;if(tab==='shop')loadShop();if(tab==='ledger')loadLedger();if(tab==='alerts')loadAlerts()},15000);
+// ---- v14 "+ Log": Ryan's own buys / sales / list prices / notes / cash, straight to the ledger after a 90 s undo window.
+let mk='buy',mf={},mine=[],mineNow=0,snackT=null,snackId=null;
+const parseM=v=>{const m=String(v||'').replace(/[,\s_]/g,'').toLowerCase().match(/^(\d+(?:\.\d+)?)([km]?)$/);if(!m)return 0;return Math.round(parseFloat(m[1])*(m[2]==='k'?1e3:m[2]==='m'?1e6:1))};
+const mrows=()=>{const by=new Map();for(const x of (led&&led.rows)||[]){if(!x.line)continue;const o=by.get(x.line);if(o){o.qty+=x.qty;continue}by.set(x.line,{...x})}return [...by.values()].sort((a,b)=>b.line-a.line)};
+function whenOf(v){v=String(v||'').trim();if(!v)return null;const d=new Date(),z=n=>String(n).padStart(2,'0'),today=`${d.getFullYear()}-${z(d.getMonth()+1)}-${z(d.getDate())}`;let m=v.match(/^(\d{1,2})[:.](\d{2})$/);if(m&&+m[1]<24&&+m[2]<60)return `${today} ${z(m[1])}:${m[2]}`;m=v.match(/^(20\d\d-\d\d-\d\d)[ T](\d{1,2}):(\d{2})$/);if(m&&+m[2]<24&&+m[3]<60)return `${m[1]} ${z(m[2])}:${m[3]}`;return false}
+const KL={buy:'Buy',sell:'Sell',list_price:'List price',note:'Note',cash:'Cash'};
+function mfReset(k){mk=k;const last=mf;mf={kind:k,qty:1,tag:'flip',status:'OPEN',fee:3,q:'',line:null};if(k===last.kind)Object.assign(mf,{q:last.q})}
+function rowOpts(open){const q=(mf.q||'').toLowerCase(),R=mrows().filter(x=>(!open||x.status==='held'||x.status==='listed')&&(!q||String(x.item).toLowerCase().includes(q))).slice(0,60);
+ return `<option value="">Pick a ledger row (${R.length}${R.length===60?'+':''})</option>`+R.map(x=>`<option value="${x.line}"${mf.line===x.line?' selected':''}>${esc(x.item)} · ${x.qty}× · paid ${fmt(x.buy)} · ${esc(x.status)} · line ${x.line}</option>`).join('')}
+function qtyPick(max){const v=[1,2,3,5,10].filter(x=>!max||x<max);if(max&&max>1)v.push(max);
+ return `<div class="qrow"><div class="qchips" role="radiogroup" aria-label="Quantity">${v.map(x=>`<button type="button" class="qc${mf.qty===x?' cur':''}" role="radio" aria-checked="${mf.qty===x}" data-mq="${x}">${max&&x===max&&x>1?'All '+x:x}</button>`).join('')}</div>
+ <div class="step"><button type="button" class="stp" data-mqd="-1" aria-label="One less">−</button><output id="mqv">${mf.qty}</output><button type="button" class="stp" data-mqd="1" aria-label="One more">+</button></div></div>`}
+const seg=(name,opts)=>`<div class="seg" role="radiogroup">${opts.map(([v,l])=>`<button type="button" role="radio" aria-checked="${mf[name]===v}" class="${mf[name]===v?'cur':''}" data-mset="${name}" data-v="${v}">${l}</button>`).join('')}</div>`;
+function sheetBody(){const k=mk,row=mf.line?mrows().find(x=>x.line===mf.line):null;let h='';
+ const pick=(open)=>`<label for="mq">Find a row</label><input id="mq" placeholder="type part of the item name" value="${esc(mf.q)}" autocomplete="off"><label for="mrow" class="mt">Ledger row</label><select id="mrow">${rowOpts(open)}</select>`;
+ if(k==='buy'){const items=[...new Set(mrows().map(x=>x.item))];
+  h=`<label for="mitem">Item</label><input id="mitem" list="mitems" autocomplete="off" value="${esc(mf.item||'')}"><datalist id="mitems">${items.map(i=>`<option value="${esc(i)}">`).join('')}</datalist>
+  <label class="mt">Quantity</label>${qtyPick(0)}
+  <label for="mprice" class="mt">Price each (70k, 1.2m)</label><input id="mprice" inputmode="decimal" autocomplete="off" value="${esc(mf.price||'')}">
+  <label class="mt">Type</label>${seg('tag',[['flip','Flip'],['personal','Personal']])}
+  ${mf.tag==='flip'?`<label class="mt">Status</label>${seg('status',[['OPEN','Held'],['LISTED','Listed']])}`:''}
+  ${mf.tag==='flip'&&mf.status==='LISTED'?`<label for="mlist" class="mt">List price each (optional)</label><input id="mlist" inputmode="decimal" value="${esc(mf.list||'')}">`:''}`}
+ if(k==='sell'){h=pick(true)+(row?`<label class="mt">Quantity sold</label>${qtyPick(row.qty)}`:'')+`<label for="mprice" class="mt">Sold for, each (70k, 1.2m)</label><input id="mprice" inputmode="decimal" autocomplete="off" value="${esc(mf.price||'')}">
+  <label class="mt">Store fee</label>${seg('fee',[[3,'3%'],[5,'5%']])}<div class="mprev" id="mprev"></div>`}
+ if(k==='list_price')h=pick(true)+`<label for="mprice" class="mt">New list price each</label><input id="mprice" inputmode="decimal" autocomplete="off" value="${esc(mf.price||'')}">`;
+ if(k==='note')h=pick(false);
+ if(k==='cash')h=`<label for="mamount">In-game cash right now (mesos)</label><input id="mamount" inputmode="decimal" autocomplete="off" value="${esc(mf.amount||'')}">`;
+ h+=`<label for="mnote" class="mt">${k==='note'?'Note':'Note (optional)'}</label><input id="mnote" autocomplete="off" maxlength="200" value="${esc(mf.note||'')}">`;
+ if(k==='buy'||k==='sell'||k==='cash')h+=`<label for="mwhen" class="mt">When (empty = now; or 21:05, or 2026-12-08 21:05)</label><input id="mwhen" inputmode="numeric" autocomplete="off" placeholder="now" value="${esc(mf.when||'')}">`;
+ return h}
+function openSheet(k){if(k||!mf.kind)mfReset(k||mk);if(!led)loadLedger();$('#sheet').hidden=false;document.body.classList.add('noscroll');renderSheet();setTimeout(()=>{const f=$('#sheet .sheetp input,#sheet .sheetp select');if(f&&matchMedia('(min-width:760px)').matches)f.focus()},50)}
+function closeSheet(){$('#sheet').hidden=true;document.body.classList.remove('noscroll');$('#logfab').focus({preventScroll:true})}
+function renderSheet(){$('#mkinds').innerHTML=Object.keys(KL).map(k=>`<button type="button" role="radio" aria-checked="${mk===k}" class="${mk===k?'cur':''}" data-mk="${k}">${KL[k]}</button>`).join('');
+ $('#mbody').innerHTML=sheetBody();mUpdate()}
+function mRead(){const v=id=>{const e=$('#'+id);return e?e.value:undefined};
+ if(v('mitem')!==undefined)mf.item=v('mitem');if(v('mprice')!==undefined)mf.price=v('mprice');if(v('mlist')!==undefined)mf.list=v('mlist');if(v('mamount')!==undefined)mf.amount=v('mamount');
+ if(v('mnote')!==undefined)mf.note=v('mnote');if(v('mwhen')!==undefined)mf.when=v('mwhen');if(v('mq')!==undefined)mf.q=v('mq');if(v('mrow')!==undefined)mf.line=parseInt(v('mrow'))||null}
+function mEntry(){mRead();const row=mf.line?mrows().find(x=>x.line===mf.line):null,p=parseM(mf.price),e={kind:mk,note:(mf.note||'').trim()||null,entry_time:whenOf(mf.when)};let txt='',ok=false;if(e.entry_time===false)return {e,ok:false,txt:'Time: use 21:05 or 2026-12-08 21:05',row,p};
+ if(mk==='buy'){Object.assign(e,{item:(mf.item||'').trim(),qty:mf.qty,price:p,tag:mf.tag,status:mf.tag==='flip'?mf.status:'OPEN',list_price:mf.tag==='flip'&&mf.status==='LISTED'&&parseM(mf.list)?parseM(mf.list):null});ok=!!e.item&&p>0;txt=ok?`Log buy: ${e.qty} × ${e.item} @ ${fmt(p)} = ${fmt(p*e.qty)}`:'Enter item and price'}
+ if(mk==='sell'){if(row){Object.assign(e,{item:row.item,ledger_line:row.line,qty:Math.min(mf.qty,row.qty),price:p,fee:+mf.fee});ok=p>0;txt=ok?`Log sale: ${e.qty} × ${row.item} @ ${fmt(p)} (line ${row.line})`:'Enter the sale price'}else txt='Pick the row you sold'}
+ if(mk==='list_price'){if(row){Object.assign(e,{item:row.item,ledger_line:row.line,price:p});ok=p>0;txt=ok?`Set list price ${fmt(p)} on ${row.item} (line ${row.line})`:'Enter the list price'}else txt='Pick a row'}
+ if(mk==='note'){if(row){Object.assign(e,{item:row.item,ledger_line:row.line});ok=!!e.note;txt=ok?`Add note to ${row.item} (line ${row.line})`:'Write the note'}else txt='Pick a row'}
+ if(mk==='cash'){e.amount=parseM(mf.amount);ok=e.amount>0;txt=ok?`Log cash: ${fmt(e.amount)} mesos`:'Enter your cash'}
+ return {e,ok,txt,row,p}}
+function mUpdate(){const {e,ok,txt,row,p}=mEntry(),b=$('#mgo');b.textContent=txt;b.disabled=!ok;const o=$('#mqv');if(o)o.textContent=mf.qty;
+ const pv=$('#mprev');if(pv){if(row&&p>0){const q=Math.min(mf.qty,row.qty),g=p*q,net=g-Math.floor(g*(+mf.fee)/100),pr=net-row.buy*q;pv.innerHTML=`net ${fmt(net)} after ${mf.fee}% · profit <span class="${pr>=0?'pos':'neg'}">${sgn(pr)}</span>`}else pv.textContent=''}}
+async function mSubmit(){const {e,ok}=mEntry();if(!ok)return;const b=$('#mgo');b.disabled=true;
+ e.client_id=(crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+Math.random().toString(36).slice(2)).replace(/[^A-Za-z0-9_-]/g,'');
+ try{const r=await fetch('api/manual',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(e)});const d=await r.json().catch(()=>({}));
+  if(!r.ok){$('#merr').textContent='Not logged: '+(d.error||r.status);b.disabled=false;return}
+  $('#merr').textContent='';const keepKind=mk;mf={};mfReset(keepKind);closeSheet();snack(d.entry,d.now);loadMine()}catch(x){$('#merr').textContent='Offline, not logged. Try again.';b.disabled=false}}
+function mineLine(x){return x.kind==='buy'?`Buy ${x.qty} × ${x.item} @ ${fmt(x.price)}`:x.kind==='sell'?`Sale ${x.qty} × ${x.item} @ ${fmt(x.price)}`:x.kind==='list_price'?`List ${x.item} at ${fmt(x.price)}`:x.kind==='note'?`Note on ${x.item}: ${x.note}`:`Cash ${fmt(x.amount)}`}
+const mmss=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+function snack(x,srvNow){snackId=x.id;const base=Date.now()/1000-(srvNow||x.created);const el=$('#snack');el.hidden=false;clearInterval(snackT);
+ const tick=()=>{const left=Math.ceil(x.apply_after-(Date.now()/1000-base));
+  if(left>0){el.innerHTML=`<span>${esc(KL[x.kind])} queued · goes to the ledger in ${mmss(left)}</span><button type="button" class="undo" data-undo="${x.id}">Undo</button><button type="button" class="sx" aria-label="Dismiss" data-snx="1">×</button>`}
+  else{el.innerHTML=`<span>${esc(KL[x.kind])} sent to the ledger. Result shows under My entries.</span><button type="button" class="sx" aria-label="Dismiss" data-snx="1">×</button>`;clearInterval(snackT);snackT=setTimeout(()=>{el.hidden=true},6000);loadMine()}};
+ tick();snackT=setInterval(tick,1000)}
+async function mUndo(id){const r=await fetch('api/manual/undo',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({id})});const d=await r.json().catch(()=>({}));
+ if(r.ok){if(snackId===id){clearInterval(snackT);$('#snack').innerHTML='<span>Undone. Nothing was written.</span>';setTimeout(()=>{$('#snack').hidden=true},3000)}}
+ else alert(d.error==='too_late'?'Too late to undo: it is already '+d.state+'. Log a correcting entry instead.':'Could not undo ('+(d.error||r.status)+')');loadMine()}
+async function loadMine(){try{const r=await fetch('api/manual?limit=10',{cache:'no-store'});if(!r.ok)throw r.status;const d=await r.json();mine=d.entries;mineNow=d.now-Date.now()/1000;renderMine()}catch(e){}}
+function renderMine(){const el=$('#mine');if(!mine.length){el.innerHTML='';return}const t=Date.now()/1000+mineNow;
+ el.innerHTML=`<details class="mine"${mine.some(x=>x.state==='pending'||x.state==='claimed'||x.state==='failed'||x.state==='rejected')?' open':''}><summary>My entries (${mine.length} latest)</summary>${mine.map(x=>{const left=Math.ceil(x.apply_after-t);
+  const st=x.state==='pending'?(left>0?`<span class="amb">undo window ${mmss(left)}</span> <button type="button" class="undo sm2" data-undo="${x.id}">Undo</button>`:'<span class="sub">sending…</span>'):x.state==='claimed'?'<span class="sub">writing…</span>':x.state==='written'?`<span class="pos">${esc(x.result_text||'written')}</span>`:x.state==='cancelled'?'<span class="sub">undone</span>':`<span class="neg">${esc(x.state)}: ${esc(x.result_text||'')}</span>`;
+  return `<div class="mrow"><div><b>${esc(mineLine(x))}</b><div class="sub">${esc(x.entry_time||'')} · #${x.id}</div></div><div class="mst">${st}</div></div>`}).join('')}</details>`}
+setInterval(()=>{if(document.hidden||tab!=='ledger')return;if(mine.some(x=>x.state==='pending'||x.state==='claimed'))loadMine();else renderMine()},5000);
+$('#logfab').addEventListener('click',()=>openSheet());
+$('#sheet').addEventListener('click',e=>{const b=e.target.closest('button,[data-close]');if(!b)return;
+ if(b.dataset.close!==undefined){closeSheet();return}
+ if(b.dataset.mk){mRead();mfReset(b.dataset.mk);renderSheet();return}
+ if(b.dataset.mq){mRead();mf.qty=+b.dataset.mq;renderSheet();return}
+ if(b.dataset.mqd){mRead();const row=mf.line?mrows().find(x=>x.line===mf.line):null;mf.qty=Math.max(1,Math.min(row&&mk==='sell'?row.qty:9999,mf.qty+(+b.dataset.mqd)));mUpdate();
+  document.querySelectorAll('#sheet .qc').forEach(c=>{const on=+c.dataset.mq===mf.qty;c.classList.toggle('cur',on);c.setAttribute('aria-checked',on)});return}
+ if(b.dataset.mset){mRead();mf[b.dataset.mset]=b.dataset.mset==='fee'?+b.dataset.v:b.dataset.v;renderSheet();return}
+ if(b.id==='mgo')mSubmit()});
+$('#sheet').addEventListener('input',e=>{if(e.target.id==='mq'){mRead();const s=$('#mrow');s.innerHTML=rowOpts(mk!=='note');return}mUpdate()});
+$('#sheet').addEventListener('change',e=>{if(e.target.id==='mrow'){mRead();const row=mrows().find(x=>x.line===mf.line);if(row&&mk==='sell')mf.qty=row.qty;renderSheet()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#sheet').hidden)closeSheet()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-undo],[data-snx]');if(!b)return;if(b.dataset.snx){clearInterval(snackT);$('#snack').hidden=true;return}mUndo(+b.dataset.undo)});
+// ---- v15 Set up shop: shows dr eggbot's model snapshot exactly as pushed (GET api/shop). No price math here; the total is a plain sum of profit_total.
+let shp=null,ssort='profit';try{ssort=localStorage.getItem('ssort')||'profit'}catch(_){}
+document.addEventListener('click',e=>{const b=e.target.closest('#shopsort button[data-ss]');if(!b)return;ssort=b.dataset.ss;try{localStorage.setItem('ssort',ssort)}catch(_){}renderShop()});
+async function loadShop(){try{const r=await fetch('api/shop',{cache:'no-store'});if(!r.ok)throw r.status;shp=await r.json();renderShop()}catch(e){$('#shophead').innerHTML='<div class="flagbanner">Could not load the shop list ('+esc(e)+')</div>'}}
+function renderShop(){if(!shp)return;const rows=shp.rows||[],srv=Date.now()/1000+(shp.now-Date.now()/1000),asOf=shp.as_of?Date.parse(shp.as_of)/1000:null,age=asOf?srv-asOf:null,stale=age===null||age>300;
+ $('#shophead').innerHTML=!shp.as_of?'<div class="flagbanner">No model snapshot yet: no model prices.</div>':`<div class="${stale?'flagbanner':'note'}">${stale?'<b>STALE</b> · ':''}Model prices as of ${esc(new Date(asOf*1000).toLocaleString([], {hour:'2-digit',minute:'2-digit',day:'numeric',month:'short'}))} (${ago(asOf)})${stale?' · older than 5 min, prices may be out of date':''}</div>`;
+ const tc=v=>v===null||v===undefined?'':typeof v==='number'?`${v>0?'+':''}${v}%`:esc(v);
+  const TRK={up:2,rising:2,flat:1,stable:1,down:0,falling:0},tnum=x=>typeof x.trend_7d==='number'?1000+x.trend_7d:(TRK[String(x.trend_7d||'').toLowerCase()]??-1);
+  const SK={profit:x=>x.profit_total??-Infinity,trend:tnum,qty:x=>x.qty??-Infinity};
+  $('#shopsort').innerHTML=rows.length?[['profit','Profit'],['trend','7d trend'],['qty','Qty']].map(([k,l])=>`<button type="button" data-ss="${k}" aria-pressed="${ssort===k}" class="${ssort===k?'cur':''}">${l}</button>`).join(''):'';
+  const posSum=rows.reduce((a,x)=>a+Math.max(0,x.profit_total||0),0),maxAbs=Math.max(1,...rows.map(x=>Math.abs(x.profit_total||0)));
+  const top3=[...rows].sort((a,b)=>(b.profit_total??-Infinity)-(a.profit_total??-Infinity)).slice(0,3).reduce((a,x)=>a+Math.max(0,x.profit_total||0),0);
+  $('#shopconc').innerHTML=rows.length>=5&&posSum>0?`Top 3 items are <b>${Math.round(top3/posSum*100)}%</b> of the model profit.`:'';
+  const srt=[...rows].sort((a,b)=>(SK[ssort](b)-SK[ssort](a))||String(a.name).localeCompare(String(b.name)));
+  $('#shoplist').innerHTML=srt.length?srt.map(x=>{const has=x.list_price!==null&&x.list_price!==undefined;
+   const pt=has&&x.profit_total!==null&&x.profit_total!==undefined?x.profit_total:null;
+   const bar=pt===null?'':`<div class="shbar${pt<0?' neg':''}" aria-hidden="true"><i style="width:${Math.max(2,Math.round(Math.abs(pt)/maxAbs*100))}%"></i></div><div class="shbarl">${pt>0&&posSum>0?Math.round(pt/posSum*100)+'% of model profit':pt<0?'loss':'no profit'}</div>`;
+  return `<div class="shopc${x.action==='hold'?' hold':''}"><div class="shtop"><div class="shname">${icon(x.name)}${esc(x.name)}</div><div class="shqty">×${fmt(x.qty)}</div></div>
+  <div class="shprice">${has?fmt(x.list_price):'<span class="nomp">no model price</span>'}${has?'<span class="plabel">list each</span>':''}${x.action?`<span class="badge ${x.action==='list'?'ok':'warn'}">${esc(x.action)}</span>`:''}${pt!==null&&pt<=0?'<span class="badge bad">no profit at list</span>':''}</div>
+  <div class="shgrid"><div><span class="k">Paid avg</span>${x.avg_buy!==null?fmt(x.avg_buy):'n/a'}</div><div><span class="k">Profit each</span>${has&&x.profit_unit!==null?`<span class="${x.profit_unit>=0?'pos':'neg'}">${sgn(x.profit_unit)}</span>`:''}</div>
+  <div><span class="k">Profit total</span>${has&&x.profit_total!==null?`<b class="${x.profit_total>=0?'pos':'neg'}">${sgn(x.profit_total)}</b>`:''}</div><div><span class="k">7d trend</span>${tc(x.trend_7d)}</div></div>${bar}
+  ${x.confidence||x.source?`<div class="sub">${x.confidence?'confidence '+esc(x.confidence):''}${x.confidence&&x.source?' · ':''}${x.source?esc(x.source):''}</div>`:''}</div>`}).join(''):'<div class="empty">No items in the model snapshot.</div>';
+ const priced=rows.filter(x=>x.list_price!==null&&x.list_price!==undefined&&x.profit_total!==null&&x.profit_total!==undefined),sum=priced.reduce((a,x)=>a+x.profit_total,0),miss=rows.length-rows.filter(x=>x.list_price!==null&&x.list_price!==undefined).length;
+ $('#shoptot').innerHTML=rows.length?`<div class="shtot"><div><span class="k">Items</span>${rows.length} · ${fmt(rows.reduce((a,x)=>a+(x.qty||0),0))} units</div><div><span class="k">Total profit (model)<span class="est">estimate</span></span><b class="${sum>=0?'pos':'neg'}">${sgn(sum)}</b></div>${miss?`<div class="sub">${miss} item${miss>1?'s':''} with no model price not counted</div>`:''}</div>`:''}
+setTab(tab);
+
+pushInit();
+load(true);setInterval(load,3000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)load(true)});setInterval(()=>{if(!open&&!document.hidden)render()},30000);
+</script></body></html>
