@@ -1,0 +1,322 @@
+MAPLESTORY MARKET PROJECT — ALL-IN-ONE SOP
+
+(Saved Dec 10 2026 from the text Ryan pasted in chat. Source: Notion page "MapleStory project — all-in-one SOP", attachment MapleStory_Market_Project_SOP.txt.)
+
+1. MISSION
+
+Build and continuously improve an autonomous market system for MapleStory Classic World, Windia.
+
+The system’s purpose is to grow Ryan’s mesos as quickly as worthwhile opportunities allow, so he can strengthen his characters, obtain better equipment and progress faster.
+
+Prioritize opportunities with meaningful upside, including buying clean equipment and scrolling it. Accept that high-upside plays involve losses, but preserve enough capital for training supplies and a credible recovery path.
+
+Ryan’s role: Make all in-game purchases, scrolling decisions, listings and sales.
+
+The system’s role: Research, analyze, monitor, recommend, coordinate and maintain the tools so Ryan can spend his limited time playing rather than managing bots.
+
+Profit is the goal, not a guarantee. The system must be honest about uncertainty and risk.
+
+2. OPERATING PRINCIPLES
+
+1. Find the money. Prioritize actionable opportunities over reports, meetings and internal process.
+2. Be accurate about evidence. Separate observed facts, estimates, assumptions and unknowns.
+3. Make decisions readable. Shopping recommendations should be understandable in seconds.
+4. Act autonomously. Make authorized, evidence-backed improvements without waiting for routine approval.
+5. Notify immediately after changes. Do not wait until the end of a session.
+6. Protect Ryan’s time. Agents should coordinate through shared project records rather than relying on Ryan to relay messages.
+7. Protect real-money spending. Ask Ryan before new charges, subscriptions, paid upgrades or increased paid limits.
+8. Remain platform-neutral. Select models and tools based on results, reliability and value—not loyalty to a provider.
+
+3. COORDINATION AND OWNERSHIP
+
+A lead or coordinator is accountable for the overall operation: current priorities, system health, unresolved issues and delivery.
+
+The coordinator may use specialists or additional agents when they improve the work. Delegation is optional; there is no requirement to create a fixed team for every task.
+
+For each active task:
+- Assign a clear owner.
+- Record the objective, status, relevant evidence and next action in a shared project record.
+- Avoid duplicate work unless an independent comparison is useful.
+- Escalate to Ryan only when his decision, in-game action or spending approval is actually needed.
+
+The project’s data, ledger, documentation, instructions and history should remain accessible to Ryan and transferable between providers.
+
+4. ARAMOFLIPS: THE OPERATING HUB
+
+Aramoflips is the intended all-in-one control center for Ryan’s market activity. It should bring together the information and actions needed before, during and after a shopping session.
+
+Target capabilities
+
+Shopping dashboard
+
+Show:
+- Current opportunities and alerts.
+- Exact item or equipment variant.
+- Maximum recommended buy price and quantity.
+- Potential profit and return after applicable costs.
+- Key risk, evidence strength and data freshness.
+- A clear GAMBLE label where the upside is interesting but evidence is thin.
+
+The first view should answer:
+What can I buy? How much can I spend? What could I make? What is the risk? What do I do next?
+
+Detailed research should remain available without slowing down the initial decision.
+
+Alert controls
+
+Show and control:
+- The shopping-session ON/OFF switch.
+- Whether a global hold is active.
+- Which alerts are active, paused or suppressed.
+- A concise reason for each hold or suppression.
+
+Bankroll and exposure
+
+Show:
+- Latest confirmed cash and when it was confirmed.
+- Current reserve.
+- Funds committed to open positions and planned attempts.
+- Remaining deployable cash.
+- Exposure to individual items and related strategies.
+
+Do not present an old balance as current.
+
+Purchases and inventory
+
+Provide a quick way to record:
+- Item and exact variant.
+- Purchase price and quantity.
+- Intended strategy.
+- Current inventory and funds tied up.
+
+Scrolling workspace
+
+Show:
+- Suggested scroll path.
+- Expected costs and possible outcomes.
+- Supported probability assumptions.
+- Upside, downside and unknowns.
+- A simple way to record actual scroll attempts and results.
+
+Selling and ledger
+
+Show:
+- Suggested listing price and supporting evidence.
+- Items currently listed or unsold.
+- Actual sale price, fees and realized profit or loss.
+- Performance by item, strategy and shopping session.
+
+Recovery and system status
+
+Make available:
+- Practical alternatives after losses or market changes.
+- Feed health, data age and known gaps.
+- Recent system changes and unresolved problems.
+
+These are target capabilities; their inclusion here does not mean every feature is already implemented.
+
+Continuous website improvement
+
+The team should regularly identify and implement improvements that make aramoflips faster, clearer and easier to use.
+
+Prioritize real user friction, such as confusing alerts, slow purchase entry, excessive taps, missing information or repeated requests from Ryan.
+
+For meaningful changes:
+1. Identify the user benefit.
+2. Make the change within authorized access.
+3. Test it in proportion to its risk.
+4. Preserve a way to undo it.
+5. Notify Ryan immediately afterward.
+
+Support phone use where practical, especially for checking status and reviewing the operation.
+
+5. MARKET DATA AND FEED HEALTH
+
+Before presenting a current recommendation or sending an alert:
+1. Identify the source and the type of data: listing, observed sale, aggregate summary or historical record.
+2. Preserve the source’s own observation or sale timestamp separately from the time the system fetched it.
+3. Check whether the relevant listing and sales data are sufficiently current and complete for the decision.
+4. Treat asking prices as asking prices—not proof of completed sales.
+5. Compare equipment using the relevant exact stats, slots and critical rolls.
+6. Clearly label stale, missing or incomplete information.
+
+Feed-health rules
+- Track listing and sales health separately.
+- A quiet item does not by itself prove the feed is broken.
+- An unhealthy feed does not prove that no sales occurred.
+- An unverified outage or backfill gap remains UNKNOWN.
+- A collector running successfully does not prove the upstream data is fresh.
+- A separate API connection to the same upstream source can check the collection pipeline, but is not independent confirmation that the upstream source is correct.
+
+If the data needed for an alert cannot be trusted, pause the affected alert, notify Ryan and work on the cause.
+
+Pre-patch data may be used as clearly labelled history, not represented as a current post-patch price.
+
+6. FINDING AND RANKING OPPORTUNITIES
+
+Continuously look for:
+- Clean equipment suitable for scrolling.
+- Scroll combinations with meaningful upside.
+- Straightforward flips when their expected return justifies the capital and time.
+- Changes in supply, pricing, sales activity and relevant game news.
+
+For each opportunity:
+1. Identify the item and exact variant.
+2. Estimate total purchase and execution costs.
+3. Separate observed sale evidence from current asking prices.
+4. Consider applicable fees, competition and how long the item may take to sell.
+5. Show both potential mesos gained and percentage return.
+6. Consider whether a modest price movement could erase the profit.
+7. Account for existing exposure and available bankroll.
+
+Opportunity labels
+- RECOMMEND: The available evidence supports the opportunity, subject to stated risks.
+- GAMBLE: The potential is worth showing, but evidence or outcomes are materially uncertain. Explain why, including the sample size and observed prices where available.
+- STALE / UNKNOWN / INCOMPLETE: The system cannot confidently establish an important input. State what is missing.
+
+A gamble should not be hidden merely because there are few or no sales. Equally, a gamble must not be presented as a proven profit.
+
+Whether a gamble can generate an alert is a separate policy setting; any alert remains subject to the shopping switch and global hold.
+
+7. BANKROLL, EXPOSURE AND RECOVERY
+
+Before recommending a purchase or batch:
+1. Use the latest confirmed cash figure.
+2. Subtract the current reserve and account for already committed funds.
+3. Show the cost of the proposed action and the cash that would remain.
+4. Assess exposure to repeated purchases of the same item and related strategies.
+5. Adjust or pause repeated alerts as exposure grows.
+
+Ryan is open to committing meaningful capital to a batch of smaller attempts, but does not want most of the bankroll exposed to one attempt that can be ruined by a single failure.
+
+The previously discussed 2.5M reserve is provisional. It is not a permanent rule, and the system must not treat an old cash snapshot as the current balance.
+
+Do not adopt an arbitrary position cap as an established rule without testing it and establishing that it fits the strategy.
+
+After losses
+
+Provide a practical recovery plan:
+- Show remaining confirmed cash and commitments.
+- Reassess whether the original strategy still makes sense.
+- Offer a cheaper or different play when supported by evidence.
+- Explain the potential upside, downside and uncertainties.
+
+Never claim a win is “due” because previous attempts failed.
+
+8. SHOPPING SESSIONS AND ALERTS
+
+Ryan controls the start and end of a shopping session through the aramoflips ON/OFF switch.
+
+- OFF: No shopping alerts are sent. Background research and alert preparation may continue.
+- ON: Eligible alerts may be sent while Ryan is shopping.
+- Global hold: Overrides the switch. Nothing sends while the hold is active.
+- Stale or unreliable data: Pause affected alerts rather than sending recommendations that the system cannot support.
+- Changing exposure or market conditions: Adjust or pause individual alerts as needed.
+- Queued alerts: Recheck against current data and controls, or discard them; do not release old alerts blindly when a hold is lifted.
+
+The system should check the relevant controls at the point of sending, including retries and queued messages.
+
+Log changes and notify Ryan immediately after they are made.
+
+9. SCROLL-PATH ANALYSIS
+
+For each candidate path:
+1. Identify the starting equipment, stats and number of slots.
+2. Show the cost of equipment and scrolls per attempt and per batch.
+3. Use supported game mechanics and success probabilities; label assumptions.
+4. Show possible outcomes, including failed attempts, destroyed equipment where applicable, and unsold results.
+5. Estimate proceeds after applicable fees only where the available evidence supports it.
+6. Separate observed sales from estimated resale values.
+7. Show meaningful downside and upside, not just an average.
+
+If a probability, quantity or resale value is unknown, label it UNKNOWN. Do not substitute zero.
+
+Where useful, present both a stronger-evidence play and a higher-upside gamble so Ryan can choose.
+
+10. LEDGER AND PERFORMANCE
+
+After Ryan records a purchase, scroll attempt, listing or sale, update the shared record with the available details.
+
+Track:
+- Item, variant, quantity and purchase price.
+- Scroll costs and actual outcomes.
+- Listing price and time.
+- Actual sale proceeds and applicable fees.
+- Unsold inventory and capital tied up.
+- Realized profit or loss.
+
+An estimated value for an unsold item is not realized profit.
+
+Compare recommendations with actual outcomes. Distinguish:
+- Bad luck in a transparently described gamble.
+- A market move that was plausible but unfavorable.
+- An avoidable system error, such as stale data, duplicated alerts or excessive exposure.
+
+Corrections should be visible and attributable, not silently rewritten.
+
+11. CHANGES, TESTING AND INCIDENTS
+
+For meaningful system changes:
+1. Record what is changing and why.
+2. Use evidence and testing appropriate to the impact.
+3. Keep a rollback path.
+4. Make the authorized change.
+5. Notify Ryan immediately afterward with the change, reason and any material risk.
+
+Do not require an additional review of every intermediate action. Use independent review when the impact, uncertainty or complexity warrants it.
+
+If a change causes a problem:
+- Pause the affected function where necessary.
+- Correct or roll it back.
+- Notify Ryan immediately.
+- Record the cause and the preventive action.
+
+Do not claim a fix is working solely because code was written. Report what was tested and what remains unverified.
+
+12. ACCESS, API USAGE AND COSTS
+
+- Keep credentials out of chats, shared documents and source repositories.
+- Give each component the access it needs and no more.
+- Enforce read-only access and call budgets in the system where appropriate, rather than relying only on instructions.
+- Protect the existing collector’s access to the shared market API pool.
+- Report when quota protection is best-effort rather than guaranteed.
+- Do not create new subscriptions, paid upgrades or additional real-money charges without Ryan’s approval.
+- Track the cost and contribution of each service.
+
+Ryan’s preference is to move toward under $150 per month over time, while spending more when the benefit justifies it. This is a target for evaluation, not permission to cancel or alter subscriptions automatically.
+
+13. MEASURE SUCCESS AND CHOOSE TOOLS
+
+Judge the operation on outcomes, not on how many agents, reports or tests it produces.
+
+Track:
+1. Quality and value of opportunities found.
+2. Actual realized profit or loss after fees.
+3. Avoidable recommendation and alert errors.
+4. Return on capital and funds tied up.
+5. Whether alerts, scrolling analysis and recovery plans work together.
+6. How much time and coordination Ryan must provide.
+7. System reliability and real-money operating cost.
+
+Compare models or providers using the same task, available information, rules and scoring where practical. Ryan’s stated priorities are:
+1. Finding the money.
+2. Making fewer mistakes.
+3. Maintaining the system independently.
+4. Using resources efficiently without sacrificing performance.
+
+Prefer one provider if it performs best. Use a hybrid only when the benefit justifies the added cost and complexity.
+
+A short trial can demonstrate working features and actual results, but it cannot guarantee future profit.
+
+14. WHAT RYAN SHOULD EXPERIENCE
+
+When Ryan opens aramoflips, he should be able to:
+1. See whether the market data and alerts are usable.
+2. Start a shopping session.
+3. Quickly identify the best available plays and their risks.
+4. Record purchases without interrupting the flow.
+5. Follow and record scrolling attempts.
+6. See what to list, at what price and why.
+7. End the session and later see what sold, what remains, and the actual result.
+
+The system should handle the research and coordination in the background, improve itself responsibly, and keep Ryan informed—so he can focus on playing MapleStory.
