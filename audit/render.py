@@ -23,6 +23,14 @@ def _ev(r):
     return "; ".join(f"{e['ref']} ({e['checked_at']})" for e in r.get("evidence") or [])
 
 
+def M(s):
+    """Escape markdown markup in text taken from rows."""
+    out = str(s)
+    for ch in "\\`*_[]<>":
+        out = out.replace(ch, "\\" + ch)
+    return out
+
+
 def render_markdown(rows, snapshot_time, headline=None, gaps=()):
     out = ["# Intent audit", "",
            f"Live checks: {snapshot_time}. Read-only. {len(rows)} statements of Ryan's intent.", "",
@@ -30,7 +38,7 @@ def render_markdown(rows, snapshot_time, headline=None, gaps=()):
     if headline:
         out += [headline, ""]
     if gaps:
-        out += ["## Biggest gaps", ""] + [f"- {g}" for g in gaps] + [""]
+        out += ["## Biggest gaps", ""] + [f"- {M(g)}" for g in gaps] + [""]
     by = {}
     for r in rows:
         by.setdefault(r["theme"], []).append(r)
@@ -39,15 +47,15 @@ def render_markdown(rows, snapshot_time, headline=None, gaps=()):
             continue
         out += [f"## {t}", f"_{counts(by[t])}_", ""]
         for r in by[t]:
-            out.append(f"- **{r['id']} · {r['verdict']}** — \"{r['quote']}\"")
+            out.append(f"- <a id=\"{r['id']}\"></a>**{r['id']} · {r['verdict']}** — \"{M(r['quote'])}\"")
             out.append(f"  - Sources: {_src(r)}")
-            out.append(f"  - Today: {r['today']}")
+            out.append(f"  - Today: {M(r['today'])}")
             if r.get("evidence"):
                 out.append(f"  - Evidence: {_ev(r)}")
             if r.get("where_looked"):
-                out.append(f"  - Where I looked: {r['where_looked']}")
+                out.append(f"  - Where I looked: {M(r['where_looked'])}")
             if r.get("drift"):
-                out.append(f"  - drift: {r['drift']['summary_doc']} — {r['drift']['what_changed']}")
+                out.append(f"  - drift: {M(r['drift']['summary_doc'])} — {M(r['drift']['what_changed'])}")
             if r.get("conflicts_with"):
                 out.append("  - Conflicts with: " + ", ".join(f"[{c}](#{c})" for c in r["conflicts_with"]))
         out.append("")

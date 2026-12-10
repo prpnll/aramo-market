@@ -54,3 +54,12 @@ class Both(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MarkdownSafety(unittest.TestCase):
+    def test_md_escapes_quote_markup(self):
+        md = render_markdown([row(1, "met", quote="a *b* _c_")], T)
+        self.assertIn(r"a \*b\* \_c\_", md)
+
+    def test_md_has_row_anchors(self):
+        self.assertIn('<a id="S001"></a>', render_markdown(ROWS, T))

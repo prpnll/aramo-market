@@ -33,7 +33,7 @@ H, C_, D, A, P, RC, L, S = ("how-we-work", "cost", "data", "alerts",
 
 # ---- How we work --------------------------------------------------------
 R(H, "Ryan's role: Make all in-game purchases, scrolling decisions, listings and sales.",
-  "SOP@L13; transcript@L286; CLAUDE.md@L29; notion-strategy@bullet 2; notion-strategy@bullet 29")
+  "SOP@L13; transcript@L286 (assistant summary, confirmed by Ryan L294); CLAUDE.md@L29; notion-strategy@bullet 2; notion-strategy@bullet 29")
 R(H, "Ryan will not purchase NX or participate in real-money trading.",
   "notion-audit-mem@bullet 7; notion-strategy@bullet 2",
   drift=("CLAUDE.md, goals.md", "The no-NX / no-RMT rule appears in neither summary."))
@@ -42,7 +42,7 @@ R(H, "make the change and tell me afterward. not after the shopping session, but
 R(H, "If there is research backed reasoning behind the change then by all means, the whole point is to get to a point where I can trust them.",
   "transcript@L128-129; goals.md@L38; CLAUDE.md@L28; notion-strategy@bullet 13")
 R(H, "What builds trust: testing on historical data, a trial without affecting live alerts, the ability to roll back, an independent review — \"All of the above\".",
-  "transcript@L141-152; SOP@§11 L259-266; goals.md@L40; notion-strategy@bullet 15")
+  "transcript@L141-143 (assistant question); transcript@L152 (Ryan: All of the above); SOP@§11 L259-266; goals.md@L40; notion-strategy@bullet 15")
 R(H, "Do not claim a fix is working solely because code was written. Report what was tested and what remains unverified.",
   "SOP@L274")
 R(H, "Escalate to Ryan only when his decision, in-game action or spending approval is actually needed.",
@@ -67,9 +67,9 @@ R(H, "All of my bots work in a cohesive unit, every bot knows their specific job
   "transcript@L23-25; goals.md@L7; notion-strategy@bullet 3; CLAUDE.md@L5",
   drift=("CLAUDE.md", "A lead-plus-specialists team became a single Claude owner; SOP §3 allows that (delegation optional), so the change is in form, not intent."))
 R(H, "Judge the system by what actually happens when Ryan uses it, not by what the bots predict in reports.",
-  "transcript@L256-260; SOP@§13 L290; CLAUDE.md@L17")
+  "transcript@L256-260 (assistant, Ryan agreed L270); SOP@§13 L290; CLAUDE.md@L17")
 R(H, "A losing first week does not end the trial, as long as Ryan is made aware of the decisions and why.",
-  "transcript@L267-273; CLAUDE.md@L25; goals.md@L41; notion-strategy@bullet 28")
+  "transcript@L267-268 (assistant question); transcript@L270 (Ryan); CLAUDE.md@L25; goals.md@L41; notion-strategy@bullet 28")
 R(H, "Be accurate about evidence. Separate observed facts, estimates, assumptions and unknowns.",
   "SOP@§2.2 L22; context.md@L3")
 R(H, "Missing or unconfirmed data is written as UNKNOWN with where Claude looked; never substitute zero.",
@@ -112,12 +112,11 @@ R(C_, "Certainly not spending money on subscriptions.",
   "transcript@L66; SOP@§2.7 L27; SOP@L283; CLAUDE.md@L30; notion-strategy@bullet 7")
 R(C_, "Preferably under $150 a month, willing to stretch that if it is worth it — a longer-term target, not an immediate cut.",
   "transcript@L182; transcript@L249; SOP@L286; goals.md@L45; goals.md@L57; CLAUDE.md@L30; notion-strategy@bullet 17; notion-strategy@bullet 26; migration.md@L7-8")
-R(C_, "Definitely not using fewer resources. More resources can only help refine.",
-  "transcript@L251; goals.md@L56", conflicts=("S038",))
+R(C_, "For choosing a provider: \"Definitely not using fewer resources. More resources can only help refine.\"",
+  "transcript@L251; goals.md@L56")
 R(C_, "Learn AI to get things working with minimal usage, to decrease overall AI spending without sacrificing performance.",
   "transcript@L66-67; notion-audit-mem@bullet 3; notion-audit-mem@bullet 4; notion-strategy@bullet 6",
-  drift=("goals.md", "goals.md says \"Saving resources is not a goal\", dropping this earlier aim to cut AI spend without losing performance."),
-  conflicts=("S037",))
+  drift=("goals.md", "goals.md says \"Saving resources is not a goal\", but L251 answered what decides a provider comparison; the aim to cut AI spend without losing performance (L66-67, SOP L305) was dropped."))
 R(C_, "Evaluate potential subscription cutbacks (Grok $200, Claude $20, Notion $24, market API $65).",
   "notion-audit-mem@bullet 7; transcript@L231; migration.md@L9; notion-strategy@bullet 24")
 R(C_, "More mesos.watch API keys can share the 18,000-call pool, and the pool can be raised — extra spending needs Ryan's approval.",
@@ -219,7 +218,8 @@ R(RC, "After losses: show remaining confirmed cash and commitments, reassess the
 R(RC, "Still okay: enough to restock stars and potions a few times, and a little money to play with on the market.",
   "transcript@L94-95; goals.md@L16; notion-strategy@bullet 8")
 R(RC, "The reserve amount is Ryan's call; Claude brings a recommendation and the evidence.",
-  "CLAUDE.md@L31; context.md@L14")
+  "CLAUDE.md@L31; context.md@L14",
+  drift=("CLAUDE.md, context.md", "Asked \"fixed reserve, or have the bots recommend one?\" (L137-138), Ryan answered with a request for a recovery plan (L147); he later set a provisional 2.5M, but \"Ryan's call\" is not something he stated."))
 R(RC, "The 2.5M reserve is provisional; never treat an old cash snapshot as the current balance.",
   "SOP@L192; context.md@L14")
 R(RC, "Do not adopt an arbitrary position cap without testing it.",
@@ -233,11 +233,11 @@ R(L, "A way for me to annotate what I've purchased, at what price.",
 R(L, "I'll be fed what to list it at.",
   "transcript@L64; SOP@L104; goals.md@L29")
 R(L, "Track what Ryan paid, scroll successes and failures, what sold after fees, and what remains unsold.",
-  "transcript@L258-259; CLAUDE.md@L22; SOP@L240-246")
+  "transcript@L258-259 (assistant, Ryan agreed L270); CLAUDE.md@L22; SOP@L240-246")
 R(L, "An estimated value for an unsold item is not realized profit.",
   "SOP@L248")
 R(L, "Compare recommendations with outcomes: bad luck vs. plausible market move vs. avoidable system error.",
-  "SOP@L250-253; transcript@L263-265")
+  "SOP@L250-253; transcript@L263-265 (assistant, Ryan agreed L270)")
 R(L, "Performance by item, strategy and shopping session.",
   "SOP@L107")
 R(L, "The ledger takes his taps from the site.",
@@ -278,6 +278,19 @@ R(S, "At the end of shopping, set up a shop and go to sleep and wake up with a b
   "transcript@L64-65; goals.md@L58; CLAUDE.md@L23")
 R(S, "The site loads on aramoflips.com with Ryan's on and off buttons working.",
   "migration.md@L59; systems.md@New home")
+
+# ---- Added after the final review (kept at the end so earlier ids stay stable)
+R(H, "I am willing to give it whatever access it needs for a fair chance in any competition.",
+  "transcript@L225-226; goals.md@L47; notion-strategy@bullet 23")
+R(H, "It should just make the necessary corrections, and let me know after. If its in my best interest and in the interest of the goal, it shouldn't wait.",
+  "transcript@L154-155; goals.md@L60; notion-strategy@bullet 15")
+R(D, "A separate API connection to the same upstream source can check the collection pipeline, but is not independent confirmation that the upstream source is correct.",
+  "SOP@L149")
+R(H, "Track how much time and coordination Ryan must provide.",
+  "SOP@L298")
+R(L, "Show the suggested listing price and supporting evidence; track listing price and time.",
+  "SOP@L104; SOP@L243")
+
 
 if __name__ == "__main__":
     out = os.path.join(os.path.dirname(__file__), "statements.json")

@@ -59,8 +59,26 @@ def validate_row(row, stage):
     return errs
 
 
+SNAP_SECRET_RE = re.compile(r"[A-Za-z0-9]{20,}")
+
+
+def scan_snapshot(snapshot_dir):
+    """Secret-like runs (20+ letters-and-digits) in snapshot files; returns 'file: token-prefix' strings."""
+    hits = []
+    if not os.path.isdir(snapshot_dir):
+        return hits
+    for name in sorted(os.listdir(snapshot_dir)):
+        with open(os.path.join(snapshot_dir, name), encoding="utf-8", errors="replace") as f:
+            for tok in SNAP_SECRET_RE.findall(f.read()):
+                if re.search(r"[A-Za-z]", tok) and re.search(r"\d", tok):
+                    hits.append(f"{name}: secret-like {tok[:6]}…")
+    return hits
+
+
 def validate_all(rows, stage, snapshot_dir):
     errs = []
+    if stage == "final":
+        errs.extend(scan_snapshot(snapshot_dir))
     ids = [r.get("id") for r in rows]
     seen = set()
     for i in ids:

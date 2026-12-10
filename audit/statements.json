@@ -10,7 +10,7 @@
    },
    {
     "doc": "transcript",
-    "locator": "L286"
+    "locator": "L286 (assistant summary, confirmed by Ryan L294)"
    },
    {
     "doc": "CLAUDE.md",
@@ -109,7 +109,11 @@
   "sources": [
    {
     "doc": "transcript",
-    "locator": "L141-152"
+    "locator": "L141-143 (assistant question)"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L152 (Ryan: All of the above)"
    },
    {
     "doc": "SOP",
@@ -357,7 +361,7 @@
   "sources": [
    {
     "doc": "transcript",
-    "locator": "L256-260"
+    "locator": "L256-260 (assistant, Ryan agreed L270)"
    },
    {
     "doc": "SOP",
@@ -378,7 +382,11 @@
   "sources": [
    {
     "doc": "transcript",
-    "locator": "L267-273"
+    "locator": "L267-268 (assistant question)"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L270 (Ryan)"
    },
    {
     "doc": "CLAUDE.md",
@@ -780,7 +788,7 @@
  {
   "id": "S037",
   "theme": "cost",
-  "quote": "Definitely not using fewer resources. More resources can only help refine.",
+  "quote": "For choosing a provider: \"Definitely not using fewer resources. More resources can only help refine.\"",
   "sources": [
    {
     "doc": "transcript",
@@ -791,9 +799,7 @@
     "locator": "L56"
    }
   ],
-  "conflicts_with": [
-   "S038"
-  ],
+  "conflicts_with": [],
   "drift": null
  },
  {
@@ -818,12 +824,10 @@
     "locator": "bullet 6"
    }
   ],
-  "conflicts_with": [
-   "S037"
-  ],
+  "conflicts_with": [],
   "drift": {
    "summary_doc": "goals.md",
-   "what_changed": "goals.md says \"Saving resources is not a goal\", dropping this earlier aim to cut AI spend without losing performance."
+   "what_changed": "goals.md says \"Saving resources is not a goal\", but L251 answered what decides a provider comparison; the aim to cut AI spend without losing performance (L66-67, SOP L305) was dropped."
   }
  },
  {
@@ -1735,7 +1739,10 @@
    }
   ],
   "conflicts_with": [],
-  "drift": null
+  "drift": {
+   "summary_doc": "CLAUDE.md, context.md",
+   "what_changed": "Asked \"fixed reserve, or have the bots recommend one?\" (L137-138), Ryan answered with a request for a recovery plan (L147); he later set a provisional 2.5M, but \"Ryan's call\" is not something he stated."
+  }
  },
  {
   "id": "S086",
@@ -1837,7 +1844,7 @@
   "sources": [
    {
     "doc": "transcript",
-    "locator": "L258-259"
+    "locator": "L258-259 (assistant, Ryan agreed L270)"
    },
    {
     "doc": "CLAUDE.md",
@@ -1875,7 +1882,7 @@
    },
    {
     "doc": "transcript",
-    "locator": "L263-265"
+    "locator": "L263-265 (assistant, Ryan agreed L270)"
    }
   ],
   "conflicts_with": [],
@@ -2151,6 +2158,91 @@
    {
     "doc": "systems.md",
     "locator": "New home"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S113",
+  "theme": "how-we-work",
+  "quote": "I am willing to give it whatever access it needs for a fair chance in any competition.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L225-226"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L47"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 23"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S114",
+  "theme": "how-we-work",
+  "quote": "It should just make the necessary corrections, and let me know after. If its in my best interest and in the interest of the goal, it shouldn't wait.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L154-155"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L60"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 15"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S115",
+  "theme": "data",
+  "quote": "A separate API connection to the same upstream source can check the collection pipeline, but is not independent confirmation that the upstream source is correct.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L149"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S116",
+  "theme": "how-we-work",
+  "quote": "Track how much time and coordination Ryan must provide.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L298"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S117",
+  "theme": "ledger",
+  "quote": "Show the suggested listing price and supporting evidence; track listing price and time.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L104"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L243"
    }
   ],
   "conflicts_with": [],

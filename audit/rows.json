@@ -10,7 +10,7 @@
    },
    {
     "doc": "transcript",
-    "locator": "L286"
+    "locator": "L286 (assistant summary, confirmed by Ryan L294)"
    },
    {
     "doc": "CLAUDE.md",
@@ -161,7 +161,11 @@
   "sources": [
    {
     "doc": "transcript",
-    "locator": "L141-152"
+    "locator": "L141-143 (assistant question)"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L152 (Ryan: All of the above)"
    },
    {
     "doc": "SOP",
@@ -536,7 +540,7 @@
   "sources": [
    {
     "doc": "transcript",
-    "locator": "L256-260"
+    "locator": "L256-260 (assistant, Ryan agreed L270)"
    },
    {
     "doc": "SOP",
@@ -570,7 +574,11 @@
   "sources": [
    {
     "doc": "transcript",
-    "locator": "L267-273"
+    "locator": "L267-268 (assistant question)"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L270 (Ryan)"
    },
    {
     "doc": "CLAUDE.md",
@@ -651,16 +659,12 @@
   ],
   "conflicts_with": [],
   "drift": null,
-  "verdict": "met",
-  "today": "UNKNOWN is used across the site (Shop confidence, Alerts profit, open problems), and cost.txt lists each UNKNOWN with where it was looked for.",
+  "verdict": "partly",
+  "today": "UNKNOWN is used widely (Shop confidence, Alerts profit, open problems). But the Shop shows 'Total profit (model) ESTIMATE 0' while all 4 items have no model price: a zero standing in for an unknown.",
   "evidence": [
    {
     "ref": "snapshot/site_ui.txt",
     "checked_at": "2026-12-10T20:55Z"
-   },
-   {
-    "ref": "snapshot/cost.txt",
-    "checked_at": "2026-12-10T20:53Z"
    }
   ],
   "where_looked": ""
@@ -884,15 +888,15 @@
   "conflicts_with": [],
   "drift": null,
   "verdict": "met",
-  "today": "No secrets in tracked files; tokens are kept in the keychain and 0600 server files; the snapshot scan found no secret-like strings.",
+  "today": "No secrets in tracked files; the mesos.watch token is read from the Mac keychain at call time; the snapshot scan finds no secret-like strings.",
   "evidence": [
    {
     "ref": "snapshot/repo.txt",
     "checked_at": "2026-12-10T20:54:34Z"
    },
    {
-    "ref": "snapshot/server.txt",
-    "checked_at": "2026-12-10T20:48:33Z"
+    "ref": "snapshot/alerts.txt",
+    "checked_at": "2026-12-10T20:51:05Z"
    }
   ],
   "where_looked": ""
@@ -1067,8 +1071,8 @@
   ],
   "conflicts_with": [],
   "drift": null,
-  "verdict": "met",
-  "today": "Cloudflare API and D1 reads, GitHub fetch and Notion reads all worked during this audit.",
+  "verdict": "partly",
+  "today": "Cloudflare API and D1 reads, GitHub fetch and Notion reads worked during this audit. Google Drive was not exercised.",
   "evidence": [
    {
     "ref": "snapshot/site.txt",
@@ -1079,7 +1083,7 @@
     "checked_at": "2026-12-10T20:54:34Z"
    }
   ],
-  "where_looked": ""
+  "where_looked": "Drive not used in this audit."
  },
  {
   "id": "S034",
@@ -1098,7 +1102,7 @@
   "conflicts_with": [],
   "drift": null,
   "verdict": "met",
-  "today": "Twelve site versions (v34-v45) shipped on Dec 10, several from the Dec 9 review list.",
+  "today": "v45 is live, and the live site carries fixes from the Dec 9 review list (read-only label on every tab, ESTIMATE badge, sync ages).",
   "evidence": [
    {
     "ref": "snapshot/site.txt",
@@ -1139,15 +1143,15 @@
   ],
   "conflicts_with": [],
   "drift": null,
-  "verdict": "met",
-  "today": "No new subscription was taken. The DigitalOcean droplet ($12/mo) was set up by Ryan himself (SETUP-STEPS.md).",
+  "verdict": "partly",
+  "today": "No subscription started by Claude was found. Cloudflare billing (HTTP 403), the DigitalOcean invoice, droplet backups and the domain renewal price are UNKNOWN, so this can't be fully confirmed.",
   "evidence": [
    {
     "ref": "snapshot/cost.txt",
     "checked_at": "2026-12-10T20:53Z"
    }
   ],
-  "where_looked": ""
+  "where_looked": "Cloudflare zone/registrar/subscriptions API, mesos.watch credits; no DigitalOcean access."
  },
  {
   "id": "S036",
@@ -1206,7 +1210,7 @@
  {
   "id": "S037",
   "theme": "cost",
-  "quote": "Definitely not using fewer resources. More resources can only help refine.",
+  "quote": "For choosing a provider: \"Definitely not using fewer resources. More resources can only help refine.\"",
   "sources": [
    {
     "doc": "transcript",
@@ -1217,9 +1221,7 @@
     "locator": "L56"
    }
   ],
-  "conflicts_with": [
-   "S038"
-  ],
+  "conflicts_with": [],
   "drift": null,
   "verdict": "met",
   "today": "Nothing was cut to save resources: the collector uses about 5-10k calls a day of the pool.",
@@ -1253,12 +1255,10 @@
     "locator": "bullet 6"
    }
   ],
-  "conflicts_with": [
-   "S037"
-  ],
+  "conflicts_with": [],
   "drift": {
    "summary_doc": "goals.md",
-   "what_changed": "goals.md says \"Saving resources is not a goal\", dropping this earlier aim to cut AI spend without losing performance."
+   "what_changed": "goals.md says \"Saving resources is not a goal\", but L251 answered what decides a provider comparison; the aim to cut AI spend without losing performance (L66-67, SOP L305) was dropped."
   },
   "verdict": "UNKNOWN",
   "today": "Claude's own usage per month and whether this setup costs less AI spend than before is not measured.",
@@ -1400,8 +1400,8 @@
   ],
   "conflicts_with": [],
   "drift": null,
-  "verdict": "met",
-  "today": "With no post-patch data, an automatic global hold is ON and all 54 alerts are paused; Status says why.",
+  "verdict": "partly",
+  "today": "The automatic global hold is ON because there is no post-patch data, and Status says so. But the switch has been OFF since Dec 8, so all 54 alerts are paused as 'user'; the stale-data hold has never been the thing stopping a live alert.",
   "evidence": [
    {
     "ref": "snapshot/site_ui.txt",
@@ -1414,6 +1414,10 @@
    {
     "ref": "snapshot/alerts.txt",
     "checked_at": "2026-12-10T20:51:05Z"
+   },
+   {
+    "ref": "snapshot/site.txt",
+    "checked_at": "2026-12-10T20:51:17Z"
    }
   ],
   "where_looked": ""
@@ -1521,7 +1525,7 @@
   "conflicts_with": [],
   "drift": null,
   "verdict": "met",
-  "today": "Plays buy at a named roll (e.g. W.DEF 45) and slot count; alerts carry roll rules where set.",
+  "today": "Each play names the roll to buy at and a max price for the clean copy.",
   "evidence": [
    {
     "ref": "snapshot/site_ui.txt",
@@ -1673,14 +1677,14 @@
   "conflicts_with": [],
   "drift": null,
   "verdict": "not yet",
-  "today": "No backup job, backups folder or cron exists on the server.",
+  "today": "No backup job, backups folder or cron exists on the server, and none on the Mac either.",
   "evidence": [
    {
     "ref": "snapshot/server.txt",
     "checked_at": "2026-12-10T20:48:33Z"
    }
   ],
-  "where_looked": "systemd timers, crontab, /workspace/maple."
+  "where_looked": "Server systemd timers, crontab, /workspace/maple; Mac ~/Library/LaunchAgents and crontab."
  },
  {
   "id": "S053",
@@ -1733,7 +1737,7 @@
   "conflicts_with": [],
   "drift": null,
   "verdict": "partly",
-  "today": "The switch exists and the server reads it every 10 s (last ack applied). It was last pressed Dec 8, before the new switch job existed, so the button-to-alerts-on path has never been used.",
+  "today": "The switch exists and the server acknowledges it (last ack: applied). It was last pressed Dec 8, before the new switch job existed, so the button-to-alerts-on path has never been used.",
   "evidence": [
    {
     "ref": "snapshot/site.txt",
@@ -1906,8 +1910,8 @@
   ],
   "conflicts_with": [],
   "drift": null,
-  "verdict": "met",
-  "today": "Global hold is ON and shown on Hits, Alerts and Status; switch.log: 'switch off, hold on'.",
+  "verdict": "partly",
+  "today": "Hold ON is shown on Hits, Alerts and Status and logged ('switch off, hold on'). With the switch OFF, nothing has shown the hold overriding an ON switch; that rests on switch.py code.",
   "evidence": [
    {
     "ref": "snapshot/site_ui.txt",
@@ -2468,8 +2472,8 @@
   ],
   "conflicts_with": [],
   "drift": null,
-  "verdict": "met",
-  "today": "Plays and Bank show 'How much can I spend? 7.99M = cash 10.49M − reserve 2.5M', with cash age shown.",
+  "verdict": "partly",
+  "today": "Plays and Bank show deployable 7.99M = cash 10.49M − reserve 2.5M, with cash age, and each play shows cash needed. The cash left after a play, and commitments other than scroll jobs, are not shown.",
   "evidence": [
    {
     "ref": "snapshot/site_ui.txt",
@@ -2502,8 +2506,8 @@
   ],
   "conflicts_with": [],
   "drift": null,
-  "verdict": "partly",
-  "today": "Cromi is labeled RECOMMEND: 3.33M cash for +213k avg (6% return). That's the large-investment, small-return pattern Ryan named.",
+  "verdict": "not yet",
+  "today": "Cromi is marked RECOMMEND: 3.33M cash for +213k avg (6% return). That is the large-investment, small-return pattern Ryan named.",
   "evidence": [
    {
     "ref": "snapshot/site_ui.txt",
@@ -2566,8 +2570,8 @@
   ],
   "conflicts_with": [],
   "drift": null,
-  "verdict": "met",
-  "today": "'After 2 losing plays in a row of the same type: switch to the cheapest calculated play' is written down.",
+  "verdict": "partly",
+  "today": "The step-down rule (after 2 losses, switch to the cheapest calculated play) is written in scroll-opportunities.md, which itself says 'buy nothing on this list' until post-patch prices exist. It has never been used.",
   "evidence": [
    {
     "ref": "snapshot/recovery.txt",
@@ -2648,8 +2652,8 @@
   ],
   "conflicts_with": [],
   "drift": null,
-  "verdict": "met",
-  "today": "The 2.5M reserve covers 3 restocks (1.5M) + cushion + recovery play, per context.md; Bank deducts it.",
+  "verdict": "partly",
+  "today": "Bank deducts a 2.5M reserve. Whether that covers 'restock stars and potions a few times plus a little money to play with' rests on context.md, and no recommendation exists yet (S085).",
   "evidence": [
    {
     "ref": "snapshot/site_ui.txt",
@@ -2673,7 +2677,10 @@
    }
   ],
   "conflicts_with": [],
-  "drift": null,
+  "drift": {
+   "summary_doc": "CLAUDE.md, context.md",
+   "what_changed": "Asked \"fixed reserve, or have the bots recommend one?\" (L137-138), Ryan answered with a request for a recovery plan (L147); he later set a provisional 2.5M, but \"Ryan's call\" is not something he stated."
+  },
   "verdict": "partly",
   "today": "Bank says 'Your call; my recommendation comes with post-patch prices' — no recommendation yet.",
   "evidence": [
@@ -2833,7 +2840,7 @@
   "sources": [
    {
     "doc": "transcript",
-    "locator": "L258-259"
+    "locator": "L258-259 (assistant, Ryan agreed L270)"
    },
    {
     "doc": "CLAUDE.md",
@@ -2847,7 +2854,7 @@
   "conflicts_with": [],
   "drift": null,
   "verdict": "partly",
-  "today": "Paid and sold-after-fee are tracked (180 sold, +601k realized). Scroll successes/failures are not in ledger.csv (no scroll columns); scroll_steps is empty.",
+  "today": "Paid and sold-after-fee are tracked, but the counts don't reconcile: ledger.csv has 583 rows and 180 with a sale date; the site shows All 228, Sold 180, and realized +601.4k over 127 sold, with no explanation. Scroll attempts aren't in the ledger (no scroll columns; scroll_steps is empty).",
   "evidence": [
    {
     "ref": "snapshot/ledger.txt",
@@ -2897,7 +2904,7 @@
    },
    {
     "doc": "transcript",
-    "locator": "L263-265"
+    "locator": "L263-265 (assistant, Ryan agreed L270)"
    }
   ],
   "conflicts_with": [],
@@ -3141,8 +3148,8 @@
   ],
   "conflicts_with": [],
   "drift": null,
-  "verdict": "met",
-  "today": "Twelve versions shipped Dec 10, each with a rollback and a Status note.",
+  "verdict": "partly",
+  "today": "v45 is live with a recorded rollback (site.txt, repo.txt), and Status lists 10 changes (date only). Testing per change isn't shown, and notifying Ryan has the same gap as S003.",
   "evidence": [
    {
     "ref": "snapshot/site.txt",
@@ -3151,6 +3158,10 @@
    {
     "ref": "snapshot/repo.txt",
     "checked_at": "2026-12-10T20:54:34Z"
+   },
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
    }
   ],
   "where_looked": ""
@@ -3364,6 +3375,143 @@
    {
     "ref": "snapshot/ops.txt",
     "checked_at": "2026-12-10T20:52:51Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S113",
+  "theme": "how-we-work",
+  "quote": "I am willing to give it whatever access it needs for a fair chance in any competition.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L225-226"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L47"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 23"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "met",
+  "today": "Claude has server SSH, the Cloudflare API, GitHub and Notion, all used in this audit.",
+  "evidence": [
+   {
+    "ref": "snapshot/server.txt",
+    "checked_at": "2026-12-10T20:48:33Z"
+   },
+   {
+    "ref": "snapshot/site.txt",
+    "checked_at": "2026-12-10T20:51:17Z"
+   },
+   {
+    "ref": "snapshot/repo.txt",
+    "checked_at": "2026-12-10T20:54:34Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S114",
+  "theme": "how-we-work",
+  "quote": "It should just make the necessary corrections, and let me know after. If its in my best interest and in the interest of the goal, it shouldn't wait.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L154-155"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L60"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 15"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Same as S003: changes are made without waiting and noted in chat and on Status (date only); no push when Ryan isn't in the chat.",
+  "evidence": [
+   {
+    "ref": "snapshot/repo.txt",
+    "checked_at": "2026-12-10T20:54:34Z"
+   },
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
+   }
+  ],
+  "where_looked": ""
+ },
+ {
+  "id": "S115",
+  "theme": "data",
+  "quote": "A separate API connection to the same upstream source can check the collection pipeline, but is not independent confirmation that the upstream source is correct.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L149"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "UNKNOWN",
+  "today": "Nothing claims independent confirmation; there is no second source to compare against, so the rule has not been tested.",
+  "evidence": [
+   {
+    "ref": "snapshot/alerts.txt",
+    "checked_at": "2026-12-10T20:51:05Z"
+   }
+  ],
+  "where_looked": "Status tab wording; this audit's own upstream GET is the same source."
+ },
+ {
+  "id": "S116",
+  "theme": "how-we-work",
+  "quote": "Track how much time and coordination Ryan must provide.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L298"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "not yet",
+  "today": "Nothing records how much of Ryan's time or coordination the system needs.",
+  "evidence": [],
+  "where_looked": "Repo, site tabs, Notion."
+ },
+ {
+  "id": "S117",
+  "theme": "ledger",
+  "quote": "Show the suggested listing price and supporting evidence; track listing price and time.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L104"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L243"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null,
+  "verdict": "partly",
+  "today": "Held rows show a list price (e.g. 'list 280k') with no evidence or time beside it; the Shop has no post-patch price for any held item.",
+  "evidence": [
+   {
+    "ref": "snapshot/site_ui.txt",
+    "checked_at": "2026-12-10T20:55Z"
    }
   ],
   "where_looked": ""

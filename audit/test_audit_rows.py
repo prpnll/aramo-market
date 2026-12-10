@@ -72,3 +72,17 @@ class ValidateAll(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SnapshotScan(unittest.TestCase):
+    def test_snapshot_secret_like_flagged(self):
+        from audit.audit_rows import scan_snapshot
+        d = tempfile.mkdtemp()
+        open(os.path.join(d, "x.txt"), "w").write('checked_at: t\n{"nonce": "9f5fab49fc354d3b8ee30821"}\n')
+        self.assertTrue(scan_snapshot(d))
+
+    def test_snapshot_short_ids_ok(self):
+        from audit.audit_rows import scan_snapshot
+        d = tempfile.mkdtemp()
+        open(os.path.join(d, "x.txt"), "w").write("checked_at: t\ncf-ray: a67f20706be8f871-MAD version c700905d\n")
+        self.assertEqual(scan_snapshot(d), [])

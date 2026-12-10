@@ -47,3 +47,5 @@ rows with sale date: 180 | last sale date: 2026-12-09 04:09
 unsold-ish rows (HOLD/OPEN/blank): 390
 HOLD+OPEN cost at buy price x qty: 4603198
 {"539": 1796926364}ledger_journal.jsonl: not present on server (find -maxdepth 4) => no buy/sell has gone through the new ledger writer yet. ledger.csv last modified Dec 9 20:26 UTC.
+
+=== correction 2026-12-10T21:01Z: the first query's 'last sale_date: None' used a wrong column name ('sale_date'); the column is 'sale date' — the second query's 'last sale date: 2026-12-09 04:09' is the right value.

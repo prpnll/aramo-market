@@ -34,3 +34,5 @@ drwxr-xr-x 12 aramo aramo       4096 Dec 10 18:12 ..
 no crontab for aramo
 e2scrub_all
 sysstat
+
+=== addendum 2026-12-10T21:01Z: Mac checked too: ~/Library/LaunchAgents holds only Google updater and Steam agents; no user crontab. No backup job on the Mac either.
