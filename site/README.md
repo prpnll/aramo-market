@@ -63,3 +63,4 @@ v34 live: version 58a48bbc-2982-4aa4-ae6a-6b3a6dfb986a. Roll back: deploy versio
 - Typing in "Start a scroll job" → Item lists matching equipment; picking one fills stat, usual clean roll, slots and L/I/G gains (same gains as the scroll analysis). Paid/Budget stay blank; pre-patch usual price shown as a hint.
 - Item list: site/data/equip.json (1,218 equips, from equip_rolls + equip_roll_stats). Pushed with POST /box/equip (box password only), stored in kv "equip", served at GET /api/equip (public game data, cached 1 day).
 - Built by site/patch_v39.py from v38 (423ad9e). Live version e69fa165; rollback is 18ef7c66 (v38).
+- v40 (Dec 10, 2026): "Reset all fields" button; "Gain L / I / G" renamed "Points per pass (L / I / G)" with a one-line explanation. Built by site/patch_v40.py from v39 (c97588a). Live version 7bcff667; rollback is e69fa165 (v39).
