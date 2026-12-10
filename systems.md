@@ -70,3 +70,4 @@ server/ops (deployed to /workspace/maple/ops, user aramo, logs in ops/logs, stat
 - aramo-watcher.timer (5 min): data-back notice to phones; rebuilds plays on post-patch sales (>= 300) every 6 h or on doubling.
 - Secrets: hits-page/secrets/box.secret and switch.secret (0600). Worker BOX_HASH/SWITCH_HASH rotated to these, which locks the
   old box out. Site version with the new hashes: 9d151af1 (code = v37). Units in server/systemd.
+- Old box: fully powered off per Ryan (confirmed Dec 10, 2026, after the server took over its jobs).
