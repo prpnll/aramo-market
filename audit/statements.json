@@ -1,0 +1,2159 @@
+[
+ {
+  "id": "S001",
+  "theme": "how-we-work",
+  "quote": "Ryan's role: Make all in-game purchases, scrolling decisions, listings and sales.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L13"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L286"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L29"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 2"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 29"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S002",
+  "theme": "how-we-work",
+  "quote": "Ryan will not purchase NX or participate in real-money trading.",
+  "sources": [
+   {
+    "doc": "notion-audit-mem",
+    "locator": "bullet 7"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 2"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": {
+   "summary_doc": "CLAUDE.md, goals.md",
+   "what_changed": "The no-NX / no-RMT rule appears in neither summary."
+  }
+ },
+ {
+  "id": "S003",
+  "theme": "how-we-work",
+  "quote": "make the change and tell me afterward. not after the shopping session, but right after the change was made",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L278"
+   },
+   {
+    "doc": "SOP",
+    "locator": "§2.5 L25"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L28"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L39"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 29"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S004",
+  "theme": "how-we-work",
+  "quote": "If there is research backed reasoning behind the change then by all means, the whole point is to get to a point where I can trust them.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L128-129"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L38"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L28"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 13"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S005",
+  "theme": "how-we-work",
+  "quote": "What builds trust: testing on historical data, a trial without affecting live alerts, the ability to roll back, an independent review — \"All of the above\".",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L141-152"
+   },
+   {
+    "doc": "SOP",
+    "locator": "§11 L259-266"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L40"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 15"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S006",
+  "theme": "how-we-work",
+  "quote": "Do not claim a fix is working solely because code was written. Report what was tested and what remains unverified.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L274"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S007",
+  "theme": "how-we-work",
+  "quote": "Escalate to Ryan only when his decision, in-game action or spending approval is actually needed.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L40"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L36"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S008",
+  "theme": "how-we-work",
+  "quote": "Agents should coordinate through shared project records rather than relying on Ryan to relay messages; each task records objective, status, evidence and next action.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L26"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L36-39"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S009",
+  "theme": "how-we-work",
+  "quote": "The project's data, ledger, documentation, instructions and history should remain accessible to Ryan and transferable between providers.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L42"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S010",
+  "theme": "how-we-work",
+  "quote": "Ideally one provider, but always going to go the way that progresses the mission better, faster, and further.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L227-228"
+   },
+   {
+    "doc": "SOP",
+    "locator": "§2.8 L28"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L307"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L63"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 23"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S011",
+  "theme": "how-we-work",
+  "quote": "Provider priorities: \"finding the money is the greatest\", \"making fewer mistakes is greater\", maintenance independence \"is great\".",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L251-252"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L301-305"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L56"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 27"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S012",
+  "theme": "how-we-work",
+  "quote": "I want to know who would perform this best. If its grok, then lets keep pushing with grok. If Claude could do it better, then lets direct the funding there.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L205-207"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L290-291"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 21"
+   },
+   {
+    "doc": "notion-audit-mem",
+    "locator": "bullet 6"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": {
+   "summary_doc": "CLAUDE.md",
+   "what_changed": "Recast as \"Claude owns everything\"; the fair Grok-vs-Claude comparison Ryan asked for is not mentioned."
+  }
+ },
+ {
+  "id": "S013",
+  "theme": "how-we-work",
+  "quote": "After the interview: a master brief for Lead, a practical improvement plan, and an independent review — \"All 3\".",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L195-196"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L205"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 21"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": {
+   "summary_doc": "CLAUDE.md, goals.md",
+   "what_changed": "The three requested deliverables are not listed in either summary."
+  }
+ },
+ {
+  "id": "S014",
+  "theme": "how-we-work",
+  "quote": "Learning to use AI well is a goal in itself, and the AI should ask the right questions to help him get his thoughts out.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L29-30"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L101-103"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L55"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 4"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 10"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S015",
+  "theme": "how-we-work",
+  "quote": "All of my bots work in a cohesive unit, every bot knows their specific job extremely well ... through the main lead bot, changes become something I no longer need to approve.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L23-25"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L7"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 3"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L5"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": {
+   "summary_doc": "CLAUDE.md",
+   "what_changed": "A lead-plus-specialists team became a single Claude owner; SOP §3 allows that (delegation optional), so the change is in form, not intent."
+  }
+ },
+ {
+  "id": "S016",
+  "theme": "how-we-work",
+  "quote": "Judge the system by what actually happens when Ryan uses it, not by what the bots predict in reports.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L256-260"
+   },
+   {
+    "doc": "SOP",
+    "locator": "§13 L290"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L17"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S017",
+  "theme": "how-we-work",
+  "quote": "A losing first week does not end the trial, as long as Ryan is made aware of the decisions and why.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L267-273"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L25"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L41"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 28"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S018",
+  "theme": "how-we-work",
+  "quote": "Be accurate about evidence. Separate observed facts, estimates, assumptions and unknowns.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "§2.2 L22"
+   },
+   {
+    "doc": "context.md",
+    "locator": "L3"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S019",
+  "theme": "how-we-work",
+  "quote": "Missing or unconfirmed data is written as UNKNOWN with where Claude looked; never substitute zero.",
+  "sources": [
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L34"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L232"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L147"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S020",
+  "theme": "how-we-work",
+  "quote": "Copy-and-paste prompts should include all necessary instructions for the recipient.",
+  "sources": [
+   {
+    "doc": "notion-prompts",
+    "locator": "bullet 1"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": {
+   "summary_doc": "CLAUDE.md, goals.md",
+   "what_changed": "Not carried into any summary."
+  }
+ },
+ {
+  "id": "S021",
+  "theme": "how-we-work",
+  "quote": "Bot side of things perfected in the next week or two, and in-game success should snowball from there.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L57-59"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L13"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L9"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 5"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S022",
+  "theme": "how-we-work",
+  "quote": "I would like to just sit down at my computer and hop into the game and make money.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L60"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L9"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S023",
+  "theme": "how-we-work",
+  "quote": "Corrections should be visible and attributable, not silently rewritten; log changes.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L255"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L219"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L260"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S024",
+  "theme": "how-we-work",
+  "quote": "If a change causes a problem: pause the affected function, correct or roll back, notify Ryan immediately, record cause and prevention.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L268-272"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S025",
+  "theme": "how-we-work",
+  "quote": "Explore competitors' likely strategies.",
+  "sources": [
+   {
+    "doc": "notion-audit-mem",
+    "locator": "bullet 7"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": {
+   "summary_doc": "CLAUDE.md, goals.md",
+   "what_changed": "Not carried into any summary."
+  }
+ },
+ {
+  "id": "S026",
+  "theme": "how-we-work",
+  "quote": "An all in one tool that analyzes the data coming from every source I can provide it or it can find on its own.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L26-28"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L8"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L5"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 3"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S027",
+  "theme": "how-we-work",
+  "quote": "Keep credentials out of chats, shared documents and source repositories; give each component the access it needs and no more.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L278-279"
+   },
+   {
+    "doc": "migration.md",
+    "locator": "L3"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S028",
+  "theme": "how-we-work",
+  "quote": "Enforce read-only access and call budgets in the system, protect the collector's share of the API pool, and report when quota protection is best-effort.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L280-282"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S029",
+  "theme": "how-we-work",
+  "quote": "Progress means all of it together: opportunity list, trustworthy alerts, recovery plan, real profit. \"Otherwise we are in the same loop.\"",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L220-230"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L62"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 25"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L15"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S030",
+  "theme": "how-we-work",
+  "quote": "Ryan sits down, shops, sets up his shop and logs off; he does not manage the system or approve routine changes.",
+  "sources": [
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L23"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L60-65"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S031",
+  "theme": "how-we-work",
+  "quote": "Claude owns everything MapleStory: data collection, the mesos.watch API and alerts, the ledger, aramoflips.com and the reports.",
+  "sources": [
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L5"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S032",
+  "theme": "how-we-work",
+  "quote": "mesos.watch is the data provider (\"mess.watch\" was a typo).",
+  "sources": [
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L38"
+   },
+   {
+    "doc": "context.md",
+    "locator": "L31"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S033",
+  "theme": "how-we-work",
+  "quote": "All setup connectors are connected: Cloudflare API, GitHub (private repo), Notion, Google Drive.",
+  "sources": [
+   {
+    "doc": "connectors.md",
+    "locator": "L3"
+   },
+   {
+    "doc": "memory:setup-state",
+    "locator": "bullet 6"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S034",
+  "theme": "how-we-work",
+  "quote": "Improving aramoflips.com is part of the job in its own right, alongside finding profitable plays.",
+  "sources": [
+   {
+    "doc": "memory:site-is-a-goal",
+    "locator": "body"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L118-122"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S035",
+  "theme": "cost",
+  "quote": "Certainly not spending money on subscriptions.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L66"
+   },
+   {
+    "doc": "SOP",
+    "locator": "§2.7 L27"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L283"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L30"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 7"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S036",
+  "theme": "cost",
+  "quote": "Preferably under $150 a month, willing to stretch that if it is worth it — a longer-term target, not an immediate cut.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L182"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L249"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L286"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L45"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L57"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L30"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 17"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 26"
+   },
+   {
+    "doc": "migration.md",
+    "locator": "L7-8"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S037",
+  "theme": "cost",
+  "quote": "Definitely not using fewer resources. More resources can only help refine.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L251"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L56"
+   }
+  ],
+  "conflicts_with": [
+   "S038"
+  ],
+  "drift": null
+ },
+ {
+  "id": "S038",
+  "theme": "cost",
+  "quote": "Learn AI to get things working with minimal usage, to decrease overall AI spending without sacrificing performance.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L66-67"
+   },
+   {
+    "doc": "notion-audit-mem",
+    "locator": "bullet 3"
+   },
+   {
+    "doc": "notion-audit-mem",
+    "locator": "bullet 4"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 6"
+   }
+  ],
+  "conflicts_with": [
+   "S037"
+  ],
+  "drift": {
+   "summary_doc": "goals.md",
+   "what_changed": "goals.md says \"Saving resources is not a goal\", dropping this earlier aim to cut AI spend without losing performance."
+  }
+ },
+ {
+  "id": "S039",
+  "theme": "cost",
+  "quote": "Evaluate potential subscription cutbacks (Grok $200, Claude $20, Notion $24, market API $65).",
+  "sources": [
+   {
+    "doc": "notion-audit-mem",
+    "locator": "bullet 7"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L231"
+   },
+   {
+    "doc": "migration.md",
+    "locator": "L9"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 24"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S040",
+  "theme": "cost",
+  "quote": "More mesos.watch API keys can share the 18,000-call pool, and the pool can be raised — extra spending needs Ryan's approval.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L205"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L46"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 22"
+   },
+   {
+    "doc": "migration.md",
+    "locator": "L20-21"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S041",
+  "theme": "cost",
+  "quote": "Track the cost and contribution of each service.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L284"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L299"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S042",
+  "theme": "data",
+  "quote": "Pause affected alerts. I'd rather buy nothing than buy something that no one within the workforce has any idea how its currently performing in the market.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L173-174"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L151"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L213"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L27"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L30"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 16"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S043",
+  "theme": "data",
+  "quote": "Alerts always up to date so that I don't even have to second guess what I am being told.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L61-62"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L20"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S044",
+  "theme": "data",
+  "quote": "Preserve the source's own observation or sale timestamp separately from fetch time; judge freshness by seen_at.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L137"
+   },
+   {
+    "doc": "context.md",
+    "locator": "L20"
+   },
+   {
+    "doc": "memory:setup-state",
+    "locator": "bullet 1"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S045",
+  "theme": "data",
+  "quote": "Treat asking prices as asking prices — not proof of completed sales.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L139"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L166"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S046",
+  "theme": "data",
+  "quote": "Compare equipment using the relevant exact stats, slots and critical rolls.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L140"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S047",
+  "theme": "data",
+  "quote": "Clearly label stale, missing or incomplete information.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L141"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L175"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S048",
+  "theme": "data",
+  "quote": "Track listing and sales health separately; a collector running does not prove upstream data is fresh.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L144-148"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S049",
+  "theme": "data",
+  "quote": "Pre-patch data may be used as clearly labelled history, not as a current post-patch price.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L153"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S050",
+  "theme": "data",
+  "quote": "Monitoring trends and market data and news, and editing alerts based off of that as well as educated projections.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L67-69"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L161"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S051",
+  "theme": "data",
+  "quote": "A collector that runs all day, with a gap on the record for any hours the feed was down.",
+  "sources": [
+   {
+    "doc": "migration.md",
+    "locator": "L14-16"
+   },
+   {
+    "doc": "migration.md",
+    "locator": "L59"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S052",
+  "theme": "data",
+  "quote": "Claude will also keep its own nightly copy (of the server data).",
+  "sources": [
+   {
+    "doc": "SETUP-STEPS.md",
+    "locator": "L17"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S053",
+  "theme": "data",
+  "quote": "Quote the realistic-fill backtest number first, with its window, fill, slice and sample size.",
+  "sources": [
+   {
+    "doc": "context.md",
+    "locator": "L27"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S054",
+  "theme": "alerts",
+  "quote": "Ideally, it would know from me pressing on the turn on alerts button on my aramoflips website, and the same for me turning the alerts off.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L126-127"
+   },
+   {
+    "doc": "SOP",
+    "locator": "§8 L208"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L26"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L27"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 13"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S055",
+  "theme": "alerts",
+  "quote": "If I am not shopping then I obviously wouldn't want alerts to be turned on.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L99-100"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L210"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L26"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L59"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 9"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S056",
+  "theme": "alerts",
+  "quote": "Alerts adjusted somewhat frequently throughout the day while I'm not playing, and then very often while I am playing.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L96-98"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L20"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L26"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 9"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S057",
+  "theme": "alerts",
+  "quote": "Turning alerts back on would be fine if they edited one while I was actively shopping with other alerts on.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L98-99"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L59"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 9"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S058",
+  "theme": "alerts",
+  "quote": "If an alert fires repeatedly for the same item, adjust or pause it as exposure grows — \"Yes absolutely.\"",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L244-253"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L188"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L214"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L28"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 28"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S059",
+  "theme": "alerts",
+  "quote": "Global hold overrides the switch. Nothing sends while the hold is active.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L212"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S060",
+  "theme": "alerts",
+  "quote": "Queued alerts are rechecked or discarded, never released blindly; controls are checked at the point of sending, including retries.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L215-217"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S061",
+  "theme": "alerts",
+  "quote": "Alerts reach Ryan's phone.",
+  "sources": [
+   {
+    "doc": "migration.md",
+    "locator": "L59"
+   },
+   {
+    "doc": "systems.md",
+    "locator": "Alert relay"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S062",
+  "theme": "alerts",
+  "quote": "Good deals go quick ... I don't want to have to read an entire report because by the time I am done, the deal is gone.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L149-151"
+   },
+   {
+    "doc": "SOP",
+    "locator": "§2.3 L23"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L20"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 14"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S063",
+  "theme": "alerts",
+  "quote": "Not sending me to buy nonsense that's spiraling down.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L152"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L22"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 15"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S064",
+  "theme": "alerts",
+  "quote": "Whether a gamble can generate an alert is a separate policy setting.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L179"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S065",
+  "theme": "alerts",
+  "quote": "Alert controls show which alerts are active, paused or suppressed, with a concise reason for each hold.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L67-71"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S066",
+  "theme": "alerts",
+  "quote": "The switch policy holds pre-patch-cap lucky-roll alerts and alerts with < 3 post-patch item sales in 24 h, each with a reason.",
+  "sources": [
+   {
+    "doc": "systems.md",
+    "locator": "Server jobs, aramo-switch"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S067",
+  "theme": "scrolling plays",
+  "quote": "Clean equipment and scrolling first — \"Key being higher profit, not higher chance.\"",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L86-93"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L11"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L13"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 8"
+   },
+   {
+    "doc": "notion-audit-mem",
+    "locator": "bullet 8"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L5"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S068",
+  "theme": "scrolling plays",
+  "quote": "Spend a few hundred thousand on a handful of the same equip and 1-2m on scrolls for multiple attempts — not one all-or-nothing item.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L198-201"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L190"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L14"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 20"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S069",
+  "theme": "scrolling plays",
+  "quote": "Amount of profit and % profit are the main ones; patience is fine if the price is right.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L202-204"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L168"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L15"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 20"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S070",
+  "theme": "scrolling plays",
+  "quote": "Show it as a clearly labeled gamble, and also show why. If its 0 sales, tell me; if very few sales, show what it sold for.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L124-125"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L174"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L177"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L21"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 12"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S071",
+  "theme": "scrolling plays",
+  "quote": "Show calculated plays and labeled gambles side by side, each with its evidence.",
+  "sources": [
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L19"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L234"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L149"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S072",
+  "theme": "scrolling plays",
+  "quote": "A working scrolling-opportunity list within one to two weeks.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L220-229"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L19"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S073",
+  "theme": "scrolling plays",
+  "quote": "Each opportunity: exact variant, total cost, fees, competition, time to sell, whether a modest price move erases profit, exposure.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L163-170"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S074",
+  "theme": "scrolling plays",
+  "quote": "Scroll paths show per-attempt and per-batch cost, labeled probabilities, outcomes including destroyed and unsold, and real downside and upside.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L223-231"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S075",
+  "theme": "scrolling plays",
+  "quote": "Straightforward flips when their expected return justifies the capital and time.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L160"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S076",
+  "theme": "scrolling plays",
+  "quote": "Never claim a win is \"due\" because previous attempts failed.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L204"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L34"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S077",
+  "theme": "scrolling plays",
+  "quote": "Find large, fast meso opportunities — \"finding the money is the greatest.\"",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L252"
+   },
+   {
+    "doc": "SOP",
+    "locator": "§2.1 L21"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L5"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S078",
+  "theme": "scrolling plays",
+  "quote": "Before recommending: use latest confirmed cash, subtract reserve and commitments, show cost and remaining cash.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L183-186"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S079",
+  "theme": "scrolling plays",
+  "quote": "Not buying secure profits that are so incredibly small from a large investment.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L153"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L179"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L22"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 19"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S080",
+  "theme": "recovery",
+  "quote": "I'd like for the bots to be actively creating a fixed plan for any deviations that need to be made after repeated fails.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L147-148"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L21"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L34"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 15"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S081",
+  "theme": "recovery",
+  "quote": "Like a hey, if this next one fails we can try this other cheaper item with cheaper scrolls to at least try to get back even.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L171-172"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L21"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 16"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S082",
+  "theme": "recovery",
+  "quote": "The recovery plan covers when to change strategy, how much capital to reserve, and how to rebuild — \"Pretty much specifically those things.\"",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L161-171"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 16"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S083",
+  "theme": "recovery",
+  "quote": "After losses: show remaining confirmed cash and commitments, reassess the strategy, offer a cheaper play with evidence, explain upside, downside and unknowns.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L198-202"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S084",
+  "theme": "recovery",
+  "quote": "Still okay: enough to restock stars and potions a few times, and a little money to play with on the market.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L94-95"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L16"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 8"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S085",
+  "theme": "recovery",
+  "quote": "The reserve amount is Ryan's call; Claude brings a recommendation and the evidence.",
+  "sources": [
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L31"
+   },
+   {
+    "doc": "context.md",
+    "locator": "L14"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S086",
+  "theme": "recovery",
+  "quote": "The 2.5M reserve is provisional; never treat an old cash snapshot as the current balance.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L192"
+   },
+   {
+    "doc": "context.md",
+    "locator": "L14"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S087",
+  "theme": "recovery",
+  "quote": "Do not adopt an arbitrary position cap without testing it.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L194"
+   }
+  ],
+  "conflicts_with": [
+   "S088"
+  ],
+  "drift": null
+ },
+ {
+  "id": "S088",
+  "theme": "recovery",
+  "quote": "policy.json carries a Nov 28 bankroll cap of 50%.",
+  "sources": [
+   {
+    "doc": "systems.md",
+    "locator": "Alerts"
+   }
+  ],
+  "conflicts_with": [
+   "S087"
+  ],
+  "drift": null
+ },
+ {
+  "id": "S089",
+  "theme": "ledger",
+  "quote": "A way for me to annotate what I've purchased, at what price.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L63-64"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L86-90"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L29"
+   },
+   {
+    "doc": "notion-strategy",
+    "locator": "bullet 6"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S090",
+  "theme": "ledger",
+  "quote": "I'll be fed what to list it at.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L64"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L104"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L29"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S091",
+  "theme": "ledger",
+  "quote": "Track what Ryan paid, scroll successes and failures, what sold after fees, and what remains unsold.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L258-259"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L22"
+   },
+   {
+    "doc": "SOP",
+    "locator": "L240-246"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S092",
+  "theme": "ledger",
+  "quote": "An estimated value for an unsold item is not realized profit.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L248"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S093",
+  "theme": "ledger",
+  "quote": "Compare recommendations with outcomes: bad luck vs. plausible market move vs. avoidable system error.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L250-253"
+   },
+   {
+    "doc": "transcript",
+    "locator": "L263-265"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S094",
+  "theme": "ledger",
+  "quote": "Performance by item, strategy and shopping session.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L107"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S095",
+  "theme": "ledger",
+  "quote": "The ledger takes his taps from the site.",
+  "sources": [
+   {
+    "doc": "migration.md",
+    "locator": "L29"
+   },
+   {
+    "doc": "migration.md",
+    "locator": "L59"
+   },
+   {
+    "doc": "systems.md",
+    "locator": "aramo-bridge"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S096",
+  "theme": "site",
+  "quote": "Aramoflips is the intended all-in-one control center for Ryan's market activity.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L46"
+   },
+   {
+    "doc": "memory:site-is-a-goal",
+    "locator": "body"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S097",
+  "theme": "site",
+  "quote": "The first view answers: What can I buy? How much can I spend? What could I make? What is the risk? What do I do next?",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L60-61"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S098",
+  "theme": "site",
+  "quote": "Dashboard shows exact variant, max buy price and quantity, profit after costs, risk, evidence strength, data freshness and a GAMBLE label.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L52-58"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S099",
+  "theme": "site",
+  "quote": "Bankroll panel: latest confirmed cash and when, reserve, committed funds, deployable cash, exposure.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L73-82"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S100",
+  "theme": "site",
+  "quote": "Do not present an old balance as current.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L84"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S101",
+  "theme": "site",
+  "quote": "Scrolling workspace: suggested path, costs, outcomes, assumptions, and a simple way to record actual attempts.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L92-99"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S102",
+  "theme": "site",
+  "quote": "Recovery and system status: practical alternatives, feed health, data age, recent changes and unresolved problems.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L109-114"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S103",
+  "theme": "site",
+  "quote": "Regularly improve aramoflips: identify the benefit, test, keep an undo, notify Ryan.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L118-129"
+   },
+   {
+    "doc": "memory:site-is-a-goal",
+    "locator": "body"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S104",
+  "theme": "site",
+  "quote": "Support phone use where practical, especially for checking status.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L131"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S105",
+  "theme": "site",
+  "quote": "When Ryan opens aramoflips he can see whether data and alerts are usable, start a session, find plays, record buys and scrolls, see what to list, and later see results.",
+  "sources": [
+   {
+    "doc": "SOP",
+    "locator": "L313-320"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S106",
+  "theme": "site",
+  "quote": "Make the read-only state obvious on every tab.",
+  "sources": [
+   {
+    "doc": "notion-site-review",
+    "locator": "Combined top 5 #1"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S107",
+  "theme": "site",
+  "quote": "Label estimates apart from realized profit; keep \"after 3% fee\" beside profit figures.",
+  "sources": [
+   {
+    "doc": "notion-site-review",
+    "locator": "Combined top 5 #2"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S108",
+  "theme": "site",
+  "quote": "Show exact values without hovering; no truncated money figures.",
+  "sources": [
+   {
+    "doc": "notion-site-review",
+    "locator": "Combined top 5 #3"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S109",
+  "theme": "site",
+  "quote": "One consistent \"synced … ago\" / stale indicator next to each tab's headline numbers.",
+  "sources": [
+   {
+    "doc": "notion-site-review",
+    "locator": "Combined top 5 #4"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S110",
+  "theme": "site",
+  "quote": "Touch targets ≥ 44px, ledger sort headers as real buttons, +/− signs beside green/red.",
+  "sources": [
+   {
+    "doc": "notion-site-review",
+    "locator": "Combined top 5 #5"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S111",
+  "theme": "site",
+  "quote": "At the end of shopping, set up a shop and go to sleep and wake up with a bunch of profitted meso.",
+  "sources": [
+   {
+    "doc": "transcript",
+    "locator": "L64-65"
+   },
+   {
+    "doc": "goals.md",
+    "locator": "L58"
+   },
+   {
+    "doc": "CLAUDE.md",
+    "locator": "L23"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ },
+ {
+  "id": "S112",
+  "theme": "site",
+  "quote": "The site loads on aramoflips.com with Ryan's on and off buttons working.",
+  "sources": [
+   {
+    "doc": "migration.md",
+    "locator": "L59"
+   },
+   {
+    "doc": "systems.md",
+    "locator": "New home"
+   }
+  ],
+  "conflicts_with": [],
+  "drift": null
+ }
+]
