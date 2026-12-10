@@ -42,3 +42,4 @@ Built Dec 10, 2026 from file names, docs and the process list on the old host (t
 - Started Dec 10 08:47 UTC with only the collector. Alert switching, the site feeders and the ledger bridge are NOT running yet.
 - The API blocks Python's default User-Agent with 403; the collector sends `windia-market-collector/1`, which works.
 - Old box collector: shut down by Ryan (confirmed Dec 10, 2026). The new server is the only collector using the 18,000-call pool.
+- Cloudflare: the Cloudflare API connector (mcp.cloudflare.com/mcp) was connected Dec 10, 2026. Verified: reads Worker `maple-hits-relay` (live version 4f820a50, deployed Dec 9 16:15 UTC), its deploy history and logs, D1 `maple-hits`, and the zone aramoflips.com (active). Deploy access was confirmed by uploading and deleting a throwaway Worker. workers.dev subdomain: ryan-maple.

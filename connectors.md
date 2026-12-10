@@ -1,6 +1,6 @@
 # Where Claude works, and the connectors worth adding
 
-Ranked by money impact. Costs are beyond what Ryan already pays. Sources and dates are at the end. None of this is installed yet.
+Ranked by money impact. Costs are beyond what Ryan already pays. Sources and dates are at the end. Status Dec 10, 2026: Cloudflare API connector, GitHub (deploy key, private repo prpnll/aramo-market), Notion and Google Drive are all connected.
 
 ## Where Claude works
 
