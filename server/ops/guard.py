@@ -1,0 +1,212 @@
+"""Alert guard (spec docs/superpowers/specs/2026-12-10-alert-guard-design.md). One run every 5 min (aramo-guard.timer).
+
+For every mesos.watch alert it sets a price limit from post-patch sales of comparable copies, and holds the alert when there
+is too little evidence, when Ryan already holds 2+ days of that market's sales, or when the market fell below half the
+alert's original limit. It writes ops/state/guard.json. Only in live mode (ops/state/guard_mode = "live") does it edit
+max_price on mesos.watch (PATCH, no credits), logged to guard_edits.jsonl; `--rollback --since ISO` undoes them.
+It never enables, disables, creates or deletes an alert: switch.py does the on/off, and obeys guard.json only in live mode.
+"""
+from __future__ import annotations
+import calendar, json, sqlite3, sys, time
+from pathlib import Path
+
+from common import MAPLE, PATCH_TS, STATE, jload, jsave, log, mw
+from guard_price import comparable, decide
+
+GUARD = STATE / "guard.json"
+MODE = STATE / "guard_mode"
+CEIL = STATE / "guard_ceilings.json"
+EDITS = STATE / "guard_edits.jsonl"
+CAPS_OK = STATE / "caps_ok.json"
+LIVE = STATE / "alerts_live.json"
+LABELS = MAPLE / "alerts" / "labels.json"
+LUCKY = MAPLE / "analysis" / "lucky-roll-alerts.json"
+DB = MAPLE / "data" / "market.db"
+WINDOW = 7 * 86400
+MIN_MOVE = 0.03
+EDIT_GAP = 1800
+MAX_EDITS = 20
+
+
+def mode(path: Path = None) -> str:
+    try:
+        return "live" if Path(path or MODE).read_text().strip() == "live" else "watch"
+    except FileNotFoundError:
+        return "watch"
+
+
+def _label(labels: dict, i):
+    return labels.get(i) or labels.get(str(i)) or {}
+
+
+def update_ceilings(alerts: list, ceilings: dict, labels: dict, last_edit: dict) -> dict:
+    out = dict(ceilings)
+    for a in alerts:
+        k, live = str(a["id"]), int(a.get("max_price") or 0)
+        lab = _label(labels, a["id"]).get("cap_ceiling")
+        if lab:
+            out[k] = {"ceiling": int(lab), "seen": out.get(k, {}).get("seen", live)}
+        elif k not in out:
+            out[k] = {"ceiling": live, "seen": live}
+        elif live != last_edit.get(k, {}).get("new", out[k]["seen"]):  # changed by someone else (Ryan / plays): new ceiling
+            out[k] = {"ceiling": live, "seen": live}
+    return out
+
+
+def last_edits(path: Path = None) -> dict:
+    out = {}
+    for e in _read_log(path or EDITS):
+        out[str(e["id"])] = {"t": e["t"], "new": e["new"]}
+    return out
+
+
+def _read_log(path: Path) -> list:
+    try:
+        return [json.loads(x) for x in Path(path).read_text().splitlines() if x.strip()]
+    except FileNotFoundError:
+        return []
+
+
+def plan(alerts, sales_by_item, rows, shop_by_item, names, ceilings, now) -> dict:
+    from guard_hold import held_units
+    start = max(PATCH_TS, now - WINDOW)
+    out = {}
+    for a in alerts:
+        k = str(a["id"])
+        ceiling = int(ceilings.get(k, {}).get("ceiling") or 0)
+        name = names.get(k)
+        base = {"cap": None, "n7": 0, "rate": 0.0, "median": None, "held": 0, "days": None, "ceiling": ceiling, "name": name}
+        if not a.get("item_id"):
+            out[k] = {**base, "hold": "UNKNOWN: no item id"}; continue
+        if name is None:
+            out[k] = {**base, "hold": "UNKNOWN: alert has no item name"}; continue
+        if ceiling <= 0:
+            out[k] = {**base, "hold": "UNKNOWN: alert has no price limit to guard"}; continue
+        sales = comparable([s for s in sales_by_item.get(a["item_id"], []) if start <= s["t"] <= now], a.get("rules"))
+        held = held_units(a, name, rows, shop_by_item.get(a["item_id"], []), now)
+        out[k] = {**decide(sales, held, ceiling, now, start), "name": name}
+    return out
+
+
+def edits_due(decisions: dict, alerts: list, last_edit: dict, now: int) -> list:
+    due = []
+    for a in alerts:
+        k, old = str(a["id"]), int(a.get("max_price") or 0)
+        new = (decisions.get(k) or {}).get("cap")
+        if new is None or old <= 0 or abs(new - old) / old < MIN_MOVE:
+            continue
+        if k in last_edit and now - last_edit[k]["t"] < EDIT_GAP:
+            continue
+        due.append({"id": a["id"], "old": old, "new": new})
+    due.sort(key=lambda e: abs(e["new"] - e["old"]) / e["old"], reverse=True)
+    return due[:MAX_EDITS]
+
+
+def _append(path: Path, rec: dict) -> None:
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "a") as f:
+        f.write(json.dumps(rec) + "\n")
+
+
+def apply_edits(due: list, now: int, mw_call=None, path: Path = None) -> list:
+    mw_call, path, done = mw_call or mw, path or EDITS, []
+    for e in due:
+        s, j = mw_call("PATCH", f"/v1/alerts/{e['id']}", {"max_price": e["new"]})
+        if s == 200 and j.get("ok"):
+            _append(path, {"t": now, "id": e["id"], "old": e["old"], "new": e["new"], "echo": j.get("alert")})
+            done.append(e)
+        else:
+            log(f"guard edit failed: alert {e['id']} -> {s} {str(j.get('error', ''))[:60]}")
+    return done
+
+
+def rollback(since: int, live_alerts: list, mw_call=None, path: Path = None, now: int = None) -> int:
+    mw_call, path, now = mw_call or mw, path or EDITS, now or int(time.time())
+    log_ = _read_log(path)
+    live = {str(a["id"]): int(a.get("max_price") or 0) for a in live_alerts}
+    n = 0
+    for k in sorted({str(e["id"]) for e in log_ if e["t"] >= since}):
+        first = min((e for e in log_ if str(e["id"]) == k and e["t"] >= since), key=lambda e: e["t"])
+        latest = max((e for e in log_ if str(e["id"]) == k), key=lambda e: e["t"])
+        if live.get(k) != latest["new"]:
+            log(f"guard rollback: alert {k} skipped, live limit {live.get(k)} is not the guard's last edit {latest['new']}")
+            continue
+        if apply_edits([{"id": int(k), "old": live[k], "new": first["old"]}], now, mw_call, path):
+            n += 1
+    return n
+
+
+def run(alerts, names, sales_by_item, rows, shop_by_item, now, mode_, mw_call=None, labels=None,
+        ceil_path=CEIL, edits_path=EDITS, guard_path=GUARD, caps_ok_path=CAPS_OK, lucky=None) -> dict:
+    le = last_edits(edits_path)
+    ceilings = update_ceilings(alerts, jload(ceil_path, {}) or {}, labels or {}, le)
+    jsave(ceil_path, ceilings)
+    dec = plan(alerts, sales_by_item, rows, shop_by_item, names, ceilings, now)
+    jsave(guard_path, {"at": now, "mode": mode_, "alerts": dec})
+    done = []
+    if mode_ == "live":
+        done = apply_edits(edits_due(dec, alerts, le, now), now, mw_call, edits_path)
+        hit = sorted({e["id"] for e in done} & set(lucky or ()))
+        if hit:
+            ok = jload(caps_ok_path, {}) or {}
+            ok["ids"] = sorted(set(ok.get("ids", [])) | set(hit))
+            jsave(caps_ok_path, ok)
+    held = sum(1 for d in dec.values() if d.get("hold"))
+    return {"n": len(dec), "ok": len(dec) - held, "held": held, "edits": len(done)}
+
+
+def _sales(con, item_id, since, owner=None) -> list:
+    q = "SELECT sold_at, unit_price, quantity, stats, slots, owner FROM sales WHERE item_id=? AND sold_at>?"
+    args = [item_id, since]
+    if owner:
+        q += " AND owner=?"; args.append(owner)
+    out = []
+    for t, p, qty, st, sl, ow in con.execute(q, args):
+        try:
+            stats = json.loads(st) if st else {}
+        except ValueError:
+            stats = {}
+        out.append({"t": t, "price": p or 0, "qty": qty or 1, "stats": stats, "slots": sl, "owner": ow})
+    return out
+
+
+def _iso(s: str) -> int:
+    s = s.rstrip("Z")
+    return calendar.timegm(time.strptime(s, "%Y-%m-%dT%H:%M"))
+
+
+def main(argv=None) -> None:
+    argv = list(sys.argv[1:] if argv is None else argv)
+    alerts = (jload(LIVE, {}) or {}).get("alerts", [])
+    if "--rollback" in argv:
+        since = _iso(argv[argv.index("--since") + 1])
+        log(f"guard rollback since {argv[argv.index('--since') + 1]}: {rollback(since, alerts)} restored")
+        return
+    if "--replay" in argv:
+        return replay_cli(argv)
+    import ledger as L
+    from guard_hold import SHOP_OWNER
+    now = int(time.time())
+    labels = {a["id"]: a for a in (jload(LABELS, {}) or {}).get("alerts", []) if "id" in a}
+    names = {str(a["id"]): a.get("name") or _label(labels, a["id"]).get("name") for a in alerts}
+    since = max(PATCH_TS, now - WINDOW)
+    con = sqlite3.connect(f"file:{DB}?mode=ro", uri=True)
+    try:
+        items = {a["item_id"] for a in alerts if a.get("item_id")}
+        sales = {i: _sales(con, i, since) for i in items}
+        shop = {i: [s for s in sales[i] if s["owner"] == SHOP_OWNER] for i in items}
+    finally:
+        con.close()
+    rows = L.payload()["rows"]
+    lucky = {x["alert_id"] for x in (jload(LUCKY, []) or []) if x.get("alert_id")}
+    m = mode()
+    r = run(alerts, names, sales, rows, shop, now, m, labels=labels, lucky=lucky)
+    log(f"guard {m}: {r['n']} alerts, {r['ok']} ok, {r['held']} held, {r['edits']} edits")
+
+
+def replay_cli(argv):  # Task 4
+    raise SystemExit("replay not built yet")
+
+
+if __name__ == "__main__":
+    main()
