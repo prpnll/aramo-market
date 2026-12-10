@@ -4,7 +4,7 @@ the real Dec 8 hits from the site database, enriched from the local market.db co
 Run: python3 -I site-preview/build_preview.py
 Read-only on market.db. Writes only site-preview/hit-cards.html and site-preview/data/enriched.json.
 """
-import html, json, math, sqlite3, time
+import base64, html, json, math, sqlite3, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -84,20 +84,37 @@ for h in hits:
 e = html.escape
 
 
-def icon(name):
-    i = icons_map.get(name.strip().lower())
-    return f'<span class="ic i{i}" aria-hidden="true"></span>' if i is not None else '<span class="ic-none" aria-hidden="true"></span>'
+def b64(path, mime):
+    return f"data:{mime};base64," + base64.b64encode(path.read_bytes()).decode()
+
+
+
+def icon(h):
+    f = ROOT / "assets" / "icons" / f"{h['item_id']}.png"
+    return f'<img class="ic" src="{b64(f, "image/png")}" alt="">' if f.exists() else '<span class="ic-none" aria-hidden="true"></span>'
+
+
+# mesos.watch's own room bounds (from its minimap script): rooms 1-6 and 13-16 share one layout, the rest another.
+ROOM_A, ROOM_B, DOT_LIFT = (-478, -586, 1018, 114), (-688, 805, 778, 1595), 24
+
+
+MAPS = {n: b64(ROOT / "assets" / "minimap" / f"room{n}.webp", "image/webp") for n in range(1, 21)}
 
 
 def minimap(h):
-    if not h["area"] or h["x"] is None:
-        return '<div class="map none">Shop position UNKNOWN</div>'
-    l, t, r, b = h["area"]
-    px = max(3, min(97, (h["x"] - l) / ((r - l) or 1) * 100))
-    py = max(8, min(92, (h["y"] - t) / ((b - t) or 1) * 100))
-    return (f'<div class="map" role="img" aria-label="Shop position in the room">'
-            f'<div class="floor f1"></div><div class="floor f2"></div><div class="floor f3"></div>'
-            f'<span class="dot" style="left:{px:.0f}%;top:{py:.0f}%"></span></div>')
+    r = h["room"]
+    if not r or r not in MAPS:
+        return '<div class="map none">Map UNKNOWN for this room</div>'
+    l, t, rr, b = ROOM_A if (r <= 6 or 13 <= r <= 16) else ROOM_B
+    dot = ""
+    if h["x"] is not None and h["y"] is not None:
+        px = max(2, min(98, (h["x"] - l) / (rr - l) * 100))
+        py = max(2, min(98, (h["y"] - DOT_LIFT - t) / (b - t) * 100))
+        dot = f'<span class="dot" style="left:{px:.1f}%;top:{py:.1f}%"></span>'
+    else:
+        dot = '<span class="nodot">shop spot UNKNOWN</span>'
+    return (f'<div class="map" style="aspect-ratio:{rr - l}/{b - t}" role="img" aria-label="FM room {r} map with the shop marked">'
+            f'<img src="{MAPS[r]}" alt="">{dot}</div>')
 
 
 def kind_line(h):
@@ -153,7 +170,7 @@ def card(h):
   {minimap(h)}
   <div class="who"><b>{e(h["owner"])}</b> <span class="shoptitle">{title}</span></div>
   <div class="item">
-    <div class="iconwrap">{icon(h["name"])}{qty_badge}</div>
+    <div class="iconwrap">{icon(h)}{qty_badge}</div>
     <div class="iname"><h3>{e(h["name"])}</h3>
       <div class="kind"><span class="pr"><span class="coin" aria-hidden="true"></span>{h["unit_price"]:,}</span> each · {kind_line(h)}{f' · {h["qty"]} in shop' if h["qty"] > 1 else ''}</div>
       {vs_line(h)}</div>
@@ -186,19 +203,20 @@ body{{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-
 .card{{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:10px}}
 .where{{display:grid;grid-template-columns:1fr 1fr;gap:8px}}
 .loc{{border-radius:12px;padding:6px 12px;display:flex;flex-direction:column;align-items:center;justify-content:center}}
-.loc span{{font-size:13px;font-weight:800;letter-spacing:.06em;opacity:.75}} .loc b{{font-size:64px;line-height:1;font-variant-numeric:tabular-nums}}
+.loc span{{font-size:12px;font-weight:800;letter-spacing:.06em;opacity:.75}} .loc b{{font-size:50px;line-height:1;font-variant-numeric:tabular-nums}}
 .ch{{background:var(--ch);color:var(--chtext)}} .rm{{background:var(--rm);color:var(--rmtext)}}
-.map{{position:relative;width:100%;height:170px;border-radius:12px;background:linear-gradient(#4c86d8,#8fbdf2);overflow:hidden}}
+.map{{position:relative;width:100%;max-height:200px;border-radius:12px;overflow:hidden;background:#0b0f13}} .map img{{display:block;width:100%;height:100%;object-fit:fill}}
+.nodot{{position:absolute;left:8px;bottom:6px;font-size:12px;background:rgba(0,0,0,.6);padding:2px 6px;border-radius:6px}}
 .map.none{{display:flex;align-items:center;justify-content:center;font-size:14px;color:#dfe9f5;text-align:center;padding:8px}}
 .floor{{position:absolute;left:8%;right:8%;height:6px;background:#6b4f2a;border-radius:3px}} .f1{{top:30%}} .f2{{top:58%}} .f3{{top:88%;left:0;right:0;height:14%}}
 .dot{{position:absolute;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:#ff2d2d;border:3px solid #fff;box-shadow:0 0 0 5px rgba(255,45,45,.35)}}
 .who{{font-size:15px;margin-top:-2px}} .shoptitle{{color:var(--dim);font-size:13px;overflow-wrap:anywhere}}
-.item{{display:flex;gap:8px;align-items:flex-start}}
-.iconwrap{{position:relative;width:34px;height:34px;flex:none;background:var(--card2);border-radius:8px;display:flex;align-items:center;justify-content:center}}
-.ic{{width:26px;height:26px;background-size:contain;background-repeat:no-repeat;background-position:center}}
+.item{{display:flex;gap:12px;align-items:center;background:var(--card2);border-radius:12px;padding:8px 10px}}
+.iconwrap{{position:relative;width:64px;height:64px;flex:none;background:#0b0f13;border:1px solid var(--line);border-radius:12px;display:flex;align-items:center;justify-content:center}}
+.ic{{width:52px;height:52px;object-fit:contain;image-rendering:pixelated}}
 .ic-none{{width:16px;height:16px;border:2px dashed var(--line);border-radius:5px}}
-.qty{{position:absolute;right:-6px;bottom:-6px;background:#0b0f13;border:1px solid var(--line);border-radius:8px;font-size:11px;font-weight:700;padding:0 5px;line-height:16px}}
-.iname h3{{margin:0;font-size:14px}} .kind{{color:var(--dim);font-size:12px}}
+.qty{{position:absolute;right:-8px;bottom:-8px;background:var(--gold);color:#2a1d00;border-radius:10px;font-size:14px;font-weight:800;padding:0 7px;line-height:22px}}
+.iname h3{{margin:0 0 2px;font-size:20px;line-height:1.2}} .kind{{color:var(--dim);font-size:12px}}
 .pr{{color:var(--text);font-weight:600;font-variant-numeric:tabular-nums}}
 .coin{{width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffe58a,var(--gold) 55%,#b8860b);display:inline-block;margin-right:3px}}
 .vs{{font-size:12px;color:var(--dim)}} .vs.good{{color:var(--pos);font-weight:600}} .vs.over{{color:var(--amb)}} .unk{{color:var(--dim);font-style:italic}}
@@ -213,11 +231,11 @@ body{{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-
 .btns{{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:8px}}
 .btns button{{min-height:44px;border-radius:10px;border:1px solid var(--line);background:#222a33;color:var(--text);font:600 15px system-ui,sans-serif;cursor:pointer}}
 .btns .b-buy{{background:#1f4d36;border-color:#2f7a55}}
-@media (max-width:520px){{.wrap{{padding:12px 16px}} .grid{{grid-template-columns:1fr}} .loc b{{font-size:56px}} .map{{height:150px}}}}
+@media (max-width:520px){{.wrap{{padding:12px 16px}} .grid{{grid-template-columns:1fr}} .loc b{{font-size:44px}}}}
 </style></head>
 <body><div class="wrap">
 <div class="top"><h1>Hit card preview · {len(enriched)} real hits from Dec 8, 2026</h1>
-<p>Preview only: not on aramoflips.com and the buttons do nothing. Stats, slots, quantity, shop title and map position come from the collector's own copy of each listing ({matched} of {len(enriched)} matched). Resale is the site's own resale price from its profit check at {ALR["check_at"]}, the same number the live site uses. Est. profit = resale minus the 3% store fee, minus the listing price. On the live site the line will also show mesos.watch's "usual" price, as Discord does. The map is a simple drawing of the room with the shop's real position, not the game artwork.</p></div>
+<p>Preview only: not on aramoflips.com and the buttons do nothing. Stats, slots, quantity, shop title and map position come from the collector's own copy of each listing ({matched} of {len(enriched)} matched). Resale is the site's own resale price from its profit check at {ALR["check_at"]}, the same number the live site uses. Est. profit = resale minus the 3% store fee, minus the listing price. On the live site the line will also show mesos.watch's "usual" price, as Discord does. Maps and item icons are mesos.watch's real game art; the red dot uses the shop's x/y position the same way mesos.watch places it.</p></div>
 <div class="grid">{cards}</div>
 </div></body></html>'''
 
