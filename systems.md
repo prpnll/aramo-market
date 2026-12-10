@@ -43,3 +43,10 @@ Built Dec 10, 2026 from file names, docs and the process list on the old host (t
 - The API blocks Python's default User-Agent with 403; the collector sends `windia-market-collector/1`, which works.
 - Old box collector: shut down by Ryan (confirmed Dec 10, 2026). The new server is the only collector using the 18,000-call pool.
 - Cloudflare: the Cloudflare API connector (mcp.cloudflare.com/mcp) was connected Dec 10, 2026. Verified: reads Worker `maple-hits-relay` (live version 4f820a50, deployed Dec 9 16:15 UTC), its deploy history and logs, D1 `maple-hits`, and the zone aramoflips.com (active). Deploy access was confirmed by uploading and deleting a throwaway Worker. workers.dev subdomain: ryan-maple.
+
+## Alert relay (Dec 10, 2026)
+- Discord #alerts -> aramoflips.com: `aramo-relay` systemd service on the server (gateway_relay.py from the box, unchanged). Reads one channel, never posts.
+- Bot: "Aramo Alerts Relay" (token reset by Ryan Dec 10; stored only at /workspace/maple/hits-page/secrets/discord-bot.token, 0600). Set or replace with scripts/set_discord_bot_token.sh.
+- Site intake: Worker INGEST_HASH = sha256 of /workspace/maple/hits-page/secrets/ingest.secret (new secret made on the server Dec 10; the box's old one is dead).
+- Tested Dec 10: latest real alert replayed through the relay, accepted in 0.39 s, stored with exact price, seller, CH/room and mesos.watch's per-alert map card; test hit deleted. Pushes stay gated while the master switch is off.
+- mesos.watch's "usual" in Discord cards = its 7-day typical price.
