@@ -1,0 +1,23 @@
+[Unit]
+Description=Aramo Discord alert relay (#alerts -> aramoflips.com)
+After=network-online.target
+Wants=network-online.target
+ConditionPathExists=/workspace/maple/hits-page/secrets/discord-bot.token
+
+[Service]
+User=aramo
+WorkingDirectory=/workspace/maple/hits-page
+ExecStart=/usr/bin/python3 -u gateway_relay.py
+Restart=always
+RestartSec=5
+StandardOutput=append:/workspace/maple/hits-page/logs/relay.log
+StandardError=append:/workspace/maple/hits-page/logs/relay.log
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/workspace/maple/hits-page/logs
+ProtectHome=true
+PrivateTmp=true
+MemoryHigh=200M
+
+[Install]
+WantedBy=multi-user.target
