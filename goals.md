@@ -1,6 +1,6 @@
 # What Ryan wants
 
-Source: Ryan's Notion AI goals interview (messages 236 to 361). Ryan confirmed the final summary with "Yes that is correct." Quotes are his words, with original typos.
+Source: Ryan's Notion AI goals interview (messages 236 to 361). Full transcript: reference/MapleStory_Interview_Transcript.pdf (text copy beside it); read in full by Claude on Dec 10, 2026. Ryan confirmed the final summary with "Yes that is correct." Quotes are his words, with original typos.
 
 ## The aim
 
@@ -46,3 +46,18 @@ Source: Ryan's Notion AI goals interview (messages 236 to 361). Ryan confirmed t
 - He can make more mesos.watch API keys that share a pool of 18,000 calls a day, and can raise the pool.
 - "I am willing to give it whatever access it needs for a fair chance."
 - Cash at the time: 10.4 million mesos; a full restock is about 500,000.
+
+## Added from the full transcript (Dec 10, 2026)
+
+These points were in the interview but missing or thin above.
+
+- Why it matters to him: MapleStory has been his favorite game since about 2007. He wants to "exceed at it in a way I never could as a child", and his busy work life is why the system has to track what he can't.
+- Learning to use AI well is a goal in itself: "It would first mean that I have successfully learned how to adapt the new technology." He wants the AI "asking the right questions to guide me to be able to get the thoughts out."
+- What decides whether it's working, in his order: "finding the money is the greatest", "making fewer mistakes is greater", system "maintenance independence is great". Saving resources is not a goal: "Definitely not using fewer resources. More resources can only help refine."
+- Cost: $150 a month is a longer-term target, not an immediate cut. "More funding is available if necessary."
+- The session he wants: sit down, shop from the alerts on aramoflips, record buys and prices there, be told what to list at, set up a shop, then "play another game or go to sleep and wake up with a bunch of profitted meso in my inventory."
+- Alerts during a session: turning an alert back on is fine "if they edited one while I was actively shopping with other alerts on." Never turn alerts on when he isn't shopping.
+- Stale data: first answer was "make the necessary corrections, and let me know after"; when asked specifically, "Pause affected alerts. I'd rather buy nothing than buy something that no one ... has any idea how its currently performing."
+- The two failures in his words: the 10-Sai alerts ("Overall large net loss"), and a shopping spree of "several million mesos for an estimated gain of only 127k profit after tax" in stars that then fell and never sold; he kept them for his character.
+- Progress means all of it together (opportunity list, trustworthy alerts, recovery plan, real profit): "Otherwise we are in the same loop I've been working for like a month now."
+- Provider: ideally one, but "always going to go the way that progresses the mission better, faster, and further."

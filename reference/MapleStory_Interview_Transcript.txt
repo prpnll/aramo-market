@@ -1,0 +1,298 @@
+=== PAGE 1
+MapleStory market project
+Interview transcript
+Ryan and assistant · Interview from this conversation, beginning with the request to be interviewed and ending with
+Ryan’s confirmation. Original wording is retained, including typos; HTML and chat markup are normalized for readability.
+Automated tool activity and internal edit markers are omitted. Figures and circumstances are historical snapshots, not
+necessarily current.
+Ryan · message 236
+I want you to conduct an interview on me and don’t stop asking questions until you are 95% certain you know what I
+am trying to achieve
+Assistant · message 238
+Absolutely. I’ll ask a few questions at a time, and I’ll keep going until I’m confident I understand—not just your goal,
+but what you’re willing to trade off to reach it.
+Let’s start broad:
+1. Is this interview about your MapleStory market project, or the bigger picture involving your bots, YouTube, and
+other goals too?
+2. If everything works exactly as you hope, what does success look like for you? Describe it in your own words.
+3. Why does that outcome matter to you? What would it let you do that you can’t do now?
+Ryan · message 241
+1. This Interview is about my maple story market project. That is the primary reason for having gone so deep into AI
+models and subscriptions, and going as far to try to learnhow to prompt AI better, but I think I am doing a poor job at
+it, and that is why I feel like I am failing to achieve the goals I have set out.
+2. Success looks like this. All of my bots work in a cohesive unit, every bot knows their specific job extremely well
+and performs it the same. Everything runs so smoothly, through the main lead bot, that changes become something I
+no longer need to approve because we are all aware of what the outcome needs to be. This sort of comes back to
+my answer in question 1 but my failure at prompting correctly is a major bottleneck. I want to use the Maplestory bots
+to create a sort of all in one tool that analyzes the data coming from every source I can provide it or it can find on its
+own, and then use that to leave the actual physical limitation that AI has, to me.
+3. That outcome matters to me for a few reasons. It would first mean that I have successfully learned how to adapt
+the new technology, such as AI, and got it to work in a way that was beneficial to me. Another is that maple story has
+forever been my all time favorite game. As time went on from when I first started in 2007ish, the updates got crazier
+and crazier and the game became something I couldn’t dream to keep up with because my work-life is so busy. Now
+that they have re-created an ever so slightly modified version of the game I fell in love with, I aim to exceed at it in a
+way I never could as a child who was having fun without really comprehending the little details that really go into
+being successful in the game. With that said, again with my busy work schedule, the tool would aim to help me keep
+track of things that would take up a lot of my free time, which I do not have.
+Assistant · message 253
+That makes sense, Ryan. You’re trying to build a team that handles the research and decisions cohesively, so you
+can spend your limited free time playing and executing, not managing bots. And learning to use AI well is part of the
+goal too.
+I also wouldn’t assume poor prompting is the problem. A complex system can struggle because of unclear roles,
+unreliable data, conflicting rules, or tools that don’t connect—not just how you phrase a request.
+MapleStory project interview · Historical transcript 1
+=== PAGE 2
+I’ve added that broader goal to your MapleStory project memory.
+A few more questions:
+1. What is the mesos for? Is the main goal to become wealthy in-game, fund the best gear for Aramo, progress
+faster, or something else? Do you have a target or timeframe in mind?
+2. Imagine a normal day when this works perfectly. You open your phone or log into MapleStory—what do you want
+the lead bot to tell you, and what do you expect to do yourself? Roughly how much time would you like that to take?
+3. When you say you don’t want to approve changes, what kinds of decisions should the bots make on their own?
+For example: adjusting alert prices, changing which items they monitor, modifying code, or spending money on
+subscriptions. Are there any decisions you would *always* want brought to you first?
+Ryan · message 256
+1. The meso is for exactly as you mention. To fund my characters in game. Whether that means buying already
+perfected gear, or being able to buy several equips and scrolls and keep trying to do it myself, that is the main goal.
+Get my character stronger, to make progressing easier and faster. Unfortunately, my target timeframe is relatively
+vague, in that it is ASAP. Realistically I’d at least hope to have the bot side of things perfected in the next week or
+two, and the in-game success should hypothetically start to snowball from there.
+2. I would like to just sit down at my computer and hop into the game and make money. That means, my lead bot will
+delegate to whoevers job it is to make sure the alerts that I can set on mess.watch, which the bots can alter through
+the API are always up to date so that I don’t even have to second guess what I am being told. After that comes in the
+aramoflips website, a place for the alerts to come in, a way for me to annotate what I've purchased, at what price, I'll
+be fed what to list it at, a ledger that tracks it all, and then at the end of the shopping, I can set up a shop and play
+another game or go to sleep and wake up with a bunch of profitted meso in my inventory.
+3. Certainly not spending money on subscriptions. Me trying to learn AI and prompting is so that I can get these
+things to work with minimal usage, to decrease my overall AI spending without sacrificing performance. Monitoring
+trends and market data and news, and editing alerts based off of that as well as educated projections, so that when I
+have the alerts flipped on, It can be a seamless process.
+Assistant · message 263
+I’m getting a clearer picture: the market system is a means to make Aramo stronger, and the ideal experience is a
+short, confident shopping session followed by a shop that earns while you’re away.
+You want the bots to keep market analysis and alert prices current, but not spend real money on subscriptions
+without you. I’m treating that as your desired future setup—not permission to change anything now. I’ve updated
+your project memory.
+Let’s get more specific about what the system should optimize:
+1. If you had to choose for the first working version: would you prioritize a reliable buy-and-resell workflow, or the
+clean-equipment-and-scrolling strategy—even if the latter takes longer to analyze?
+2. You’re comfortable with high risk but want to avoid total loss. What would “still okay” look like after a bad week?
+For example, is there a minimum amount of mesos or essential gear you’d want to keep available?
+3. Should the bots only adjust alert items and prices while you control the on/off switch, or should they also be able
+to pause and restart alerts themselves when the market or data looks unreliable?
+4. What currently frustrates you most: missed profitable opportunities, recommendations you can’t trust, too many
+approvals and messages, the cost of AI, or something else? Which one would you fix first?
+Ryan · message 266
+1. The latter, because realistically that's the chance of higher profit. Key being higher profit, not higher chance. I
+understand that it is definitely a higher risk. The way I see it is if you compare the difference between day trading
+MapleStory project interview · Historical transcript 2
+=== PAGE 3
+crypto currency vs depositing money in a Roth TSP or IRA and letting it slowly grow over time. Seeing as the goal is
+make the most money possible, that is potentially faster with the latter, even with losses. I know I won’t win every
+time, but there is also an almost 0% chance that I lose EVERYTIME. And all I need is maybe 1 or 2 each time to
+make that large jump.
+2. Still okay would look like I still have enough money to restock stars an potions a few times over for training
+sessions, and at least still have a little money to play with making some back on the market, not just grinding for it.
+3. They should be able to make any changes necessary to achieving the goal. Ideally that would mean alerts would
+be adjusted somewhat frequently throughout the day while I'm not playing, and then very often while I am playing in
+case something happens in the market while I am shopping so I don’t buy things by mistake. Turning alerts back on
+would be fine if they edited one while I was actively shopping with other alerts on. But if I am not shopping then I
+obviously wouldn’t want alerts to be turned on.
+4. Realistically all of it, but again I kind of boil it down to my inability to put the thoughts that I have in my head,
+correctly into a prompt that would make the AI know what I am trying to do and then implement it. Also the AI asking
+the right questions to guide me to be able to get the thoughts out could help. But I've definitely been majorly
+frustrated by recommendations I can't trust happening so often and me losing out on profits because of it.
+Assistant · message 273
+That helps a lot. You’re not asking for the highest win rate—you’re looking for the largest worthwhile upside,
+accepting that many attempts may lose, while keeping enough to train and rebuild. The key question for each play
+will be whether the potential wins are large and frequent enough to outweigh the losses—not whether every attempt
+wins.
+I’ve added your priorities and intended alert behavior to your project memory.
+A few questions to pin down how this should work:
+1. About how many mesos do you have available now? And roughly how much would cover those training restocks
+plus enough to start trading again? Estimates are fine.
+2. When a promising scroll play has huge upside but uncertain resale evidence, would you rather the bot show it as a
+clearly labeled gamble, or leave it out until it has stronger evidence? What information would you need to decide?
+3. How should the system know you’re actively shopping? Would you prefer to turn on a “shopping session” yourself
+and end it when done, or have the bots infer it from your activity?
+4. When you say the bots can make changes needed to achieve the goal, does that include changing their own
+code, models, or schedules, provided they don’t spend real money? Or would you want some of those changes
+reviewed first?
+Ryan · message 276
+1. Currently 10.4m, and roughly 500k for a complete restock, though I don't usually need to do that often as right
+now, I am fully stocked, and the current goal is to make money for a while, then train.
+2. I would want it to show it as a clearly labeled gamble, and also show why. If its because its got 0 sales, tell me
+that. If it has very few sales, I want to know what it sold for so I know what I could possibly make.
+3. Ideally, it would know from me pressing on the turn on alerts button on my aramoflips website, and the same for
+me turning the alerts off by pressing the off button on the website.
+4. Yes, including all of those things. If there is research backed reasoning behind the change then by all means, the
+whole point is to get to a point where I can trust them.
+Assistant · message 284
+That’s clear: you want the opportunity shown, not hidden, with enough honest evidence for you to judge it. And the
+website’s alert switch should define when you’re shopping—not the bots guessing.
+MapleStory project interview · Historical transcript 3
+=== PAGE 4
+I’ve saved those details in your project memory.
+A few more to understand the boundaries:
+1. How much would you want to keep for rebuilding your market funds, in addition to the roughly 500k restock?
+Would you rather pick a fixed reserve, or have the bots recommend one?
+2. Suppose the bots find two plays: one has the highest estimated average profit, while another has a much bigger
+jackpot but uncertain or lower estimated average profit. Should they show both and let you choose, or prioritize one?
+3. For the bots to earn your trust, what would reassure you most before they make their own code or model changes:
+testing on historical data, a trial without affecting live alerts, the ability to roll back, an independent review, or
+something else?
+4. If the market feed goes stale while you’re shopping, should the system pause affected alerts and tell you, keep
+them on with a warning, or do something else?
+Ryan · message 287
+1. If possible, I’d like for the bots to be actively creating a fixed plan for any deviations that need to be made after
+repeated fails.
+2. Yes they should show me both, be clear and concise about them each so I can quickly read and decide. Good
+deals go quick in the market so when I am shopping I don’t want to have to read an entire report because by the time
+I am done, the deal is gone.
+3. All of the above, as well as not sending me to buy nonsense that's spiraling down as they have done, as well as
+buying secure profits, but they are so incredibly small from a large investment, which also happened recently.
+4. It should just make the necessary corrections, and let me know after. If its in my best interest and in the interest of
+the goal, it shouldn’t wait.
+Assistant · message 296
+That distinction is important: you want the bots to solve problems and tell you afterward, not interrupt you for every
+decision. But when you’re shopping, the opportunity itself needs to be readable almost instantly.
+I’ve added that to your project memory.
+A few details I still want to get right:
+1. About the plan after repeated failures: would you want it to specify things like when to change strategies, how
+much capital to reserve, and how to rebuild? Or are you picturing something different?
+2. If the bots detect stale data but can’t immediately fix the feed, should they temporarily pause affected alerts while
+they work on it, or keep them running with a prominent warning?
+3. You mentioned both falling-market buys and tiny profits on large investments. Which recent example frustrated
+you most, and what should the bots have done differently? Your recollection is enough; we can look up the details
+later.
+4. Roughly what would you consider an acceptable monthly cost for the AI and market tools together? I’m not asking
+you to change subscriptions—just trying to understand the target.
+Ryan · message 299
+1. Pretty much specifically those things. Like a hey, if this next one fails we can try this other cheaper item with
+cheaper scrolls to at least try to get back even.
+2. Pause affected alerts. I’d rather buy nothing than buy something that no one within the workforce has any idea
+how its currently performing in the market.
+MapleStory project interview · Historical transcript 4
+=== PAGE 5
+3. The 10-sais. I trusted the bot to set alerts. It set them for those Sai’s which cost me a lot of money after I
+purchased a lot of the alerts that went off for them. Overall large net loss. And I believe it was yesterdays shopping
+spree that I spent several million mesos for an estimated gain of only 127k profit after tax. And that ended up a loser
+as well because the price of stars plummeted and the ones I bought were never able to sell, so I’ve kept them for
+now as my character can use them.
+4. Preferably under $150 a month, willing to stretch that if it is worth it.
+Assistant · message 306
+That gives me a much better picture. The 10-Sai loss wasn’t just a bad trade—it was a failure of the system you
+relied on. And spending millions for a small projected gain left little room for prices to move against you.
+Your recovery plan should offer a cheaper next move when appropriate, but it shouldn’t assume a win is “due” after
+losses. It still needs to explain why the next move is worth taking.
+I’ve saved these priorities in your project memory.
+A few more questions:
+1. With roughly 10.4 million mesos, would you be comfortable putting most of it into one high-upside plan if the
+numbers supported it, or would you prefer the bots spread it across several different plays? Where should they draw
+that line?
+2. When you say a profit is too small for the investment, what makes it worthwhile to you: the amount of profit, the
+percentage return, how quickly it sells, or a combination? An example of a deal you’d be happy with would help.
+3. After this interview, what do you most want me to produce: a clear master brief for Lead, a practical plan for
+improving the existing system, an independent review of the bots’ work, or all three?
+Ryan · message 309
+1. Depends on what you mean. If you mean, I spend that entirety or majority on 1 pair of gloves that if one single
+failure ruins the entire project right at the start, I am not particularly interested in that. But if there are cheaper
+options. Like if I can spend a few hundred thousand or something on a handful of the same equip and then another
+1-2m on scrolls, to have multiple attempts on the same play then yes I am down.
+2. Both of the first two go hand in hand and those are the main ones. Amount of profit and % profit. Obviously with
+the goal of make the most money possible ASAP, time comes into it, but if I need to be a little more patient, I
+certainly can be if the price is right.
+3. All 3. I have the ability to make more API keys, and share the pool of 18k calls per day. I can increase the number
+of calls in that daily pool, if necessary. I want to know who would perform this best. If its grok, then lets keep pushing
+with grok. If Claude could do it better, then lets direct the funding there.
+Assistant · message 316
+That distinction matters: you’re open to a substantial batch of smaller attempts, but not one all-or-nothing bet on a
+single item. And you care about both mesos earned and return on the mesos committed.
+I’ll also compare Grok and Claude on what they can actually do in your setup, not declare one better based on
+reputation. I’ve saved those goals in your project memory.
+A few more questions:
+1. Could Claude currently access the same computer, market database, scripts, and API that the Grok bots use, or
+does it only see what you share through Notion and chat? If you’re unsure, that’s fine.
+2. Would you be comfortable with a hybrid setup—for example, Grok operating the existing system while Claude
+independently checks important decisions—or do you strongly prefer one provider handling everything?
+MapleStory project interview · Historical transcript 5
+=== PAGE 6
+3. At the end of the next one or two weeks, what would convince you we’ve made real progress? For example: a
+working scrolling-opportunity list, trustworthy alerts during shopping, a proven recovery plan, or actual realized profit.
+4. Do you know roughly what you’re currently spending each month on Grok, Claude, Notion, and the market API?
+Estimates are fine; we can work out the details later.
+Ryan · message 319
+1. As of right now only what I share through notion and chat. But I am willing to give it whatever access it needs for a
+fair chance in any competition.
+2. Ideally one provider, But I am certainly always going to go the way that progresses the mission better, faster, and
+further.
+3. All of what you mentioned. I need success in all categories to consider that progress. Otherwise we are in the
+same loop I’ve been working for like a month now.
+4. $200 on grok, $20 on Claude, $24 on notion and $65 on the market API
+Assistant · message 326
+That makes sense. You want all four pieces working together, not another month of isolated improvements. And
+while one provider is preferable, the result matters more than loyalty to a particular model.
+Your listed subscriptions total about $309/month, so reducing toward your preferred $150 means we’ll need to
+examine what each service actually contributes—not just optimize prompts.
+I’ve saved the provider and cost context in your project memory.
+A few more questions:
+1. Is $150/month a longer-term target, with the current spending acceptable temporarily while we test alternatives, or
+do you want to cut costs immediately?
+2. In a fair Grok-versus-Claude comparison, what matters most: finding better opportunities, making fewer mistakes,
+maintaining the system independently, using fewer resources, or some combination? Is there one that would decide
+the winner for you?
+3. With the Sai incident in mind: if an alert fires repeatedly for the same item, should the bots automatically adjust or
+pause it as your exposure grows—even if each individual listing still looks profitable?
+4. For the one-to-two-week goal, would you be comfortable judging the system on verified trades and a transparent
+trial, knowing no bot can guarantee profit in that period?
+Ryan · message 329
+1. Yes longer term. More funding is available if necessary. If it makes more sense to trade off where a majority goes,
+then so be it.
+2. Definitely not using fewer resources. More resources can only help refine. System maintenance independence is
+great making fewer mistakes is greater, and finding the money is the greatest.
+3. Yes absolutely.
+4. Whaat do you mean?
+Assistant · message 338
+Sorry—I phrased that poorly. I meant: judge the system by what actually happens when you use it, rather than by
+what the bots predict in reports.
+For example, over a week or two we’d track what you paid, scroll successes and failures, what sold after fees, what
+remains unsold, and whether alerts or recommendations made avoidable mistakes. That gives us a real result to
+compare with the bots’ claims.
+MapleStory project interview · Historical transcript 6
+=== PAGE 7
+I’m not suggesting that a transparent trial alone should count as success. I understand you want the working system
+*and* actual profit. My point is that a short trial could include bad luck, so we should distinguish a losing gamble from
+a broken recommendation.
+I’ve also saved your provider priorities and repeated-alert preference in your project memory.
+Does that approach make sense to you? And if the first week ends in a loss, what would make you willing to keep
+testing rather than conclude the system needs a different approach?
+Ryan · message 341
+Yes it does, and yes if I am at least being made aware of those decisions if it is just a trial period.
+Assistant · message 348
+Got it. A losing first week wouldn’t automatically end the trial, as long as you can see what decisions were made and
+why. I’ve saved that in your project memory.
+One distinction I want to clarify: during the trial, do you want to be told before the bots change things like alert prices
+or code, or can they make the change and tell you afterward? You would still make every in-game purchase and
+scrolling decision yourself.
+Ryan · message 351
+make the change and tell me afterward. not after the shopping session, but right after the change was made
+Assistant · message 358
+Understood: make the change, then notify you immediately—not at the end of the session. I’ve saved that distinction
+in your project memory.
+I think I understand your goal now. Let me check:
+You want a cohesive, largely autonomous market system that finds large, fast meso opportunities, especially
+through batches of equipment-scrolling attempts. It should show you both calculated opportunities and clearly
+labeled gambles, keep you out of stale or over-concentrated positions, and have a recovery plan when attempts fail.
+You control the shopping-session switch and perform every in-game action. The bots can improve the system
+without asking first, but must tell you immediately after a change; they can’t spend real money without approval.
+Within one or two weeks, you want the opportunities, alerts, recovery plan, and real-world results working
+together—not just another report.
+Then you want me to produce a brief for Lead, an improvement plan, and an independent review, including a fair
+Grok-versus-Claude assessment.
+Have I captured what you’re trying to achieve, or is anything important missing or wrong?
+Ryan · message 361
+Yes that is correct
+Assistant · message 363
+I’ll turn that into the brief, improvement plan, and independent review—starting with the current system and provider
+capabilities.
+MapleStory project interview · Historical transcript 7
