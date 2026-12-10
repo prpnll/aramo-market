@@ -1,0 +1,50 @@
+{
+ "changes": [
+  {
+   "at": "2026-12-10",
+   "text": "Plays and Status tabs added to aramoflips (v35)."
+  },
+  {
+   "at": "2026-12-10",
+   "text": "9 lucky-roll alerts drafted on mesos.watch (11517-11525), created switched off; caps are pre-patch and get reset from post-patch prices."
+  },
+  {
+   "at": "2026-12-10",
+   "text": "Scroll analysis v2: best scroll tier per slot with stop-and-sell, and the lucky clean-roll ladder."
+  },
+  {
+   "at": "2026-12-10",
+   "text": "Hit cards v34: big CH / FM ROOM, real room map with the seller's dot, bigger item."
+  },
+  {
+   "at": "2026-12-10",
+   "text": "Discord relay moved to the Amsterdam server; alerts reach the site in under half a second."
+  },
+  {
+   "at": "2026-12-10",
+   "text": "Collector moved to the Amsterdam server; the old box's collector is shut down."
+  }
+ ],
+ "problems": [
+  {
+   "text": "mesos.watch has published no data since the Dec 9 patch. All prices are pre-patch history; alerts stay off.",
+   "owner": "mesos.watch"
+  },
+  {
+   "text": "Trade-window fee 5% or 3%: UNKNOWN. Ryan to note mesos sent and received on his next trade.",
+   "owner": "Ryan"
+  },
+  {
+   "text": "Purchase limit on Ben's citizenship scroll shop: UNKNOWN.",
+   "owner": "Ryan"
+  },
+  {
+   "text": "Reserve 2.5M is provisional; recommendation comes with post-patch prices.",
+   "owner": "Claude"
+  },
+  {
+   "text": "The old box still sends the Ledger, Alerts and Shop tabs (and reads mesos.watch for the Alerts tab, which uses the shared call pool). Moving those jobs to the new server is open.",
+   "owner": "Claude"
+  }
+ ]
+}

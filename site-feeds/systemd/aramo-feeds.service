@@ -1,0 +1,19 @@
+[Unit]
+Description=Push Status and Plays feeds to aramoflips.com
+After=network-online.target
+Wants=network-online.target
+ConditionPathExists=/workspace/maple/hits-page/secrets/feed.secret
+
+[Service]
+Type=oneshot
+User=aramo
+WorkingDirectory=/workspace/maple/site-feeds
+ExecStart=/usr/bin/python3 -I /workspace/maple/site-feeds/push_feeds.py
+StandardOutput=append:/workspace/maple/site-feeds/feeds.log
+StandardError=append:/workspace/maple/site-feeds/feeds.log
+TimeoutStartSec=90
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/workspace/maple/site-feeds
+ProtectHome=true
+PrivateTmp=true

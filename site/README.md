@@ -20,3 +20,14 @@ v34 live: version 58a48bbc-2982-4aa4-ae6a-6b3a6dfb986a. Roll back: deploy versio
 - api/hits gains `card` {x,y,t,q,u,l,s}, decoded from the stored card URL with type checks. No D1 change.
 - Room maps and item icons load in the browser from mesos.watch (it returns 403 to Cloudflare's servers, so the Worker can't cache them).
 - Hits from before Dec 10 have no card data: no map, everything else shows.
+
+## v35 Plays + Status tabs (Dec 10, 2026)
+- `patch_v35.py` builds v35 from the committed v34 (git de26341). Output: worker/index.js (sha256 20f45c41...),
+  worker/patch_v35.spec.json, worker/patch_v35.flat.json (replacements on the encoded script, used by the in-connector deploy).
+- Live: version ae478fc6-6a70-4f6c-91a4-c6b79b6b882b. Roll back: deploy version 58a48bbc-2982-4aa4-ae6a-6b3a6dfb986a (v34).
+- New binding FEED_HASH (plain_text): SHA-256 of the server's feed.secret. It opens POST /box/plays and /box/status only.
+  BOX_HASH is unchanged because the old box still pushes the Ledger, Alerts and Shop tabs with it.
+- Feeds: the server's `aramo-feeds.timer` runs site-feeds/push_feeds.py every 2 min (status every run; plays when
+  site-feeds/plays.json changes, and hourly). plays.json comes from analysis/build_plays.py. Stored in D1 kv tab_plays / tab_status.
+- Status verdict "usable for alerts" = fresh post-patch listings (<15 min, mesos.watch's own seen_at) + collector answering +
+  relay connected + server report < 10 min old.

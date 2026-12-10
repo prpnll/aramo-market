@@ -50,3 +50,10 @@ Built Dec 10, 2026 from file names, docs and the process list on the old host (t
 - Site intake: Worker INGEST_HASH = sha256 of /workspace/maple/hits-page/secrets/ingest.secret (new secret made on the server Dec 10; the box's old one is dead).
 - Tested Dec 10: latest real alert replayed through the relay, accepted in 0.39 s, stored with exact price, seller, CH/room and mesos.watch's per-alert map card; test hit deleted. Pushes stay gated while the master switch is off.
 - mesos.watch's "usual" in Discord cards = its 7-day typical price.
+
+## aramoflips v35 feeds (Dec 10, 2026)
+- Server job `aramo-feeds.timer` (every 2 min, user aramo) pushes the Status and Plays tabs: /workspace/maple/site-feeds/
+  (push_feeds.py, plays.json, status_notes.json, feeds.log). Secret: /workspace/maple/hits-page/secrets/feed.secret (0600).
+- To update plays: run analysis/build_plays.py on the Mac, copy site-feeds/plays.json to the server. Notes: edit
+  site-feeds/status_notes.json and copy it over.
+- The old box is still running its Ledger/Alerts/Shop tab pushers (seen Dec 10 ~13:40 UTC); only its collector is off.
