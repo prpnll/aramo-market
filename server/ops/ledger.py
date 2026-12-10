@@ -16,6 +16,7 @@ MAPLE = Path(os.environ.get("MAPLE", "/workspace/maple"))
 LEDGER = Path(os.environ.get("LEDGER_CSV", MAPLE / "ledger.csv"))
 JOURNAL = LEDGER.with_name("ledger_journal.jsonl")
 TAGS = LEDGER.with_name("ledger_tags.json")
+STATUS_AT = LEDGER.with_name("ledger_status_at.json")   # line -> when Ryan last set its status by hand (beats older shop scans)
 MARKET_DB = Path(os.environ.get("MARKET_DB", MAPLE / "data" / "market.db"))
 HDR = ["date", "item", "variant", "qty", "buy price", "alert id", "status", "suggested list price", "sold price", "sale date"]
 STATUS_MAP = {"SOLD": "sold", "LISTED": "listed", "OPEN": "held", "HOLD": "held", "CONSUMED": "consumed"}
@@ -90,8 +91,14 @@ def _settag(line: int, tag: str) -> None:
     TAGS.write_text(json.dumps({str(k): v for k, v in sorted(t.items())}))
 
 
+def _now_berlin() -> str:
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    return datetime.now(ZoneInfo("Europe/Berlin")).strftime("%Y-%m-%d %H:%M")
+
+
 def _day(when: str | None) -> str:
-    return (when or time.strftime("%Y-%m-%d %H:%M"))[:10]
+    return (when or _now_berlin())[:10]
 
 
 # ---------------------------------------------------------------- writes (each returns a short text for the site card)
@@ -126,10 +133,10 @@ def sell(line, item, price, qty, fee=FEE_PCT, when=None, ref="") -> str:
             raise ValueError(f"line {line} holds {have}, not {qty}")
         if qty < have:                                    # split: the sold part becomes a new row, the rest stays open
             r[3] = str(have - qty)
-            rows.append([r[0], r[1], r[2], str(qty), r[4], r[5], "SOLD", r[7], str(price), when or time.strftime("%Y-%m-%d %H:%M")])
+            rows.append([r[0], r[1], r[2], str(qty), r[4], r[5], "SOLD", r[7], str(price), when or _now_berlin()])
             target = len(rows); _settag(target, tags().get(line, "flip"))
         else:
-            r[6], r[8], r[9] = "SOLD", str(price), when or time.strftime("%Y-%m-%d %H:%M")
+            r[6], r[8], r[9] = "SOLD", str(price), when or _now_berlin()
             target = line
         net = store_net(price * qty, fee)
         cash = latest_cash(rows)
@@ -183,11 +190,21 @@ def set_status(line, item, status, ref="") -> str:
         old = rows[line - 1][6].strip()
         if old.upper() == "SOLD":
             raise ValueError(f"line {line} is sold; log a correcting entry or ask Claude to fix a sold row")
+        sa = status_at(); sa[str(line)] = int(time.time())
+        tmp = STATUS_AT.with_suffix(".tmp"); tmp.write_text(json.dumps(sa)); os.replace(tmp, STATUS_AT)
         if old.upper() == status or (old.upper() == "HOLD" and status == "OPEN"):
-            return f"line {line} is already {STATUS_SET[status]}"
+            _journal({"ref": ref, "action": "status", "line": line, "from": old, "to": status, "same": True})
+            return f"line {line} stays {STATUS_SET[status]}; this now wins over older shop scans"
         rows[line - 1][6] = status; write(rows)
         _journal({"ref": ref, "action": "status", "line": line, "from": old, "to": status})
     return f"line {line} status {STATUS_MAP.get(old.upper(), old.lower() or 'held')} -> {STATUS_SET[status]}"
+
+
+def status_at() -> dict:
+    try:
+        return json.loads(STATUS_AT.read_text())
+    except (OSError, ValueError):
+        return {}
 
 
 def cash_check(amount, note="", when=None, ref="") -> str:
@@ -240,6 +257,7 @@ def shop_scan() -> dict:
 def apply_shop(out: list[dict], scan: dict) -> dict:
     pool = [dict(x, left=x["units"]) for x in scan["listings"]]
     extra = []
+    sa = status_at()
     for row in sorted([x for x in out if x["status"] in ("held", "listed")], key=lambda x: ({"flip": 0}.get(x["tag"], 1), -x["line"])):
         row["ledger_status"] = row["status"]; row["shop_listed_units"] = 0
         want = {m.group(1).lower(): int(m.group(2)) for m in ROLL_RE.finditer(row.get("note") or "")}
@@ -254,6 +272,10 @@ def apply_shop(out: list[dict], scan: dict) -> dict:
             if left == 0:
                 break
         n = row["qty"] - left
+        man = sa.get(str(row["line"]))
+        if man and (not scan.get("scan_at") or man >= scan["scan_at"]):
+            row["manual_status_at"] = man      # Ryan set this by hand after the scan: his status stands
+            continue
         row["shop_listed_units"] = n
         if n > 0:
             row.update(status="listed", sell=sorted(prices)[0] if prices else row["sell"], sell_kind="shop", shop_scan_at=max(seens) if seens else None)
@@ -269,8 +291,22 @@ def apply_shop(out: list[dict], scan: dict) -> dict:
             "scan_hm": time.strftime("%m-%d %H:%M", time.localtime(scan["scan_at"])) if scan.get("scan_at") else None}
 
 
+def sale_fees() -> dict:
+    """ledger line -> fee % of sales logged through the server (sell() records it in the journal). Older rows: 3%."""
+    fees = {}
+    if JOURNAL.exists():
+        for x in JOURNAL.read_text().splitlines():
+            try:
+                j = json.loads(x)
+            except ValueError:
+                continue
+            if j.get("action") == "sell" and j.get("line") and j.get("fee") in (3, 5):
+                fees[int(j["line"])] = j["fee"]
+    return fees
+
+
 def payload() -> dict:
-    rows, tg = read(), tags()
+    rows, tg, fees = read(), tags(), sale_fees()
     out = []
     for i, r in enumerate(rows[1:], start=2):
         item, raw = r[1].strip(), r[6].strip().upper()
@@ -279,11 +315,12 @@ def payload() -> dict:
         qty, buy_, sold, listp = to_int(r[3]) or 1, to_int(r[4]) or 0, to_int(r[8]), to_int(r[7])
         status = STATUS_MAP.get(raw, raw.lower() or "held")
         net = profit = None
+        fee = fees.get(i, FEE_PCT)
         if status == "sold" and sold is not None:
-            net = store_net(sold * qty); profit = net - buy_ * qty
+            net = store_net(sold * qty, fee); profit = net - buy_ * qty
         out.append({"line": i, "date": r[0].strip(), "item": item, "note": r[2].strip(), "qty": qty, "buy": buy_, "cost": buy_ * qty, "status": status,
                     "tag": tg.get(i, "flip"), "alert_id": to_int(r[5]), "sell": sold if status == "sold" else listp,
-                    "sell_kind": "sold" if status == "sold" else ("list" if listp else None), "sale_date": r[9].strip() or None, "net": net, "profit": profit})
+                    "sell_kind": "sold" if status == "sold" else ("list" if listp else None), "sale_date": r[9].strip() or None, "net": net, "profit": profit, "fee_pct": fee})
     try:
         shop = apply_shop(out, shop_scan())
     except Exception as e:

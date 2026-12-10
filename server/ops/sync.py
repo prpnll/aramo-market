@@ -94,7 +94,8 @@ def shop_feed() -> dict:
 
 def once(st: dict) -> str:
     now, body, did = time.time(), {}, []
-    lsig = f"{L.LEDGER.stat().st_mtime_ns}:{L.LEDGER.stat().st_size}:{shop_sig()}"
+    sa = L.STATUS_AT.stat().st_mtime_ns if L.STATUS_AT.exists() else 0
+    lsig = f"{L.LEDGER.stat().st_mtime_ns}:{L.LEDGER.stat().st_size}:{shop_sig()}:{sa}"   # status_at: a hand-set status re-syncs at once
     if lsig != st.get("lsig") or now - st.get("l_at", 0) > KEEPALIVE:
         led = L.payload()
         if led.get("shop"):
@@ -111,9 +112,9 @@ def once(st: dict) -> str:
         st["live_at"] = live_at
     if body:
         site("POST", "/box/tabs-sync", body)
-    if now - st.get("s_at", 0) > KEEPALIVE - 10:
+    if now - st.get("s_at", 0) > 110:               # rebuilt every ~2 min, pushed at least every ~4 min: the Shop tab calls >5 min STALE
         sf = shop_feed(); sh = h(sf["rows"])
-        if sh != st.get("sh") or now - st.get("s_push", 0) > KEEPALIVE:
+        if sh != st.get("sh") or now - st.get("s_push", 0) > 230:
             site("POST", "/box/shop-feed", sf); did.append(f"shop {len(sf['rows'])}"); st.update(sh=sh, s_push=now)
         st["s_at"] = now
     jsave(ST, st)
