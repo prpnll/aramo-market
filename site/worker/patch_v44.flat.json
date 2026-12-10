@@ -1,0 +1,1 @@
+[["const MANUAL_UNDO_S = 90,", "const MANUAL_UNDO_S = 15,"], ["Goes into the ledger 90 s after you log it; Undo works until then.", "Goes into the ledger 15 s after you log it; Undo works until then."], ["straight to the ledger after a 90 s undo window.", "straight to the ledger after a 15 s undo window (v44; was 90 s)."]]
