@@ -80,7 +80,43 @@ All use Lesser scrolls, so nothing can fail. The only risk is the sale price.
 
 **Also:** your 37 unsold rows (4.6M at cost) are part of recovery. Before buying new bases, check whether any held item fits a play above. The Pan Lids already do.
 
+## v2 additions (Dec 10): mixed routes and lucky clean rolls
+Script: `analysis/scroll_routes.py`. For every base, scroll family and clean starting roll, it picks the best move before every slot: Lesser, Intermediate, Greater, or stop and sell now, using the prices of partly scrolled copies too. Each route is also re-run on the last 7 days only. The table keeps only routes that pass every check in both windows. 21 do, out of 262 profitable routes; all are still pre-patch reference.
+
+### Routes that passed both windows (best first)
+| Buy (clean roll) | Route | Cash needed | Profit (14d / 7d) | Low case | Result sells/wk | Note |
+|---|---|---|---|---|---|---|
+| **Pan Lid W.DEF 45–46** | 7 Shield DEF Lesser | ~320–350k | ~67k / ~77k | ~48–56k | 23–48 | A better start than the usual 44 roll (40k). **Your 2 Pan Lids (W.DEF 46) fit this: about 67k each.** |
+| Pan Lid W.DEF 42–43 | 7 Shield DEF Lesser | ~235–255k | ~46–55k / ~60k | ~35–39k | 20–41 | Cheaper version. |
+| Squishy Shoes (Speed 0) | **1 Greater Speed first, then 4 Lessers** | ~40k (up to 440k on the rare lucky path) | ~107k / ~104k | ~17k | 8 | The mixed route beats Lessers only (29k). The Greater costs 11k; if it fails, you just continue with Lessers. |
+| Blue Moon Shoes Speed 3 | 5 Shoes Speed Lesser | ~99k | ~144k / ~144k | ~76k | 2 | Thin: the start is priced on 27 sales. |
+| Black Blue-Lined Shoes Speed 3 | 5 Shoes Speed Lesser | ~162k | ~69k / ~69k | ~32k | 8.5 | |
+| Wizard Wand M.ATK 66 | 7 Wand M.ATK Lesser | ~548k | ~142k / ~142k | ~34k | 4 | Mage item; the start is priced on 24 sales. |
+| Cromi M.ATK 86 | 7 Wand M.ATK Lesser | ~3.33M | ~213k / ~254k | ~67k | 24.5 | Big cash for the margin; ties up a third of the bankroll. |
+| Bazlud W.ATK 67 | 7 Lessers | ~729k | ~85k / ~96k | ~47k | 24.5 | |
+| Steel Slain W.ATK 32 (a low roll) | 2 Claw Attack Lesser, then **sell with 5 slots left** | ~528k | ~239k / ~394k | ~11k | 12.5 | Odd but consistent: 34-ATT 5-slot copies sell well. The thin low case says check post-patch first. |
+| Black Green-Lined Shoes, Brown Jangoon, Black Red-Lined, Old Raggedy Cape | 5 Lessers | 16–32k | 13–25k | 6–24k | 3–12 | The small, cheap, safe plays from v1, confirmed. |
+
+Left out as a data artifact: "Work Gloves + 1 Greater ACC, then sell". It says a failed 4-slot glove sells above a clean one, which doesn't make sense; I'll recheck it on post-patch data.
+
+The highest-profit routes overall (Lion's Fang, Steel Slain 36, Blue Calas, Olympus, all Intermediate chains) are **gambles**: 46–72% chance of a loss and worst cases of −1.5M to −4.6M. They're in `analysis/out/scroll_routes_14d.json` if you ever want one, but none fits a 10.5M bankroll with a 2.5M reserve.
+
+### Lucky clean rolls: the biggest price gaps in the market
+A clean copy one or a few points above the usual roll sells for far more than the usual one. Examples, median clean sale prices:
+
+| Item | Usual roll → price | Lucky roll → price (sold/wk) |
+|---|---|---|
+| Black Napoleon (LUK) | 3 → 300k (1,882/wk) | 4 → **1.45M** (129/wk) |
+| Steel Slain (W.ATK) | 34 → 1.36M | 36 → 3.2M (85/wk); 37 → 6.5M (42/wk) |
+| Sai (W.ATK) | 67 → 179k | 70 → 1.98M (104/wk); 71 → 3.9M (43/wk) |
+| Pink-Flowered Earrings (Crit Dmg) | 5 → 800k | 6 → 2.5M (48/wk) |
+| Shinkita (W.ATK) | 68 → 400k | 71 → 1.7M (51/wk) |
+| Olympus (W.ATK) | 70 → 70k | 74 → 1.45M (20/wk) |
+| Adamantium Avarice (W.ATK) | 29 → 69k | 32 → 1.29M (3.5/wk, thin) |
+
+**What this means for making money:** the gap itself isn't profit; these prices are fair. Profit comes when a seller lists a lucky roll near the usual-roll price, because they didn't check the stats. That's an **alert job**: a mesos.watch alert for "clean, roll ≥ X, price ≤ Y" on these items. Every hit is a resale at a known price, with no scrolling risk. Suggested limits once post-patch prices exist: buy at or below about 70% of the lucky roll's low-case (p25) price, so there's room for the 3% fee and a price dip.
+
 ## What happens next
 1. When post-patch sales start, re-run on post-patch data only and replace every number here. That's when plays become real calls.
 2. Answer the citizenship questions. If a Lv 52 route is realistic, it's the largest lever found so far, and it deserves its own plan: leveling time vs a 2.7M-per-glove margin.
-3. Add two-stage routes (one Greater first, then Lessers) and the cape and earring base-roll checks from the Dec 9 studies.
+3. Done in v2 (above). Next: turn the lucky-roll table into mesos.watch alerts (they stay off until you shop) once post-patch prices set the limits.
