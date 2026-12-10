@@ -111,10 +111,10 @@ def once(st: dict) -> str:
         st["live_at"] = live_at
     if body:
         site("POST", "/box/tabs-sync", body)
-    if now - st.get("s_at", 0) > 600:
+    if now - st.get("s_at", 0) > KEEPALIVE - 10:
         sf = shop_feed(); sh = h(sf["rows"])
-        if sh != st.get("sh") or now - st.get("s_at", 0) > 1800:
-            site("POST", "/box/shop-feed", sf); did.append(f"shop {len(sf['rows'])}"); st["sh"] = sh
+        if sh != st.get("sh") or now - st.get("s_push", 0) > KEEPALIVE:
+            site("POST", "/box/shop-feed", sf); did.append(f"shop {len(sf['rows'])}"); st.update(sh=sh, s_push=now)
         st["s_at"] = now
     jsave(ST, st)
     return ", ".join(did)

@@ -52,3 +52,9 @@ v34 live: version 58a48bbc-2982-4aa4-ae6a-6b3a6dfb986a. Roll back: deploy versio
   listing > 15 min, collector not answering). Checked in gateOpen at send time; returned by /api/alert-switch and /api/status.
 - Exposure: hit card line + push text "you hold N" from open flip rows of the same item. No limit applied.
 - POST /box/notice (feed secret): one push per key per 6 h, not switch-gated (system notices only).
+
+## v38 Plays sorting (Dec 10, 2026)
+- `patch_v38.py` builds v38 from v37 (git 90c0417). Page-only. Live version 18ef7c66; roll back to 9d151af1 (v37 with the
+  rotated hashes, safe for the server jobs).
+- Sort: best first (old grouped order), profit avg, low case, return, cash needed, loss chance; direction button; works inside
+  every filter; UNKNOWN values always last; choice kept per device (localStorage ps/pd). Cash and loss default to low-first.
