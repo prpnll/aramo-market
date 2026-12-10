@@ -11,7 +11,7 @@ import calendar, json, sqlite3, sys, time
 from pathlib import Path
 
 from common import MAPLE, PATCH_TS, STATE, jload, jsave, log, mw
-from guard_price import comparable, decide
+from guard_price import STEP, comparable, decide, price_rules
 
 GUARD = STATE / "guard.json"
 MODE = STATE / "guard_mode"
@@ -82,7 +82,7 @@ def plan(alerts, sales_by_item, rows, shop_by_item, names, ceilings, now) -> dic
             out[k] = {**base, "hold": "UNKNOWN: alert has no item name"}; continue
         if ceiling <= 0:
             out[k] = {**base, "hold": "UNKNOWN: alert has no price limit to guard"}; continue
-        sales = comparable([s for s in sales_by_item.get(a["item_id"], []) if start <= s["t"] <= now], a.get("rules"))
+        sales = comparable([s for s in sales_by_item.get(a["item_id"], []) if start <= s["t"] <= now], price_rules(a.get("rules")))
         held = held_units(a, name, rows, shop_by_item.get(a["item_id"], []), now)
         out[k] = {**decide(sales, held, ceiling, now, start), "name": name}
     return out
@@ -214,12 +214,12 @@ def replay(item: str, rules, start: int, end: int, sales: list, rows: list) -> l
     ceiling = max((int(r.get("buy") or 0) for _, r in buys), default=0)
     out = []
     for t, r in buys:
-        comp = comparable([x for x in sales if t - WINDOW <= x["t"] < t], rules)
+        comp = comparable([x for x in sales if t - WINDOW <= x["t"] < t], price_rules(rules))
         d = decide(comp, held_at(rows, t, item, rules), ceiling, t, t - WINDOW)
         paid = int(r.get("buy") or 0)
         out.append({"t": t, "paid": paid, "n7": d["n7"], "rate": d["rate"], "median": d["median"], "held": d["held"],
-                    "cap": d["cap"], "hold": d["hold"], "stopped": bool(d["hold"]) or (d["cap"] is not None and d["cap"] < paid),
-                    "ceiling": ceiling})
+                    "cap": d["cap"], "hold": d["hold"], "stopped": bool(d["hold"]) or (d["cap"] is not None and d["cap"] < paid and d["cap"] < ceiling // STEP * STEP),
+                    "ceiling": ceiling, "drop": d.get("drop")})
     return out
 
 
@@ -243,10 +243,10 @@ def replay_cli(argv):
     print(f"# Guard replay: {item} {json.dumps(rules)}\n")
     print(f"Window {argv[argv.index('--from') + 1]} to {argv[argv.index('--to') + 1]}. Sales are the 7 days before each buy "
           f"(pre-patch allowed in replay only). Ceiling stand-in: {out[0]['ceiling'] if out else 0:,} (highest price paid).\n")
-    print("| # | Buy (CET) | Paid | Sales 7d | ~/day | Median | Held | Guard limit | Hold | Stopped |")
-    print("|---|---|---|---|---|---|---|---|---|---|")
+    print("| # | Buy (CET) | Paid | Sales 7d | ~/day | Median | Drop/day | Held | Guard limit | Hold | Stopped |")
+    print("|---|---|---|---|---|---|---|---|---|---|---|")
     for i, r in enumerate(out, 1):
-        print(f"| {i} | {cet(r['t'])} | {r['paid']:,} | {r['n7']} | {r['rate']:.1f} | {_f(r['median'])} | {r['held']} | {_f(r['cap'])} | {r['hold'] or ''} | {'yes' if r['stopped'] else 'no'} |"
+        print(f"| {i} | {cet(r['t'])} | {r['paid']:,} | {r['n7']} | {r['rate']:.1f} | {_f(r['median'])} | {'-' if r['drop'] is None else format(r['drop'] * 100, '.1f') + '%'} | {r['held']} | {_f(r['cap'])} | {r['hold'] or ''} | {'yes' if r['stopped'] else 'no'} |"
               )
     k = next((i for i, r in enumerate(out, 1) if r["stopped"]), None)
     print()

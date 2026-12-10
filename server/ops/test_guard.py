@@ -133,5 +133,15 @@ class Replay(unittest.TestCase):
         self.assertEqual(out[1]["n7"], 2)
 
 
+    def test_replay_ceiling_clamp_is_not_a_stop(self):
+        from guard_hold import buy_time
+        t1 = buy_time("2026-11-30", "bought ~22:00")
+        sales = [{"t": t1 - 86400 * k - 60, "price": 400000, "qty": 1, "stats": {"watk": 67, "slots": 7}, "slots": 7, "owner": "x"} for k in range(7)]
+        rows = self.rows(1, price=245999)
+        out = guard.replay("Sai", {"watk": {"min": 67}, "slots": {"min": 7}}, t1 - 3600, t1 + 86400, sales, rows)
+        self.assertEqual(out[0]["cap"], 245000)
+        self.assertFalse(out[0]["stopped"])
+
+
 if __name__ == "__main__":
     unittest.main()

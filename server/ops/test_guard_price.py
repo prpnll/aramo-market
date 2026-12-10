@@ -1,6 +1,6 @@
 import unittest
 
-from guard_price import comparable, decide, matches
+from guard_price import comparable, decide, matches, price_rules
 
 NOW = 1797000000
 WEEK = NOW - 7 * 86400
@@ -49,6 +49,38 @@ class Pricing(unittest.TestCase):
     def test_outliers_dropped(self):
         out = comparable([S(300000)] * 5 + [S(1999999), S(40000)], None)
         self.assertEqual(sorted(x["price"] for x in out), [300000] * 5)
+
+
+    def test_comparable_is_fast_on_big_markets(self):
+        import time
+        sales = [S(300000 + (i % 50) * 1000) for i in range(10000)] + [S(5000000)]
+        t = time.time()
+        out = comparable(sales, None)
+        self.assertLess(time.time() - t, 0.5)
+        self.assertEqual(len(out), 10000)
+
+
+class Trend(unittest.TestCase):
+    def test_price_rules_band_min(self):
+        self.assertEqual(price_rules({"watk": {"min": 67}, "slots": {"min": 7}}), {"watk": {"min": 67, "max": 67}, "slots": {"min": 7, "max": 7}})
+        self.assertEqual(price_rules({"luk": {"min": 4, "max": 6}}), {"luk": {"min": 4, "max": 6}})
+        self.assertIsNone(price_rules(None))
+
+    def test_falling_market_holds(self):
+        sales = [S(330000, t=NOW - 3 * 86400)] * 5 + [S(240000, t=NOW - 12 * 3600)] * 5
+        d = decide(sales, 0, 400000, NOW, WEEK)
+        self.assertIsNone(d["cap"])
+        self.assertTrue(d["hold"].startswith("market falling ~"), d["hold"])
+
+    def test_slow_fall_lowers_limit(self):
+        sales = [S(306000, t=NOW - 3 * 86400)] * 5 + [S(300000, t=NOW - 6 * 3600)] * 5
+        d = decide(sales, 0, 400000, NOW, WEEK)
+        self.assertIsNone(d["hold"])
+        self.assertLess(d["cap"], 261000)
+
+    def test_rise_not_counted(self):
+        sales = [S(200000, t=NOW - 3 * 86400)] * 5 + [S(300000, t=NOW - 6 * 3600)] * 5
+        self.assertEqual(decide(sales, 0, 400000, NOW, WEEK)["cap"], 261000)
 
 
 if __name__ == "__main__":
