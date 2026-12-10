@@ -62,6 +62,7 @@ Built Dec 10, 2026 from file names, docs and the process list on the old host (t
 ## Server jobs that replaced the old box (Dec 10, 2026)
 The old box's switch runner, ledger_add.py/ledger_lib.py and shop pricing were never handed over, so these are new code in
 server/ops (deployed to /workspace/maple/ops, user aramo, logs in ops/logs, state in ops/state):
+- aramo-guard.timer (every 5 min, Dec 10 2026): guard.py sets each alert's price limit from post-patch sales of copies at the alert's own level, and holds an alert when there are < 5 such sales in 7 days, the market is falling > 3%/day, Ryan holds 2+ days of its sales, or the limit would fall below half its original. Writes state/guard.json; logs/guard.log. Mode in state/guard_mode: `watch` (deployed; switch ignores it, nothing edited) or `live` (switch obeys it; max_price edits logged to state/guard_edits.jsonl, undo with `python3 guard.py --rollback --since 2026-12-11T00:00Z`). Spec docs/superpowers/specs/2026-12-10-alert-guard-design.md; Sai replay reports/2026-12-10-guard-sai-replay.md.
 - aramo-switch.service: reads the site's on/off button + global hold every 10 s, pauses/resumes mesos.watch alerts, acks to the
   site. Policy holds pre-patch-cap lucky-roll alerts and alerts with < 3 post-patch item sales in 24 h, each with a reason.
 - aramo-bridge.service: hit-card taps (bought → ledger buy) and + Log entries → ledger.csv via ops/ledger.py (journal refs, lock).

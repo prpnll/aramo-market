@@ -1,0 +1,11 @@
+[Unit]
+Description=aramoflips alert guard (one run): post-patch price limits and holdings brake
+
+[Service]
+Type=oneshot
+User=aramo
+WorkingDirectory=/workspace/maple/ops
+ExecStart=/usr/bin/python3 -u guard.py
+StandardOutput=append:/workspace/maple/ops/logs/guard.log
+StandardError=append:/workspace/maple/ops/logs/guard.log
+TimeoutStartSec=240
