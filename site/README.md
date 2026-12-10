@@ -58,3 +58,8 @@ v34 live: version 58a48bbc-2982-4aa4-ae6a-6b3a6dfb986a. Roll back: deploy versio
   rotated hashes, safe for the server jobs).
 - Sort: best first (old grouped order), profit avg, low case, return, cash needed, loss chance; direction button; works inside
   every filter; UNKNOWN values always last; choice kept per device (localStorage ps/pd). Cash and loss default to low-first.
+
+## v39 (Dec 10, 2026): Scroll form item search
+- Typing in "Start a scroll job" → Item lists matching equipment; picking one fills stat, usual clean roll, slots and L/I/G gains (same gains as the scroll analysis). Paid/Budget stay blank; pre-patch usual price shown as a hint.
+- Item list: site/data/equip.json (1,218 equips, from equip_rolls + equip_roll_stats). Pushed with POST /box/equip (box password only), stored in kv "equip", served at GET /api/equip (public game data, cached 1 day).
+- Built by site/patch_v39.py from v38 (423ad9e). Live version e69fa165; rollback is 18ef7c66 (v38).
