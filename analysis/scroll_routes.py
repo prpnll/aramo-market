@@ -45,8 +45,8 @@ def p25(xs):
 
 con = sqlite3.connect(f"file:{sp.DB}?mode=ro", uri=True)
 END = con.execute("SELECT max(sold_at) FROM sales").fetchone()[0]
-START = END - DAYS * 86400
-WEEKS = DAYS / 7
+START = max(END - DAYS * 86400, int(os.environ.get("SINCE", "0")))  # SINCE: post-patch runs start at the patch
+WEEKS = (END - START) / (7 * 86400)
 names = dict(con.execute("SELECT item_id, name FROM items"))
 
 # scroll prices for this window, (slot, key, tier) -> (price, n, name)
