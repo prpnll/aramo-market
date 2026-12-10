@@ -291,6 +291,30 @@ Expected: 10 rows, one per Sai buy, and the last line `PASS: stopped by buy #k` 
 
 ---
 
+### Task 4b: Falling-market rule and pricing level (added after the Sai replay; spec "Pricing level" + "Falling-market rule")
+
+**Files:** Modify `server/ops/guard_price.py`, `server/ops/guard.py` (plan and replay use `price_rules`; replay `stopped` excludes the ceiling clamp). Test: `server/ops/test_guard_price.py`, `server/ops/test_guard.py`.
+
+**Interfaces:**
+- Produces:
+  - `price_rules(rules) -> dict|None`: a min-only key becomes `{"min": m, "max": m}`.
+  - `trend(sales, now) -> float|None`: drop per day, with None when unknown.
+  - `decide` gains the keys `"drop"` (float|None) and `"ref"` (int|None).
+  - `FALL_HOLD = 0.03`.
+- Hold copy (exact): `market falling ~{drop*100:.0f}%/day`.
+- Replay: `stopped = bool(hold) or (cap is not None and cap < paid and cap < ceiling)`.
+
+- [ ] **Step 1: Write the failing tests.**
+  - `test_price_rules_band_min`
+  - `test_falling_market_holds`: 5 sales at 330,000 three days ago and 5 at 240,000 in the last 12 h; hold starts `market falling ~`.
+  - `test_slow_fall_lowers_limit`: about 2%/day gives a cap below the flat-market cap, with no hold.
+  - `test_rise_not_counted`: older 200,000 and recent 300,000 give a cap of 261,000.
+  - `test_replay_ceiling_clamp_is_not_a_stop`.
+- [ ] **Step 2: Run them and watch them fail.**
+- [ ] **Step 3: Implement.**
+- [ ] **Step 4: Run the suite.** `cd server/ops && python3 -m unittest test_guard_price test_guard_hold test_guard` → OK.
+- [ ] **Step 5: Rerun the real Sai replay** (Task 4 step 5) → `PASS: stopped by buy #k`, k ≤ 5, by a hold or a non-clamp limit. Commit the report.
+
 ### Task 5: The switch obeys the guard in live mode
 
 **Files:**

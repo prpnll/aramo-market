@@ -53,6 +53,20 @@ Trust needs (goals.md L40): testing on historical data, a trial that does not af
 - **Alerts with stat rules** (e.g. `watk >= 67`, `slots >= 7`): sales whose `stats` JSON meets every rule, plus `slots`.
 - Outliers: a sale more than 5× or less than 1/5 of the median of the rest is dropped. The `sales` table stores no dirty/typo flag, so no other filter is applied. *(Builder-check answer.)*
 
+### Pricing level (added Dec 10 after the Sai replay, approved by Ryan)
+- **Copies are priced at the alert's own level.** For pricing, a rule with only a minimum (e.g. `watk >= 67`, `slots >= 7`) is read as exactly that value (67 attack, 7 slots), because higher copies sell for much more. 68- and 69-attack Sais sold at 2-4x the price of a 67. Holdings matching still uses the alert's own rules.
+
+### Falling-market rule (added Dec 10 after the Sai replay, approved by Ryan)
+- **Why:** the replay showed the Sai loss was a falling market, not too much stock. Exact 67/7 Sais fell from 421k (Nov 23) to 239k (Nov 30, buy day) to 156k (Dec 4), about 8% a day, while 40-74 sold daily.
+- **Trend:** `m24` = median of comparable sales in the last 24 h (needs at least 3), and `m7` = median over the window. `gap` = days between the mean sale time of the window and that of the last 24 h. If `gap >= 1`, `drop = 1 - (m24 / m7) ** (1 / gap)` per day; otherwise the trend is unknown and treated as 0. A rise is treated as 0 too, since the guard never counts on prices going up.
+- **Hold** when `drop > 3%` a day: `market falling ~{drop%:.0f}%/day`.
+- **Otherwise the limit is based on recent prices:**
+  - `ref = m24` if there are at least 3 recent sales, else `m7`.
+  - `resell_days = max(0.5, (held + 1) / rate)`.
+  - `expected = ref * (1 - drop) ** resell_days`.
+  - The base limit uses `expected` in place of the median: `expected × 0.97 − max(10% of expected, 20,000)`.
+- The stock brake and everything else below is unchanged.
+
 ### Matching holdings to an alert
 - The ledger's `alert id` column is filled on only 47 of 230 item rows, and the Sai rows have none. So matching is: rows with that alert id, **plus** rows with no alert id whose normalised item name equals the alert's item name and whose variant note meets the alert's rules where it can be read (e.g. "67 att, 7 slots").
 - A row that can't be placed under one alert counts toward every alert on that item. Over-counting holds sooner; that is the safe side.
@@ -91,7 +105,7 @@ Trust needs (goals.md L40): testing on historical data, a trial that does not af
 
 ### Proof: the Sai replay
 - `guard.py --replay 2026-11-29T00:00 2026-12-02T00:00 --alert-rules '{"watk":{"min":67},"slots":{"min":7}}' --item Sai` re-runs the rules at each of Ryan's Sai buys. The buy times come from the ledger's variant note ("bought ~23:27", CET) on the row's date. It uses only sales before that moment (pre-patch is allowed in replay only) and holdings from the ledger rows dated before it.
-- **Pass:** the replay holds or lowers the limit below the price Ryan paid before the 5th buy, and the report shows the numbers at each buy. If it doesn't stop the Sai, the thresholds are wrong; fix them before going any further.
+- **Pass:** the replay holds the alert, or sets a limit below the price Ryan paid that is not just the ceiling clamp, at or before the 5th buy. The report shows the numbers at each buy. If it doesn't stop the Sai, the thresholds are wrong; fix them before going any further.
 - The replay output is committed to `reports/2026-12-10-guard-sai-replay.md` and shown to Ryan.
 
 ## Tests (unit, stdlib unittest, like `audit/`)
