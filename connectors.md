@@ -42,3 +42,6 @@ A small SQLite extension (.mcpb) on the Mac, pointed at a copy of market.db, giv
 - Cloudflare changelog, optional OAuth scopes for the API MCP server: https://developers.cloudflare.com/changelog/post/2026-08-22-wrangler-mcp-optional-oauth-scopes/ (Aug 22, 2026)
 - Cloudflare Workers docs, roles and permissions: https://developers.cloudflare.com/workers/authorization/workers/ (no publish date)
 - claude.dev, Unhobbling agent harnesses (Dec 8, 2026) and The new rules of context engineering (Jul 24, 2026), which shaped how these files are written.
+
+## Plugins
+- Superpowers (obra/superpowers, Anthropic Directory): added by Ryan Dec 10, 2026. Skills for TDD, debugging, planning, brainstorming, code review. Loads only in sessions started after it was added.
