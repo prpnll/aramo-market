@@ -1,0 +1,218 @@
+[
+ {
+  "item_id": 1102008,
+  "item": "Black Napoleon",
+  "key": "luk",
+  "min_roll": 4,
+  "usual_roll": 3,
+  "usual_median": 299999,
+  "lucky_median": 1450000,
+  "lucky_p25": 1333333,
+  "lucky_per_wk": 129.0,
+  "max_price": 933000,
+  "rules": {
+   "luk": {
+    "min": 4
+   },
+   "slots": {
+    "min": 5,
+    "max": 5
+   }
+  },
+  "alert_id": 11517,
+  "active_after": false,
+  "paused": "user"
+ },
+ {
+  "item_id": 1472018,
+  "item": "Steel Slain",
+  "key": "watk",
+  "min_roll": 36,
+  "usual_roll": 34,
+  "usual_median": 1355555,
+  "lucky_median": 3200000,
+  "lucky_p25": 3088888,
+  "lucky_per_wk": 85.0,
+  "max_price": 2162000,
+  "rules": {
+   "watk": {
+    "min": 36
+   },
+   "slots": {
+    "min": 7,
+    "max": 7
+   }
+  },
+  "alert_id": 11518,
+  "active_after": false,
+  "paused": "user"
+ },
+ {
+  "item_id": 1332016,
+  "item": "Sai",
+  "key": "watk",
+  "min_roll": 70,
+  "usual_roll": 67,
+  "usual_median": 179499,
+  "lucky_median": 1977777,
+  "lucky_p25": 1849000,
+  "lucky_per_wk": 103.5,
+  "max_price": 1294000,
+  "rules": {
+   "watk": {
+    "min": 70
+   },
+   "slots": {
+    "min": 7,
+    "max": 7
+   }
+  },
+  "alert_id": 11519,
+  "active_after": false,
+  "paused": "user"
+ },
+ {
+  "item_id": 1032018,
+  "item": "Pink-Flowered Earrings",
+  "key": "crit_damage",
+  "min_roll": 6,
+  "usual_roll": 5,
+  "usual_median": 799999,
+  "lucky_median": 2500000,
+  "lucky_p25": 1999999,
+  "lucky_per_wk": 47.5,
+  "max_price": 1399000,
+  "rules": {
+   "crit_damage": {
+    "min": 6
+   },
+   "slots": {
+    "min": 5,
+    "max": 5
+   }
+  },
+  "alert_id": 11520,
+  "active_after": false,
+  "paused": "user"
+ },
+ {
+  "item_id": 1332015,
+  "item": "Shinkita",
+  "key": "watk",
+  "min_roll": 71,
+  "usual_roll": 68,
+  "usual_median": 400000,
+  "lucky_median": 1699499,
+  "lucky_p25": 1500000,
+  "lucky_per_wk": 51.0,
+  "max_price": 1050000,
+  "rules": {
+   "watk": {
+    "min": 71
+   },
+   "slots": {
+    "min": 7,
+    "max": 7
+   }
+  },
+  "alert_id": 11521,
+  "active_after": false,
+  "paused": "user"
+ },
+ {
+  "item_id": 1452007,
+  "item": "Olympus",
+  "key": "watk",
+  "min_roll": 74,
+  "usual_roll": 70,
+  "usual_median": 69999,
+  "lucky_median": 1452777,
+  "lucky_p25": 1399999,
+  "lucky_per_wk": 20.0,
+  "max_price": 979000,
+  "rules": {
+   "watk": {
+    "min": 74
+   },
+   "slots": {
+    "min": 7,
+    "max": 7
+   }
+  },
+  "alert_id": 11522,
+  "active_after": false,
+  "paused": "user"
+ },
+ {
+  "item_id": 1372007,
+  "item": "Cromi",
+  "key": "matk",
+  "min_roll": 86,
+  "usual_roll": 83,
+  "usual_median": 1400000,
+  "lucky_median": 2880000,
+  "lucky_p25": 2790000,
+  "lucky_per_wk": 70.5,
+  "max_price": 1952000,
+  "rules": {
+   "matk": {
+    "min": 86
+   },
+   "slots": {
+    "min": 7,
+    "max": 7
+   }
+  },
+  "alert_id": 11523,
+  "active_after": false,
+  "paused": "user"
+ },
+ {
+  "item_id": 1442007,
+  "item": "The Nine Dragons",
+  "key": "watk",
+  "min_roll": 78,
+  "usual_roll": 75,
+  "usual_median": 1100000,
+  "lucky_median": 2699900,
+  "lucky_p25": 2499999,
+  "lucky_per_wk": 17.5,
+  "max_price": 1749000,
+  "rules": {
+   "watk": {
+    "min": 78
+   },
+   "slots": {
+    "min": 7,
+    "max": 7
+   }
+  },
+  "alert_id": 11524,
+  "active_after": false,
+  "paused": "user"
+ },
+ {
+  "item_id": 1402008,
+  "item": "Lion's Fang",
+  "key": "watk",
+  "min_roll": 76,
+  "usual_roll": 73,
+  "usual_median": 140000,
+  "lucky_median": 1200000,
+  "lucky_p25": 999999,
+  "lucky_per_wk": 21.5,
+  "max_price": 699000,
+  "rules": {
+   "watk": {
+    "min": 76
+   },
+   "slots": {
+    "min": 7,
+    "max": 7
+   }
+  },
+  "alert_id": 11525,
+  "active_after": false,
+  "paused": "user"
+ }
+]

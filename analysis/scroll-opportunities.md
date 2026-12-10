@@ -119,4 +119,16 @@ A clean copy one or a few points above the usual roll sells for far more than th
 ## What happens next
 1. When post-patch sales start, re-run on post-patch data only and replace every number here. That's when plays become real calls.
 2. Answer the citizenship questions. If a Lv 52 route is realistic, it's the largest lever found so far, and it deserves its own plan: leveling time vs a 2.7M-per-glove margin.
-3. Done in v2 (above). Next: turn the lucky-roll table into mesos.watch alerts (they stay off until you shop) once post-patch prices set the limits.
+3. Done in v2 (above).
+4. **Lucky-roll alerts drafted (Dec 10):** 9 mesos.watch alerts, ids 11517–11525, created and **switched off** (`analysis/lucky-roll-alerts.json`). Each one matches only clean copies (all slots left) at or above the lucky roll, priced at or under 70% of that roll's pre-patch low-case sale price:
+   - Black Napoleon LUK ≥4 at ≤933k
+   - Steel Slain ATT ≥36 at ≤2.16M
+   - Sai ATT ≥70 at ≤1.29M
+   - Pink-Flowered Earrings Crit Dmg ≥6 at ≤1.40M
+   - Shinkita ATT ≥71 at ≤1.05M
+   - Olympus ATT ≥74 at ≤979k
+   - Cromi M.ATK ≥86 at ≤1.95M
+   - The Nine Dragons ATT ≥78 at ≤1.75M
+   - Lion's Fang ATT ≥76 at ≤699k
+
+   These caps are provisional. They get reset from post-patch prices before any of them is switched on.
