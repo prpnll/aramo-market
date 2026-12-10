@@ -1,0 +1,14 @@
+checked_at: 2026-12-10T20:53Z
+$ Cloudflare API (zone, registrar, subscriptions); mesos.watch GET /v1/credits (see alerts.txt); repo docs for the rest
+Cloudflare zone aramoflips.com: active, plan "Free Website", $0.
+Domain aramoflips.com: registered at Cloudflare Registrar, expires 2027-12-08, auto-renew on (renewal price UNKNOWN: not returned).
+Cloudflare account subscriptions: UNKNOWN (API returned HTTP 403; the connector lacks billing read).
+Workers + D1: free plan per migration.md L43; not contradicted by the zone/plan read above, billing not readable.
+DigitalOcean droplet aramo-collector: $12/month per systems.md "New home" and SETUP-STEPS.md L11. Actual invoice: UNKNOWN (no DigitalOcean access from Claude). Droplet backups (+$2.40) chosen or not: UNKNOWN.
+mesos.watch: plan Tycoon confirmed live (credits call, alerts.txt). Price $65/month per Ryan (interview L231); pool top-up price UNKNOWN (migration.md L21).
+Claude: $20/month per interview L231 and Notion audit memory (upgraded Dec 9). Current plan tier for this Claude Code usage: UNKNOWN (connectors.md L7).
+Notion: $24/month per interview L231. Not re-checked.
+Grok: $200/month per interview L231. Whether Ryan still pays it: UNKNOWN (migration.md L9 leaves it to Ryan).
+ChatGPT Plus: prepaid through Sep 2027 per Notion audit memory bullet 3; not a monthly cost now.
+Sum of confirmable-by-doc project costs (Claude 20 + Notion 24 + mesos.watch 65 + DO 12) = $121/month, under $150 — if Grok $200 is still paid the total is ~$321.
+No per-service cost/contribution tracking file, tab or report exists (searched repo for "cost per service", Status tab notes, Bank tab): none found.

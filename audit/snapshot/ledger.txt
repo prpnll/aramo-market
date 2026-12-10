@@ -1,0 +1,49 @@
+checked_at: 2026-12-10T20:52:02Z
+$ ssh aramo: ledger.csv shape, status counts, latest dates (read-only)
+date,item,variant,qty,buy price,alert id,status,suggested list price,sold price,sale date
+rows: 583
+-rw-r--r-- 1 aramo aramo 96437 Dec  9 20:26 ledger.csv
+-rw-r--r-- 1 root  root     19 Dec 10 18:12 ledger_status_at.json
+
+ops/state:
+total 300
+drwxr-xr-x 2 aramo aramo   4096 Dec 10 20:51 .
+drwxr-xr-x 5 aramo aramo   4096 Dec 10 14:51 ..
+-rw-r--r-- 1 aramo aramo  25300 Dec 10 20:47 alerts_live.json
+-rw-r--r-- 1 aramo aramo     16 Dec 10 14:52 bridge.json
+-rw-r--r-- 1 root  root  143391 Dec 10 17:35 equip.json
+status counts: {'SOLD': 180, '': 353, 'TRANSFER': 1, 'ADJUSTMENT': 1, 'HOLD': 31, 'CONSUMED': 11, 'OPEN': 6}
+first/last buy date: 2026-11-24 2026-12-09
+last sale_date: None
+rows dated 2026-12-10 or later: 0
+columns mentioning scroll: []
+ops/:
+__pycache__
+bridge.py
+common.py
+ledger.py
+logs
+state
+switch.py
+sync.py
+watcher.py
+
+ops/logs:
+bridge.log
+switch.log
+sync.log
+watcher.log
+alerts_live.json
+bridge.json
+equip.json
+items.json
+switch.json
+sync.json
+watcher.json
+
+checked_at: 2026-12-10T20:52:13Z
+$ ssh aramo: sale dates, unsold cost, journal location (read-only)
+rows with sale date: 180 | last sale date: 2026-12-09 04:09
+unsold-ish rows (HOLD/OPEN/blank): 390
+HOLD+OPEN cost at buy price x qty: 4603198
+{"539": 1796926364}ledger_journal.jsonl: not present on server (find -maxdepth 4) => no buy/sell has gone through the new ledger writer yet. ledger.csv last modified Dec 9 20:26 UTC.

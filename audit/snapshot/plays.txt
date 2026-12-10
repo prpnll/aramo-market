@@ -1,0 +1,69 @@
+checked_at: 2026-12-10T20:52:23Z
+$ ls/stat plays.json (Mac + server); head of analysis/scroll-opportunities.md; plays.json summary
+-rw-r--r--@ 1 ryan  staff  12289 Dec 10 12:05 analysis/scroll-opportunities.md
+-rw-r--r--@ 1 ryan  staff  32455 Dec 10 14:47 site-feeds/plays.json
+
+analysis/out:
+total 39552
+drwxr-xr-x@ 6 ryan  staff      192 Dec 10 12:01 .
+drwxr-xr-x@ 8 ryan  staff      256 Dec 10 14:32 ..
+-rw-r--r--@ 1 ryan  staff  9663766 Dec 10 12:01 scroll_plays_14d.json
+-rw-r--r--@ 1 ryan  staff  9222495 Dec 10 12:01 scroll_plays_7d.json
+-rw-r--r--@ 1 ryan  staff   716724 Dec 10 12:01 scroll_routes_14d.json
+-rw-r--r--@ 1 ryan  staff   640183 Dec 10 12:01 scroll_routes_7d.json
+-rw-r--r-- 1 aramo aramo 32455 Dec 10 13:47 /workspace/maple/site-feeds/plays.json
+2026-12-10 20:42:30 status 200
+2026-12-10 20:44:32 status 200
+2026-12-10 20:46:34 status 200
+2026-12-10 20:48:34 status 200
+2026-12-10 20:50:41 status 200
+plays.json top keys: ['built_at', 'basis', 'window_utc', 'note', 'fee', 'rates', 'plays', 'lucky', 'locked']
+  built_at: 1796910437
+  basis: pre-patch
+  window_utc: 2 items, labels {}
+  note: Pre-patch history (Nov 25 – Dec 9). Not current prices: every number gets re-run once post-patch sales exist.
+  fee: 0.03
+  plays: 30 items, labels {'RECOMMEND': 20, 'GAMBLE': 10}
+  lucky: 9 items, labels {'RECOMMEND': 9}
+  locked: 1 items, labels {'RECOMMEND': 1}
+--- analysis/scroll-opportunities.md (first 40 lines)
+# Scroll opportunities, v1 (Dec 10, 2026)
+
+**Status: PRE-PATCH REFERENCE.** Every number comes from Windia sales Nov 25 to Dec 9 15:00 UTC (the 14 days before the v3.0.0 maintenance). As of Dec 10 no post-patch sales or listings exist anywhere (checked on the server's market.db and the mesos.watch feed). A play below becomes a real call only after post-patch sales confirm its prices. Until then, buy nothing on this list.
+
+Script: `analysis/scroll_plays.py` (re-run any time; output in `analysis/out/`). Every number below can be traced to it.
+
+## How plays are priced
+- **Play** = buy a clean copy (all slots left, usual roll), use every slot on one scroll family and tier, sell the finished copy.
+- **Cost** = median sale of clean copies at the usual roll + slots × median sale of the scroll.
+- **Result value** = median sale of 0-slot copies with exactly that stat and nothing else scrolled, minus the 3% store fee. A finished state needs at least 3 sales, or it borrows the price of the next lower state and the play is labeled a gamble.
+- **Odds** (from the scroll text): Lesser 100%, Intermediate 60%, Greater 10%. Failed L/I/G never destroy the item. Chaos is left out (45% chance to destroy per attempt).
+- **Checks on every play:**
+  - the low case (25th-percentile sale prices)
+  - a 20% price drop
+  - the chance of a loss
+  - how many of the likely result sell per week
+  - the same play on the last 7 days only
+- **CALCULATED** means: every outcome is priced from its own sales, there's no loss chance at median prices, it stays profitable at the low price, and the result sells at least 2 a week. Anything else is a **GAMBLE**, with the reason given.
+
+## The big finding: citizenship-shop scrolls, not market scrolls
+At market scroll prices, scrolling gloves loses money. Gloves Attack Lesser sold for a median **650,000** each, so 5 of them on Work Gloves cost 3.25M, and the finished 5-ATT gloves sold for 3.05M. Glove plays using Intermediate and Greater lose more, with a 66–92% chance of a loss.
+
+The same scroll costs **40,000** at the Henesys or Kerning citizenship shop at grade 9 (Guardian of the Village, Lv 52). Since Nov 17 those shop scrolls can move between characters on the same account. With shop scrolls:
+
+| Play | Cost | Typical sale (after fee) | Profit each | Low case | Finished copies sold/week |
+|---|---|---|---|---|---|
+| Work Gloves + 5 Gloves Attack Lesser | 202,000 | ~2.96M | **~2.76M** | 2.60M | ~60 |
+| Dark Cleave + 5 Gloves Attack Lesser | 248,000 | ~3.10M | **~2.86M** | 2.74M | ~37 |
+| Blue Arten + 5 Gloves M.ATK Lesser | 220,000 | ~0.87M | ~0.65M | 0.56M | ~46 |
+| Blue Sauna Robe + 10 Overall STR Lesser (grade 7, Lv 42) | 476,000 | ~1.65M | ~1.17M | 0.71M | ~3.5 (GAMBLE: thin) |
+
+This is a different scale from everything else on the list, which tops out around 50–130k per item. It explains why the market scroll costs 650k: supply is gated by Lv 52 and grade 9.
+
+**Ryan's account, checked in game Dec 10:** Aramo is **Lv 40**, a Kerning City citizen at **Helpful Stranger (grade 3), 58.75%** of the way to grade 4. No Henesys progress. Mesos on hand: 10,491,442.
+- **To reach grade 9:** about 29,150 more contribution: 1,650 to finish grade 4, then 4,500 + 5,000 + 5,500 + 6,000 + 6,500. You also need Lv 52.
+- **Estimated time:** one daily plus the weekly earns about 2,100/week now and about 3,900/week by grade 8, so roughly **9–11 weeks**. ESTIMATE: it assumes one daily a day and the reward rates from the notes, and how many dailies are allowed per day is UNKNOWN.
+
+**Still UNKNOWN:**
+- Whether the shop has a daily or weekly purchase limit (open since Nov 26; I found none in the notes).
+- Whether the patch changed the shop.

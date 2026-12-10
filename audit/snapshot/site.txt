@@ -1,0 +1,41 @@
+checked_at: 2026-12-10T20:51:17Z
+$ curl -sI https://aramoflips.com ; curl -s https://aramoflips.com | grep version markers
+HTTP/2 404 
+date: Thu, 10 Dec 2026 20:51:17 GMT
+content-type: text/plain;charset=UTF-8
+server: cloudflare
+x-robots-tag: noindex, nofollow
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=[REDACTED]"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a67f20706be8f871-MAD
+alt-svc: h3=":443"; ma=86400
+
+   2 v13
+   2 v14
+   2 v15
+   1 v17
+   3 v19
+   2 v20
+   1 v21
+   1 v23
+   1 v24
+   1 v25
+login page: HTTP 200
+GET / : HTTP 200, 177990 bytes
+(HEAD / returns 404: the Worker answers GET only)
+
+checked_at: 2026-12-10T20:51:28Z
+$ Cloudflare API: GET /accounts/{id}/workers/scripts/maple-hits-relay/deployments
+latest deployment: 2026-12-10 18:17:59 UTC, version c700905d (100%) = v45 per site/README.md L71; rollback c5e3e268 (v44) recorded.
+
+checked_at: 2026-12-10T20:52Z
+$ D1 maple-hits (read-only SELECTs; PIN hash and session key rows deliberately not copied here)
+tables: hits, kv, manual_entries, push_subs, scroll_jobs, scroll_steps, shop_feed, taps
+counts: hits 29 (newest hit 2026-12-08 10:35 UTC, 0 fixtures), taps 0, manual_entries 7, push_subs 2, scroll_jobs 0, scroll_steps 0, shop_feed 1
+manual_entries: 7 x kind=status, all written ok, 2026-12-10 18:00-18:10 UTC (hand-set ledger status). No buy/sell/scroll entries.
+kv switch: state=off, last pressed 2026-12-08 ~17:03 UTC (pressed_at 1796749416). Server ack: applied, 0 of 54 active, held [], fails [].
+kv bankroll: cash 10,488,345 at 2026-12-09 (src: in-game reconcile by Ryan); reserve 2,500,000 "provisional" set by Ryan Dec 9; history empty.
+kv tab_plays: built 2026-12-10 ~13:07 UTC, basis "pre-patch", window Nov 25 - Dec 9 15:00, note "Not current prices: every number gets re-run once post-patch sales exist", fee 0.03.
+kv tab_status (pushed 2026-12-10 20:50 UTC): collector active; relay active, last_forward_at null; listings newest_seen_at null, post_patch_rows 0; sales post_patch_rows 0; API last call 200, 11,021 of 18,000 left, 269 calls/1h, 0 failed.
+  status "changes" list: 10 entries dated 2026-12-10 (server takeover, global hold v37, watcher, Bank+Scroll tabs v36, Plays+Status v35, 9 lucky-roll alerts drafted off, scroll analysis v2, hit cards v34, relay move, collector move).
+  status "problems" list: mesos.watch no data since patch (alerts stay off); trade-window fee UNKNOWN (Ryan); Ben's scroll shop limit UNKNOWN (Ryan); reserve 2.5M provisional, recommendation comes with post-patch prices (Claude); Shop list prices UNKNOWN until 3 post-patch sales.

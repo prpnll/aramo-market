@@ -1,0 +1,32 @@
+checked_at: 2026-12-10T20:50:15Z
+$ ssh aramo sqlite3 -readonly /workspace/maple/data/market.db < fresh.sql   (patch reopen = 2026-12-09 19:00 UTC; freshness judged by seen_at/sold_at)
+  sql> .mode line
+  sql> SELECT datetime(max(seen_at),'unixepoch') AS newest_listing_seen_at_utc, datetime(max(last_seen),'unixepoch') AS newest_listing_last_seen_utc FROM listings;
+  sql> SELECT datetime(max(sold_at),'unixepoch') AS newest_sale_sold_at_utc, datetime(max(fetched_at),'unixepoch') AS newest_sale_fetch_utc FROM sales;
+  sql> SELECT count(*) AS listings_post_patch FROM listings WHERE seen_at >= strftime('%s','2026-12-09 19:00:00');
+  sql> SELECT count(*) AS sales_after_patch_reopen FROM sales WHERE sold_at >= strftime('%s','2026-12-09 19:00:00');
+  sql> SELECT count(*) AS sales_last_24h FROM sales WHERE sold_at >= strftime('%s','now','-1 day');
+  sql> SELECT datetime(max(ts),'unixepoch') AS last_api_call_utc FROM api_calls;
+  sql> SELECT status, count(*) AS calls_last_hour FROM api_calls WHERE ts >= strftime('%s','now','-1 hour') GROUP BY status;
+  sql> SELECT quota_day, daily_limit, server_remaining, our_market_calls, refused_429 FROM quota_daily ORDER BY quota_day DESC LIMIT 2;
+  newest_listing_seen_at_utc = 2026-12-09 15:00:25
+newest_listing_last_seen_utc = 2026-12-10 14:53:28
+newest_sale_sold_at_utc = 2026-12-09 15:00:23
+  newest_sale_fetch_utc = 2026-12-10 14:32:24
+listings_post_patch = 0
+sales_after_patch_reopen = 0
+sales_last_24h = 0
+last_api_call_utc = 2026-12-10 20:50:11
+         status = 200
+calls_last_hour = 269
+       quota_day = 2026-12-10
+     daily_limit = 18000
+server_remaining = 11021
+our_market_calls = 5249
+     refused_429 = 8
+
+       quota_day = 2026-12-09
+     daily_limit = 18000
+server_remaining = 8101
+our_market_calls = 9838
+     refused_429 = 47

@@ -1,0 +1,36 @@
+checked_at: 2026-12-10T20:48:33Z
+$ ssh aramo systemctl is-active ...; list-timers; uptime; df
+aramo-collector: active since Thu 2026-12-10 08:50:25 UTC
+aramo-relay: active since Thu 2026-12-10 10:13:02 UTC
+aramo-switch: active since Thu 2026-12-10 14:52:19 UTC
+aramo-bridge: active since Thu 2026-12-10 18:15:02 UTC
+aramo-sync: active since Thu 2026-12-10 18:15:50 UTC
+Thu 2026-12-10 20:51:33 UTC 2min 56s Thu 2026-12-10 20:46:33 UTC  2min 3s ago aramo-heartbeat.timer          aramo-heartbeat.service
+Thu 2026-12-10 20:51:33 UTC 2min 56s Thu 2026-12-10 20:46:33 UTC  2min 3s ago aramo-watcher.timer            aramo-watcher.service
+-                                  - Thu 2026-12-10 20:48:34 UTC       2s ago aramo-feeds.timer              aramo-feeds.service
+ 20:48:36 up 12:23,  1 user,  load average: 0.82, 0.79, 0.82
+/dev/vda1        48G  7.3G   41G  16% /
+alerts
+analysis
+briefs
+collector
+data
+flip-scout
+hits-page
+ledger.csv
+ledger_status_at.json
+ledger_tags.json
+ops
+private
+site-feeds
+ls: cannot access '/workspace/maple/backups': No such file or directory
+/workspace/maple/data:
+total 3174860
+drwxr-xr-x  2 aramo aramo       4096 Dec 10 08:47 .
+drwxr-xr-x 12 aramo aramo       4096 Dec 10 18:12 ..
+-rw-r--r--  1 aramo aramo 3239526400 Dec 10 20:46 market.db
+-rw-r--r--  1 aramo aramo      32768 Dec 10 20:47 market.db-shm
+-rw-r--r--  1 aramo aramo   11482472 Dec 10 20:48 market.db-wal
+no crontab for aramo
+e2scrub_all
+sysstat

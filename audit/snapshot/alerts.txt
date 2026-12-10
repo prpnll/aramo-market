@@ -1,0 +1,12 @@
+checked_at: 2026-12-10T20:51:05Z
+$ GET https://api.mesos.watch/v1/credits ; GET /v1/alerts ; GET /v1/listings?limit=50 (token from keychain, never printed)
+credits: {"credits":0,"monthly":3666,"monthly_max":5000,"total":3666,"plan":"tycoon","plan_name":"Tycoon","alerts_max":100,"resets_at":1797624044,"free":false}
+alerts total: 54 | have: 54 | running: 0 | limit: 100
+active true: 0
+paused reasons: {'user': 54}
+most recent alert send (UTC): 2026-12-08 10:35
+sends in last 24h: 0
+alerts created/edited after 2026-12-10 00:00 UTC (created_at): 9
+--- newest listings from the API right now (upstream freshness check):
+rows: 0 | newest seen_at UTC: none | keys: ['complete', 'generated_at', 'latest_seq', 'listings', 'next_before', 'world']
+retry without world param at 2026-12-10T20:51:16Z: rows 0 latest_seq 0 complete True  => upstream feed is serving nothing

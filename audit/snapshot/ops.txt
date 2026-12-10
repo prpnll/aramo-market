@@ -1,0 +1,45 @@
+checked_at: 2026-12-10T20:52:51Z
+$ ssh aramo: line counts + last 40 lines of each ops log; watcher/switch state json
+=== logs/bridge.log (12 lines)
+2026-12-10 14:52:20 bridge first start: existing taps up to id 0 left as they are
+2026-12-10 14:52:20 bridge started
+2026-12-10 17:53:31 bridge started
+2026-12-10 18:01:48 manual 1 status Mokbi Throwing Stars: written line 539 is already held
+2026-12-10 18:02:51 manual 2 status Mokbi Throwing Stars: written line 539 is already held
+2026-12-10 18:09:46 manual 3 status Mokbi Throwing Stars: written line 539 is already held
+2026-12-10 18:09:46 manual 4 status Mokbi Throwing Stars: written line 539 is already held
+2026-12-10 18:09:46 manual 5 status Mokbi Throwing Stars: written line 539 is already held
+2026-12-10 18:09:46 manual 6 status Mokbi Throwing Stars: written line 539 is already held
+2026-12-10 18:11:51 manual 7 status Mokbi Throwing Stars: written line 539 is already held
+2026-12-10 18:12:44 bridge started
+2026-12-10 18:15:03 bridge started
+=== logs/switch.log (2 lines)
+2026-12-10 14:52:20 switch job started
+2026-12-10 14:52:22 switch off, hold on: 0/54 alerts on, 0 held, 0 failed
+=== logs/sync.log (12 lines)
+2026-12-10 14:52:20 sync started
+2026-12-10 14:53:39 sync started
+2026-12-10 14:57:14 pushed: ledger 229 rows
+2026-12-10 15:50:14 sync started
+2026-12-10 15:58:33 pushed: ledger 229 rows, alerts 54
+2026-12-10 16:59:16 pushed: ledger 229 rows, alerts 54
+2026-12-10 18:00:33 pushed: ledger 229 rows
+2026-12-10 18:12:44 sync started
+2026-12-10 18:15:03 sync started
+2026-12-10 18:15:50 sync started
+2026-12-10 19:03:56 pushed: ledger 228 rows
+2026-12-10 20:06:54 pushed: ledger 228 rows
+=== logs/watcher.log (6 lines)
+2026-12-10 14:52:29 fresh listings 0, post-patch sales 0, streak 0, back no
+2026-12-10 15:55:40 fresh listings 0, post-patch sales 0, streak 0, back no
+2026-12-10 16:57:38 fresh listings 0, post-patch sales 0, streak 0, back no
+2026-12-10 17:59:43 fresh listings 0, post-patch sales 0, streak 0, back no
+2026-12-10 19:02:29 fresh listings 0, post-patch sales 0, streak 0, back no
+2026-12-10 20:04:41 fresh listings 0, post-patch sales 0, streak 0, back no
+=== state/switch.json
+{"nonce": "9f5fab49fc354d3b8ee30821", "hold": true, "listed_at": 1796935649, "active": 0}
+=== state/watcher.json
+{"streak": 0, "last_log": 1796933081, "last_fresh": 0}
+=== grep pause/resume/hold decisions in switch.log
+1
+2026-12-10 14:52:22 switch off, hold on: 0/54 alerts on, 0 held, 0 failed

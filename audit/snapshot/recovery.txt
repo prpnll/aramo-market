@@ -1,0 +1,21 @@
+checked_at: 2026-12-10T20:52:45Z
+$ search for a recovery plan: repo docs, analysis, site source, plays.json, Notion audit tree
+FOUND analysis/scroll-opportunities.md L67-81 '## Recovery plan: when an attempt goes wrong' (v1, Dec 10 12:05, PRE-PATCH REFERENCE):
+  | **Lesser plays can't fail, so "going wrong" means the finished item doesn't sell.**
+  | 1. List at the median from the table.
+  | 2. After 24 hours unsold, drop to halfway between the median and the low case.
+  | 3. After 48 hours, drop to the low case. Its profit is still positive for every calculated play except Blue Icarus.
+  | 4. If that doesn't sell within 72 hours, hold and log it as unsold stock. Don't sell below cost unless the reserve needs the cash.
+  | 
+  | **Intermediate and Greater gambles (shield accuracy):**
+  | - Decide before each scroll, not after.
+  | - If the first 3 Intermediate scrolls on a 7-slot shield give 0–1 passes, stop paying for Intermediates and finish the remaining slots with Lessers. The item is now a cheaper Lesser play with a known result, and you stop the bleeding instead of chasing.
+  | - Never take a gamble when its worst case would cut into the reserve (2.5M provisional).
+  | 
+  | **After 2 losing plays in a row of the same type:** switch to the cheapest calculated play (Black Green-Lined Shoes: 28k cost, about 12 a week) until a post-patch price check shows the bigger play still works.
+  | 
+  | **Also:** your 37 unsold rows (4.6M at cost) are part of recovery. Before buying new bases, check whether any held item fits a play above. The Pan Lids already do.
+FOUND site/worker/index.js (live v45 Scroll tab): hint shown when 3+ Intermediate scrolls give 0-1 passes: 'the recovery plan says finish the remaining slots with Lessers instead of chasing.'
+plays.json mentions of 'recover': 0
+Notion Maplestory Market Audit (23 child pages, fetched 2026-12-10): no recovery-plan page.
+Not found: a recovery view on the Status/Bank tabs; a plan that uses confirmed cash + commitments at the time of loss; any record that the plan was ever triggered (no scroll_jobs/scroll_steps rows in D1, see site.txt).
