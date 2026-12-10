@@ -41,3 +41,4 @@ Built Dec 10, 2026 from file names, docs and the process list on the old host (t
 - Token: Mac keychain (`mesos.watch-api`), copied once to the server file `/workspace/maple/private/mesos_watch_token.txt` (0600, user aramo). `alerts/token_loader.py` on the server is a new minimal replacement; the original was not in the handoff.
 - Started Dec 10 08:47 UTC with only the collector. Alert switching, the site feeders and the ledger bridge are NOT running yet.
 - The API blocks Python's default User-Agent with 403; the collector sends `windia-market-collector/1`, which works.
+- Old box collector: shut down by Ryan (confirmed Dec 10, 2026). The new server is the only collector using the 18,000-call pool.
