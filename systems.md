@@ -72,5 +72,5 @@ server/ops (deployed to /workspace/maple/ops, user aramo, logs in ops/logs, stat
 - Secrets: hits-page/secrets/box.secret and switch.secret (0600). Worker BOX_HASH/SWITCH_HASH rotated to these, which locks the
   old box out. Site version with the new hashes: 9d151af1 (code = v37). Units in server/systemd.
 - Old box: fully powered off per Ryan (confirmed Dec 10, 2026, after the server took over its jobs).
-- aramoflips.com is on v47 (Dec 11, 2026): nothing is readable without the PIN. Version history and rollbacks in site/README.md.
+- aramoflips.com is on v48 (Dec 11, 2026): nothing is readable without the PIN; sign-ins last 30 days. Version history and rollbacks in site/README.md.
 - Ledger status set by hand: server keeps /workspace/maple/ledger_status_at.json (line -> time). A hand-set status beats any older shop scan; a newer scan wins again. Sale fees per row come from ledger_journal (sell entries); older rows use 3%.

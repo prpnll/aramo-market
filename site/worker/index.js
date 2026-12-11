@@ -198,10 +198,11 @@ async function pushAll(env, hit) {
   return out.map(o => o.status === 'fulfilled' ? o.value : 'err');
 }
 
-// ---- Root login (v11; IPv6 counted per /64): the bare URL asks for Ryan's PIN once, then sets a 1-year HttpOnly session cookie. Same PBKDF2 hash record as the ON gate (kv 'pin'),
+// ---- Root login (v11; IPv6 counted per /64): the bare URL asks for Ryan's PIN, then sets a 30-day HttpOnly session cookie (v48; was 1 year). Same PBKDF2 hash record as the ON gate (kv 'pin'),
 // but its own wrong-try counters: 5 wrong per IP -> 15 min lock; 20 wrong across all IPs per 15 min -> login locked for the rest of the window.
 // The session never turns the switch ON: that still asks for the PIN again. Changing the PIN signs every session out (the MAC covers the PIN salt).
-const COOKIE = '__Host-ms', SESS_S = 365 * 86400, LG_IP_MAX = 5, LG_GLOBAL_MAX = 20, LG_LOCK_S = 900;
+const COOKIE = '__Host-ms', SESS_S = 30 * 86400,   // v48: 30-day sign-ins (was 1 year)
+  LG_IP_MAX = 5, LG_GLOBAL_MAX = 20, LG_LOCK_S = 900;
 const ROOT_OPEN = ['/sw.js', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/icon-maskable-192.png', '/icon-maskable-512.png', '/apple-touch-icon.png', '/apple-touch-icon-v17.png'];   // no data in these; the manifest fetch carries no cookie
 const ROOT_AUTH = ['/', '/api/me', '/api/vapid', '/api/subscribe', '/api/unsubscribe', '/api/testpush', '/api/pin', '/api/switch', '/api/hits', '/api/ledger', '/api/alerts', '/api/tap', '/api/manual', '/api/manual/undo', '/api/shop', '/api/plays', '/api/status', '/api/bankroll', '/api/scroll', '/api/scroll/job', '/api/scroll/step', '/api/scroll/void', '/api/scroll/close', '/api/hold', '/api/equip', '/api/itemlist'];
 let _sc = { t: 0, key: null, salt: null };
@@ -223,6 +224,7 @@ async function hasSession(req, env) {
   if (!c) return false;
   const [exp, rnd, sig] = c.slice(COOKIE.length + 1).split('.');
   if (!exp || !rnd || !sig || !(+exp > now())) return false;
+  if (+exp > now() + SESS_S + 60) return false;      // v48: a cookie from the old 1-year rule is refused, so the PIN is asked again
   const info = await sessInfo(env);
   if (!info.key || !info.salt) return false;       // no PIN set -> no sessions can exist
   return eq(await mac(info, exp + '.' + rnd), sig);
