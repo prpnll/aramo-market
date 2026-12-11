@@ -14,3 +14,16 @@
 - Dec 11, 2026: Ryan's request sent to metaroad.gg@gmail.com (automated reading of database and patch notes, API/export,
   use in analysis, showing credited excerpts inside the PIN-locked site, linking/embedding tools). Promised: nothing public,
   no resale, no training, no competing database, once a day or less. Awaiting answer; nothing pulled until then.
+
+## Nexon's rules on using bot-gathered market data (checked Dec 11, 2026)
+
+Source read: Nexon America Terms of Service, effective Aug 13 2025 (playersupport.nexon.com, article 39101432187156), section V Code of Conduct. It covers Nexon's PC games, so MapleStory Classic World is assumed covered; no Classic World-specific supplement was found (UNKNOWN whether one exists; looked at Nexon support search results and the MapleStory support site).
+
+- Forbidden for the player themself: bots, macros, robot play, third-party software that changes the game or does tasks for you; any robot, spider or manual/automatic process that retrieves, indexes or data-mines the Services or their content; data-mining utilities that read information the game generates; account sales.
+- No clause about association, accomplices, or using/benefiting from data someone else gathered. The only "facilitate or promote" wording is about posted content (illegal content, piracy etc.), not data use.
+- Nexon keeps broad discretion: conduct is judged "in Nexon's sole discretion", and accounts can be suspended on a reasonable belief of a breach.
+- Conclusion: buying mesos.watch or meso.watch data is not named as a breach; the people running the scanners carry the rule-breaking. Residual risk is UNKNOWN but low (no reported bans for using price sites found). Our own collector calls mesos.watch's API, never Nexon's servers or game client.
+
+## Source decision (Ryan, Dec 11, 2026)
+
+Use mesos.watch AND meso.watch together. Different collection methods (scanner bots vs player-shared recordings), same market; more coverage makes the product better and keeps prices flowing if one goes dark. meso.watch joins once Grant clears the bot check, within Ryan's promises (personal use, nothing public, at most one fetch an hour, credit MesoWatch).
