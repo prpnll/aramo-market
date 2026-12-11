@@ -78,3 +78,5 @@ route (every edit is a new version in training_routes) and a speedrun timer (run
 Tables from site/v49_schema.sql; route '1-10' v1 seeded from site/v49_seed.json. Roll back: deploy bbb89727 (v48); the tables
 can stay. Tested on a local copy at phone size: start/split/undo/skip/reset/finish, PB and best-segment marks, a run surviving a
 reload, and the editor (add, move, note-only steps, duplicate-name check, new version). Not tested live: a real run with the PIN.
+
+- v50 (Dec 12, 2026): one PIN at the door. A signed-in session turns alerts ON without asking again; the page no longer starts read-only; changing the PIN still needs the old PIN ("Change PIN" link under the switch). Train tab: a run walks the route step by step with one Done button; finishing a checkpoint step records the split by itself; the route's last step must be a checkpoint. Route '1-10' v2 (52 steps, 5 checkpoints) from site/v50_route.json. Built by site/patch_v50.py from v49 (35e5eba). Live fa7e671d; rollback e62c0b37 (v49). Checked: / shows only the PIN form; /api/training and /api/switch without a session get 401.

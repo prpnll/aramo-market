@@ -1,5 +1,8 @@
 # Level 1 → 10, fastest route (MapleStory Classic World)
 
+> **Updated Dec 12, 2026:** the up-to-date, step-by-step version (52 steps, 5 timer checkpoints) is the Train tab on aramoflips.com, stored in `site/v50_route.json`. It corrects this page in places: Phil's Call turns in at level 10, not 8; you can't walk back to Mushroom Town after A Split Road; Pig's Head is ~1%, so Teo's second quest is optional. Follow the Train tab.
+
+
 Built Dec 12, 2026 from six fan guides and quest databases (sources at the bottom). Most were written for v1.0.0, before the
 December v3.0 update. Anything marked **check** disagreed between sources or isn't confirmed for v3.0.
 
