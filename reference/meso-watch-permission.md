@@ -26,3 +26,4 @@ script, crawler or AI system from collecting its data, unless MesoWatch gives wr
 - llms.txt and robots.txt load. The API, MCP and markdown pages all return HTTP 403 with a Cloudflare "Just a moment..."
   challenge to a plain script (from Ryan's Mac, user agent "aramo-analyst/1.0 (personal)"). Not bypassed. Needs Grant to
   allow our client (e.g. a skip rule for /api/v1, /mcp and markdown requests, or a key).
+- Dec 11, 2026: reply sent to Grant (same thread) asking him to let "aramo-analyst/1.0 (personal)" past the bot check. Awaiting answer.
