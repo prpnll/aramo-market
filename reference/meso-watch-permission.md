@@ -14,6 +14,8 @@ script, crawler or AI system from collecting its data, unless MesoWatch gives wr
 - Screenshot of the email was given in chat by Ryan; the original is in Ryan's Gmail.
 
 ## Limits we keep
+- Ryan's own promises in his request (Nov 29, 2026): for his own play only, "nothing public, sold or shared"; one fetch an
+  hour or less; credit MesoWatch wherever the data is referred to; never republish, redistribute, resell or train on it.
 - Personal use for Aramo's analysis only. Not covered: republishing meso.watch prices on aramoflips.com (which anyone with the
   link can read), reselling, or training. Ask Grant before showing their numbers on the site.
 - Never get around their bot checks, rate limits or blocks (terms section 2). If a request is challenged, stop and ask Grant.
