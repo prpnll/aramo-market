@@ -88,3 +88,9 @@ level at the boat, and I'll tune this.
 - meowdb.com: Beginner's guide (updated Dec 10, 2026; database being updated to v3.0)
 - mesolens.app: Quest list (updated Nov 18, 2026)
 - EXP table: original GMS table (Classic is built on it), not confirmed for v3.0
+
+## Timer
+Splits file for LiveSplit (the free timer speedrunners and streamers use): `guides/maplestory-classic-1-10.lss`.
+15 checkpoints in two groups, Maple Island and Lith Harbor, matching the steps above. Windows: LiveSplit from livesplit.org.
+Mac or browser: LiveSplit One at one.livesplit.org (File > Import). Start when you click Create Character, split at each
+checkpoint, and save the splits after each run so your best times and per-checkpoint bests build up.
