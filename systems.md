@@ -74,3 +74,4 @@ server/ops (deployed to /workspace/maple/ops, user aramo, logs in ops/logs, stat
 - Old box: fully powered off per Ryan (confirmed Dec 10, 2026, after the server took over its jobs).
 - aramoflips.com is on v48 (Dec 11, 2026): nothing is readable without the PIN; sign-ins last 30 days. Version history and rollbacks in site/README.md.
 - Ledger status set by hand: server keeps /workspace/maple/ledger_status_at.json (line -> time). A hand-set status beats any older shop scan; a newer scan wins again. Sale fees per row come from ledger_journal (sell entries); older rows use 3%.
+- Alert guard LIVE since Dec 11, 2026 21:26 UTC (Ryan: alerts must be managed). It edits mesos.watch price caps from post-patch sales; alerts tagged flip (45) or scroll play (9) in alerts/labels.json. Undo: guard.py --rollback --since 2026-12-11T21:25.

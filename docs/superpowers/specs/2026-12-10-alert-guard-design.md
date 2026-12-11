@@ -1,6 +1,6 @@
 # Alert guard: post-patch price limits and a holdings brake
 
-Date: 2026-12-10. Status: draft for Ryan's approval.
+Date: 2026-12-10. Status: live since 2026-12-11 21:26 UTC (see "Dec 11 change" below).
 Closes intent-audit gap 3 (rows S043, S056, S058).
 
 ## Why
@@ -135,3 +135,15 @@ Trust needs (goals.md L40): testing on historical data, a trial that does not af
 - **Falling-market hold:** an alert holds if its limit would drop below half its ceiling.
 - **Going live:** Claude makes that call after the replay and 24 h of watch-only, and tells Ryan the moment it happens.
 - **Audit correction:** the audit's "583 vs 228" ledger gap is mostly BANKROLL cash rows (353), which the site skips by design. The 127-vs-180 sold count still needs explaining; it is not part of this work.
+
+## Dec 11 change: live, with an assumed fall until the trend is known (Ryan)
+
+Ryan, Dec 11 2026: alerts must be managed, not only suggested, and he must not overpay. So:
+- **Before 3 days of post-patch sales**, when the trend can't be measured, the guard no longer holds. It prices as if the
+  market falls 3% a day (the most it tolerates before holding), so caps sit lower than with a flat market.
+  `decide()` marks these with `"assumed": true`. After 3 days the measured trend takes over, as before.
+- **Live from 2026-12-11 21:26 UTC**, ahead of the 24 h watch-only trial, at Ryan's direction. First run: 35 priced,
+  19 held (too few comparable sales), 20 edits; the rest follow on later runs (20 per run).
+- **Tracks:** each alert in `alerts/labels.json` has `track`: `flip` (45, the [profit] alerts) or `scroll play`
+  (the 9 lucky-roll alerts).
+- Undo: `python3 guard.py --rollback --since 2026-12-11T21:25` (as user aramo), which also puts the guard back to watch.

@@ -73,7 +73,7 @@ def decide(sales: list, held: int, ceiling: int, now: int, start: int) -> dict:
     n = len(sales)
     units = sum(s.get("qty") or 1 for s in sales)
     rate = units / max(1.0, (now - start) / 86400)
-    d = {"cap": None, "hold": None, "n7": n, "rate": round(rate, 3), "median": None, "held": held, "days": None, "ceiling": ceiling, "drop": None, "ref": None}
+    d = {"cap": None, "hold": None, "n7": n, "rate": round(rate, 3), "median": None, "held": held, "days": None, "ceiling": ceiling, "drop": None, "ref": None, "assumed": False}
     if n < MIN_SALES:
         d["hold"] = f"UNKNOWN: {n} comparable post-patch sales (< {MIN_SALES})"
         return d
@@ -82,9 +82,8 @@ def decide(sales: list, held: int, ceiling: int, now: int, start: int) -> dict:
     drop = trend(sales, now)
     d["drop"] = None if drop is None else round(drop, 4)
     span = (now - start) / DAY
-    if drop is None and span < TREND_DAYS:  # the falling-market rule can't see a fall yet: don't price blind
-        d["hold"] = f"UNKNOWN: price trend needs {TREND_DAYS:.0f} days of post-patch sales (have {span:.1f})"
-        return d
+    if drop is None and span < TREND_DAYS:  # trend not visible yet: price as if falling at the most the guard tolerates
+        drop, d["drop"], d["assumed"] = FALL_HOLD, FALL_HOLD, True  # (Ryan, Dec 11 2026: alerts must be managed now)
     if drop is not None and drop > FALL_HOLD:
         d["hold"] = f"market falling ~{drop * 100:.0f}%/day"
         return d

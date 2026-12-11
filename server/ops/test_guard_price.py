@@ -83,11 +83,12 @@ class Trend(unittest.TestCase):
         self.assertEqual(decide(sales, 0, 400000, NOW, WEEK)["cap"], 261000)
 
 
-    def test_short_window_holds_until_trend_known(self):  # review C1: 2 days of post-patch data, flat
+    def test_short_window_prices_with_assumed_fall(self):  # Ryan Dec 11: manage alerts now; before 3 days assume a 3%/day fall
         d = decide([S(300000, t=NOW - 3600 * k) for k in range(1, 8)], 0, 400000, NOW, NOW - 2 * 86400)
-        self.assertIsNone(d["cap"])
-        self.assertEqual(d["hold"], "UNKNOWN: price trend needs 3 days of post-patch sales (have 2.0)")
-
+        self.assertIsNone(d["hold"])
+        self.assertEqual(d["cap"], 257000)  # 300k * 0.97^0.5 resell days, less 3% fee and 10% margin
+        self.assertEqual(d["drop"], 0.03)
+        self.assertTrue(d["assumed"])
 
 if __name__ == "__main__":
     unittest.main()
