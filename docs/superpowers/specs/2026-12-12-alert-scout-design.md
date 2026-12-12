@@ -18,7 +18,12 @@ factors, and automatically added, removed, etc."
   from three crates. No purchase-then-resale proof exists for the Founder's, Halloween, Oct 28 and Dec 2 crates themselves.
 - Out: Aurora crate items (the notice lacks the sentence), pet gear, 10-day covers, coupons, permits, scroll resets, sealed crates, and
   any name not on the list, so a new crate stays out until its list is added.
-- meowdb.com shows a "Tradeable once" tag per item but requires permission for tools (contact@meowdb.com); not used.
+- CONFLICT on record: meowdb's badge says "Tradeable once" on the crate clothes checked in November too (Angel Halo, Bunny Slippers,
+  Penguin Slippers, Blue Pajama Hat, Dark Suit, Man's Shirts). It omits the sentence "One bought from another player cannot be resold"
+  that it writes on hair coupons, SP resets, sealed crates and the Dark Rider cover. Man's Shirts carries the badge and Ryan resold two
+  bought copies, so the badge alone is not proof; the sentence is the signal to use. Players on Reddit (Oct 2026) also say crate
+  clothes resell until worn. Source: handoff/maple/knowledge/market-mechanics/trading-restrictions.md.
+- meowdb requires permission for tools (contact@meowdb.com); request drafted Dec 12, not sent.
 - Extra bar (`nx_ok`): last 24 h at or above the day before, and 10%+ profit. Without it: net loss or about zero in 4 of 4 periods
   (Nov 5 to Dec 7). With it: Nov 5-13 +27% and Nov 13-21 +28% (used to choose); Nov 21-29 +169%, Nov 29-Dec 7 -11% (check). These are
   returns at the low resale price on only ~14 trades in all, so the edge is UNPROVEN.

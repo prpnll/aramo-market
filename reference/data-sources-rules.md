@@ -32,3 +32,9 @@ Use mesos.watch AND meso.watch together. Different collection methods (scanner b
 - robots.txt blocks AI training crawlers and asks tools to get permission first (contact@meowdb.com, subject "Permission request: "; the
   project must be live and credit NiaDB). Approved tools: one request per 10 s. One item page was loaded while checking; nothing else pulled.
 - The server's `equip_rolls` table (from the old setup, Nov 2026) came from meowdb. Whether permission was given then: UNKNOWN.
+- Its reuse page (meowdb.com/reuse) wants exactly four lines: project name, live URL, what it does, User-Agent. The project must be
+  viewable, with a NiaDB credit linked to meowdb.com. aramoflips.com shows only a PIN page, so it needs a public page first.
+
+## metacw.com / MetaCW (checked Dec 12, 2026)
+- Market and item database. Item and price pages carry no trade-once information (checked Mystery Hair Coupon, Man's Shirts, Soft
+  Chocolate Fondue Scepter). robots.txt blocks /api/ and /search. No automated pulls set up.
