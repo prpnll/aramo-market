@@ -13,7 +13,7 @@ Failed Lesser/Intermediate/Greater never destroy the item and always use the slo
 
 Run: python3 -I analysis/scroll_plays.py   (reads data/market.db read-only; writes analysis/out/)
 """
-import json, math, os, sqlite3, statistics as st, time
+import sys, json, math, os, sqlite3, statistics as st, time
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -81,6 +81,28 @@ END = con.execute("SELECT max(sold_at) FROM sales").fetchone()[0]
 START = max(END - DAYS * 86400, int(os.environ.get("SINCE", "0")))  # SINCE: post-patch runs start at the patch
 WEEKS = (END - START) / (7 * 86400)
 names = dict(con.execute("SELECT item_id, name FROM items"))
+_ops = next((p for p in (Path(__file__).resolve().parents[1] / "ops", Path(__file__).resolve().parents[1] / "server" / "ops") if (p / "sale_stats.py").exists()), None)
+sys.path.insert(0, str(_ops))
+import sale_stats  # sales whose crit stat went missing after the patch are left out
+CRIT_BASE = sale_stats.basis(con, 1796828500)
+
+
+def crit_pins(iid, sales, full):
+    """{crit stat: its most common clean roll} for items whose crit roll sets the price (a 2-crit glove is worth ~500x a 1-crit
+    one). A play on another stat must buy, scroll and sell copies of that one roll. `sales` are (price, stats dict, slots)."""
+    need = sale_stats.needed(iid, [s for _, s, _ in sales], CRIT_BASE)
+    out = {}
+    for k in need:
+        c = Counter(s.get(k, 0) or 0 for _, s, sl in sales if sl == full)
+        if c:
+            out[k] = c.most_common(1)[0][0]
+    return out
+
+
+def drop_unknown(iid, sales):
+    """`sales` rows are (price, stats JSON, slots)."""
+    need = sale_stats.needed(iid, [json.loads(s) for _, s, _ in sales], CRIT_BASE)
+    return [r for r in sales if sale_stats.complete(json.loads(r[1]), need)] if need else sales
 
 # ---- scrolls: price per (slot, key, tier)
 scroll_price, unparsed = {}, []
@@ -114,6 +136,8 @@ for iid, name in con.execute("SELECT item_id, name FROM items WHERE item_id BETW
     full = FULL_SLOTS[slot]
     sales = con.execute("SELECT unit_price, stats, slots FROM sales WHERE item_id=? AND sold_at BETWEEN ? AND ? "
                         "AND stats IS NOT NULL AND slots IS NOT NULL AND unit_price>0", (iid, START, END)).fetchall()
+    sales = drop_unknown(iid, sales)
+    pins = crit_pins(iid, [(p, json.loads(s), sl) for p, s, sl in sales], full)
     clean = [(p, json.loads(s)) for p, s, sl in sales if sl == full]
     done = [(p, json.loads(s)) for p, s, sl in sales if sl == 0]
     if len(clean) < 5:
@@ -129,15 +153,18 @@ for iid, name in con.execute("SELECT item_id, name FROM items WHERE item_id BETW
     for (sslot, key, tier), sp in scroll_price.items():
         if sslot != slot:
             continue
-        roll = Counter(s.get(key, 0) or 0 for _, s in clean).most_common(1)[0][0]
-        base_px = [p for p, s in clean if (s.get(key, 0) or 0) == roll]
+        same = lambda s: all((s.get(k, 0) or 0) == v for k, v in pins.items() if k != key)
+        if not any(same(s) for _, s in clean):
+            continue
+        roll = Counter(s.get(key, 0) or 0 for _, s in clean if same(s)).most_common(1)[0][0]
+        base_px = [p for p, s in clean if same(s) and (s.get(key, 0) or 0) == roll]
         base = median(base_px)
         by_val = defaultdict(list)
         # A finished copy is a price reference only if every OTHER stat is still inside the clean range for this item,
         # i.e. no other scroll family was used on it. DEF scrolls (Inter+) also add the partner DEF, so both are free.
         free = {key} | ({"wdef", "mdef"} if key in ("wdef", "mdef") else set())
         for p, s in done:
-            if all(rng.get(k2, (0, 0))[0] <= (v or 0) <= rng.get(k2, (0, 0))[1] for k2, v in s.items()
+            if same(s) and all(rng.get(k2, (0, 0))[0] <= (v or 0) <= rng.get(k2, (0, 0))[1] for k2, v in s.items()
                    if k2 not in free and k2 != "slots"):
                 by_val[s.get(key, 0) or 0].append(p)
         g = gains(slot, key)[tier]

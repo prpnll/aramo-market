@@ -1,0 +1,9 @@
+[Unit]
+Description=Run the alert scout every 30 minutes
+
+[Timer]
+OnBootSec=8min
+OnUnitActiveSec=30min
+
+[Install]
+WantedBy=timers.target

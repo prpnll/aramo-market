@@ -7,11 +7,11 @@ max_price on mesos.watch (PATCH, no credits), logged to guard_edits.jsonl; `--ro
 It never enables, disables, creates or deletes an alert: switch.py does the on/off, and obeys guard.json only in live mode.
 """
 from __future__ import annotations
-import calendar, json, sqlite3, sys, time
+import calendar, fcntl, json, sqlite3, sys, time
 from pathlib import Path
 
 import alert_changes as AC
-from common import MAPLE, PATCH_TS, STATE, jload, jsave, log, mw
+from common import DATA_TS, MAPLE, PATCH_TS, STATE, jload, jsave, log, mw
 from guard_price import STEP, comparable, decide, decide_play, price_rules
 
 GUARD = STATE / "guard.json"
@@ -86,7 +86,7 @@ def play_of(ref: dict, feed: dict):
 
 def plan(alerts, sales_by_item, rows, shop_by_item, names, ceilings, now, labels=None, feed=None) -> dict:
     from guard_hold import held_units
-    start = max(PATCH_TS, now - WINDOW)
+    start = max(DATA_TS, now - WINDOW)
     out = {}
     for a in alerts:
         k = str(a["id"])
@@ -108,6 +108,10 @@ def plan(alerts, sales_by_item, rows, shop_by_item, names, ceilings, now, labels
             out[k] = {**base, "hold": "UNKNOWN: alert has no price limit to guard"}; continue
         sales = comparable([s for s in sales_by_item.get(a["item_id"], []) if start <= s["t"] <= now], price_rules(a.get("rules")))
         held = held_units(a, name, rows, shop_by_item.get(a["item_id"], []), now)
+        lab = _label(labels or {}, a["id"])
+        if lab.get("auto") and not ceilings.get(k, {}).get("hand"):  # the scout's own flip alerts follow the market up as well
+            out[k] = {**decide(sales, held, int(lab.get("cap_max") or ceiling), now, start, floor=False), "name": name}
+            continue
         out[k] = {**decide(sales, held, ceiling, now, start), "name": name}
     return out
 
@@ -232,6 +236,13 @@ def _iso(s: str) -> int:
     return calendar.timegm(time.strptime(s, "%Y-%m-%dT%H:%M"))
 
 
+def locked(fn):
+    """The guard and the scout both change alerts: one at a time."""
+    with open(STATE / "alerts.lock", "w") as f:
+        fcntl.flock(f, fcntl.LOCK_EX)
+        return fn()
+
+
 def main(argv=None) -> None:
     argv = list(sys.argv[1:] if argv is None else argv)
     alerts = (jload(LIVE, {}) or {}).get("alerts", [])
@@ -316,4 +327,4 @@ def replay_cli(argv):
 
 
 if __name__ == "__main__":
-    main()
+    locked(main)

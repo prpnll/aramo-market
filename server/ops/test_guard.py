@@ -6,7 +6,7 @@ from pathlib import Path
 
 import guard
 
-NOW = 1797200000  # 4.3 days after the patch
+NOW = 1797356000  # 4.3 days after the first post-patch sale on record (DATA_TS)
 
 
 class FakeMW:

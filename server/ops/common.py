@@ -11,6 +11,7 @@ SITE = os.environ.get("ARAMO_SITE", "https://aramoflips.com")
 MW = "https://api.mesos.watch"
 UA = "aramo-ops/1"
 PATCH_TS = 1796828500            # Dec 9 2026 15:01:40 UTC: v3.0.0 maintenance start; data before this is pre-patch
+DATA_TS = 1796984500             # Dec 11 2026 10:21 UTC: first post-patch sale on record. Days of data count from here
 MW_FLOOR = 1500                  # never let these jobs take the daily pool below this (the collector needs it)
 sys.path.insert(0, str(MAPLE / "alerts"))
 

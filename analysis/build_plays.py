@@ -65,7 +65,7 @@ def route_play(r, label, why):
         "kind": "scroll", "label": label, "why": why, "basis": basis,
         "item_id": r["item_id"], "item": r["item"], "slot": r["slot"], "slots": r["slots"],
         "stat": STAT.get(r["key"], r["key"]), "start_roll": r["start_roll"], "usual_roll": r["usual_roll"],
-        "buy": r["buy"], "buy_n": r["buy_n"], "max_buy": max_buy,
+        "pins": r.get("pins") or {}, "buy": r["buy"], "buy_n": r["buy_n"], "max_buy": max_buy,
         "path": path_text(r["plan_likely_path"]), "first": r["first_action"],
         "steps": [x for x in r["plan_likely_path"].split("-") if x in TIER], "gains": gains(r["slot"], r["key"]),
         "all_scrolls": {t[0]: {"name": v["name"], "price": v["price"]} for t, v in r["scrolls"].items()},

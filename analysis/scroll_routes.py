@@ -63,9 +63,9 @@ for iid, name in con.execute("SELECT item_id, name FROM items WHERE item_id BETW
     if not slot:
         continue
     full = sp.FULL_SLOTS[slot]
-    sales = [(p, json.loads(s), sl) for p, s, sl in con.execute(
+    sales = [(p, json.loads(s), sl) for p, s, sl in sp.drop_unknown(iid, con.execute(
         "SELECT unit_price, stats, slots FROM sales WHERE item_id=? AND sold_at BETWEEN ? AND ? "
-        "AND stats IS NOT NULL AND slots IS NOT NULL AND unit_price>0", (iid, START, END))]
+        "AND stats IS NOT NULL AND slots IS NOT NULL AND unit_price>0", (iid, START, END)).fetchall())]
     clean = [(p, s) for p, s, sl in sales if sl == full]
     if len(clean) < 5:
         continue
@@ -78,6 +78,7 @@ for iid, name in con.execute("SELECT item_id, name FROM items WHERE item_id BETW
         if any(k2 not in s for _, s in clean):
             rng[k2] = (min(0, rng[k2][0]), rng[k2][1])
 
+    pins = sp.crit_pins(iid, sales, full)
     keys = sorted({k for (s_, k, t) in scroll if s_ == slot})
     for key in keys:
         tiers = {t: scroll[(slot, key, t)] for t in RATES if (slot, key, t) in scroll}
@@ -86,14 +87,19 @@ for iid, name in con.execute("SELECT item_id, name FROM items WHERE item_id BETW
         g = sp.gains(slot, key)
         free = {key} | ({"wdef", "mdef"} if key in ("wdef", "mdef") else set())
         book = defaultdict(list)   # (slots_left, x) -> prices
+        fixed = {k: v for k, v in pins.items() if k != key}
+        same = lambda s: all((s.get(k, 0) or 0) == v for k, v in fixed.items())
         for p, s, sl in sales:
-            if all(rng.get(k2, (0, 0))[0] <= (v or 0) <= rng.get(k2, (0, 0))[1] for k2, v in s.items() if k2 not in free and k2 != "slots"):
+            if same(s) and all(rng.get(k2, (0, 0))[0] <= (v or 0) <= rng.get(k2, (0, 0))[1] for k2, v in s.items() if k2 not in free and k2 != "slots"):
                 book[(sl, s.get(key, 0) or 0)].append(p)
 
         # ---- clean roll ladder for this stat
         by_roll = defaultdict(list)
         for p, s in clean:
-            by_roll[s.get(key, 0) or 0].append(p)
+            if same(s):
+                by_roll[s.get(key, 0) or 0].append(p)
+        if not by_roll:
+            continue
         usual = Counter({r: len(v) for r, v in by_roll.items()}).most_common(1)[0][0]
         lad = [{"roll": r, "n": len(v), "per_wk": round(len(v) / WEEKS, 1), "median": med(v), "p25": p25(v)}
                for r, v in sorted(by_roll.items()) if len(v) >= 3]
@@ -177,7 +183,7 @@ for iid, name in con.execute("SELECT item_id, name FROM items WHERE item_id BETW
             likely = max(finals, key=lambda f: f["p"])
             routes.append({
                 "item_id": iid, "item": name, "slot": slot, "slots": full, "key": key, "start_roll": x0,
-                "usual_roll": usual, "buy": buy, "buy_n": r["n"], "family": key,
+                "usual_roll": usual, "buy": buy, "buy_n": r["n"], "family": key, "pins": fixed,
                 "scrolls": {t: {"price": v[0], "n": v[1], "name": v[2]} for t, v in tiers.items()},
                 "first_action": first, "plan_likely_path": "-".join(plan),
                 "ev": round(profit), "ev_p25": round(profit_lo), "p_loss": round(p_loss, 3), "worst": worst,

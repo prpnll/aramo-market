@@ -12,7 +12,7 @@ State in ops/state/watcher.json; log in ops/logs/watcher.log.
 """
 from __future__ import annotations
 import os, sqlite3, subprocess, sys, time
-from common import MAPLE, PATCH_TS, STATE, jload, jsave, log, site
+from common import DATA_TS, MAPLE, PATCH_TS, STATE, jload, jsave, log, site
 
 DB = MAPLE / "data" / "market.db"
 ANALYSIS = MAPLE / "analysis"
@@ -59,7 +59,7 @@ def notice(key: str, title: str, body: str, tab: str = "status") -> None:
 
 
 def rebuild() -> bool:
-    env = {**os.environ, "SINCE": str(PATCH_TS)}
+    env = {**os.environ, "SINCE": str(DATA_TS)}
     for args, extra in ((["scroll_plays.py"], {}), (["scroll_routes.py"], {"DAYS": "14"}), (["scroll_routes.py"], {"DAYS": "7"}), (["build_plays.py"], {})):
         r = subprocess.run([sys.executable, "-I", str(ANALYSIS / args[0])], env={**env, **extra}, capture_output=True, text=True, timeout=1800, cwd=str(MAPLE))
         if r.returncode != 0:

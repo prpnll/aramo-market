@@ -1,0 +1,11 @@
+[Unit]
+Description=aramoflips alert scout (one run): finds flips and plays, adds and removes its own alerts
+
+[Service]
+Type=oneshot
+User=aramo
+WorkingDirectory=/workspace/maple/ops
+ExecStart=/usr/bin/python3 -u alert_scout.py
+StandardOutput=append:/workspace/maple/ops/logs/scout.log
+StandardError=append:/workspace/maple/ops/logs/scout.log
+TimeoutStartSec=600

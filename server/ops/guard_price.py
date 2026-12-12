@@ -70,7 +70,7 @@ def comparable(sales: list, rules) -> list:
     return out
 
 
-def decide(sales: list, held: int, ceiling: int, now: int, start: int) -> dict:
+def decide(sales: list, held: int, ceiling: int, now: int, start: int, floor: bool = True) -> dict:
     n = len(sales)
     units = sum(s.get("qty") or 1 for s in sales)
     rate = units / max(1.0, (now - start) / 86400)
@@ -101,7 +101,10 @@ def decide(sales: list, held: int, ceiling: int, now: int, start: int) -> dict:
         return d
     cap = min(base * (1 - MAX_CUT * days / PAUSE_DAYS), ceiling)
     cap = int(cap // STEP * STEP)
-    if cap < ceiling * FALL:
+    if cap < STEP:
+        d["hold"] = "too cheap to leave a profit after the fee"
+        return d
+    if floor and cap < ceiling * FALL:
         d["hold"] = "market fell below half the original limit"
         return d
     d["cap"] = cap
