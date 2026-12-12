@@ -44,6 +44,8 @@ def latest(n: int = SHOW, path: Path = None) -> list:
 
 def cap_why(d: dict) -> str:
     """Plain reason for a price limit, from the guard's decision."""
+    if d.get("why"):
+        return d["why"]
     s = f"Sells around {int(d.get('ref') or d.get('median') or 0):,} ({d.get('n7', 0):,} post-patch sales, ~{float(d.get('rate') or 0):.1f}/day)"
     drop = d.get("drop")
     if d.get("assumed"):

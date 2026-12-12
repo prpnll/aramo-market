@@ -155,3 +155,14 @@ Ryan, Dec 11 2026: alerts must be managed, not only suggested, and he must not o
   `alert_snapshot.json`). switch.py logs the hold and the On/Off button. sync.py sends the newest 150 to the Alerts tab.
 - Logging doesn't change any pricing or hold decision. Entries before Dec 12 11:04 UTC were filled in by
   `backfill_alert_changes.py`: 48 of 49 limit reasons recomputed (within 3% of the limit really set); old hold reasons weren't saved.
+
+## Dec 12: alerts made for a scroll play
+
+- Alerts 12039-12045 were made at Ryan's request for the RECOMMEND plays that had none. Their labels carry `play_ref`
+  (item_id, stat, start_roll). The guard prices them with `guard_price.decide_play`, not from the clean copy's own resale.
+- Limit = what still makes 5% on all the mesos put in (copy + scrolls) when the result sells at its low (p25) price, after the fee.
+  It is lowered for unsold stock, and follows the plays feed up and down. A limit set by hand (changed outside the guard) is never exceeded.
+- Held when the play is no longer RECOMMEND or not post-patch, the feed is over a day old, the result has under 5 post-patch
+  sales, stock is 2+ days, or the scrolls leave too little room.
+- A stat a copy doesn't show now counts as 0 in `matches`, as on mesos.watch. This un-held Pan Lid 11050-11052 (rule "acc max 0").
+- guard.py loads the fresh alert list before it looks up names and sales, so a new alert is priced on its first run.

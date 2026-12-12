@@ -21,13 +21,14 @@ OUTLIER = 5
 
 
 def matches(stats: dict, slots, rules) -> bool:
-    """True when the copy meets every rule. A rule key the copy doesn't have means no match."""
+    """True when the copy meets every rule. A stat the copy doesn't show counts as 0, as on mesos.watch (Dec 12 2026)."""
     for key, lim in (rules or {}).items():
         v = (stats or {}).get(key)
         if v is None and key == "slots":
             v = slots
-        if v is None:
+        if v is None and key == "slots":
             return False
+        v = v or 0
         if "min" in lim and v < lim["min"]:
             return False
         if "max" in lim and v > lim["max"]:
@@ -104,4 +105,51 @@ def decide(sales: list, held: int, ceiling: int, now: int, start: int) -> dict:
         d["hold"] = "market fell below half the original limit"
         return d
     d["cap"] = cap
+    return d
+
+
+PLAY_PROFIT = 0.05   # what a play must still make on all the mesos put in when the result sells at its low (p25) price
+PLAY_AGE = 86400
+
+
+def decide_play(play, built_at: int, days: float, held: int, hand_limit, now: int) -> dict:
+    """Price limit for an alert that buys the starting copy of a scroll play. The copy isn't resold as it is, so its own
+    resale doesn't matter: the limit is what leaves PLAY_PROFIT after scrolls and the fee if the result sells low.
+    It follows the plays feed up and down; `hand_limit` is a limit Ryan or Claude set by hand, never exceeded."""
+    d = {"cap": None, "hold": None, "n7": 0, "rate": 0.0, "median": None, "held": held, "days": None, "ceiling": 0,
+         "drop": None, "ref": None, "assumed": False, "why": None}
+    if not play or play.get("label") != "RECOMMEND" or play.get("basis") != "post-patch":
+        d["hold"] = "its scroll play is not recommended right now"
+        return d
+    if now - int(built_at or 0) > PLAY_AGE:
+        d["hold"] = "play prices are over a day old"
+        return d
+    per_wk = float((play.get("end") or {}).get("per_wk") or 0)
+    rate = per_wk / 7
+    n = round(rate * days)
+    d.update(n7=n, rate=round(rate, 3), ceiling=int(play.get("max_buy") or 0))
+    if n < MIN_SALES:
+        d["hold"] = f"UNKNOWN: the scrolled result has only {n} post-patch sales (< {MIN_SALES})"
+        return d
+    if not play.get("max_buy") or not play.get("buy"):
+        d["hold"] = "no profit if the result sells low"
+        return d
+    stock = held / rate
+    d["days"] = round(stock, 3)
+    if stock >= PAUSE_DAYS:
+        d["hold"] = f"holding {held} unsold, results sell ~{rate:.1f}/day: paused until stock is under 2 days"
+        return d
+    spend = play["cash"] - play["buy"]
+    raw = ((play["max_buy"] + spend) / (1 + PLAY_PROFIT) - spend) * (1 - MAX_CUT * stock / PAUSE_DAYS)
+    if hand_limit:
+        raw = min(raw, hand_limit)
+    step = STEP if raw >= 50000 else 100
+    cap = int(raw // step * step)
+    if cap < step:
+        d["hold"] = f"too thin: {spend:,} of scrolls leaves under {PLAY_PROFIT:.0%} profit if the result sells low"
+        return d
+    d["cap"] = cap
+    d["why"] = (f"For the play \"{play.get('path')}\": scrolls cost about {spend:,}, and this limit still makes about {PLAY_PROFIT:.0%} if the "
+                f"result sells low ({n} post-patch sales of the result). Clean copies go for about {play['buy']:,}."
+                + (f" Lowered because you hold {held}." if held else ""))
     return d

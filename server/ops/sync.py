@@ -19,7 +19,7 @@ GUARD = STATE / "guard.json"
 GUARD_STALE = 900
 PLAYS = MAPLE / "site-feeds" / "plays.json"
 STAT_KEY = {"W.ATK": "watk", "M.ATK": "matk", "W.DEF": "wdef", "M.DEF": "mdef", "Accuracy": "acc", "Crit rate": "crit_rate",
-            "Crit damage": "crit_damage", "Speed": "speed", "STR": "str", "DEX": "dex", "INT": "int", "LUK": "luk"}
+            "Crit dmg": "crit_damage", "Speed": "speed", "Avoid": "avoid", "Jump": "jump", "HP": "hp", "MP": "mp", "STR": "str", "DEX": "dex", "INT": "int", "LUK": "luk"}
 KEEPALIVE = 300
 
 
@@ -50,6 +50,8 @@ def guard_text(e: dict):
         return None
     if e.get("hold"):
         return e["hold"]
+    if e.get("cap") is not None and e.get("why"):
+        return f"limit {e['cap']:,}. {e['why']}"
     if e.get("cap") is not None:
         return f"limit {e['cap']:,} from {e.get('n7', 0)} sales, ~{float(e.get('rate') or 0):.1f}/day, holding {e.get('held', 0)}"
     return None

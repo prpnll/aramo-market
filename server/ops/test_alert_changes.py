@@ -3,6 +3,7 @@ from pathlib import Path
 
 import alert_changes as AC
 import guard, sync, watcher
+from guard_price import decide_play, matches
 
 NOW = 1_800_000_000
 HIT = {"cap": 228000, "hold": None, "n7": 40, "rate": 12.0, "median": 280000, "ref": 280000, "held": 0, "ceiling": 300000, "drop": 0.03, "assumed": True, "name": "Sai"}
@@ -88,6 +89,47 @@ class Plays(unittest.TestCase):
         self.assertEqual(f({"wdef": {"min": 46, "max": 46}, "slots": s7})["label"], "RECOMMEND")
         self.assertIsNone(f({"wdef": {"min": 47}, "slots": s7})); self.assertIsNone(f(None)); self.assertIsNone(f({"luk": {"min": 1}, "slots": s7}))
         self.assertIsNone(f({"wdef": {"min": 46, "max": 46}, "slots": s7}, 8))
+
+
+PLAY = {"item_id": 7, "stat": "M.ATK", "start_roll": 81, "label": "RECOMMEND", "basis": "post-patch", "buy": 999999, "cash": 1454992,
+        "max_buy": 1377229, "path": "7 Lesser, then sell", "end": {"per_wk": 16.2}}
+
+
+class PlayLimits(unittest.TestCase):
+    def d(self, held=0, hand=None, days=2.6, age=60, **kw):
+        return decide_play({**PLAY, **kw}, NOW - age, days, held, hand, NOW)
+
+    def test_limit_keeps_profit_at_the_low_price(self):
+        d = self.d(); spend = 454993
+        self.assertEqual(d["cap"], 1289000)
+        low_net = PLAY["max_buy"] + spend
+        self.assertGreaterEqual(low_net / (d["cap"] + spend), 1.05)
+        self.assertIn("7 Lesser", AC.cap_why(d))
+
+    def test_holds(self):
+        for kw, word in (({"label": "GAMBLE"}, "not recommended"), ({"basis": "pre-patch"}, "not recommended"), ({"age": 90000}, "day old"),
+                         ({"end": {"per_wk": 8.1}}, "only 3"), ({"held": 5}, "holding 5"), ({"max_buy": None}, "no profit"),
+                         ({"buy": 48899, "cash": 2148899, "max_buy": 55556}, "too thin")):
+            d = self.d(**kw); self.assertIsNone(d["cap"]); self.assertIn(word, d["hold"])
+        self.assertIsNotNone(decide_play(None, NOW, 3, 0, None, NOW)["hold"])
+
+    def test_stock_and_hand_limit_lower_it(self):
+        self.assertLess(self.d(held=2)["cap"], self.d()["cap"]); self.assertEqual(self.d(hand=800000)["cap"], 800000)
+
+    def test_guard_uses_the_play_for_a_labelled_alert(self):
+        feed = {"built_at": NOW - 60, "window_utc": ["2026-12-09 15:01", "2026-12-12 05:57"], "plays": [PLAY]}
+        a = [{"id": 1, "item_id": 7, "max_price": 900000, "rules": {"matk": {"min": 81, "max": 81}}}]
+        ref = {1: {"play_ref": {"item_id": 7, "stat": "M.ATK", "start_roll": 81}}}
+        run = lambda c: guard.plan(a, {}, [], {}, {"1": "Cromi"}, {"1": c}, NOW, ref, feed)["1"]["cap"]
+        self.assertEqual(run({"ceiling": 900000, "seen": 900000}), 1289000)
+        self.assertEqual(run({"ceiling": 900000, "seen": 900000, "hand": True}), 900000)
+
+
+class MissingStat(unittest.TestCase):
+    def test_missing_stat_counts_as_zero(self):
+        r = {"wdef": {"min": 42, "max": 42}, "acc": {"max": 0}, "slots": {"min": 7, "max": 7}}
+        self.assertTrue(matches({"wdef": 42, "slots": 7}, 7, r)); self.assertFalse(matches({"wdef": 42, "acc": 1, "slots": 7}, 7, r))
+        self.assertFalse(matches({"slots": 7}, 7, {"watk": {"min": 5}})); self.assertFalse(matches({}, None, {"slots": {"max": 7}}))
 
 
 if __name__ == "__main__":

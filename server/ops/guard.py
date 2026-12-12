@@ -12,7 +12,7 @@ from pathlib import Path
 
 import alert_changes as AC
 from common import MAPLE, PATCH_TS, STATE, jload, jsave, log, mw
-from guard_price import STEP, comparable, decide, price_rules
+from guard_price import STEP, comparable, decide, decide_play, price_rules
 
 GUARD = STATE / "guard.json"
 MODE = STATE / "guard_mode"
@@ -23,6 +23,7 @@ SNAP = "alert_snapshot.json"          # next to guard.json: the limits as last s
 CHANGES = "alert_changes.jsonl"      # next to guard.json: the log the site shows (alert_changes.py)
 LIVE = STATE / "alerts_live.json"
 LABELS = MAPLE / "alerts" / "labels.json"
+PLAYS = MAPLE / "site-feeds" / "plays.json"
 LUCKY = MAPLE / "analysis" / "lucky-roll-alerts.json"
 DB = MAPLE / "data" / "market.db"
 WINDOW = 7 * 86400
@@ -52,7 +53,7 @@ def update_ceilings(alerts: list, ceilings: dict, labels: dict, last_edit: dict)
         if k not in out:
             out[k] = {"ceiling": top, "seen": live}
         elif live != last_edit.get(k, {}).get("new", out[k]["seen"]):  # changed by someone else (Ryan / plays): new ceiling
-            out[k] = {"ceiling": top, "seen": live}
+            out[k] = {"ceiling": top, "seen": live, "hand": True}
     return out
 
 
@@ -70,7 +71,20 @@ def _read_log(path: Path) -> list:
         return []
 
 
-def plan(alerts, sales_by_item, rows, shop_by_item, names, ceilings, now) -> dict:
+def feed_days(feed: dict) -> float:
+    """Length of the plays feed's sales window in days."""
+    try:
+        a, b = (calendar.timegm(time.strptime(x, "%Y-%m-%d %H:%M")) for x in feed["window_utc"])
+        return max(0.0, (b - a) / 86400)
+    except (KeyError, TypeError, ValueError):
+        return 0.0
+
+
+def play_of(ref: dict, feed: dict):
+    return next((p for p in feed.get("plays") or [] if all(p.get(k) == ref.get(k) for k in ("item_id", "stat", "start_roll"))), None)
+
+
+def plan(alerts, sales_by_item, rows, shop_by_item, names, ceilings, now, labels=None, feed=None) -> dict:
     from guard_hold import held_units
     start = max(PATCH_TS, now - WINDOW)
     out = {}
@@ -83,6 +97,13 @@ def plan(alerts, sales_by_item, rows, shop_by_item, names, ceilings, now) -> dic
             out[k] = {**base, "hold": "UNKNOWN: no item id"}; continue
         if name is None:
             out[k] = {**base, "hold": "UNKNOWN: alert has no item name"}; continue
+        ref = _label(labels or {}, a["id"]).get("play_ref")
+        if ref:  # made for a scroll play: priced from the plays feed, not from the clean copy's own resale
+            held = held_units(a, name, rows, shop_by_item.get(a["item_id"], []), now)
+            hand = ceiling if ceilings.get(k, {}).get("hand") else None
+            f = feed or {}
+            out[k] = {**decide_play(play_of(ref, f), f.get("built_at"), feed_days(f), held, hand, now), "name": name}
+            continue
         if ceiling <= 0:
             out[k] = {**base, "hold": "UNKNOWN: alert has no price limit to guard"}; continue
         sales = comparable([s for s in sales_by_item.get(a["item_id"], []) if start <= s["t"] <= now], price_rules(a.get("rules")))
@@ -153,14 +174,14 @@ def rollback(since: int, live_alerts: list, mw_call=None, path: Path = None, now
 
 
 def run(alerts, names, sales_by_item, rows, shop_by_item, now, mode_, mw_call=None, labels=None,
-        ceil_path=CEIL, edits_path=EDITS, guard_path=GUARD, caps_ok_path=CAPS_OK, lucky=None, alerts_at=None) -> dict:
+        ceil_path=CEIL, edits_path=EDITS, guard_path=GUARD, caps_ok_path=CAPS_OK, lucky=None, alerts_at=None, feed=None) -> dict:
     le = last_edits(edits_path)
     fresh = alerts_at is None or now - alerts_at <= FRESH
     ceilings = jload(ceil_path, {}) or {}
     if fresh:  # an old alert list would read the guard's own edits as hand changes
         ceilings = update_ceilings(alerts, ceilings, labels or {}, le)
         jsave(ceil_path, ceilings)
-    dec = plan(alerts, sales_by_item, rows, shop_by_item, names, ceilings, now)
+    dec = plan(alerts, sales_by_item, rows, shop_by_item, names, ceilings, now, labels, feed)
     prev, d_ = jload(guard_path, {}) or {}, Path(guard_path).parent
     changes, snap = [], None
     if fresh:
@@ -223,6 +244,12 @@ def main(argv=None) -> None:
     import ledger as L
     from guard_hold import SHOP_OWNER
     now = int(time.time())
+    m = mode()  # fresh list first: names and sales below must cover alerts made since the saved list
+    alerts_at = (jload(LIVE, {}) or {}).get("fetched_at")
+    if m == "live":
+        s_, j = mw("GET", "/v1/alerts")
+        if s_ == 200:
+            alerts, alerts_at = j.get("alerts", alerts), now
     labels = {a["id"]: a for a in (jload(LABELS, {}) or {}).get("alerts", []) if "id" in a}
     names = {str(a["id"]): a.get("name") or _label(labels, a["id"]).get("name") for a in alerts}
     since = max(PATCH_TS, now - WINDOW)
@@ -235,13 +262,7 @@ def main(argv=None) -> None:
         con.close()
     rows = L.payload()["rows"]
     lucky = {x["alert_id"] for x in (jload(LUCKY, []) or []) if x.get("alert_id")}
-    m = mode()
-    alerts_at = (jload(LIVE, {}) or {}).get("fetched_at")
-    if m == "live":
-        s_, j = mw("GET", "/v1/alerts")
-        if s_ == 200:
-            alerts, alerts_at = j.get("alerts", alerts), now
-    r = run(alerts, names, sales, rows, shop, now, m, labels=labels, lucky=lucky, alerts_at=alerts_at)
+    r = run(alerts, names, sales, rows, shop, now, m, labels=labels, lucky=lucky, alerts_at=alerts_at, feed=jload(PLAYS, {}) or {})
     log(f"guard {m}: {r['n']} alerts, {r['ok']} ok, {r['held']} held, {r['edits']} edits")
 
 
