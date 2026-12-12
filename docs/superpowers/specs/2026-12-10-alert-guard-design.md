@@ -147,3 +147,11 @@ Ryan, Dec 11 2026: alerts must be managed, not only suggested, and he must not o
 - **Tracks:** each alert in `alerts/labels.json` has `track`: `flip` (45, the [profit] alerts) or `scroll play`
   (the 9 lucky-roll alerts).
 - Undo: `python3 guard.py --rollback --since 2026-12-11T21:25` (as user aramo), which also puts the guard back to watch.
+
+## Dec 12: change log
+
+- `server/ops/alert_changes.py` writes `ops/state/alert_changes.jsonl`: one line per change with its reason. The guard logs limit
+  edits, pauses / clears (only when the kind of reason changes, not its numbers), rollbacks, and changes made outside it (against
+  `alert_snapshot.json`). switch.py logs the hold and the On/Off button. sync.py sends the newest 150 to the Alerts tab.
+- Logging doesn't change any pricing or hold decision. Entries before Dec 12 11:04 UTC were filled in by
+  `backfill_alert_changes.py`: 48 of 49 limit reasons recomputed (within 3% of the limit really set); old hold reasons weren't saved.

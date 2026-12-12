@@ -17,6 +17,7 @@ Only alerts whose state differs are changed, so a quiet hour while OFF costs 6 l
 from __future__ import annotations
 import json, sqlite3, time
 from pathlib import Path
+import alert_changes as AC
 from common import MAPLE, PATCH_TS, STATE, jload, jsave, log, mw, site
 
 GUARD = STATE / "guard.json"
@@ -127,7 +128,8 @@ def main() -> None:
                                                         "active": active, "total": len(alerts), "held": held, "fails": fails}, key="switch.secret")
                 if changed or active != st.get("active") or fails:
                     log(f"switch {sw['state']}, hold {'on' if held_now else 'off'}: {active}/{len(alerts)} alerts on, {len(held)} held, {len(fails)} failed")
-                st.update(nonce=sw["nonce"], hold=held_now, listed_at=now, active=active)
+                AC.add(AC.switch_changes(st, sw["state"], hold, now))
+                st.update(state=sw["state"], nonce=sw["nonce"], hold=held_now, listed_at=now, active=active)
                 jsave(STATE / "switch.json", st)
         except Exception as e:
             log("switch error:", type(e).__name__, str(e)[:200])

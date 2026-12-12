@@ -10,6 +10,7 @@ from __future__ import annotations
 import calendar, json, sqlite3, sys, time
 from pathlib import Path
 
+import alert_changes as AC
 from common import MAPLE, PATCH_TS, STATE, jload, jsave, log, mw
 from guard_price import STEP, comparable, decide, price_rules
 
@@ -18,6 +19,8 @@ MODE = STATE / "guard_mode"
 CEIL = STATE / "guard_ceilings.json"
 EDITS = STATE / "guard_edits.jsonl"
 CAPS_OK = STATE / "caps_ok.json"
+SNAP = "alert_snapshot.json"          # next to guard.json: the limits as last seen, to notice changes made elsewhere
+CHANGES = "alert_changes.jsonl"      # next to guard.json: the log the site shows (alert_changes.py)
 LIVE = STATE / "alerts_live.json"
 LABELS = MAPLE / "alerts" / "labels.json"
 LUCKY = MAPLE / "analysis" / "lucky-roll-alerts.json"
@@ -142,6 +145,7 @@ def rollback(since: int, live_alerts: list, mw_call=None, path: Path = None, now
             continue
         if apply_edits([{"id": int(k), "old": live[k], "new": first["old"]}], now, mw_call, path):
             n += 1
+            AC.add([AC.rec(now, "cap", "Guard's changes undone (rollback).", int(k), None, live[k], first["old"], by="rollback")], Path(path).parent / CHANGES)
             ok["ids"] = [i for i in ok.get("ids", []) if str(i) != k]
             ceilings[k] = {"ceiling": first["old"], "seen": first["old"]}
     jsave(ok_p, ok); jsave(ceil_p, ceilings)
@@ -157,6 +161,12 @@ def run(alerts, names, sales_by_item, rows, shop_by_item, now, mode_, mw_call=No
         ceilings = update_ceilings(alerts, ceilings, labels or {}, le)
         jsave(ceil_path, ceilings)
     dec = plan(alerts, sales_by_item, rows, shop_by_item, names, ceilings, now)
+    prev, d_ = jload(guard_path, {}) or {}, Path(guard_path).parent
+    changes, snap = [], None
+    if fresh:
+        changes, snap = AC.outside(jload(d_ / SNAP, {}) or {}, alerts, names, le, now)
+    if mode_ == "live" and prev.get("mode") == "live":
+        changes += AC.decisions(prev.get("alerts") or {}, dec, now)
     jsave(guard_path, {"at": now, "mode": mode_, "alerts": dec})
     done = []
     if mode_ == "live" and not fresh:
@@ -168,6 +178,15 @@ def run(alerts, names, sales_by_item, rows, shop_by_item, now, mode_, mw_call=No
             ok = jload(caps_ok_path, {}) or {}
             ok["ids"] = sorted(set(ok.get("ids", [])) | set(hit))
             jsave(caps_ok_path, ok)
+    for e in done:
+        k = str(e["id"])
+        changes.append(AC.rec(now, "cap", AC.cap_why(dec[k]), e["id"], names.get(k), e["old"], e["new"]))
+        if snap and k in snap:
+            snap[k]["cap"] = e["new"]
+    if snap is not None:
+        jsave(d_ / SNAP, snap)
+    if changes:
+        AC.add(changes, d_ / CHANGES)
     held = sum(1 for d in dec.values() if d.get("hold"))
     return {"n": len(dec), "ok": len(dec) - held, "held": held, "edits": len(done)}
 

@@ -1,7 +1,10 @@
 """Post-patch data watcher (runs every 5 min from aramo-watcher.timer).
 
-1. Data back: when fresh post-patch listings (mesos.watch's own seen_at, under 15 min old) show up in 3 checks in a row, send
-   Ryan one phone notice (POST /box/notice, key data-back). It never switches alerts on: that stays his button.
+1. Feed: when fresh post-patch listings (mesos.watch's own seen_at, under 15 min old) show up in 3 checks in a row, send
+   Ryan one phone notice (POST /box/notice). It never switches alerts on: that stays his button. When mesos.watch's newest
+   listing is over 30 min old the feed is marked stalled: a notice goes out only while the switch is ON (he is shopping), and
+   the data-back notice is sent again once the feed has been fresh for 3 checks. Each outage has its own notice keys, because
+   the site sends one notice per key per 6 h. (The site's automatic hold already stops alerts at 15 min.)
 2. Plays: once there are at least 300 post-patch sales, re-run the scroll analysis on post-patch sales only (SINCE = patch) and
    rebuild site-feeds/plays.json (push_feeds.py then sends it to the Plays tab). Again every 6 h, or sooner when the number of
    post-patch sales has doubled. The first post-patch rebuild sends one notice (key plays-post).
@@ -15,6 +18,7 @@ DB = MAPLE / "data" / "market.db"
 ANALYSIS = MAPLE / "analysis"
 ST = STATE / "watcher.json"
 MIN_SALES = 300
+STALL = 1800
 
 
 def counts() -> dict:
@@ -27,6 +31,23 @@ def counts() -> dict:
     finally:
         con.close()
     return {"fresh": fresh, "sales": sales, "newest": newest}
+
+
+def feed_step(st: dict, fresh: int, newest, now: int, on: bool) -> list:
+    """Updates streak / back_at / stalled_at in st and returns the notices to send as (key, title, body)."""
+    out = []
+    st["streak"] = st.get("streak", 0) + 1 if fresh > 0 else 0
+    if st.get("back_at") and not st.get("stalled_at") and now - int(newest or 0) > STALL:
+        st["stalled_at"] = now
+        if on:
+            out.append((f"data-stalled-{now}", "mesos.watch data stopped", f"No new listings for {(now - int(newest or 0)) // 60} min. "
+                        "Alerts are on hold until it's back."))
+    elif st["streak"] >= 3 and (not st.get("back_at") or st.get("stalled_at")):
+        gap = st.pop("stalled_at", None)
+        st["back_at"] = now
+        out.append((f"data-back-{gap}" if gap else "data-back", "mesos.watch data is back", f"Fresh listings again ({fresh:,} in the last 15 min). "
+                    + ("Alerts can send." if on else "Alerts stay off until you press On.")))
+    return out
 
 
 def notice(key: str, title: str, body: str, tab: str = "status") -> None:
@@ -51,12 +72,12 @@ def rebuild() -> bool:
 def main() -> None:
     st = jload(ST, {}) or {}
     c, now = counts(), int(time.time())
-    st["streak"] = st.get("streak", 0) + 1 if c["fresh"] > 0 else 0
-    if st["streak"] >= 3 and not st.get("back_at"):
-        st["back_at"] = now
-        notice("data-back", "mesos.watch data is back", f"Fresh post-patch listings for 15 min ({c['fresh']} in the last 15 min). "
-               "Plays refresh as sales come in. Alerts stay off until you press On.")
-    if st.get("back_at") and c["sales"] >= MIN_SALES:
+    was = st.get("stalled_at")
+    for n in feed_step(st, c["fresh"], c["newest"], now, (jload(STATE / "switch.json", {}) or {}).get("state") == "on"):
+        notice(*n)
+    if st.get("stalled_at") != was:
+        log("feed stalled" if st.get("stalled_at") else f"feed back after {(now - was) // 60} min")
+    if st.get("back_at") and not st.get("stalled_at") and c["sales"] >= MIN_SALES:
         due = not st.get("rebuilt_at") or now - st["rebuilt_at"] > 6 * 3600 or c["sales"] >= 2 * st.get("rebuilt_sales", 0)
         if due and rebuild():
             first = not st.get("rebuilt_at")
@@ -64,7 +85,7 @@ def main() -> None:
             if first:
                 notice("plays-post", "Plays refreshed on post-patch prices", f"Built from {c['sales']:,} post-patch sales. Check the Plays tab before you shop.", "plays")
     if st.get("last_log", 0) < now - 3600 or c["fresh"] != st.get("last_fresh"):
-        log(f"fresh listings {c['fresh']}, post-patch sales {c['sales']}, streak {st['streak']}, back {'yes' if st.get('back_at') else 'no'}")
+        log(f"fresh listings {c['fresh']}, post-patch sales {c['sales']}, streak {st['streak']}, feed {'stalled' if st.get('stalled_at') else 'ok' if st.get('back_at') else 'not back yet'}")
         st.update(last_log=now, last_fresh=c["fresh"])
     jsave(ST, st)
 

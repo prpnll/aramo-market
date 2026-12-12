@@ -8,6 +8,7 @@ a copy-level price exists; pre-patch prices are never shown as current.
 """
 from __future__ import annotations
 import hashlib, json, sqlite3, statistics, time
+import alert_changes as AC
 import ledger as L
 from common import MAPLE, PATCH_TS, STATE, jload, jsave, log, site
 
@@ -16,6 +17,9 @@ LABELS = MAPLE / "alerts" / "labels.json"
 ST = STATE / "sync.json"
 GUARD = STATE / "guard.json"
 GUARD_STALE = 900
+PLAYS = MAPLE / "site-feeds" / "plays.json"
+STAT_KEY = {"W.ATK": "watk", "M.ATK": "matk", "W.DEF": "wdef", "M.DEF": "mdef", "Accuracy": "acc", "Crit rate": "crit_rate",
+            "Crit damage": "crit_damage", "Speed": "speed", "STR": "str", "DEX": "dex", "INT": "int", "LUK": "luk"}
 KEEPALIVE = 300
 
 
@@ -51,8 +55,25 @@ def guard_text(e: dict):
     return None
 
 
+def within(v, lim: dict) -> bool:
+    return v >= lim.get("min", v) and v <= lim.get("max", v)
+
+
+def play_for(a: dict, plays: list):
+    """The current play whose exact starting copy this alert catches (same item, starting roll and slots), RECOMMEND first.
+    The alert must filter on the play's stat and on slots; otherwise it isn't aimed at that copy and nothing is claimed."""
+    rules, hit = a.get("rules") or {}, []
+    for p in plays:
+        k = STAT_KEY.get(p.get("stat"))
+        if p.get("item_id") == a.get("item_id") and k in rules and "slots" in rules and within(p.get("start_roll") or 0, rules[k]) and within(p.get("slots") or 0, rules["slots"]):
+            hit.append(p)
+    hit.sort(key=lambda p: p.get("label") != "RECOMMEND")
+    return {"label": hit[0].get("label"), "path": hit[0].get("path"), "max_buy": hit[0].get("max_buy")} if hit else None
+
+
 def alerts_payload() -> dict:
     live = jload(LIVE, {}) or {}
+    plays = (jload(PLAYS, {}) or {}).get("plays") or []
     ga, g_at, g_mode = guard_rows()
     labels = {a["id"]: a for a in (jload(LABELS, {}) or {}).get("alerts", []) if "id" in a}
     since = max(PATCH_TS, int(time.time()) - 7 * 86400)
@@ -71,13 +92,13 @@ def alerts_payload() -> dict:
             lb = labels.get(a["id"], {})
             rows.append({"id": a["id"], "name": a.get("name") or lb.get("name"), "item_id": a.get("item_id"), "rules": a.get("rules"), "cap": cap,
                          "resale": R, "resale_src": "post-patch median" if R is not None else None, "profit": profit, "pct": pct,
-                         "active": bool(a.get("active")) and not a.get("paused"), "program": lb.get("program"), "plan_cap": None,
+                         "active": bool(a.get("active")) and not a.get("paused"), "program": lb.get("program"), "track": lb.get("track"), "play": play_for(a, plays), "plan_cap": None,
                          "label": lb.get("label"), "cap_ceiling": lb.get("cap_ceiling"), "guard_cap_now": (ga.get(str(a["id"])) or {}).get("cap") if g_mode else None,
                          "guard_reason": guard_text(ga.get(str(a["id"]))) if g_mode else None, "guard_mode": g_mode})
     finally:
         con.close()
     sw = jload(STATE / "switch.json", {}) or {}
-    return {"guard_at": g_at, "alerts": rows, "plan": {"plan_alerts": 0, "present": 0, "same_cap": 0, "retuned": 0, "not_live": [], "loaded": False}, "fee_pct": 3,
+    return {"guard_at": g_at, "alerts": rows, "changes": AC.latest(), "plan": {"plan_alerts": 0, "present": 0, "same_cap": 0, "retuned": 0, "not_live": [], "loaded": False}, "fee_pct": 3,
             "labels_updated_at": (jload(LABELS, {}) or {}).get("updated_at"), "check_at": live.get("fetched_at"), "check_source": "server switch job (mesos.watch list)",
             "operator": {"global_hold": "on" if sw.get("hold") else "off", "site_switch": None, "active": sum(1 for r in rows if r["active"]), "total": len(rows)}}
 
