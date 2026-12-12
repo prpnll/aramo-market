@@ -1,13 +1,14 @@
 """Alert scout (spec docs/superpowers/specs/2026-12-12-alert-scout-design.md). One run every 30 min (aramo-scout.timer).
 
-It looks through every scroll, star and piece of gear for flips worth an alert (flip_scout.py) and at the recommended scroll
+It looks through every scroll, star, piece of gear and resellable NX item for flips worth an alert (flip_scout.py) and at the recommended scroll
 plays, then adds alerts for the ones that keep qualifying and removes ITS OWN alerts once they stop. Only in live mode
 (ops/state/scout_mode = "live") does it change anything on mesos.watch; otherwise it only writes what it would do.
 It never touches an alert it didn't make, or one whose limit was changed by hand, and never leaves an alert switched on:
 switch.py turns alerts on only while Ryan's button is ON. State: ops/state/scout.json. Changes: alert_changes.jsonl.
 """
 from __future__ import annotations
-import sqlite3, sys, time
+import sqlite3, time
+from pathlib import Path
 
 import alert_changes as AC
 import flip_scout as F
@@ -23,6 +24,7 @@ MAX_FLIPS = 25         # scout flips at once (the backtest used 30; about 16 qua
 MAX_ADDS = 4           # per run
 CAP_MAX = 3_000_000    # highest single buy
 CONFIRM = 5400         # a flip must qualify on every scan for this long before it gets an alert
+NX_LIST = Path(__file__).with_name("nx_resell.json")  # NX proven resellable, from Nexon's crate lists
 RETIRE = 3 * 86400     # days without qualifying before the scout removes its alert
 STALE = 900
 BLOCK_ITEMS = {1472018}                   # Steel Slain: Ryan, Dec 5 2026, "take the steel slain off completely"
@@ -51,11 +53,13 @@ def blocked(item_id, name) -> bool:
 def flips(con, now: int) -> dict:
     start = max(DATA_TS, now - F.WINDOW)
     gear = {r[0] for r in con.execute("SELECT game_item_id FROM equip_rolls WHERE game_item_id IS NOT NULL")}
+    nx = F.resellable_nx(con.execute("SELECT item_id, name, subcategory, is_nx FROM items").fetchall(), jload(NX_LIST, {}) or {})
+    allowed = gear | nx
     names = dict(con.execute("SELECT item_id, name FROM items"))
     base = sale_stats.basis(con, PATCH_TS, STATE / "crit_items.json")
     out = {}
     for i, name in names.items():
-        if not F.flippable(i, gear) or blocked(i, name):
+        if not F.flippable(i, allowed) or blocked(i, name):
             continue
         sales = load(con, i, start)
         if len(sales) < F.MIN_N:
@@ -63,7 +67,7 @@ def flips(con, now: int) -> dict:
         need = sale_stats.needed(i, [s["stats"] for s in sales], base)
         for rules, ms in F.markets([s for s in sales if sale_stats.complete(s["stats"], need)]):
             j = F.judge(ms, now, start, CAP_MAX)
-            if j:
+            if j and (i not in nx or F.nx_ok(ms, j, now)):
                 out[key_of(i, rules)] = {"item_id": i, "name": name, "rules": rules, **j}
     return out
 

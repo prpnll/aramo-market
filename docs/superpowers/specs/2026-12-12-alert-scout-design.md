@@ -5,11 +5,23 @@ factors, and automatically added, removed, etc."
 
 ## What runs
 - `alert_scout.py`, every 30 min (aramo-scout.timer). Live only when `ops/state/scout_mode` is "live"; else it writes what it would do.
-- Flips (`flip_scout.py`): every scroll, throwing star and piece of real gear (ids in `equip_rolls`; NX is out, some trades only once).
+- Flips (`flip_scout.py`): every scroll, throwing star and piece of real gear (ids in `equip_rolls`), and NX that can be resold (below).
   One market = one item with the same stats and slots. Over the last 2 days it needs 12+ sales, 5+ shops, 4+ sales a day, a limit from
   the guard's own `decide`, 2+ copies sold at or under that limit after being listed 5+ min, and 25k+ / 5%+ profit after the fee
   when resold at the low (p25) price.
 - Plays: RECOMMEND plays the guard would price right now, after two rebuilds of the plays feed in a row.
+
+## NX (Ryan, Dec 12: fine, but never an item that trades only once)
+- `nx_resell.json` is an allow list by crate, from Nexon's cash shop notices: Founder's, Halloween, Black Friday and regular Mystery
+  Fashion Crates, whose notices say unwanted items "can be traded to other players" until worn. 280 such items are on the market.
+- The sentence does not say how often. The ledger does: Ryan bought and resold Man's Shirts x2, Ice Cold Red x2 and Fluffy Cat Hood,
+  from three crates. No purchase-then-resale proof exists for the Founder's, Halloween, Oct 28 and Dec 2 crates themselves.
+- Out: Aurora crate items (the notice lacks the sentence), pet gear, 10-day covers, coupons, permits, scroll resets, sealed crates, and
+  any name not on the list, so a new crate stays out until its list is added.
+- meowdb.com shows a "Tradeable once" tag per item but requires permission for tools (contact@meowdb.com); not used.
+- Extra bar (`nx_ok`): last 24 h at or above the day before, and 10%+ profit. Without it: net loss or about zero in 4 of 4 periods
+  (Nov 5 to Dec 7). With it: Nov 5-13 +27% and Nov 13-21 +28% (used to choose); Nov 21-29 +169%, Nov 29-Dec 7 -11% (check). These are
+  returns at the low resale price on only ~14 trades in all, so the edge is UNPROVEN.
 
 ## Adding
 - A flip must qualify on every scan for 90 min. At most 4 adds a run, 25 scout flips, 90 alerts in total, 3M per buy.

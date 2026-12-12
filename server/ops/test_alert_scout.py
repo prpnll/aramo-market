@@ -17,6 +17,23 @@ class Judge(unittest.TestCase):
     def test_nx_is_out(self): self.assertFalse(F.flippable(1107063, {1082000})); self.assertTrue(F.flippable(1082000, {1082000})); self.assertTrue(F.flippable(2040804, set()))
 
 
+class Nx(unittest.TestCase):
+    def test_only_tradable_crate_clothes(self):
+        import json
+        from pathlib import Path
+        doc = json.loads(Path(A.NX_LIST).read_text())
+        it = [(1, "Man's Shirts", "nx_equips", 1), (2, "Moon and Sun Cape", "nx_equips", 1), (3, "White Choco Bunny", "nx_equips", 1), (4, "Red Ribbon", "pet_equips", 1),
+              (5, "Red Loose Sox", "nx_equips", 1), (6, "Mystery Hair Coupon", "beauty", 0), (7, "SP Reset Scroll", "other_cash", 0), (8, "Brand New Crate Hat", "nx_equips", 1), (9, "Man's Shirts", None, None)]
+        self.assertEqual(F.resellable_nx(it, doc), {1, 2}); self.assertEqual(F.resellable_nx(it, {}), set())
+
+
+class NxBar(unittest.TestCase):
+    def test_price_must_hold_and_pay_ten_percent(self):
+        m = lambda new, old: [s(new, ago=3600) for _ in range(5)] + [s(old, ago=30 * 3600) for _ in range(5)]; good = {"gain": 20, "paid": 100}
+        self.assertTrue(F.nx_ok(m(100, 100), good, NOW)); self.assertFalse(F.nx_ok(m(99, 100), good, NOW))
+        self.assertFalse(F.nx_ok(m(100, 100), {"gain": 9, "paid": 100}, NOW)); self.assertFalse(F.nx_ok(m(100, 100)[:5], good, NOW))
+
+
 class Rules(unittest.TestCase):
     def test_pins_what_varies(self):
         m = F.markets([s(1, slots=5, wdef=6, crit_rate=2), s(1, slots=5, wdef=6), s(1, slots=4, wdef=6, crit_rate=2)])

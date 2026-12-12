@@ -21,8 +21,15 @@ MAX_RULES = 6          # mesos.watch limit
 
 
 def flippable(item_id: int, gear) -> bool:
-    """Scrolls, throwing stars, and real gear (`gear`: ids in the equip_rolls table). NX is out: some of it trades only once."""
+    """Scrolls, throwing stars, real gear, and NX that can be resold (`gear`: ids in equip_rolls, plus resellable_nx)."""
     return item_id // 10000 in (204, 205, 207) or item_id in gear
+
+
+def resellable_nx(items, doc: dict) -> set:
+    """Ids of NX clothes that can be traded again after a purchase: only names on the crate lists in nx_resell.json. Anything
+    else from the Cash Shop stays out, because some of it can be traded only once. `items`: (id, name, subcategory, is_nx)."""
+    ok = {n for names in (doc.get("tradable") or {}).values() for n in names} - {n for names in (doc.get("excluded") or {}).values() for n in names}
+    return {i for i, name, sub, nx in items if nx and sub in ("nx_equips", "nx_weapons") and name in ok}
 
 
 def rules_for(stats: dict, varying: set):
@@ -82,3 +89,11 @@ def judge(sales: list, now: int, start: int, bankroll_cap: int):
     per_day = len(deals) / days
     return {"cap": d["cap"], "ref": d["ref"], "low": int(low), "n": len(good), "rate": round(len(good) / days, 1), "deals": len(deals),
             "per_day": round(per_day, 2), "gain": int(gain), "paid": int(paid), "score": int(gain * min(per_day, len(good) / days / 4))}
+
+
+def nx_ok(sales: list, d: dict, now: int) -> bool:
+    """Extra bar for NX: the last 24 h sell at or above the day before, and 10%+ expected profit. Without it NX flips lost or
+    broke even in all four test periods (Nov 5 to Dec 7 2026): NX still cheap after 5 min is mostly NX on its way down."""
+    new = [s["price"] for s in sales if s["t"] >= now - DAY]
+    old = [s["price"] for s in sales if s["t"] < now - DAY]
+    return len(new) >= 4 and len(old) >= 4 and statistics.median(new) >= statistics.median(old) and d["gain"] >= 0.10 * d["paid"]

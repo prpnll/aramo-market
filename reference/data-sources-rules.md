@@ -27,3 +27,8 @@ Source read: Nexon America Terms of Service, effective Aug 13 2025 (playersuppor
 ## Source decision (Ryan, Dec 11, 2026)
 
 Use mesos.watch AND meso.watch together. Different collection methods (scanner bots vs player-shared recordings), same market; more coverage makes the product better and keeps prices flowing if one goes dark. meso.watch joins once Grant clears the bot check, within Ryan's promises (personal use, nothing public, at most one fetch an hour, credit MesoWatch).
+
+## meowdb.com / NiaMeowDB (checked Dec 12, 2026)
+- robots.txt blocks AI training crawlers and asks tools to get permission first (contact@meowdb.com, subject "Permission request: "; the
+  project must be live and credit NiaDB). Approved tools: one request per 10 s. One item page was loaded while checking; nothing else pulled.
+- The server's `equip_rolls` table (from the old setup, Nov 2026) came from meowdb. Whether permission was given then: UNKNOWN.
